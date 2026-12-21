@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-28",
+    "gemeente": "Baarn",
+    "bron": "Provincie Utrecht, kaarten Utrechts Programma Landelijk Gebied (open ArcGIS-dienst)",
+    "dienst": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Utrechts_Programma_Landelijk_Gebied/MapServer",
+    "viewer": "https://gis.provincie-utrecht.nl/Geocortex/WebViewer/?app=e691e7d6b6d348b1a331dd5d298ac85c",
+    "toelichting": "Kaartlagen van het UPLG binnen en rond de gemeente. Hectares landbouwgrond = BRP-percelen (peiljaar zie percelen) waarvan het zwaartepunt in de laag ligt; een orde van grootte, geen kadastrale oppervlakte.",
+    "let_op": "Zegt niets over wie de grond gebruikt of bezit."
+  },
+  "landbouwgrond_ha": 622.6,
+  "lagen": [
+    {
+      "laag": "nnn",
+      "groep": "natuur",
+      "label": "Natuurnetwerk Nederland (NNN)",
+      "uitleg": "Het netwerk van bestaande en nog te ontwikkelen natuur. Binnen het NNN gaat natuur voor; afronding van het NNN is een UPLG-opgave.",
+      "laagnummer": 15,
+      "features": 13,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 186.2,
+      "aandeel_landbouw": 0.2991,
+      "onderverdelingen": [
+        {
+          "onderverdeling": null,
+          "ha_landbouw": 186.2
+        }
+      ]
+    },
+    {
+      "laag": "groene_contour",
+      "groep": "natuur",
+      "label": "Groene contour",
+      "uitleg": "Gebied buiten het NNN waar nieuwe natuur kan komen, op vrijwillige basis en met eigen financiering.",
+      "laagnummer": 14,
+      "features": 12,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 9.9,
+      "aandeel_landbouw": 0.016,
+      "onderverdelingen": [
+        {
+          "onderverdeling": null,
+          "ha_landbouw": 9.9
+        }
+      ]
+    },
+    {
+      "laag": "essentieel",
+      "groep": "natuur",
+      "label": "Essentiële percelen natuur",
+      "uitleg": "Percelen die de provincie nodig acht voor de natuuropgave (VHR). Ze worden in beginsel vrijwillig verworven.",
+      "laagnummer": 17,
+      "features": 4,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Binnen begrenzing NNN/Groene Contour",
+          "ha_landbouw": 0
+        }
+      ]
+    },
+    {
+      "laag": "essentieel_schadeloos",
+      "groep": "natuur",
+      "label": "Essentiële percelen natuur — met schadeloosstelling",
+      "uitleg": "Essentiële percelen waarvoor het UPLG uitgaat van schadeloosstelling.",
+      "laagnummer": 16,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "kansen_vhr",
+      "groep": "natuur",
+      "label": "Kansenkaart Vogel- en Habitatrichtlijn",
+      "uitleg": "Waar de provincie kansen ziet om de doelen voor Vogel- en Habitatrichtlijnsoorten en -habitats te halen.",
+      "laagnummer": 31,
+      "features": 8,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 368.1,
+      "aandeel_landbouw": 0.5912,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Ecologisch kansrijk gebied voor weidevogelgrasland",
+          "ha_landbouw": 318.9
+        },
+        {
+          "onderverdeling": "Moeras, Schraalland",
+          "ha_landbouw": 155.5
+        }
+      ]
+    },
+    {
+      "laag": "verdroging",
+      "groep": "natuur",
+      "label": "Verdrogingsgevoelige natuur",
+      "uitleg": "Natuur die schade lijdt bij lage grondwaterstanden; vraagt om aanpassing van het watersysteem eromheen.",
+      "laagnummer": 5,
+      "features": 51,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 25.0,
+      "aandeel_landbouw": 0.0401,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Verdrogingsgevoelige natuur binnen NNN",
+          "ha_landbouw": 25.0
+        }
+      ]
+    },
+    {
+      "laag": "weidevogel",
+      "groep": "natuur",
+      "label": "Weidevogelkerngebied",
+      "uitleg": "Kerngebied voor weidevogels; agrarisch natuurbeheer (ANLb) wordt hier verzwaard.",
+      "laagnummer": 20,
+      "features": 12,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 318.9,
+      "aandeel_landbouw": 0.5123,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Weidevogelkerngebied aanvalsplan grutto",
+          "ha_landbouw": 318.9
+        }
+      ]
+    },
+    {
+      "laag": "stikstofreductiezone",
+      "groep": "stikstof",
+      "label": "Stikstofreductiezone (250 m)",
+      "uitleg": "Zone van 250 m rond zes stikstofgevoelige Natura 2000-gebieden: max. 100 kg N/ha/jaar uit dierlijke mest, geen kunstmest.",
+      "laagnummer": 11,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "stikstofexclusie",
+      "groep": "stikstof",
+      "label": "Stikstofexclusiegebied",
+      "uitleg": "Natura 2000-gebied (habitatrichtlijndeel) waarbinnen een bemestingsverbod komt.",
+      "laagnummer": 18,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "n2000_gevoelig",
+      "groep": "stikstof",
+      "label": "Natura 2000 — stikstofgevoelig",
+      "uitleg": "",
+      "laagnummer": 12,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "n2000_overig",
+      "groep": "stikstof",
+      "label": "Natura 2000 — niet stikstofgevoelig",
+      "uitleg": "",
+      "laagnummer": 13,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "krw_beken",
+      "groep": "water",
+      "label": "KRW-beken",
+      "uitleg": "Beken met doelen uit de Kaderrichtlijn Water (2027). In de Gelderse Vallei is herstel van beeksystemen een speerpunt.",
+      "laagnummer": 6,
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "toestroom",
+      "groep": "water",
+      "label": "Toestroomgebied beken",
+      "uitleg": "Het gebied dat afwatert op een KRW-beek: wat hier op het land gebeurt, komt in de beek terecht.",
+      "laagnummer": 7,
+      "features": 9,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 622.5,
+      "aandeel_landbouw": 0.9999,
+      "onderverdelingen": [
+        {
+          "onderverdeling": null,
+          "ha_landbouw": 622.5
+        }
+      ]
+    },
+    {
+      "laag": "waterberging",
+      "groep": "water",
+      "label": "Zoekgebied waterberging of natuurlijke laagte (beekdal)",
+      "uitleg": "Waar ruimte voor water wordt gezocht. Incidentele schade door waterberging wordt vergoed.",
+      "laagnummer": 3,
+      "features": 2,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Beperkingengebied natuurlijke laagte (beekdalen)",
+          "ha_landbouw": 0
+        }
+      ]
+    },
+    {
+      "laag": "grondwaterbescherming",
+      "groep": "water",
+      "label": "Grondwaterbeschermingszones",
+      "uitleg": "Rond drinkwaterwinningen; extra regels voor bemesting en gewasbescherming.",
+      "laagnummer": 29,
+      "features": 4,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "100-jaarsaandachtsgebied",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Grondwaterbeschermingsgebied",
+          "ha_landbouw": 0
+        }
+      ]
+    },
+    {
+      "laag": "landschap",
+      "groep": "gebied",
+      "label": "UPLG-landschap",
+      "uitleg": "De vijf landschappen waarin het UPLG de provincie indeelt; de opgave verschilt per landschap.",
+      "laagnummer": 0,
+      "features": 3,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 622.6,
+      "aandeel_landbouw": 1.0,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Landschap Eemland",
+          "ha_landbouw": 383.7
+        },
+        {
+          "onderverdeling": "Landschap Groene Hart",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Landschap Utrechtse Heuvelrug",
+          "ha_landbouw": 238.9
+        }
+      ]
+    },
+    {
+      "laag": "deelgebied",
+      "groep": "gebied",
+      "label": "ULG-deelgebied (gebiedsproces)",
+      "uitleg": "De deelgebieden waarin de gebiedsprocessen lopen.",
+      "laagnummer": 1,
+      "features": 3,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 622.6,
+      "aandeel_landbouw": 1.0,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Eemland",
+          "ha_landbouw": 383.7
+        },
+        {
+          "onderverdeling": "Oostelijke Vechtplassen",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Utrechtse Heuvelrug",
+          "ha_landbouw": 238.9
+        }
+      ]
+    }
+  ]
+}

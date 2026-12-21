@@ -1,0 +1,275 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-corona",
+      "naam": "Corona",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 329,
+          "storting": 0,
+          "onttrekking": 25,
+          "eind": 304,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-implementatie-omgevingswet",
+      "naam": "Implementatie Omgevingswet",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 250,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 250,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-degeneratiekosten-straatwerk",
+      "naam": "Degeneratiekosten Straatwerk",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 378,
+          "onttrekking": 0,
+          "eind": 378,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-dekking-afschrijvingslasten-openbare-ruimte",
+      "naam": "Dekking afschrijvingslasten openbare ruimte",
+      "doel": "",
+      "soort": "dekking",
+      "jaren": {
+        "2025": {
+          "begin": 1762,
+          "storting": 0,
+          "onttrekking": 53,
+          "eind": 1710,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-wethouderspensioenen",
+      "naam": "Wethouderspensioenen",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 2754,
+          "toevoeging": 483,
+          "aanwending": 114,
+          "eind": 3123,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-wachtgelden-wethouders",
+      "naam": "Wachtgelden wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 29,
+          "toevoeging": 0,
+          "aanwending": 29,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-verlofsparen",
+      "naam": "Verlofsparen",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 97,
+          "toevoeging": 54,
+          "aanwending": 0,
+          "eind": 151,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-bovenwettelijk-verlof",
+      "naam": "Bovenwettelijk verlof",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 116,
+          "toevoeging": 32,
+          "aanwending": 0,
+          "eind": 148,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-openbare-ruimte",
+      "naam": "Openbare ruimte",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 2545,
+          "toevoeging": 780,
+          "aanwending": 169,
+          "eind": 3156,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-gemeentelijke-gebouwen",
+      "naam": "Gemeentelijke gebouwen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 2274,
+          "toevoeging": 1108,
+          "aanwending": 227,
+          "eind": 3155,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-masterplan-begraafplaats",
+      "naam": "Masterplan begraafplaats",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 75,
+          "toevoeging": 0,
+          "aanwending": 0,
+          "eind": 75,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-riolering-toekomstige-vervanging",
+      "naam": "Riolering toekomstige vervanging",
+      "categorie": "vervanging",
+      "bbv": "art. 44 lid 1d",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 5689,
+          "aanwending": 0,
+          "eind": 5689,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-riolering",
+      "naam": "Riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 5992,
+          "toevoeging": 0,
+          "aanwending": 4501,
+          "eind": 1491,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-afvalverwerking",
+      "naam": "Afvalverwerking",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1234,
+          "toevoeging": 303,
+          "aanwending": 0,
+          "eind": 1537,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-afkoop-onderhoud-graven",
+      "naam": "Afkoop onderhoud graven",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 388,
+          "toevoeging": 128,
+          "aanwending": 52,
+          "eind": 463,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-degeneratiekosten-straatwerk",
+      "naam": "Degeneratiekosten straatwerk",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 266,
+          "toevoeging": 112,
+          "aanwending": 378,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-bomenfonds",
+      "naam": "Bomenfonds",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 8,
+          "toevoeging": 0,
+          "aanwending": 8,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

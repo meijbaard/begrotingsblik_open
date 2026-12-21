@@ -1,0 +1,106 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-11-27",
+  "bron": "Handmatig bijgehouden begrippenlijst",
+  "toelichting": "De vaktermen van de sectie Jeugd, uitgelegd in gewone taal. De pagina's verwijzen ernaar met <Begrip sleutel=\"...\" map=\"jeugd\">.",
+  "let_op": "Jeugdzorg, jeugdhulp, jeugdbescherming en jeugdreclassering zijn vier woorden met elk een eigen wettelijke grond en een eigen leeftijdsgroep. Wie ze door elkaar gebruikt, vergelijkt percentages met een andere noemer."
+ },
+ "begrippen": {
+  "jeugdzorg": {
+   "term": "Jeugdzorg",
+   "uitleg": "De verzamelnaam voor jeugdhulp, jeugdbescherming en jeugdreclassering samen. Sinds 2015 is de gemeente ervoor verantwoordelijk op grond van de Jeugdwet.",
+   "bron": "cbs_85099"
+  },
+  "jeugdhulp": {
+   "term": "Jeugdhulp",
+   "uitleg": "Hulp bij psychische, psychosociale of gedragsproblemen, een verstandelijke beperking of opvoedproblemen. Vrijwillig: de jongere of de ouders kiezen ervoor. Voor jongeren tot 18 jaar, te verlengen tot 23.",
+   "bron": "cbs_85099"
+  },
+  "in_natura": {
+   "term": "In natura",
+   "uitleg": "De gemeente koopt de hulp in bij een aanbieder en betaalt die rechtstreeks. Het tegenovergestelde is een persoonsgebonden budget (pgb), waarmee de ouders zelf de hulp inkopen.",
+   "let_op": "Bijna alle CBS-cijfers over trajecten, verwijzers en duur gaan alleen over hulp in natura. Pgb-hulp zit daar niet in.",
+   "bron": "cbs_85099"
+  },
+  "pgb": {
+   "term": "Persoonsgebonden budget (pgb)",
+   "uitleg": "Een budget waarmee ouders of de jongere zelf jeugdhulp inkopen. Het CBS telt de jongeren met een pgb, maar niet hun trajecten.",
+   "bron": "cbs_85099"
+  },
+  "verblijf": {
+   "term": "Jeugdhulp met verblijf",
+   "uitleg": "De jongere slaapt niet thuis maar in een pleeggezin, gezinshuis, leefgroep, gesloten afdeling of instelling. Het duurste deel van de jeugdhulp.",
+   "bron": "cbs_85098"
+  },
+  "wijkteam": {
+   "term": "Wijkteam",
+   "uitleg": "Het lokale team dat de toegang tot jeugdhulp vormt en vaak ook zelf lichte hulp geeft. Hoeveel het wijkteam zelf doet, verschilt sterk per gemeente.",
+   "let_op": "Of hulp van het wijkteam als traject in de CBS-cijfers terechtkomt, hangt af van hoe de gemeente het organiseert. Daardoor kan een gemeente met een sterk wijkteam méér of juist minder jeugdhulp lijken te hebben.",
+   "bron": "cbs_nieuws_2025"
+  },
+  "jeugdbescherming": {
+   "term": "Jeugdbescherming",
+   "uitleg": "Een maatregel die de rechter oplegt als de ontwikkeling of veiligheid van een kind ernstig bedreigd wordt: een ondertoezichtstelling of voogdij. Niet vrijwillig. Uitgevoerd door een gecertificeerde instelling.",
+   "bron": "cbs_85098"
+  },
+  "jeugdreclassering": {
+   "term": "Jeugdreclassering",
+   "uitleg": "Toezicht en begeleiding van jongeren vanaf 12 jaar die met politie of justitie in aanraking zijn gekomen. Het percentage gaat over de 12- tot 23-jarigen.",
+   "bron": "cbs_85098"
+  },
+  "traject": {
+   "term": "Traject",
+   "uitleg": "Eén vorm van hulp bij één aanbieder, met een begin- en einddatum. Een jongere kan meerdere trajecten tegelijk of na elkaar hebben, dus er zijn meer trajecten dan jongeren.",
+   "bron": "cbs_85097"
+  },
+  "verwijzer": {
+   "term": "Verwijzer",
+   "uitleg": "Wie de jongere naar de jeugdhulp stuurde: de gemeentelijke toegang (wijkteam), de huisarts, jeugdarts, medisch specialist, een gecertificeerde instelling of de rechter. Huisarts en medisch specialist kunnen verwijzen zonder tussenkomst van de gemeente.",
+   "let_op": "'Geen verwijzer' is meestal hulp die het wijkteam zelf geeft.",
+   "bron": "cbs_85097"
+  },
+  "woonplaatsbeginsel": {
+   "term": "Woonplaatsbeginsel",
+   "uitleg": "De regel die bepaalt welke gemeente voor de jeugdzorg van een jongere betaalt. Meestal is dat de gemeente waar de jongere vóór de zorg woonde, ook als de jongere nu elders verblijft.",
+   "let_op": "Een gemeente met een grote instelling binnen haar grenzen betaalt dus niet vanzelf voor de jongeren die daar verblijven.",
+   "bron": "cbs_85099"
+  },
+  "jeugdzorgregio": {
+   "term": "Jeugdzorgregio",
+   "uitleg": "De samenwerking van gemeenten die samen jeugdzorg inkopen of organiseren. Het CBS publiceert de cijfers ook per jeugdzorgregio. Bij welke regio jouw gemeente hoort, staat op de pagina zelf; zo valt de regio Eemland volgens het CBS uiteen in Amersfoort, Baarn, Bunschoten, Eemnes, Leusden, Soest en Woudenberg.",
+   "let_op": "Dit is de indeling van het CBS; welke afspraken een gemeente echt maakt kan afwijken.",
+   "bron": "cbs_gebieden"
+  },
+  "grootteklasse": {
+   "term": "Grootteklasse",
+   "uitleg": "Een groep gemeenten van ongeveer dezelfde omvang, zoals 'minder dan 20.000 inwoners'. Het CBS publiceert het gemiddelde per grootteklasse, zodat een gemeente zich met gemeenten van haar eigen formaat kan vergelijken.",
+   "bron": "cbs_85098"
+  },
+  "voorlopig": {
+   "term": "Voorlopige cijfers",
+   "uitleg": "Het CBS publiceert eerst voorlopige cijfers, daarna nader voorlopige en ten slotte definitieve. Aanbieders leveren nog na, dus voorlopige aantallen vallen vaak lager uit dan de definitieve.",
+   "let_op": "Een daling in het laatste halfjaar kan dus verdwijnen zodra de cijfers definitief zijn.",
+   "bron": "cbs_85099"
+  },
+  "afronding": {
+   "term": "Afronding en onderdrukking",
+   "uitleg": "Het CBS rondt aantallen af op vijftallen en publiceert te kleine aantallen niet, zodat geen kind of gezin herkenbaar wordt. Een lege cel betekent dus 'niet gepubliceerd', niet 'nul'.",
+   "bron": "cbs_85099"
+  },
+  "startkwalificatie": {
+   "term": "Startkwalificatie",
+   "uitleg": "Een diploma havo, vwo of mbo niveau 2 of hoger. Wie tussen 12 en 23 jaar het onderwijs verlaat zonder zo'n diploma, telt als voortijdig schoolverlater.",
+   "bron": "cbs_84780"
+  },
+  "verzuim": {
+   "term": "Schoolverzuim",
+   "uitleg": "Relatief verzuim: een leerling die op een school staat ingeschreven, is ongeoorloofd afwezig; de school meldt dat bij de leerplichtambtenaar van de woongemeente. Absoluut verzuim: een leerplichtig kind staat op geen enkele school ingeschreven. DUO publiceert het aantal meldingen per gemeente en schooljaar.",
+   "bron": "duo_verzuim"
+  },
+  "ggd_monitor": {
+   "term": "Gezondheidsmonitor (GGD)",
+   "uitleg": "Een vragenlijstonderzoek van alle GGD'en en het RIVM onder scholieren (klas 2 en 4) en jongvolwassenen (16 tot 26 jaar). Omdat het een steekproef is, hoort bij elk cijfer een 95%-interval: de marge waarbinnen het werkelijke cijfer met grote zekerheid ligt.",
+   "bron": "ggd_jeugd"
+  }
+ }
+}

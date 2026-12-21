@@ -1,0 +1,20 @@
+{
+  "schema": "findata/1",
+  "slug": "bunschoten",
+  "naam": "Bunschoten",
+  "inwoners": 22905,
+  "bron": "Programmabegroting 2026-2029 (incl. rekening 2024 en raming 2025)",
+  "dataVersie": "2026-08-16-v1",
+  "eigen": false,
+  "capabilities": [
+    "basefin",
+    "kengetallen",
+    "weerstand",
+    "participatie",
+    "arbeidsmarkt",
+    "werk_iv3",
+    "landelijk_gebied",
+    "uplg",
+    "structureel"
+  ]
+}

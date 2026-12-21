@@ -1,0 +1,595 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-toekomstvisie",
+      "naam": "Reserve toekomstvisie",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 216,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 216,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-sociaal-domein",
+      "naam": "Reserve Sociaal Domein",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 78,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 78,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-startersleningen",
+      "naam": "Reserve startersleningen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 14,
+          "storting": 0,
+          "onttrekking": 1,
+          "eind": 14,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-stimulerings-en-vangnetleningen-nieuwe-schans",
+      "naam": "Reserve stimulerings- en vangnetleningen Nieuwe Schans",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 21,
+          "storting": 0,
+          "onttrekking": 1,
+          "eind": 20,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-grondexploitatie-algemeen",
+      "naam": "Reserve grondexploitatie algemeen",
+      "doel": "Per 31 december 2025 € 4.012.312,- Toevoeging Realisatiestimulans (besluit 9 juli 2026) € 63.000,- Verwachte stand reserve grondexploitatie 31 december 2026 € 4.075.312,-",
+      "jaren": {
+        "2025": {
+          "begin": 4550,
+          "storting": 61,
+          "onttrekking": 598,
+          "eind": 4012,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-bovenplanse-wijkvoorzieningen",
+      "naam": "Reserve (bovenplanse) wijkvoorzieningen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1011,
+          "storting": 207,
+          "onttrekking": 1,
+          "eind": 1217,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-oostmaat",
+      "naam": "Reserve Oostmaat",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 177,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 177,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-dekking-afschrijvingslasten-activa-mn",
+      "naam": "Reserve dekking afschrijvingslasten activa MN",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 599,
+          "storting": 0,
+          "onttrekking": 42,
+          "eind": 557,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-corona-covid-10-effecten",
+      "naam": "Reserve Corona (COVID-10) effecten",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 77,
+          "storting": 0,
+          "onttrekking": 2,
+          "eind": 76,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-risicoverevening-jeugdzorg",
+      "naam": "Reserve risicoverevening jeugdzorg",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 667,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 667,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-gemeentelijk-erfgoed",
+      "naam": "Reserve gemeentelijk erfgoed",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 74,
+          "storting": 10,
+          "onttrekking": 0,
+          "eind": 84,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-omgevingswet",
+      "naam": "Reserve omgevingswet",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 233,
+          "resultaatbestemming": 233,
+          "onttrekking": 0,
+          "eind": 233,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-achterstand-vertraging-vervanging-riolering",
+      "naam": "Voorziening achterstand/vertraging vervanging riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 716,
+          "toevoeging": 0,
+          "aanwending": 23,
+          "eind": 693,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-middelen-derden-riolering",
+      "naam": "Voorziening middelen derden riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 503,
+          "toevoeging": 0,
+          "aanwending": 115,
+          "eind": 388,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-afvalstoffenheffing",
+      "naam": "Voorziening afvalstoffenheffing",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 328,
+          "toevoeging": 108,
+          "aanwending": 0,
+          "eind": 435,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-begraafrechten",
+      "naam": "Voorziening begraafrechten",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 326,
+          "toevoeging": 0,
+          "aanwending": 101,
+          "eind": 225,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-marktgelden",
+      "naam": "Voorziening marktgelden",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 0,
+          "aanwending": 0,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-vervanging-riolering-conform-vgrp-groot-onderhoud",
+      "naam": "Vervanging riolering conform vGRP (groot onderhoud)",
+      "categorie": "vervanging",
+      "bbv": "art. 44 lid 1d",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 721,
+          "toevoeging": 350,
+          "aanwending": 0,
+          "eind": 1071,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-gemeentehuis",
+      "naam": "Voorziening groot onderhoud gemeentehuis",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 748,
+          "toevoeging": 94,
+          "aanwending": 36,
+          "eind": 807,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-gemeentewerf",
+      "naam": "Voorziening groot onderhoud gemeentewerf",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 32,
+          "toevoeging": 13,
+          "aanwending": 4,
+          "eind": 41,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-brandweerkazerne",
+      "naam": "Voorziening groot onderhoud brandweerkazerne",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 8,
+          "toevoeging": 3,
+          "aanwending": 2,
+          "eind": 9,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-overige-gemeentelijke-gebouwen",
+      "naam": "Voorziening groot onderhoud overige gemeentelijke gebouwen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 275,
+          "toevoeging": 103,
+          "aanwending": 46,
+          "eind": 332,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-sporthal",
+      "naam": "Voorziening groot onderhoud sporthal",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 235,
+          "toevoeging": 34,
+          "aanwending": 11,
+          "eind": 258,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-zwembad",
+      "naam": "Voorziening groot onderhoud zwembad",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 405,
+          "toevoeging": 93,
+          "aanwending": 261,
+          "eind": 237,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-sportvelden",
+      "naam": "Voorziening groot onderhoud sportvelden",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 267,
+          "toevoeging": 199,
+          "aanwending": 41,
+          "eind": 425,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-veerpont",
+      "naam": "Voorziening groot onderhoud veerpont",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 35,
+          "toevoeging": 9,
+          "aanwending": 37,
+          "eind": 8,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-parkeergarage-spakenburg-oost",
+      "naam": "Voorziening groot onderhoud parkeergarage Spakenburg-Oost",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 187,
+          "toevoeging": 22,
+          "aanwending": 6,
+          "eind": 203,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-straten-wegen-en-kabels",
+      "naam": "Voorziening groot onderhoud straten, wegen en kabels",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1814,
+          "toevoeging": 765,
+          "aanwending": 513,
+          "eind": 2066,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-bruggen",
+      "naam": "Voorziening groot onderhoud bruggen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 21,
+          "toevoeging": 39,
+          "aanwending": 24,
+          "eind": 36,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-oeververdedigingen-en-frontmuren",
+      "naam": "Voorziening groot onderhoud oeververdedigingen en frontmuren",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 17,
+          "toevoeging": 3,
+          "aanwending": 1,
+          "eind": 19,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-haven-en-laaksluis",
+      "naam": "Voorziening groot onderhoud haven en laaksluis",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 55,
+          "toevoeging": 22,
+          "aanwending": 19,
+          "eind": 58,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-groen",
+      "naam": "Voorziening groot onderhoud groen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 243,
+          "toevoeging": 45,
+          "aanwending": 23,
+          "eind": 265,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-speelvoorzieningen",
+      "naam": "Voorziening groot onderhoud speelvoorzieningen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 85,
+          "toevoeging": 80,
+          "aanwending": 25,
+          "eind": 140,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-groot-onderhoud-openbare-verlichting",
+      "naam": "Voorziening groot onderhoud openbare verlichting",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 116,
+          "aanwending": 0,
+          "eind": 116,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-stads-en-dorpsvernieuwing",
+      "naam": "Voorziening stads- en dorpsvernieuwing",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1,
+          "toevoeging": 0,
+          "aanwending": 0,
+          "eind": 1,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-appa-en-uitkering-wethouders",
+      "naam": "Voorziening APPA en uitkering wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1563,
+          "toevoeging": 858,
+          "aanwending": 123,
+          "eind": 2298,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-spaarverlof",
+      "naam": "Voorziening spaarverlof",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 117,
+          "toevoeging": 57,
+          "aanwending": 20,
+          "eind": 155,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-regeling-vervroegde-uittreding-rvu",
+      "naam": "Voorziening regeling vervroegde uittreding (RVU)",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 156,
+          "toevoeging": 10,
+          "aanwending": 137,
+          "eind": 30,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

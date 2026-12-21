@@ -1,0 +1,143 @@
+<template>
+  <div class="schil">
+    <!-- Skip-link voor wie met het toetsenbord werkt; zichtbaar bij focus. -->
+    <a class="skip-link" href="#inhoud">Naar de inhoud</a>
+    <div class="kolom">
+      <NavKop />
+      <main id="inhoud" class="inhoud" tabindex="-1">
+      <p v-if="!gemeente.geladen" class="laden">Laden…</p>
+      <div v-else-if="gemeente.fout" class="card laadfout" role="alert">
+        <h1>De gegevens zijn niet bereikbaar</h1>
+        <p>{{ gemeente.fout }}</p>
+      </div>
+      <!-- Zonder gemeente zou een pagina met een lege naam laden: eerst kiezen. -->
+      <div v-else-if="gemeente.moetKiezen" class="card kiezen">
+        <h1>Kies een gemeente</h1>
+        <p>Begrotingsblik toont de openbare cijfers van deze gemeenten. Je keuze blijft bewaard op dit
+          apparaat en staat in het adres, zodat je een link kunt delen.</p>
+        <div class="kiesknoppen">
+          <button v-for="g in gemeente.lijst" :key="g.slug" type="button" class="btn"
+                  @click="gemeente.kies(g.slug)">{{ g.naam }}</button>
+        </div>
+      </div>
+      <!-- De pagina kwam niet: zeg wat er misging in plaats van een leeg vlak. -->
+      <div v-else-if="laadfout" class="card laadfout" role="alert">
+        <span class="badge badge-orange">Pagina niet geladen</span>
+        <h1>Deze pagina kwam niet binnen</h1>
+        <p v-if="laadfout.soort === 'weg'">
+          Er is zojuist een nieuwe versie uitgerold, en dit tabblad draait nog de vorige.
+          Opnieuw ophalen lukte niet. Ververs de pagina met <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>
+          (op een Mac <kbd>Cmd</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd>).
+        </p>
+        <p v-else-if="laadfout.soort === 'traag'">
+          De pagina laadt al meer dan acht seconden. Meestal is dat de verbinding;
+          soms is de server bezig. Probeer het opnieuw, en blijft het hangen, meld dan
+          welke pagina het betreft.
+        </p>
+        <p v-else>
+          Er ging iets mis bij het opbouwen van deze pagina. Dat is een fout in het
+          dashboard zelf, niet iets wat jij verkeerd deed. De melding hieronder is
+          genoeg om hem na te kunnen spelen.
+        </p>
+        <p v-if="laadfout.melding" class="melding"><code>{{ laadfout.melding }}</code></p>
+        <p class="tekst">Pagina: <code>{{ laadfout.pad }}</code></p>
+        <button class="btn" @click="opnieuw">Opnieuw proberen</button>
+      </div>
+      <!-- Geen <Transition mode="out-in">: vuurt het einde van de overgang niet,
+           dan blijft de inhoud leeg. -->
+      <RouterView v-else v-slot="{ Component, route: r }">
+        <component :is="Component" :key="r.path" />
+      </RouterView>
+      <footer v-if="gemeente.geladen" class="voetregel">
+        Alleen openbare gegevens, uit begrotingen, jaarstukken en rijksbronnen; de bron staat op elke pagina.
+        Een fout gezien?
+        <a href="https://github.com/meijbaard/begrotingsblik_open/issues" rel="noopener">Meld het op GitHub</a>.
+        Er zijn geen accounts en geen cookies; je keuze van gemeente blijft op je eigen apparaat.
+      </footer>
+      </main>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { onMounted, watch } from 'vue';
+import { useRoute } from 'vue-router';
+import { useGemeente } from '@/stores/gemeente';
+import { zetTitel } from '@/lib/titel';
+import { laadfout } from '@/lib/laadfout';
+import NavKop from '@/components/NavKop.vue';
+
+const gemeente = useGemeente();
+const route = useRoute();
+
+/** Opnieuw proberen met een echte herlaad: als een deel van de bundel niet komt,
+ *  is een verse index met verse bestandsnamen nodig. */
+function opnieuw() {
+  window.location.assign(route.fullPath);
+}
+
+onMounted(() => gemeente.laad());
+// De router zet de titel bij elke navigatie; bij het wisselen van gemeente
+// verandert de route niet, vandaar hier nog een keer.
+watch(() => gemeente.huidige?.naam, (naam) => zetTitel(route.name, naam));
+</script>
+
+<style scoped>
+/* De kop staat vast en de inhoud scrolt in zichzelf; op een telefoon scrolt de
+   hele pagina. */
+.schil {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+.kolom {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+}
+.inhoud {
+  flex: 1;
+  padding: 28px 32px;
+  max-width: 1280px;
+  /* Gecentreerd: op een breed scherm plakte alles anders links met een
+     grote lege rechterhelft. */
+  margin-inline: auto;
+  width: 100%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.laden { color: var(--text-muted); }
+.kiezen { max-width: 560px; margin: 10vh auto 0; text-align: center; }
+.kiezen h1 { font-size: 20px; margin: 0 0 8px; }
+.kiezen p { color: var(--text-muted); font-size: 14px; margin-bottom: 18px; }
+.kiesknoppen { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+
+@media (max-width: 768px) {
+  .schil { flex-direction: column; height: auto; min-height: 100dvh; overflow: visible; }
+  .inhoud { padding: 20px 16px; overflow-y: visible; }
+}
+
+/* Geen rood: er is niets kapot aan jouw kant, er is een versie langsgekomen.
+   Wel opvallend genoeg om niet voor een gewone lege staat te worden aangezien. */
+.laadfout { max-width: 56ch; }
+.laadfout h1 { font-size: 17px; margin: 8px 0 6px; }
+.laadfout p { color: var(--text-muted); font-size: 13px; line-height: var(--regel-ruim); margin: 0 0 8px; }
+.laadfout .melding code {
+  display: block; background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--hoek-sm); padding: 8px 10px; font-size: 12px;
+  white-space: pre-wrap; word-break: break-word;
+}
+.laadfout kbd {
+  background: var(--surface2); border: 1px solid var(--border);
+  border-radius: var(--hoek-xs); padding: 1px 5px; font-size: 12px;
+}
+
+.voetregel {
+  margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--border);
+  font-size: 12.5px; color: var(--text-muted); line-height: var(--regel-ruim);
+}
+</style>

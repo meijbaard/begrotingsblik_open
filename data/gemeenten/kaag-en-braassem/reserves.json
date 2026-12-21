@@ -1,0 +1,218 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-bouwgrondexploitatie",
+      "naam": "Reserve bouwgrondexploitatie",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 4425,
+          "storting": 571,
+          "onttrekking": 1131,
+          "eind": 3864,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-openbare-ruimte",
+      "naam": "Reserve openbare ruimte",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 787,
+          "storting": 588,
+          "onttrekking": 655,
+          "eind": 720,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-riolering",
+      "naam": "Reserve onderhoud riolering",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 3456,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 3456,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-sportpad",
+      "naam": "Reserve Sportpad",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 10892,
+          "storting": 1695,
+          "onttrekking": 5040,
+          "eind": 7547,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-duurzaamheid",
+      "naam": "Reserve duurzaamheid",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 518,
+          "storting": 23,
+          "onttrekking": 0,
+          "eind": 541,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-noodopvang-vluchtelingen",
+      "naam": "Reserve Noodopvang vluchtelingen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 370,
+          "onttrekking": 0,
+          "eind": 370,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-glijbaan-zwembad-kineo",
+      "naam": "Reserve Glijbaan zwembad Kineo",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 300,
+          "onttrekking": 0,
+          "eind": 300,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-gebouwen",
+      "naam": "Reserve Onderhoud gebouwen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 305,
+          "onttrekking": 0,
+          "eind": 305,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-verplichting-wethouderspensioenen",
+      "naam": "Voorziening verplichting wethouderspensioenen",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 3648,
+          "toevoeging": 713,
+          "aanwending": 389,
+          "eind": 3973,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-verlofsparen",
+      "naam": "Voorziening verlofsparen",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 104,
+          "toevoeging": 40,
+          "aanwending": 0,
+          "eind": 144,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-grondexploitatie",
+      "naam": "Voorziening grondexploitatie",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1688,
+          "toevoeging": 683,
+          "aanwending": 1688,
+          "eind": 683,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-onderhoud-gebouwen",
+      "naam": "Voorziening onderhoud gebouwen",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 980,
+          "toevoeging": 0,
+          "aanwending": 980,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-onderhoud-civiele-kunstwerken",
+      "naam": "Voorziening onderhoud civiele kunstwerken",
+      "categorie": "egalisatie",
+      "bbv": "art. 44 lid 1c",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 245,
+          "aanwending": 23,
+          "eind": 223,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-riolering",
+      "naam": "Voorziening riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 4289,
+          "toevoeging": 0,
+          "aanwending": 27,
+          "eind": 4262,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1673 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-12-01",
+    "gemeente": "Leiderdorp",
+    "gemeentecode": "GM0547",
+    "provincie": "Zuid-Holland",
+    "bron": "RVO Basisregistratie Percelen (BRP Gewaspercelen) en CBS Kerncijfers wijken en buurten 2024, via PDOK",
+    "peiljaar_brp": 2025,
+    "status_brp": [
+      "Definitief"
+    ],
+    "peiljaar_buurten": 2024,
+    "toelichting": "Percelen horen bij de gemeente waarin hun zwaartepunt ligt. Oppervlakten zijn berekend uit de omtrek; ze tellen niet op tot de CBS-cultuurgrond, die per bedrijf naar vestigingsgemeente telt. Het aantal bedrijven per buurt is door CBS afgerond op vijftallen.",
+    "let_op": "Geen gebruiker, bedrijf of adres per perceel: die gegevens staan niet in de open BRP en worden hier ook niet afgeleid."
+  },
+  "totaal_ha": 454.6,
+  "percelen": 1057,
+  "percelen_op_kaart": 363,
+  "categorieen": [
+    {
+      "categorie": "Grasland",
+      "ha": 380.6,
+      "aandeel": 0.8372
+    },
+    {
+      "categorie": "Bouwland",
+      "ha": 38.0,
+      "aandeel": 0.0836
+    },
+    {
+      "categorie": "Natuurterrein",
+      "ha": 0.2,
+      "aandeel": 0.0004
+    },
+    {
+      "categorie": "Landschapselement",
+      "ha": 35.9,
+      "aandeel": 0.0789
+    },
+    {
+      "categorie": "Overige",
+      "ha": 0.0,
+      "aandeel": 0.0
+    }
+  ],
+  "gewassen": [
+    {
+      "gewas": "Grasland, blijvend",
+      "gewascode": 265,
+      "categorie": "Grasland",
+      "percelen": 298,
+      "ha": 352.3
+    },
+    {
+      "gewas": "Sloot",
+      "gewascode": 343,
+      "categorie": "Landschapselement",
+      "percelen": 668,
+      "ha": 34.4
+    },
+    {
+      "gewas": "Mais, snij-",
+      "gewascode": 259,
+      "categorie": "Bouwland",
+      "percelen": 12,
+      "ha": 27.0
+    },
+    {
+      "gewas": "Grasland, natuurlijk. Met landbouwactiviteiten.",
+      "gewascode": 331,
+      "categorie": "Grasland",
+      "percelen": 25,
+      "ha": 22.1
+    },
+    {
+      "gewas": "Grasland, tijdelijk",
+      "gewascode": 266,
+      "categorie": "Grasland",
+      "percelen": 13,
+      "ha": 6.2
+    },
+    {
+      "gewas": "Klaver, rode, klaverzaad",
+      "gewascode": 6763,
+      "categorie": "Bouwland",
+      "percelen": 3,
+      "ha": 3.5
+    },
+    {
+      "gewas": "Luzerne",
+      "gewascode": 258,
+      "categorie": "Bouwland",
+      "percelen": 3,
+      "ha": 3.2
+    },
+    {
+      "gewas": "Sierheesters en klimplanten, pot- en containerveld",
+      "gewascode": 1089,
+      "categorie": "Bouwland",
+      "percelen": 4,
+      "ha": 2.2
+    },
+    {
+      "gewas": "Vaste planten, pot- en containerteelt",
+      "gewascode": 1094,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 1.1
+    },
+    {
+      "gewas": "Water, overig",
+      "gewascode": 2639,
+      "categorie": "Landschapselement",
+      "percelen": 12,
+      "ha": 1.1
+    },
+    {
+      "gewas": "Groene braak, spontane opkomst",
+      "gewascode": 6794,
+      "categorie": "Bouwland",
+      "percelen": 2,
+      "ha": 1.0
+    },
+    {
+      "gewas": "Natuurterreinen (incl. heide)",
+      "gewascode": 335,
+      "categorie": "Natuurterrein",
+      "percelen": 1,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Bosje",
+      "gewascode": 2642,
+      "categorie": "Landschapselement",
+      "percelen": 3,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Stroken wild gras",
+      "gewascode": 6807,
+      "categorie": "Landschapselement",
+      "percelen": 4,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Houtwal en houtsingel",
+      "gewascode": 2621,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Voederhaag",
+      "gewascode": 6809,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Knip- of scheerheg",
+      "gewascode": 2624,
+      "categorie": "Landschapselement",
+      "percelen": 2,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Struweelrand",
+      "gewascode": 2629,
+      "categorie": "Landschapselement",
+      "percelen": 2,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Elzensingel",
+      "gewascode": 2622,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Wilgenhakhout",
+      "gewascode": 795,
+      "categorie": "Overige",
+      "percelen": 1,
+      "ha": 0.0
+    }
+  ],
+  "buurten": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470000",
+          "buurtnaam": "Kerkwijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 54,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53638,
+                  52.15652
+                ],
+                [
+                  4.53798,
+                  52.15485
+                ],
+                [
+                  4.53937,
+                  52.15387
+                ],
+                [
+                  4.53386,
+                  52.15134
+                ],
+                [
+                  4.52946,
+                  52.14966
+                ],
+                [
+                  4.52967,
+                  52.14944
+                ],
+                [
+                  4.52391,
+                  52.14765
+                ],
+                [
+                  4.52224,
+                  52.15217
+                ],
+                [
+                  4.52317,
+                  52.15234
+                ],
+                [
+                  4.53363,
+                  52.156
+                ],
+                [
+                  4.53627,
+                  52.15667
+                ],
+                [
+                  4.53638,
+                  52.15652
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470001",
+          "buurtnaam": "Ouderzorg",
+          "bedrijven_landbouw": 0,
+          "land_ha": 57,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53212,
+                  52.16149
+                ],
+                [
+                  4.53364,
+                  52.16032
+                ],
+                [
+                  4.53627,
+                  52.15667
+                ],
+                [
+                  4.53143,
+                  52.15531
+                ],
+                [
+                  4.52301,
+                  52.1523
+                ],
+                [
+                  4.52224,
+                  52.15217
+                ],
+                [
+                  4.52103,
+                  52.15621
+                ],
+                [
+                  4.52025,
+                  52.15721
+                ],
+                [
+                  4.51886,
+                  52.15822
+                ],
+                [
+                  4.52178,
+                  52.16061
+                ],
+                [
+                  4.52561,
+                  52.1581
+                ],
+                [
+                  4.53187,
+                  52.16164
+                ],
+                [
+                  4.53212,
+                  52.16149
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470002",
+          "buurtnaam": "Zijlkwartier",
+          "bedrijven_landbouw": 0,
+          "land_ha": 14,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.51556,
+                  52.16337
+                ],
+                [
+                  4.51779,
+                  52.16269
+                ],
+                [
+                  4.52004,
+                  52.16168
+                ],
+                [
+                  4.52061,
+                  52.16112
+                ],
+                [
+                  4.52178,
+                  52.16061
+                ],
+                [
+                  4.51886,
+                  52.15822
+                ],
+                [
+                  4.51474,
+                  52.16091
+                ],
+                [
+                  4.51504,
+                  52.1634
+                ],
+                [
+                  4.51556,
+                  52.16337
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470003",
+          "buurtnaam": "De Vogelwijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 22,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.52514,
+                  52.16369
+                ],
+                [
+                  4.52742,
+                  52.16223
+                ],
+                [
+                  4.5294,
+                  52.16332
+                ],
+                [
+                  4.53187,
+                  52.16164
+                ],
+                [
+                  4.52561,
+                  52.1581
+                ],
+                [
+                  4.52178,
+                  52.16061
+                ],
+                [
+                  4.52464,
+                  52.16352
+                ],
+                [
+                  4.52514,
+                  52.16369
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470004",
+          "buurtnaam": "De Baanderij",
+          "bedrijven_landbouw": 0,
+          "land_ha": 34,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.51852,
+                  52.1682
+                ],
+                [
+                  4.51875,
+                  52.16823
+                ],
+                [
+                  4.52523,
+                  52.16392
+                ],
+                [
+                  4.52454,
+                  52.16343
+                ],
+                [
+                  4.52178,
+                  52.16061
+                ],
+                [
+                  4.52061,
+                  52.16112
+                ],
+                [
+                  4.52004,
+                  52.16168
+                ],
+                [
+                  4.51736,
+                  52.16287
+                ],
+                [
+                  4.51585,
+                  52.16333
+                ],
+                [
+                  4.51504,
+                  52.1634
+                ],
+                [
+                  4.51532,
+                  52.16435
+                ],
+                [
+                  4.51619,
+                  52.16582
+                ],
+                [
+                  4.51552,
+                  52.16951
+                ],
+                [
+                  4.51802,
+                  52.16978
+                ],
+                [
+                  4.51852,
+                  52.1682
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470005",
+          "buurtnaam": "Schansen en Dreven",
+          "bedrijven_landbouw": 0,
+          "land_ha": 17,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.51981,
+                  52.16988
+                ],
+                [
+                  4.52049,
+                  52.16926
+                ],
+                [
+                  4.5294,
+                  52.16332
+                ],
+                [
+                  4.52742,
+                  52.16223
+                ],
+                [
+                  4.52504,
+                  52.16371
+                ],
+                [
+                  4.52523,
+                  52.16392
+                ],
+                [
+                  4.51875,
+                  52.16823
+                ],
+                [
+                  4.51852,
+                  52.1682
+                ],
+                [
+                  4.51802,
+                  52.16978
+                ],
+                [
+                  4.5197,
+                  52.17007
+                ],
+                [
+                  4.51981,
+                  52.16988
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470006",
+          "buurtnaam": "Winkelhof",
+          "bedrijven_landbouw": 0,
+          "land_ha": 11,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53189,
+                  52.16482
+                ],
+                [
+                  4.53256,
+                  52.16459
+                ],
+                [
+                  4.53647,
+                  52.16195
+                ],
+                [
+                  4.53352,
+                  52.16043
+                ],
+                [
+                  4.52921,
+                  52.16345
+                ],
+                [
+                  4.53159,
+                  52.16479
+                ],
+                [
+                  4.53189,
+                  52.16482
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470007",
+          "buurtnaam": "Binnenhof",
+          "bedrijven_landbouw": 0,
+          "land_ha": 20,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53866,
+                  52.16736
+                ],
+                [
+                  4.54219,
+                  52.16471
+                ],
+                [
+                  4.53987,
+                  52.16363
+                ],
+                [
+                  4.53739,
+                  52.16224
+                ],
+                [
+                  4.53647,
+                  52.16195
+                ],
+                [
+                  4.53256,
+                  52.16459
+                ],
+                [
+                  4.53809,
+                  52.16777
+                ],
+                [
+                  4.53866,
+                  52.16736
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470008",
+          "buurtnaam": "Voorhof",
+          "bedrijven_landbouw": 0,
+          "land_ha": 41,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.54711,
+                  52.16091
+                ],
+                [
+                  4.54782,
+                  52.16035
+                ],
+                [
+                  4.53862,
+                  52.15726
+                ],
+                [
+                  4.53627,
+                  52.15667
+                ],
+                [
+                  4.53352,
+                  52.16043
+                ],
+                [
+                  4.54219,
+                  52.16471
+                ],
+                [
+                  4.54711,
+                  52.16091
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470009",
+          "buurtnaam": "Elisabethhof",
+          "bedrijven_landbouw": 0,
+          "land_ha": 25,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.54942,
+                  52.15894
+                ],
+                [
+                  4.54952,
+                  52.15886
+                ],
+                [
+                  4.54882,
+                  52.15847
+                ],
+                [
+                  4.53937,
+                  52.15387
+                ],
+                [
+                  4.53798,
+                  52.15485
+                ],
+                [
+                  4.53627,
+                  52.15667
+                ],
+                [
+                  4.53862,
+                  52.15726
+                ],
+                [
+                  4.54782,
+                  52.16035
+                ],
+                [
+                  4.54942,
+                  52.15894
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470010",
+          "buurtnaam": "De Bloemerd",
+          "bedrijven_landbouw": null,
+          "land_ha": 64,
+          "per_100ha": null
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.54236,
+                  52.17192
+                ],
+                [
+                  4.54483,
+                  52.16914
+                ],
+                [
+                  4.54936,
+                  52.16451
+                ],
+                [
+                  4.54948,
+                  52.16456
+                ],
+                [
+                  4.55093,
+                  52.16331
+                ],
+                [
+                  4.55276,
+                  52.1631
+                ],
+                [
+                  4.554,
+                  52.16352
+                ],
+                [
+                  4.5557,
+                  52.16443
+                ],
+                [
+                  4.55623,
+                  52.16376
+                ],
+                [
+                  4.55654,
+                  52.16365
+                ],
+                [
+                  4.55631,
+                  52.16313
+                ],
+                [
+                  4.55576,
+                  52.16253
+                ],
+                [
+                  4.55451,
+                  52.16164
+                ],
+                [
+                  4.54952,
+                  52.15886
+                ],
+                [
+                  4.54759,
+                  52.16055
+                ],
+                [
+                  4.54139,
+                  52.16532
+                ],
+                [
+                  4.5374,
+                  52.16826
+                ],
+                [
+                  4.5365,
+                  52.16876
+                ],
+                [
+                  4.53886,
+                  52.1705
+                ],
+                [
+                  4.53979,
+                  52.17081
+                ],
+                [
+                  4.54035,
+                  52.17135
+                ],
+                [
+                  4.54236,
+                  52.17192
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470100",
+          "buurtnaam": "Oranjewijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 26,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53017,
+                  52.14904
+                ],
+                [
+                  4.53127,
+                  52.14943
+                ],
+                [
+                  4.53398,
+                  52.14692
+                ],
+                [
+                  4.53275,
+                  52.14627
+                ],
+                [
+                  4.53082,
+                  52.14479
+                ],
+                [
+                  4.52778,
+                  52.14324
+                ],
+                [
+                  4.52564,
+                  52.14506
+                ],
+                [
+                  4.52477,
+                  52.14617
+                ],
+                [
+                  4.52391,
+                  52.14765
+                ],
+                [
+                  4.5297,
+                  52.14945
+                ],
+                [
+                  4.53017,
+                  52.14904
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470101",
+          "buurtnaam": "Doeskwartier",
+          "bedrijven_landbouw": 0,
+          "land_ha": 10,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53319,
+                  52.14641
+                ],
+                [
+                  4.53531,
+                  52.1448
+                ],
+                [
+                  4.53357,
+                  52.14381
+                ],
+                [
+                  4.5308,
+                  52.14186
+                ],
+                [
+                  4.52906,
+                  52.1425
+                ],
+                [
+                  4.52778,
+                  52.14324
+                ],
+                [
+                  4.53082,
+                  52.14479
+                ],
+                [
+                  4.53275,
+                  52.14627
+                ],
+                [
+                  4.53319,
+                  52.14641
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470102",
+          "buurtnaam": "t Heerlijk Recht",
+          "bedrijven_landbouw": 0,
+          "land_ha": 14,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.53334,
+                  52.15002
+                ],
+                [
+                  4.53471,
+                  52.14889
+                ],
+                [
+                  4.53548,
+                  52.14917
+                ],
+                [
+                  4.53606,
+                  52.14908
+                ],
+                [
+                  4.53898,
+                  52.14689
+                ],
+                [
+                  4.53531,
+                  52.1448
+                ],
+                [
+                  4.53315,
+                  52.14644
+                ],
+                [
+                  4.53398,
+                  52.14692
+                ],
+                [
+                  4.53127,
+                  52.14943
+                ],
+                [
+                  4.53317,
+                  52.15017
+                ],
+                [
+                  4.53334,
+                  52.15002
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470103",
+          "buurtnaam": "Buitengebied",
+          "bedrijven_landbouw": 10,
+          "land_ha": 521,
+          "per_100ha": 1.9
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.56063,
+                  52.16677
+                ],
+                [
+                  4.5624,
+                  52.16612
+                ],
+                [
+                  4.56049,
+                  52.16413
+                ],
+                [
+                  4.56091,
+                  52.16399
+                ],
+                [
+                  4.56069,
+                  52.16375
+                ],
+                [
+                  4.56068,
+                  52.16306
+                ],
+                [
+                  4.56092,
+                  52.1631
+                ],
+                [
+                  4.56265,
+                  52.16133
+                ],
+                [
+                  4.56163,
+                  52.16082
+                ],
+                [
+                  4.56254,
+                  52.15998
+                ],
+                [
+                  4.57148,
+                  52.15311
+                ],
+                [
+                  4.57047,
+                  52.14286
+                ],
+                [
+                  4.56769,
+                  52.13809
+                ],
+                [
+                  4.56736,
+                  52.13696
+                ],
+                [
+                  4.56584,
+                  52.13503
+                ],
+                [
+                  4.5632,
+                  52.13407
+                ],
+                [
+                  4.56245,
+                  52.13344
+                ],
+                [
+                  4.56202,
+                  52.13267
+                ],
+                [
+                  4.56172,
+                  52.1327
+                ],
+                [
+                  4.56131,
+                  52.13227
+                ],
+                [
+                  4.56012,
+                  52.1319
+                ],
+                [
+                  4.55808,
+                  52.13318
+                ],
+                [
+                  4.55466,
+                  52.13603
+                ],
+                [
+                  4.55357,
+                  52.13678
+                ],
+                [
+                  4.55024,
+                  52.13864
+                ],
+                [
+                  4.54675,
+                  52.14009
+                ],
+                [
+                  4.54502,
+                  52.14062
+                ],
+                [
+                  4.54301,
+                  52.14099
+                ],
+                [
+                  4.53507,
+                  52.14105
+                ],
+                [
+                  4.53301,
+                  52.14134
+                ],
+                [
+                  4.5308,
+                  52.14186
+                ],
+                [
+                  4.53357,
+                  52.14381
+                ],
+                [
+                  4.53898,
+                  52.14689
+                ],
+                [
+                  4.53606,
+                  52.14908
+                ],
+                [
+                  4.53548,
+                  52.14917
+                ],
+                [
+                  4.53471,
+                  52.14889
+                ],
+                [
+                  4.53317,
+                  52.15017
+                ],
+                [
+                  4.53017,
+                  52.14904
+                ],
+                [
+                  4.52946,
+                  52.14966
+                ],
+                [
+                  4.53386,
+                  52.15134
+                ],
+                [
+                  4.53926,
+                  52.15381
+                ],
+                [
+                  4.55115,
+                  52.15969
+                ],
+                [
+                  4.55451,
+                  52.16164
+                ],
+                [
+                  4.55598,
+                  52.16273
+                ],
+                [
+                  4.55654,
+                  52.16365
+                ],
+                [
+                  4.55623,
+                  52.16376
+                ],
+                [
+                  4.5557,
+                  52.16443
+                ],
+                [
+                  4.55933,
+                  52.16578
+                ],
+                [
+                  4.56063,
+                  52.16677
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470200",
+          "buurtnaam": "Boterhuispolder",
+          "bedrijven_landbouw": null,
+          "land_ha": 110,
+          "per_100ha": null
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.51895,
+                  52.18198
+                ],
+                [
+                  4.52818,
+                  52.17985
+                ],
+                [
+                  4.53332,
+                  52.17969
+                ],
+                [
+                  4.53356,
+                  52.17991
+                ],
+                [
+                  4.53665,
+                  52.17984
+                ],
+                [
+                  4.53878,
+                  52.18013
+                ],
+                [
+                  4.53895,
+                  52.17948
+                ],
+                [
+                  4.53901,
+                  52.17725
+                ],
+                [
+                  4.54001,
+                  52.17557
+                ],
+                [
+                  4.52571,
+                  52.1726
+                ],
+                [
+                  4.52299,
+                  52.17148
+                ],
+                [
+                  4.52026,
+                  52.17189
+                ],
+                [
+                  4.51781,
+                  52.17246
+                ],
+                [
+                  4.51717,
+                  52.17267
+                ],
+                [
+                  4.51849,
+                  52.17428
+                ],
+                [
+                  4.5179,
+                  52.17532
+                ],
+                [
+                  4.51774,
+                  52.17594
+                ],
+                [
+                  4.51824,
+                  52.17743
+                ],
+                [
+                  4.5177,
+                  52.17933
+                ],
+                [
+                  4.51791,
+                  52.18032
+                ],
+                [
+                  4.51832,
+                  52.18125
+                ],
+                [
+                  4.51837,
+                  52.18212
+                ],
+                [
+                  4.51895,
+                  52.18198
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470201",
+          "buurtnaam": "Buitenhof-Oost-Zuid",
+          "bedrijven_landbouw": 0,
+          "land_ha": 22,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.5365,
+                  52.16876
+                ],
+                [
+                  4.53809,
+                  52.16777
+                ],
+                [
+                  4.53253,
+                  52.16457
+                ],
+                [
+                  4.53172,
+                  52.16485
+                ],
+                [
+                  4.52921,
+                  52.16345
+                ],
+                [
+                  4.52511,
+                  52.16618
+                ],
+                [
+                  4.52711,
+                  52.16729
+                ],
+                [
+                  4.52934,
+                  52.16812
+                ],
+                [
+                  4.53015,
+                  52.16695
+                ],
+                [
+                  4.53484,
+                  52.16812
+                ],
+                [
+                  4.53614,
+                  52.16888
+                ],
+                [
+                  4.5365,
+                  52.16876
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470202",
+          "buurtnaam": "Buitenhof-Midden-West",
+          "bedrijven_landbouw": 0,
+          "land_ha": 37,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.52619,
+                  52.17183
+                ],
+                [
+                  4.52894,
+                  52.17161
+                ],
+                [
+                  4.53614,
+                  52.16888
+                ],
+                [
+                  4.53484,
+                  52.16812
+                ],
+                [
+                  4.53036,
+                  52.16697
+                ],
+                [
+                  4.53015,
+                  52.16695
+                ],
+                [
+                  4.52934,
+                  52.16812
+                ],
+                [
+                  4.52711,
+                  52.16729
+                ],
+                [
+                  4.52511,
+                  52.16618
+                ],
+                [
+                  4.52049,
+                  52.16926
+                ],
+                [
+                  4.5197,
+                  52.17007
+                ],
+                [
+                  4.52089,
+                  52.17043
+                ],
+                [
+                  4.52299,
+                  52.17148
+                ],
+                [
+                  4.5244,
+                  52.17129
+                ],
+                [
+                  4.52552,
+                  52.17175
+                ],
+                [
+                  4.52619,
+                  52.17183
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470203",
+          "buurtnaam": "Leyhof",
+          "bedrijven_landbouw": 5,
+          "land_ha": 41,
+          "per_100ha": 12.2
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.54005,
+                  52.1755
+                ],
+                [
+                  4.54233,
+                  52.17195
+                ],
+                [
+                  4.54035,
+                  52.17135
+                ],
+                [
+                  4.53979,
+                  52.17081
+                ],
+                [
+                  4.53886,
+                  52.1705
+                ],
+                [
+                  4.5365,
+                  52.16876
+                ],
+                [
+                  4.52869,
+                  52.17168
+                ],
+                [
+                  4.52598,
+                  52.17185
+                ],
+                [
+                  4.5244,
+                  52.17129
+                ],
+                [
+                  4.52299,
+                  52.17148
+                ],
+                [
+                  4.52571,
+                  52.1726
+                ],
+                [
+                  4.53706,
+                  52.17503
+                ],
+                [
+                  4.54005,
+                  52.1755
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU05470204",
+          "buurtnaam": "Driegatenbrug",
+          "bedrijven_landbouw": 0,
+          "land_ha": 9,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  4.5174,
+                  52.17259
+                ],
+                [
+                  4.52026,
+                  52.17189
+                ],
+                [
+                  4.52299,
+                  52.17148
+                ],
+                [
+                  4.52146,
+                  52.17068
+                ],
+                [
+                  4.51989,
+                  52.17012
+                ],
+                [
+                  4.51552,
+                  52.16951
+                ],
+                [
+                  4.51502,
+                  52.17066
+                ],
+                [
+                  4.51509,
+                  52.17103
+                ],
+                [
+                  4.51717,
+                  52.17267
+                ],
+                [
+                  4.5174,
+                  52.17259
+                ]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

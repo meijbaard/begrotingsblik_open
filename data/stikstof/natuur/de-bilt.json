@@ -1,0 +1,464 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-28",
+    "gemeente": "De Bilt",
+    "bron": "Provincie Utrecht: Natuurbeheerplan 2027 (beheertypen, ambitiekaart, leefgebieden), groenblauwe dooradering per gemeente, Natura 2000-begrenzing",
+    "dienst": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Natuurbeheerplan_2027/MapServer",
+    "toelichting": "Vlakken tellen mee als hun zwaartepunt in de gemeente ligt; oppervlakte uit de omtrek. Huidig beheer en ambitie zijn twee kaarten van dezelfde grond. Namen van beheertypen uit de legenda van de provincie.",
+    "let_op": "De ambitiekaart is het doel van de provincie, geen verplichting voor de eigenaar: omvorming gebeurt vrijwillig, met subsidie (SNL/ANLb)."
+  },
+  "beheertypen": [
+    {
+      "code": "N15.02",
+      "naam": "Dennen-, eiken- en beukenbos",
+      "huidig_ha": 1153.3,
+      "ambitie_ha": 1153.4,
+      "verschil_ha": 0.1
+    },
+    {
+      "code": "N16.03",
+      "naam": "Droog bos met productie",
+      "huidig_ha": 346.3,
+      "ambitie_ha": 344.5,
+      "verschil_ha": -1.8
+    },
+    {
+      "code": "N12.02",
+      "naam": "Kruiden- en faunarijk grasland",
+      "huidig_ha": 325.6,
+      "ambitie_ha": 337.6,
+      "verschil_ha": 12.0
+    },
+    {
+      "code": "N00.06",
+      "naam": null,
+      "huidig_ha": 236.7,
+      "ambitie_ha": 252.5,
+      "verschil_ha": 15.8
+    },
+    {
+      "code": "N14.02",
+      "naam": "Hoog- en laagveenbos",
+      "huidig_ha": 92.7,
+      "ambitie_ha": 92.6,
+      "verschil_ha": -0.1
+    },
+    {
+      "code": "N00.03",
+      "naam": null,
+      "huidig_ha": 0.0,
+      "ambitie_ha": 83.1,
+      "verschil_ha": 83.1
+    },
+    {
+      "code": "N10.01",
+      "naam": "Nat schraalland",
+      "huidig_ha": 81.4,
+      "ambitie_ha": 81.3,
+      "verschil_ha": -0.0
+    },
+    {
+      "code": "N04.02",
+      "naam": "Zoete Plas",
+      "huidig_ha": 69.3,
+      "ambitie_ha": 69.6,
+      "verschil_ha": 0.3
+    },
+    {
+      "code": "N06.02",
+      "naam": "Trilveen",
+      "huidig_ha": 59.0,
+      "ambitie_ha": 59.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N14.03",
+      "naam": "Haagbeuken- en essenbos",
+      "huidig_ha": 49.3,
+      "ambitie_ha": 49.4,
+      "verschil_ha": 0.1
+    },
+    {
+      "code": "N04.01",
+      "naam": "Kranswierwater",
+      "huidig_ha": 44.0,
+      "ambitie_ha": 44.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N12.05",
+      "naam": "Kruiden- of faunarijke akker",
+      "huidig_ha": 39.1,
+      "ambitie_ha": 39.1,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N07.01",
+      "naam": "Droge heide",
+      "huidig_ha": 36.4,
+      "ambitie_ha": 36.4,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.07",
+      "naam": "Laan",
+      "huidig_ha": 35.4,
+      "ambitie_ha": 35.4,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N00.01",
+      "naam": null,
+      "huidig_ha": 0.0,
+      "ambitie_ha": 30.6,
+      "verschil_ha": 30.6
+    },
+    {
+      "code": "N17.03",
+      "naam": "Park- of stinzenbos",
+      "huidig_ha": 28.3,
+      "ambitie_ha": 28.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L02.01",
+      "naam": "Fortterrein",
+      "huidig_ha": 21.1,
+      "ambitie_ha": 21.1,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N00.05",
+      "naam": "in agrarisch gebruik",
+      "huidig_ha": 18.2,
+      "ambitie_ha": 18.2,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N06.01",
+      "naam": "Veenmosrietland en moerasheide",
+      "huidig_ha": 15.0,
+      "ambitie_ha": 15.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.02",
+      "naam": "Houtwal en houtsingel",
+      "huidig_ha": 11.0,
+      "ambitie_ha": 11.2,
+      "verschil_ha": 0.1
+    },
+    {
+      "code": "N16.04",
+      "naam": "Vochtig bos met productie",
+      "huidig_ha": 7.2,
+      "ambitie_ha": 7.2,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N10.02",
+      "naam": "Vochtig hooiland in ontwikkeling",
+      "huidig_ha": 7.1,
+      "ambitie_ha": 7.1,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.09",
+      "naam": "Hoogstamboomgaard",
+      "huidig_ha": 6.5,
+      "ambitie_ha": 6.5,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N05.04",
+      "naam": "Dynamisch moeras",
+      "huidig_ha": 5.5,
+      "ambitie_ha": 5.5,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N17.05",
+      "naam": "Wilgengriend",
+      "huidig_ha": 5.3,
+      "ambitie_ha": 5.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N05.03",
+      "naam": "Veenmoeras",
+      "huidig_ha": 3.9,
+      "ambitie_ha": 3.9,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N11.01",
+      "naam": "Droog schraalgrasland",
+      "huidig_ha": 3.5,
+      "ambitie_ha": 3.5,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N12.03",
+      "naam": "Glanshaverhooiland",
+      "huidig_ha": 3.2,
+      "ambitie_ha": 3.2,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N10.02 io",
+      "naam": null,
+      "huidig_ha": 2.7,
+      "ambitie_ha": 2.7,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N07.02",
+      "naam": "Zandverstuiving",
+      "huidig_ha": 2.5,
+      "ambitie_ha": 2.5,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.01",
+      "naam": "Poel en kleine historische wateren",
+      "huidig_ha": 2.5,
+      "ambitie_ha": 2.5,
+      "verschil_ha": -0.0
+    },
+    {
+      "code": "N12.06",
+      "naam": "Ruigteveld",
+      "huidig_ha": 1.9,
+      "ambitie_ha": 1.9,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.16",
+      "naam": "Bossingel",
+      "huidig_ha": 1.6,
+      "ambitie_ha": 1.6,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N14.01",
+      "naam": "Rivier- en beekbegeleidend bos",
+      "huidig_ha": 1.3,
+      "ambitie_ha": 1.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N17.02",
+      "naam": "Droog hakhout",
+      "huidig_ha": 1.3,
+      "ambitie_ha": 1.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N06.06",
+      "naam": "Zuur ven en hoogveenven",
+      "huidig_ha": 1.0,
+      "ambitie_ha": 1.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N17.06",
+      "naam": "Vochtig- en hellinghakhout",
+      "huidig_ha": 0.8,
+      "ambitie_ha": 0.8,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N05.02",
+      "naam": "Gemaaid rietland",
+      "huidig_ha": 0.7,
+      "ambitie_ha": 0.7,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.05",
+      "naam": "Knip- of scheerheg",
+      "huidig_ha": 0.3,
+      "ambitie_ha": 0.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.08",
+      "naam": "Knotboom",
+      "huidig_ha": 0.2,
+      "ambitie_ha": 0.2,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.06",
+      "naam": "Struweelhaag",
+      "huidig_ha": 0.0,
+      "ambitie_ha": 0.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "L01.03",
+      "naam": "Elzensingel",
+      "huidig_ha": 0.0,
+      "ambitie_ha": 0.0,
+      "verschil_ha": 0.0
+    }
+  ],
+  "totaal": {
+    "huidig_ha": 2721.1,
+    "ambitie_ha": 2861.3
+  },
+  "prioriteiten": {
+    "Kromme Rijngebied": {
+      "prioriteit_1": [
+        "N10.01 Nat schraalland",
+        "N14.01 Rivier- en beekbegeleidend bos"
+      ],
+      "prioriteit_2": [
+        "N05.01 Moeras",
+        "N10.02 Vochtig hooiland",
+        "N11.01 Droog schraalgrasland",
+        "N12.03 Glanshaverhooiland",
+        "N14.03 Haagbeuken- en essenbos",
+        "N15.02 Dennen-, eiken- en beukenbos"
+      ],
+      "prioriteit_3": [
+        "N12.05 Kruiden- en faunarijke akker"
+      ],
+      "prioriteit_4": [
+        "N16.03 Droog Productiebos",
+        "N16.04 Vochtig Productiebos"
+      ]
+    },
+    "Noorderpark": {
+      "prioriteit_1": [
+        "N05.01 Moeras",
+        "N06.01 Veenmosrietland en moerasheide",
+        "N06.02 Trilveen",
+        "N10.01 Nat schraalland",
+        "N14.02 Hoog- en laagveenbos"
+      ],
+      "prioriteit_2": [
+        "N04.01 Kranswierwater",
+        "N10.02 Vochtig hooiland",
+        "N11.01 Droog schraalgrasland"
+      ],
+      "prioriteit_3": [
+        "N12.05 Kruiden- en faunarijke akker",
+        "N15.02 Dennen-, eiken- en beukenbos"
+      ],
+      "prioriteit_4": [
+        "N16.03 Droog Productiebos",
+        "N16.04 Vochtig Productiebos"
+      ]
+    },
+    "Utrechtse Heuvelrug": {
+      "prioriteit_1": [
+        "N06.04 Vochtige heide",
+        "N06.05 Zwakgebufferd ven",
+        "N10.01 Nat schraalland"
+      ],
+      "prioriteit_2": [
+        "N06.06 Zuur ven of hoogveenven",
+        "N07.01 Droge heide",
+        "N07.02 Zandverstuiving",
+        "N10.02 Vochtig hooiland",
+        "N11.01 Droog schraalgrasland",
+        "N14.03 Haagbeuken- en essenbos",
+        "N15.02 Dennen-, eiken- en beukenbos"
+      ],
+      "prioriteit_3": [
+        "N12.05 Kruiden- en faunarijke akker"
+      ],
+      "prioriteit_4": [
+        "N16.03 Droog Productiebos",
+        "N16.04 Vochtig Productiebos"
+      ]
+    }
+  },
+  "leefgebieden": [
+    {
+      "soort": "Dooradering",
+      "ha": 4434.0
+    },
+    {
+      "soort": "graslandranden",
+      "ha": 1495.5
+    },
+    {
+      "soort": "akkers",
+      "ha": 951.8
+    },
+    {
+      "soort": "botanisch grasland",
+      "ha": 737.9
+    },
+    {
+      "soort": "Landschap",
+      "ha": 295.0
+    },
+    {
+      "soort": "Akkerranden",
+      "ha": 290.1
+    },
+    {
+      "soort": "Soortenrijke akkers",
+      "ha": 290.1
+    },
+    {
+      "soort": "Volvelds botanisch grasland",
+      "ha": 175.6
+    },
+    {
+      "soort": "Stern",
+      "ha": 109.1
+    }
+  ],
+  "zoekgebied_bos_ha": 0,
+  "anlb_gebieden": [
+    "Utrecht-Oost HDSR",
+    "Utrecht-Oost WAGV",
+    "Utrecht-Oost WVV"
+  ],
+  "groenblauwe_dooradering": {
+    "gemeente_pct": 8.1,
+    "gemeente_groen_pct": 6.98,
+    "gemeente_blauw_pct": 1.12
+  },
+  "natura2000": [
+    {
+      "naam": "Oostelijke Vechtplassen",
+      "bescherming": "VR",
+      "afstand_km": 0.0
+    },
+    {
+      "naam": "Eemmeer & Gooimeer Zuidoever",
+      "bescherming": "VR",
+      "afstand_km": 10.2
+    },
+    {
+      "naam": "Botshol",
+      "bescherming": "HR",
+      "afstand_km": 14.4
+    },
+    {
+      "naam": "Kolland & Overlangbroek",
+      "bescherming": "HR",
+      "afstand_km": 15.4
+    },
+    {
+      "naam": "Rijntakken",
+      "bescherming": "VR",
+      "afstand_km": 15.9
+    },
+    {
+      "naam": "Uiterwaarden Lek",
+      "bescherming": "HR",
+      "afstand_km": 16.4
+    },
+    {
+      "naam": "Zouweboezem",
+      "bescherming": "HR",
+      "afstand_km": 18.2
+    }
+  ]
+}

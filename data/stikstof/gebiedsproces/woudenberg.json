@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "gemeente": "woudenberg",
+    "gegenereerd_op": "2026-11-27",
+    "bron": "UPLG-stukken (memo's GS, WUR-quickscan, PON & Telos, Pels Rijcken) en de UPLG-kaarten",
+    "toelichting": "Het deel van het gebiedsproces dat alleen voor Woudenberg geldt: het landschap, de kosten voor een melkveebedrijf in de Gelderse Vallei, de opgaven per kaart, de stappen en de stikstofhefboom zoals ze hier uitvallen. De pagina legt dit over het provinciale deel in data/stikstof/gebiedsproces.json; een veld dat hier staat, vervangt het provinciale."
+  },
+  "gebied": {
+    "focus": "Herstel beeksystemen, hydrologie, afronding NNN, extensivering, KRW",
+    "focus_bron": "wur_quickscan",
+    "focus_vindplaats": "p. 4",
+    "toelichting": "Het UPLG deelt de provincie in vijf landschappen. Woudenberg valt vrijwel geheel onder de Gelderse Vallei, met een randje Utrechtse Heuvelrug. De WUR rekent Leusden, Rhenen, Renswoude, Veenendaal en Woudenberg tot de Gelderse Vallei.",
+    "toelichting_bron": "wur_quickscan"
+  },
+  "economie": {
+    "titel": "Wat de maatregelen een gemiddeld melkveebedrijf in de Gelderse Vallei kosten",
+    "referentie": {
+      "bedrijven": 108,
+      "koeien_per_bedrijf": 78,
+      "ha_per_bedrijf": 43,
+      "koeien_per_ha": 1.81
+    },
+    "kosten": [
+      {
+        "maatregel": "Generieke ammoniaknorm (voer en weidegang; doorgerekend op 40 kg/ha)",
+        "euro_per_jaar": 9906,
+        "van_toepassing": true
+      },
+      {
+        "maatregel": "Groenblauwe dooradering (5% van het areaal, zonder vergoeding)",
+        "euro_per_jaar": 9998,
+        "van_toepassing": true
+      },
+      {
+        "maatregel": "Beperkte mestaanwending in een overgangszone (helft van het areaal)",
+        "euro_per_jaar": 52352,
+        "van_toepassing": false,
+        "noot": "Niet in Woudenberg: hier ligt geen stikstofreductiezone."
+      }
+    ],
+    "kanttekeningen": [
+      "Een quickscan op een gemiddeld bedrijf, zonder compensatie of subsidie. GS: 'de getallen – hoe exact ze ook lijken – zijn niet meer dan een duiding'.",
+      "De aanleg van groenblauwe dooradering wordt 100% vergoed; dat zit niet in het bedrag hierboven.",
+      "Ter vergelijking: het inkomen per arbeidsjaareenheid ligt in Utrecht circa 20% onder het landelijke cijfer van € 121.000 (2022)."
+    ],
+    "bron": "wur_quickscan",
+    "vindplaats": "p. 3, 11–12; oplegmemo p. 2"
+  },
+  "kansen": [
+    {
+      "laag": "waterberging",
+      "titel": "Beekdal en natuurlijke laagte",
+      "wat": "Het UPLG kiest alleen in de Gelderse Vallei voor een aanpak beekdalen: herstel van beeksystemen, extra bufferstroken en ruimte voor water. Een beekdal is bij uitstek een plek waar landbouw, water en natuur in één gesprek passen.",
+      "wie": "Grondgebruikers langs de beek, waterschap, natuurbeheerders",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 5 (tabel 2)"
+    },
+    {
+      "laag": "nnn",
+      "titel": "Landbouwgrond binnen het NNN",
+      "wat": "Afronding van het Natuurnetwerk is een speerpunt voor de Gelderse Vallei. Landbouwgrond die binnen het NNN ligt, is de plek waar functieverandering, ruil of agrarisch natuurbeheer aan de orde komt.",
+      "wie": "Grondeigenaren, natuurbeheerders, provincie (grondbank)",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 4"
+    },
+    {
+      "laag": "groene_contour",
+      "titel": "Groene contour",
+      "wat": "Gebied waar nieuwe natuur kan komen als eigenaar en provincie dat willen, op vrijwillige basis. Kansrijk voor ruil in combinatie met extensivering elders.",
+      "wie": "Grondeigenaren, natuurbeheerders",
+      "bron": "uplg_kaarten"
+    },
+    {
+      "laag": "verdroging",
+      "titel": "Verdrogingsgevoelige natuur",
+      "wat": "Natuur die lijdt onder lage grondwaterstanden. Herstel vraagt aanpassing van het watersysteem eromheen, vaak op landbouwgrond in de omgeving. De Utrechtse Heuvelrug is volgens GS een belangrijke bron voor hydrologisch herstel.",
+      "wie": "Waterschap, natuurbeheerders, aangrenzende grondgebruikers",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 3"
+    },
+    {
+      "laag": "grondwaterbescherming",
+      "titel": "Grondwaterbescherming",
+      "wat": "Rond drinkwaterwinningen gelden extra regels voor bemesting en gewasbescherming. Een natuurlijke koppeling met extensivering.",
+      "wie": "Drinkwaterbedrijf, grondgebruikers",
+      "bron": "uplg_kaarten"
+    },
+    {
+      "laag": "stikstofreductiezone",
+      "titel": "Stikstofreductiezone",
+      "wat": "In Woudenberg en directe omgeving ligt geen 250 m-zone. De stikstofopgave loopt hier dus via de generieke norm (de 'deken'), niet via zonering.",
+      "wie": "Alle veehouders",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2"
+    }
+  ],
+  "stappen": [
+    {
+      "stap": "Een gedeeld beeld",
+      "wat": "Deze kaart en cijfers als gemeenschappelijk vertrekpunt: welke grond, welke opgaven, welke regelingen. Bespreek ze eerst met de provincie, die regie voert in het deelgebied Vallei Utrecht.",
+      "wie": "Gemeente, provincie"
+    },
+    {
+      "stap": "Aansluiten bij het gebiedsproces",
+      "wat": "Het UPLG werkt met ULG-deelgebieden. Woudenberg valt vrijwel geheel in Vallei Utrecht. Vraag waar dat proces staat en welke rol de gemeente erin krijgt.",
+      "wie": "Gemeente, provincie, waterschap"
+    },
+    {
+      "stap": "Een kansrijk gebied kiezen",
+      "wat": "Begin waar opgaven samenvallen. Zet op de Gebiedskaart beekdal, NNN en groene contour samen aan: waar ze elkaar raken, loont een gezamenlijke aanpak van water, natuur en landbouw het meest.",
+      "wie": "Gemeente, waterschap, natuurbeheerders"
+    },
+    {
+      "stap": "Boeren en natuurbeheerders uitnodigen",
+      "wat": "Via de agrarische collectieven, LTO en de natuurbeheerders in het gebied, niet via een lijst uit dit dashboard. De landbouwcoaches van de provincie kunnen helpen.",
+      "wie": "Gemeente (gastheer), provincie, collectief"
+    },
+    {
+      "stap": "De eigen procedures klaarzetten",
+      "wat": "Herbestemming van vrijkomende agrarische bebouwing, sloop en vergunningen snel en voorspelbaar maken. Dat verkleint de kans op ondermijning en is de grootste gemeentelijke hefboom.",
+      "wie": "Gemeente"
+    },
+    {
+      "stap": "Het sociale spoor",
+      "wat": "Aandacht voor de boer en het gezin: begeleiding, omscholing en voorzieningen in het buitengebied. De negatieve effecten op korte termijn bepalen of de winst op lange termijn er komt.",
+      "wie": "Gemeente (sociaal domein), provincie"
+    }
+  ],
+  "hefboom_sporen": [
+    {
+      "titel": "Het stikstofslot gaat open via de norm, niet via het gebied",
+      "tekst": "De provincie haalt de stikstofreductie 'in belangrijke mate' uit de generieke aanpak: 46% minder ammoniak in 2035, geborgd met 42 kg per hectare voor grondgebonden bedrijven en stalnormen voor de rest. Dat is een opgave per bedrijf, die overal geldt. Zones met extra regels liggen alleen rond zes Natura 2000-gebieden.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 1 en 3"
+    },
+    {
+      "titel": "In Woudenberg ligt geen stikstofzone",
+      "tekst": "Het dichtstbijzijnde stikstofgevoelige gebied met een zone is het Binnenveld, op bijna 7 kilometer. Er is hier dus geen gebiedsmaatregel die stikstofruimte oplevert. Wat boeren in Woudenberg voor stikstof doen, doen ze op het eigen bedrijf: voer, weidegang, stal.",
+      "bron": "uplg_kaarten"
+    },
+    {
+      "titel": "Ook als iedereen de norm haalt, is de vergunning er nog niet",
+      "tekst": "Pels Rijcken concludeert dat het UPLG 'niet in alle gevallen een volwaardige oplossing zal bieden voor het weer kunnen verlenen van nieuwe natuurvergunningen': per Natura 2000-gebied moet aantoonbaar zijn dat de depositie genoeg daalt. De provincie schrijft zelf dat Utrecht zonder adequaat rijksbeleid 'niet overal van het slot' komt.",
+      "bron": "pels_rijcken",
+      "vindplaats": "p. 7 en 15"
+    },
+    {
+      "titel": "Waar de vergunning wél dichterbij komt",
+      "tekst": "Via de doelsturingsvergunning. In Utrecht heeft naar schatting 50 tot 60% van de bedrijven geen volledig dekkende vergunning. De provincie wil vanaf begin 2027 doelsturingsvergunningen verlenen, eerst aan PAS-melders, en vanaf medio 2028 vergunningen op basis van depositie vervangen. Dat is het spoor dat boeren weer zekerheid en financiering geeft.",
+      "bron": "pels_rijcken",
+      "vindplaats": "p. 8; memo GS p. 3; oplegmemo p. 1"
+    },
+    {
+      "titel": "Wat het gebiedsproces hier wél oplevert",
+      "tekst": "Water en natuur: herstel van de beken, ruimte voor water in het beekdal, afronding van het NNN, groenblauwe dooradering en agrarisch natuurbeheer. Dat zijn de opgaven die in de Gelderse Vallei op de kaart liggen, die geld meebrengen, en waarvoor boeren en natuurbeheerders elkaar nodig hebben.",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 4–5"
+    }
+  ]
+}

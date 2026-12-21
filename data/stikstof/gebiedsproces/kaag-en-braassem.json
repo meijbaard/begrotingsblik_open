@@ -1,0 +1,15 @@
+{
+  "metadata": {
+    "gemeente": "kaag-en-braassem",
+    "gegenereerd_op": "2026-12-03",
+    "bron": "ZH-PLG-kaarten (provincie Zuid-Holland), de vervolgaanpak gebiedsprocessen (GS 14 juli 2026) en de gebiedsgerichte terugkoppeling Groene Hart Noord bij het Tweede Peilmoment (24 maart 2026), en voor de gemeenten van Groene Hart Noord de bijlage bij de raadsinformatiebrief van oktober 2024 (kb_bijlage_groene_hart_noord_2024)",
+    "toelichting": "Het deel van het gebiedsproces dat alleen voor Kaag en Braassem geldt: het deelgebied en kerngebied waar de landbouwgrond in ligt, en wat het gebiedsplan daar oplevert. De pagina legt dit over het provinciale deel in data/stikstof/gebiedsproces-zuid-holland.json; een veld dat hier staat, vervangt het provinciale."
+  },
+  "gebied": {
+    "focus": "veenoxidatie, ammoniakreductie, groenblauwe dooradering, waterkwaliteit, boerenlandvogels en een toekomstgerichte landbouw",
+    "focus_bron": "zhplg_vervolgaanpak_2026",
+    "focus_vindplaats": "par. 3, focus kerngebied Veenweiden",
+    "toelichting": "Volgens de ZH-PLG-kaart ligt de landbouwgrond van Kaag en Braassem vrijwel geheel in deelgebied Groene Hart Noord, in kerngebied Veenweiden. Groene Hart Noord bestaat volgens de gemeente uit acht gemeenten: Alphen aan den Rijn, Zoeterwoude, Kaag en Braassem, Teylingen, Leiderdorp, Leiden, Leidschendam-Voorburg en Zoetermeer, en ligt geheel in het beheergebied van het Hoogheemraadschap van Rijnland (bijlage bij de raadsinformatiebrief van oktober 2024). Het gebiedsplan Groene Hart Noord (december 2025) telt 31 projectvoorstellen met een aanvullende financieringsvraag van ongeveer € 72 mln, onder meer voor onderdelen rond de Kagerplassen (een mestpilot, weidevogelpolderplannen en hoofdwatergangen). De provincie vraagt het gebied de bijdrage van de projecten aan de doelen concreter te maken.",
+    "toelichting_bron": "zhplg_terugkoppeling_ghn"
+  }
+}

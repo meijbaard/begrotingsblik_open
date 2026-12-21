@@ -1,0 +1,28 @@
+{
+ "schema": "findata/1",
+ "slug": "baarn",
+ "naam": "Baarn",
+ "inwoners": 24900,
+ "bron": "Jaarstukken 2021-2024 · Begrotingen 2024-2026 · Perspectiefnota 2026-2029 (BBV-overzichten, taakveldenstaten, SiSa 2024, verloop gemeentefonds)",
+ "dataVersie": "2026-08-17-v2",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "tv_data",
+  "spuk",
+  "gf",
+  "duiding",
+  "meerjaren",
+  "weerstand",
+  "bestuur",
+  "reserves",
+  "keten",
+  "rapportages",
+  "participatie",
+  "arbeidsmarkt",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

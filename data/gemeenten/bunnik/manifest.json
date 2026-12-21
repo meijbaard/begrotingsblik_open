@@ -1,0 +1,26 @@
+{
+ "schema": "findata/1",
+ "slug": "bunnik",
+ "naam": "Bunnik",
+ "inwoners": 16402,
+ "bron": "Programmabegroting 2026-2029 (incl. realisatie 2024 uit de recapitulatie)",
+ "dataVersie": "2026-08-16-v1",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "weerstand",
+  "duiding",
+  "tv_data",
+  "spuk",
+  "reserves",
+  "gf",
+  "bestuur",
+  "keten",
+  "rapportages",
+  "arbeidsmarkt",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

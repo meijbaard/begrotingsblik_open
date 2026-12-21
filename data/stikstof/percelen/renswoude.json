@@ -1,0 +1,1233 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-29",
+    "gemeente": "Renswoude",
+    "gemeentecode": "GM0339",
+    "provincie": "Utrecht",
+    "bron": "RVO Basisregistratie Percelen (BRP Gewaspercelen) en CBS Kerncijfers wijken en buurten 2024, via PDOK",
+    "peiljaar_brp": 2025,
+    "status_brp": [
+      "Definitief"
+    ],
+    "peiljaar_buurten": 2024,
+    "toelichting": "Percelen horen bij de gemeente waarin hun zwaartepunt ligt. Oppervlakten zijn berekend uit de omtrek; ze tellen niet op tot de CBS-cultuurgrond, die per bedrijf naar vestigingsgemeente telt. Het aantal bedrijven per buurt is door CBS afgerond op vijftallen.",
+    "let_op": "Geen gebruiker, bedrijf of adres per perceel: die gegevens staan niet in de open BRP en worden hier ook niet afgeleid."
+  },
+  "totaal_ha": 1231.8,
+  "percelen": 1993,
+  "percelen_op_kaart": 878,
+  "categorieen": [
+    {
+      "categorie": "Grasland",
+      "ha": 925.2,
+      "aandeel": 0.7511
+    },
+    {
+      "categorie": "Bouwland",
+      "ha": 246.6,
+      "aandeel": 0.2002
+    },
+    {
+      "categorie": "Natuurterrein",
+      "ha": 22.8,
+      "aandeel": 0.0185
+    },
+    {
+      "categorie": "Landschapselement",
+      "ha": 37.2,
+      "aandeel": 0.0302
+    },
+    {
+      "categorie": "Overige",
+      "ha": 0.1,
+      "aandeel": 0.0001
+    }
+  ],
+  "gewassen": [
+    {
+      "gewas": "Grasland, blijvend",
+      "gewascode": 265,
+      "categorie": "Grasland",
+      "percelen": 548,
+      "ha": 765.2
+    },
+    {
+      "gewas": "Mais, snij-",
+      "gewascode": 259,
+      "categorie": "Bouwland",
+      "percelen": 106,
+      "ha": 196.6
+    },
+    {
+      "gewas": "Grasland, tijdelijk",
+      "gewascode": 266,
+      "categorie": "Grasland",
+      "percelen": 97,
+      "ha": 133.9
+    },
+    {
+      "gewas": "Sloot",
+      "gewascode": 343,
+      "categorie": "Landschapselement",
+      "percelen": 885,
+      "ha": 22.9
+    },
+    {
+      "gewas": "Natuurterreinen (incl. heide)",
+      "gewascode": 335,
+      "categorie": "Natuurterrein",
+      "percelen": 45,
+      "ha": 22.8
+    },
+    {
+      "gewas": "Grasland, natuurlijk. Met landbouwactiviteiten.",
+      "gewascode": 331,
+      "categorie": "Grasland",
+      "percelen": 12,
+      "ha": 15.6
+    },
+    {
+      "gewas": "Gerst, winter-",
+      "gewascode": 235,
+      "categorie": "Bouwland",
+      "percelen": 5,
+      "ha": 12.7
+    },
+    {
+      "gewas": "Agrarisch natuurmengsel",
+      "gewascode": 1926,
+      "categorie": "Grasland",
+      "percelen": 32,
+      "ha": 10.4
+    },
+    {
+      "gewas": "Houtwal en houtsingel",
+      "gewascode": 2621,
+      "categorie": "Landschapselement",
+      "percelen": 132,
+      "ha": 9.6
+    },
+    {
+      "gewas": "Aardappelen, consumptie",
+      "gewascode": 2014,
+      "categorie": "Bouwland",
+      "percelen": 7,
+      "ha": 9.5
+    },
+    {
+      "gewas": "Tarwe, winter-",
+      "gewascode": 233,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 6.2
+    },
+    {
+      "gewas": "Groene braak, spontane opkomst",
+      "gewascode": 6794,
+      "categorie": "Bouwland",
+      "percelen": 8,
+      "ha": 4.6
+    },
+    {
+      "gewas": "Gerst, zomer-",
+      "gewascode": 236,
+      "categorie": "Bouwland",
+      "percelen": 3,
+      "ha": 4.0
+    },
+    {
+      "gewas": "Stoksnijbonen en stokslabonen, zaden en opkweekmateriaal",
+      "gewascode": 2782,
+      "categorie": "Bouwland",
+      "percelen": 2,
+      "ha": 3.5
+    },
+    {
+      "gewas": "Laanbomen/parkbomen, onderstammen, open grond",
+      "gewascode": 1070,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 2.7
+    },
+    {
+      "gewas": "Bonen, veld- (onder andere duiven-, paarden-, wierbonen)",
+      "gewascode": 311,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 2.2
+    },
+    {
+      "gewas": "Sierheesters en klimplanten, open grond",
+      "gewascode": 1075,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 1.8
+    },
+    {
+      "gewas": "Bieten, voeder-",
+      "gewascode": 257,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 1.6
+    },
+    {
+      "gewas": "Bosje",
+      "gewascode": 2642,
+      "categorie": "Landschapselement",
+      "percelen": 7,
+      "ha": 0.7
+    },
+    {
+      "gewas": "Poel en klein historisch water",
+      "gewascode": 2620,
+      "categorie": "Landschapselement",
+      "percelen": 12,
+      "ha": 0.7
+    },
+    {
+      "gewas": "Stroken wild gras",
+      "gewascode": 6807,
+      "categorie": "Landschapselement",
+      "percelen": 31,
+      "ha": 0.6
+    },
+    {
+      "gewas": "Bossingel",
+      "gewascode": 2619,
+      "categorie": "Landschapselement",
+      "percelen": 4,
+      "ha": 0.6
+    },
+    {
+      "gewas": "Boomgroep",
+      "gewascode": 2617,
+      "categorie": "Landschapselement",
+      "percelen": 7,
+      "ha": 0.6
+    },
+    {
+      "gewas": "Overige gras, groenbemesting, vanggewas",
+      "gewascode": 7126,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 0.6
+    },
+    {
+      "gewas": "Elzensingel",
+      "gewascode": 2622,
+      "categorie": "Landschapselement",
+      "percelen": 8,
+      "ha": 0.4
+    },
+    {
+      "gewas": "Klaver, rode, groenbemesting, vanggewas",
+      "gewascode": 6762,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 0.3
+    },
+    {
+      "gewas": "Granen, overig",
+      "gewascode": 2652,
+      "categorie": "Bouwland",
+      "percelen": 2,
+      "ha": 0.3
+    },
+    {
+      "gewas": "Struweelrand",
+      "gewascode": 2629,
+      "categorie": "Landschapselement",
+      "percelen": 5,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Struweelhaag",
+      "gewascode": 2625,
+      "categorie": "Landschapselement",
+      "percelen": 7,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Schouwpad",
+      "gewascode": 6801,
+      "categorie": "Landschapselement",
+      "percelen": 2,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Water, overig",
+      "gewascode": 2639,
+      "categorie": "Landschapselement",
+      "percelen": 3,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Knip- of scheerheg",
+      "gewascode": 2624,
+      "categorie": "Landschapselement",
+      "percelen": 9,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Bos, blijvend, met herplantplicht",
+      "gewascode": 1936,
+      "categorie": "Overige",
+      "percelen": 3,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Laan",
+      "gewascode": 2626,
+      "categorie": "Landschapselement",
+      "percelen": 2,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Hakhoutbosje",
+      "gewascode": 2630,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Bos zonder herplantplicht",
+      "gewascode": 863,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 0.0
+    }
+  ],
+  "buurten": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03390000",
+          "buurtnaam": "Renswoude",
+          "bedrijven_landbouw": 10,
+          "land_ha": 112,
+          "per_100ha": 8.9
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.53866,
+                  52.08028
+                ],
+                [
+                  5.53928,
+                  52.08013
+                ],
+                [
+                  5.5389,
+                  52.07924
+                ],
+                [
+                  5.5403,
+                  52.07906
+                ],
+                [
+                  5.54005,
+                  52.07846
+                ],
+                [
+                  5.54073,
+                  52.07827
+                ],
+                [
+                  5.5406,
+                  52.07753
+                ],
+                [
+                  5.53849,
+                  52.07764
+                ],
+                [
+                  5.53963,
+                  52.077
+                ],
+                [
+                  5.54258,
+                  52.07622
+                ],
+                [
+                  5.54292,
+                  52.07594
+                ],
+                [
+                  5.5504,
+                  52.07441
+                ],
+                [
+                  5.54735,
+                  52.0721
+                ],
+                [
+                  5.54981,
+                  52.07119
+                ],
+                [
+                  5.55017,
+                  52.07036
+                ],
+                [
+                  5.55003,
+                  52.06991
+                ],
+                [
+                  5.54762,
+                  52.06803
+                ],
+                [
+                  5.5466,
+                  52.06781
+                ],
+                [
+                  5.54582,
+                  52.06792
+                ],
+                [
+                  5.54396,
+                  52.06765
+                ],
+                [
+                  5.54261,
+                  52.06769
+                ],
+                [
+                  5.5413,
+                  52.06834
+                ],
+                [
+                  5.54129,
+                  52.06867
+                ],
+                [
+                  5.54157,
+                  52.06911
+                ],
+                [
+                  5.54153,
+                  52.06954
+                ],
+                [
+                  5.53907,
+                  52.06989
+                ],
+                [
+                  5.53803,
+                  52.07024
+                ],
+                [
+                  5.53541,
+                  52.07071
+                ],
+                [
+                  5.53308,
+                  52.07003
+                ],
+                [
+                  5.53001,
+                  52.07037
+                ],
+                [
+                  5.5303,
+                  52.0714
+                ],
+                [
+                  5.53042,
+                  52.07314
+                ],
+                [
+                  5.53085,
+                  52.07557
+                ],
+                [
+                  5.53116,
+                  52.07575
+                ],
+                [
+                  5.53088,
+                  52.07579
+                ],
+                [
+                  5.53107,
+                  52.07594
+                ],
+                [
+                  5.53246,
+                  52.07607
+                ],
+                [
+                  5.53324,
+                  52.07739
+                ],
+                [
+                  5.53309,
+                  52.07794
+                ],
+                [
+                  5.53248,
+                  52.07881
+                ],
+                [
+                  5.53379,
+                  52.07922
+                ],
+                [
+                  5.53408,
+                  52.07945
+                ],
+                [
+                  5.53489,
+                  52.07942
+                ],
+                [
+                  5.5359,
+                  52.07963
+                ],
+                [
+                  5.53741,
+                  52.08036
+                ],
+                [
+                  5.53866,
+                  52.08028
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03390009",
+          "buurtnaam": "Verspreide huizen",
+          "bedrijven_landbouw": 90,
+          "land_ha": 1727,
+          "per_100ha": 5.2
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.55054,
+                  52.1051
+                ],
+                [
+                  5.55306,
+                  52.10095
+                ],
+                [
+                  5.55424,
+                  52.10015
+                ],
+                [
+                  5.55295,
+                  52.09914
+                ],
+                [
+                  5.55158,
+                  52.09726
+                ],
+                [
+                  5.55046,
+                  52.09664
+                ],
+                [
+                  5.55056,
+                  52.09639
+                ],
+                [
+                  5.55443,
+                  52.09539
+                ],
+                [
+                  5.55452,
+                  52.09471
+                ],
+                [
+                  5.55418,
+                  52.09419
+                ],
+                [
+                  5.55443,
+                  52.09347
+                ],
+                [
+                  5.55486,
+                  52.09314
+                ],
+                [
+                  5.55587,
+                  52.09182
+                ],
+                [
+                  5.55471,
+                  52.09152
+                ],
+                [
+                  5.55502,
+                  52.09024
+                ],
+                [
+                  5.55526,
+                  52.0881
+                ],
+                [
+                  5.55491,
+                  52.08655
+                ],
+                [
+                  5.55512,
+                  52.08653
+                ],
+                [
+                  5.55578,
+                  52.08711
+                ],
+                [
+                  5.55654,
+                  52.08679
+                ],
+                [
+                  5.55711,
+                  52.08685
+                ],
+                [
+                  5.55723,
+                  52.08671
+                ],
+                [
+                  5.55708,
+                  52.08644
+                ],
+                [
+                  5.55741,
+                  52.08611
+                ],
+                [
+                  5.55669,
+                  52.08548
+                ],
+                [
+                  5.55806,
+                  52.08479
+                ],
+                [
+                  5.55912,
+                  52.08447
+                ],
+                [
+                  5.56078,
+                  52.08439
+                ],
+                [
+                  5.56059,
+                  52.08194
+                ],
+                [
+                  5.56071,
+                  52.08141
+                ],
+                [
+                  5.56134,
+                  52.08006
+                ],
+                [
+                  5.56258,
+                  52.07926
+                ],
+                [
+                  5.56274,
+                  52.07833
+                ],
+                [
+                  5.56144,
+                  52.07329
+                ],
+                [
+                  5.55921,
+                  52.07104
+                ],
+                [
+                  5.56078,
+                  52.06859
+                ],
+                [
+                  5.56073,
+                  52.0675
+                ],
+                [
+                  5.56043,
+                  52.06637
+                ],
+                [
+                  5.56033,
+                  52.06388
+                ],
+                [
+                  5.56021,
+                  52.06334
+                ],
+                [
+                  5.55995,
+                  52.06323
+                ],
+                [
+                  5.56007,
+                  52.06321
+                ],
+                [
+                  5.55982,
+                  52.05955
+                ],
+                [
+                  5.55915,
+                  52.05767
+                ],
+                [
+                  5.55859,
+                  52.05403
+                ],
+                [
+                  5.55757,
+                  52.05037
+                ],
+                [
+                  5.55865,
+                  52.05003
+                ],
+                [
+                  5.55788,
+                  52.04895
+                ],
+                [
+                  5.55791,
+                  52.04865
+                ],
+                [
+                  5.55452,
+                  52.04921
+                ],
+                [
+                  5.55448,
+                  52.04895
+                ],
+                [
+                  5.55169,
+                  52.0492
+                ],
+                [
+                  5.54464,
+                  52.04937
+                ],
+                [
+                  5.5416,
+                  52.04456
+                ],
+                [
+                  5.54119,
+                  52.04329
+                ],
+                [
+                  5.54073,
+                  52.04267
+                ],
+                [
+                  5.53906,
+                  52.0416
+                ],
+                [
+                  5.53882,
+                  52.04126
+                ],
+                [
+                  5.53828,
+                  52.04142
+                ],
+                [
+                  5.53541,
+                  52.04148
+                ],
+                [
+                  5.53169,
+                  52.03988
+                ],
+                [
+                  5.5318,
+                  52.03976
+                ],
+                [
+                  5.53142,
+                  52.03947
+                ],
+                [
+                  5.52985,
+                  52.03994
+                ],
+                [
+                  5.52855,
+                  52.0407
+                ],
+                [
+                  5.526,
+                  52.04137
+                ],
+                [
+                  5.51742,
+                  52.04675
+                ],
+                [
+                  5.51749,
+                  52.04687
+                ],
+                [
+                  5.51643,
+                  52.04776
+                ],
+                [
+                  5.51591,
+                  52.05261
+                ],
+                [
+                  5.51499,
+                  52.05263
+                ],
+                [
+                  5.51568,
+                  52.05419
+                ],
+                [
+                  5.51416,
+                  52.05489
+                ],
+                [
+                  5.513,
+                  52.05511
+                ],
+                [
+                  5.51192,
+                  52.0551
+                ],
+                [
+                  5.50944,
+                  52.05553
+                ],
+                [
+                  5.50767,
+                  52.05564
+                ],
+                [
+                  5.50478,
+                  52.05623
+                ],
+                [
+                  5.49788,
+                  52.05702
+                ],
+                [
+                  5.49667,
+                  52.06458
+                ],
+                [
+                  5.49618,
+                  52.06592
+                ],
+                [
+                  5.49634,
+                  52.06654
+                ],
+                [
+                  5.49556,
+                  52.07079
+                ],
+                [
+                  5.49566,
+                  52.07136
+                ],
+                [
+                  5.49613,
+                  52.07168
+                ],
+                [
+                  5.49751,
+                  52.07135
+                ],
+                [
+                  5.49988,
+                  52.07134
+                ],
+                [
+                  5.50209,
+                  52.07335
+                ],
+                [
+                  5.50458,
+                  52.07335
+                ],
+                [
+                  5.50507,
+                  52.07691
+                ],
+                [
+                  5.50648,
+                  52.07671
+                ],
+                [
+                  5.5092,
+                  52.07697
+                ],
+                [
+                  5.51036,
+                  52.07806
+                ],
+                [
+                  5.50969,
+                  52.07898
+                ],
+                [
+                  5.50992,
+                  52.07905
+                ],
+                [
+                  5.51416,
+                  52.07875
+                ],
+                [
+                  5.5164,
+                  52.07918
+                ],
+                [
+                  5.51944,
+                  52.07923
+                ],
+                [
+                  5.52036,
+                  52.07831
+                ],
+                [
+                  5.52105,
+                  52.07814
+                ],
+                [
+                  5.52141,
+                  52.07823
+                ],
+                [
+                  5.52226,
+                  52.07791
+                ],
+                [
+                  5.52265,
+                  52.07754
+                ],
+                [
+                  5.52411,
+                  52.07846
+                ],
+                [
+                  5.52588,
+                  52.08009
+                ],
+                [
+                  5.5269,
+                  52.08068
+                ],
+                [
+                  5.52946,
+                  52.08168
+                ],
+                [
+                  5.5307,
+                  52.08195
+                ],
+                [
+                  5.53125,
+                  52.08242
+                ],
+                [
+                  5.53148,
+                  52.08327
+                ],
+                [
+                  5.53181,
+                  52.08362
+                ],
+                [
+                  5.53103,
+                  52.08402
+                ],
+                [
+                  5.52663,
+                  52.0849
+                ],
+                [
+                  5.53086,
+                  52.08977
+                ],
+                [
+                  5.53712,
+                  52.08864
+                ],
+                [
+                  5.53829,
+                  52.09269
+                ],
+                [
+                  5.53508,
+                  52.09287
+                ],
+                [
+                  5.53883,
+                  52.09644
+                ],
+                [
+                  5.53916,
+                  52.09781
+                ],
+                [
+                  5.53424,
+                  52.09977
+                ],
+                [
+                  5.53282,
+                  52.09998
+                ],
+                [
+                  5.53154,
+                  52.10227
+                ],
+                [
+                  5.54154,
+                  52.10374
+                ],
+                [
+                  5.5435,
+                  52.10207
+                ],
+                [
+                  5.54401,
+                  52.10195
+                ],
+                [
+                  5.5463,
+                  52.10244
+                ],
+                [
+                  5.5464,
+                  52.10285
+                ],
+                [
+                  5.54529,
+                  52.10439
+                ],
+                [
+                  5.55034,
+                  52.10542
+                ],
+                [
+                  5.55054,
+                  52.1051
+                ]
+              ],
+              [
+                [
+                  5.53623,
+                  52.07989
+                ],
+                [
+                  5.5359,
+                  52.07963
+                ],
+                [
+                  5.53489,
+                  52.07942
+                ],
+                [
+                  5.53408,
+                  52.07945
+                ],
+                [
+                  5.53379,
+                  52.07922
+                ],
+                [
+                  5.53248,
+                  52.07881
+                ],
+                [
+                  5.53309,
+                  52.07794
+                ],
+                [
+                  5.53324,
+                  52.07739
+                ],
+                [
+                  5.53246,
+                  52.07607
+                ],
+                [
+                  5.53107,
+                  52.07594
+                ],
+                [
+                  5.53088,
+                  52.07579
+                ],
+                [
+                  5.53116,
+                  52.07575
+                ],
+                [
+                  5.53085,
+                  52.07557
+                ],
+                [
+                  5.53042,
+                  52.07314
+                ],
+                [
+                  5.5303,
+                  52.0714
+                ],
+                [
+                  5.53001,
+                  52.07037
+                ],
+                [
+                  5.53308,
+                  52.07003
+                ],
+                [
+                  5.53541,
+                  52.07071
+                ],
+                [
+                  5.53803,
+                  52.07024
+                ],
+                [
+                  5.53907,
+                  52.06989
+                ],
+                [
+                  5.54153,
+                  52.06954
+                ],
+                [
+                  5.54157,
+                  52.06911
+                ],
+                [
+                  5.54129,
+                  52.06867
+                ],
+                [
+                  5.5413,
+                  52.06834
+                ],
+                [
+                  5.54261,
+                  52.06769
+                ],
+                [
+                  5.54396,
+                  52.06765
+                ],
+                [
+                  5.54582,
+                  52.06792
+                ],
+                [
+                  5.5466,
+                  52.06781
+                ],
+                [
+                  5.54762,
+                  52.06803
+                ],
+                [
+                  5.55003,
+                  52.06991
+                ],
+                [
+                  5.55017,
+                  52.07036
+                ],
+                [
+                  5.54981,
+                  52.07119
+                ],
+                [
+                  5.54735,
+                  52.0721
+                ],
+                [
+                  5.5504,
+                  52.07441
+                ],
+                [
+                  5.54292,
+                  52.07594
+                ],
+                [
+                  5.54258,
+                  52.07622
+                ],
+                [
+                  5.53963,
+                  52.077
+                ],
+                [
+                  5.53849,
+                  52.07764
+                ],
+                [
+                  5.5406,
+                  52.07753
+                ],
+                [
+                  5.54073,
+                  52.07827
+                ],
+                [
+                  5.54005,
+                  52.07846
+                ],
+                [
+                  5.5403,
+                  52.07906
+                ],
+                [
+                  5.5389,
+                  52.07924
+                ],
+                [
+                  5.53928,
+                  52.08013
+                ],
+                [
+                  5.53741,
+                  52.08036
+                ],
+                [
+                  5.53623,
+                  52.07989
+                ]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

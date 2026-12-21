@@ -1,0 +1,165 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-27",
+    "bron": "Handmatig samengesteld op basis van RIVM/AERIUS, BIJ12 en de wettekst",
+    "toelichting": "De begrippenlijst achter de sectie Landelijk gebied. Elk begrip is bedoeld voor een bestuurder of raadslid zonder ecologische achtergrond: eerst wat het is, dan waar het misgaat.",
+    "let_op": "Uitleg is geen norm. Waar een begrip een juridische betekenis heeft, staat de bron erbij; leidend is altijd de wettekst, niet deze samenvatting."
+  },
+  "begrippen": {
+    "emissie": {
+      "term": "Emissie",
+      "uitleg": "Wat er bij een bron de lucht in gaat: ammoniak (NH₃) uit stallen, mest en kunstmest, en stikstofoxiden (NOₓ) uit verkeer, industrie en verwarming. Emissie hoort bij een bedrijf, een weg of een sector.",
+      "let_op": "Emissie is niet hetzelfde als depositie. Een bedrijf dat de helft minder uitstoot, verlaagt de depositie op een natuurgebied verderop met veel minder dan de helft — dat hangt af van afstand, hoogte en weer."
+    },
+    "depositie": {
+      "term": "Depositie",
+      "uitleg": "Wat er daadwerkelijk neerslaat op een stuk grond, uitgedrukt in mol stikstof per hectare per jaar. Depositie hoort bij een plek, niet bij een bron.",
+      "let_op": "Depositie op een hexagoon wordt berekend, niet gemeten. Het RIVM meet wel concentraties in de lucht en op een beperkt aantal punten de neerslag, en gebruikt die metingen om het model te ijken.",
+      "bron": "aerius_depositie"
+    },
+    "mol": {
+      "term": "mol N/ha/jaar",
+      "uitleg": "De eenheid van depositie. Eén mol stikstof weegt 14 gram, dus 1.000 mol per hectare per jaar is ongeveer 14 kilo stikstof op een voetbalveld-en-een-half, per jaar.",
+      "let_op": "De modelonzekerheid is vele malen groter dan een enkele mol. Depositiecijfers worden daarom zonder decimalen getoond; een verschil van tien mol is geen verschil."
+    },
+    "kdw": {
+      "term": "Kritische depositiewaarde (KDW)",
+      "uitleg": "De hoeveelheid stikstof die een habitattype op termijn kan verdragen zonder dat de kwaliteit ervan achteruitgaat. Elk habitattype heeft een eigen KDW; die van gevoelige typen zoals hoogveen ligt veel lager dan die van robuustere typen.",
+      "let_op": "Sinds de kabinetslijn van 26 juni 2026 is de KDW niet langer de basis van de wettelijke doelen — die verschuiven naar sectorale emissiedoelen. De KDW blijft wél de ecologische maatstaf en speelt door in de vergunningverlening via de Habitatrichtlijn. 'Geen wettelijk doel' betekent dus niet 'niet meer relevant'.",
+      "bron": "kamerbrief_ve"
+    },
+    "overschrijding": {
+      "term": "KDW-overschrijding",
+      "uitleg": "Het verschil tussen de berekende depositie op een plek en de KDW van het meest gevoelige habitattype daar. Positief betekent: er valt meer stikstof dan het habitattype verdraagt.",
+      "let_op": "De indeling in licht, matig en sterk op deze pagina's is een presentatiekeuze van dit dashboard, geen wettelijke of ecologische classificatie."
+    },
+    "hexagoon": {
+      "term": "Hexagoon",
+      "uitleg": "Het zeshoekige rekenvakje waarin AERIUS de depositie uitrekent. Op stikstofgevoelige natuur is een hexagoon 1 hectare; landsdekkend 64 hectare, en voor de zichtjaren van Monitor is met 16 hectare gerekend.",
+      "let_op": "Hexagonen van verschillende grootte zijn niet zonder meer met elkaar te vergelijken.",
+      "bron": "aerius_hexagonen"
+    },
+    "natura2000": {
+      "term": "Natura 2000-gebied",
+      "uitleg": "Een gebied dat op grond van de Europese Vogel- en Habitatrichtlijn is aangewezen, met per gebied vastgelegde instandhoudingsdoelen. Niet elk Natura 2000-gebied is stikstofgevoelig.",
+      "bron": "pdok_n2000"
+    },
+    "habitattype": {
+      "term": "Habitattype",
+      "uitleg": "Een omschreven soort natuur — bijvoorbeeld blauwgrasland of vochtige alluviale bossen — met een eigen KDW en eigen instandhoudingsdoel. De habitattypekaart legt vast waar welk type ligt.",
+      "bron": "rws_habitat"
+    },
+    "natuurdoelanalyse": {
+      "term": "Natuurdoelanalyse (NDA)",
+      "uitleg": "Een analyse per Natura 2000-gebied van de huidige staat van de natuur en de vraag of de doelen met het bestaande maatregelpakket gehaald worden.",
+      "let_op": "Een natuurdoelanalyse is een ecologisch oordeel, geen besluit. Wat eruit volgt aan maatregelen wordt elders vastgesteld.",
+      "bron": "bij12_nda"
+    },
+    "aerius_calculator": {
+      "term": "AERIUS Calculator",
+      "uitleg": "Het voorgeschreven rekeninstrument om de stikstofdepositie van een project of activiteit te bepalen, bijvoorbeeld bij een vergunningaanvraag.",
+      "let_op": "Calculator rekent projecten door; Monitor beschrijft de bestaande situatie en de zichtjaren. Uitkomsten van de twee zijn niet uitwisselbaar."
+    },
+    "aerius_monitor": {
+      "term": "AERIUS Monitor",
+      "uitleg": "Het product dat de landelijke stand van de depositie bijhoudt: historie en de zichtjaren 2025, 2030, 2035 en 2040. Monitor 2025 (M25) rekent met emissiegegevens uit 2023.",
+      "bron": "aerius_monitor"
+    },
+    "monitorversie": {
+      "term": "Monitorversie",
+      "uitleg": "Het jaarlijkse actualisatiemoment van AERIUS. Een nieuwe versie rekent ook de historie opnieuw door met verbeterde modellen en emissiecijfers.",
+      "let_op": "Cijfers uit twee versies horen niet in één lijn. Het verschil tussen M22 en M25 is een modelwijziging, geen verandering in de werkelijkheid. Dit dashboard tekent daarom per versie een eigen lijn."
+    },
+    "doelsturing": {
+      "term": "Doelsturing",
+      "uitleg": "Sturen op een resultaat dat een bedrijf moet halen — bijvoorbeeld een emissieplafond per hectare — in plaats van op voorgeschreven middelen zoals een bepaald staltype. De ondernemer kiest zelf hoe.",
+      "let_op": "Doelsturing werkt alleen met een betrouwbare meting of berekening per bedrijf; die meetopgave is een groot deel van de uitvoeringsdiscussie."
+    },
+    "drempelwaarde": {
+      "term": "Drempelwaarde",
+      "uitleg": "Een grens waaronder een project geen vergunning nodig zou hebben omdat de bijdrage verwaarloosbaar wordt geacht.",
+      "let_op": "Een drempelwaarde houdt juridisch alleen stand als aantoonbaar is dat de natuur er niet door verslechtert. Eerdere pogingen (de PAS, de bouwvrijstelling) zijn daarop gesneuveld."
+    },
+    "pas_melder": {
+      "term": "PAS-melder",
+      "uitleg": "Een bedrijf dat onder het Programma Aanpak Stikstof kon volstaan met een melding en na het vervallen van de PAS in 2019 zonder geldige vergunning kwam te zitten. Het rijk heeft toegezegd deze bedrijven te legaliseren.",
+      "let_op": "Legalisatie stuit op het additionaliteitsvereiste: ruimte mag alleen worden vergund als die niet nodig is voor natuurherstel.",
+      "bron": "bij12_nda"
+    },
+    "additionaliteit": {
+      "term": "Additionaliteit",
+      "uitleg": "De eis dat stikstofruimte die je uitgeeft voor een vergunning niet nodig is om de instandhoudingsdoelen van het natuurgebied te halen. Alleen 'extra' ruimte mag worden vergund.",
+      "let_op": "Zolang natuurdoelanalyses laten zien dat doelen niet gehaald worden, is er per definitie weinig additionele ruimte. Dit is de kern van de vergunningklem."
+    },
+    "extern_salderen": {
+      "term": "Extern salderen",
+      "uitleg": "Een vergunning mogelijk maken door de stikstofruimte van een ander, stoppend bedrijf over te nemen. Een deel van die ruimte vervalt (afroming) ten gunste van de natuur.",
+      "let_op": "De ruimte van het stoppende bedrijf moet feitelijk zijn benut; latente ruimte telt niet zomaar mee."
+    },
+    "latente_ruimte": {
+      "term": "Latente ruimte",
+      "uitleg": "Vergunde stikstofruimte die een bedrijf niet gebruikt — bijvoorbeeld stalcapaciteit die leegstaat.",
+      "let_op": "Op papier bestaande ruimte die feitelijk niet wordt benut, mag niet zonder meer worden verhandeld: dan zou de werkelijke depositie stijgen."
+    },
+    "stikstofbank": {
+      "term": "Stikstofbank",
+      "uitleg": "Een register waarin vrijgekomen stikstofruimte wordt geparkeerd en gericht uitgegeven, bijvoorbeeld voor woningbouw of PAS-melders. Er zijn een landelijke en provinciale banken.",
+      "bron": "aerius_ruimte"
+    },
+    "depositieruimte": {
+      "term": "Depositieruimte",
+      "uitleg": "De ruimte die op een bepaald moment beschikbaar is om aan projecten toe te delen zonder dat de natuurdoelen in gevaar komen.",
+      "let_op": "Beschikbaar in het register is niet hetzelfde als vergunbaar: per aanvraag geldt nog steeds de ecologische toets."
+    },
+    "uplg": {
+      "term": "UPLG",
+      "uitleg": "Het Utrechts Programma Landelijk Gebied 2026–2035: het provinciale programma waarin natuurherstel, water en bodem, klimaat en landbouw in samenhang worden aangepakt. Vastgesteld door Gedeputeerde Staten op 14 juli 2026.",
+      "let_op": "Onderdelen die ruimtelijk doorwerken moeten nog landen in de gewijzigde Omgevingsvisie en -verordening; die vaststelling door Provinciale Staten is voorzien in november 2026.",
+      "bron": "uplg"
+    },
+    "krw": {
+      "term": "Kaderrichtlijn Water (KRW)",
+      "uitleg": "De Europese richtlijn die eist dat waterlichamen uiterlijk in 2027 een goede chemische en ecologische toestand hebben.",
+      "let_op": "In het UPLG staan de KRW-doelen qua urgentie naast de natuurdoelen. Ze vragen deels dezelfde maatregelen, maar zijn een eigen juridisch spoor met een eigen deadline."
+    },
+    "veenweide": {
+      "term": "Veenweide en bodemdaling",
+      "uitleg": "In veengebieden zakt de bodem doordat veen boven het grondwater oxideert. Dat levert CO₂-uitstoot op en schade aan funderingen, wegen en riolering.",
+      "let_op": "Bodemdaling is voor veel Utrechtse gemeenten financieel directer voelbaar dan stikstof: de kosten landen in de gemeentelijke begroting."
+    },
+    "extensivering": {
+      "term": "Extensivering",
+      "uitleg": "Minder dieren of minder intensief gebruik per hectare, waardoor de emissie per hectare daalt zonder dat een bedrijf hoeft te stoppen.",
+      "let_op": "Extensivering vraagt meestal meer grond per bedrijf; de grondmarkt is daarmee een randvoorwaarde voor het slagen van de maatregel."
+    },
+    "grondgebondenheid": {
+      "term": "Grondgebondenheid",
+      "uitleg": "Het idee dat een melkveebedrijf niet meer koeien houdt dan zijn eigen grond kan voeden en hun mest kan opnemen. Het kabinet wil daarvoor een maximumaantal koeien per hectare. Samenwerken met een akkerbouwer telt mee.",
+      "let_op": "De norm geldt per bedrijf, niet per gemeente of perceel. Het getal zelf staat nog niet in een vastgestelde regeling.",
+      "bron": "rijk_stikstofplannen"
+    },
+    "brp": {
+      "term": "Basisregistratie Percelen (BRP)",
+      "uitleg": "Het register waarin elke boer jaarlijks intekent welke percelen hij gebruikt en wat erop groeit, peildatum 15 mei. De open versie bevat alleen perceel en gewas, niet wie het gebruikt.",
+      "let_op": "Een perceel is geen bedrijf: één bedrijf gebruikt vaak tientallen percelen, soms in meerdere gemeenten.",
+      "bron": "brp_gewaspercelen"
+    },
+    "bouwvlak": {
+      "term": "Agrarisch bouwvlak",
+      "uitleg": "Het deel van een agrarische bestemming waar gebouwd mag worden: het erf met stallen en woning. Wat er buiten het bouwvlak ligt, is grond om te gebruiken, niet om op te bouwen.",
+      "let_op": "Een bouwvlak zegt wat er mag, niet wat er staat. Er kan een bedrijf zijn gestopt terwijl het bouwvlak blijft.",
+      "bron": "ruimtelijke_plannen"
+    },
+    "programma": {
+      "term": "Programma (Omgevingswet)",
+      "uitleg": "Een plan waarin een overheid vastlegt hoe zij een doel gaat halen. Een programma bindt alleen de overheid die het vaststelt, niet inwoners of bedrijven. Het UPLG is zo'n programma.",
+      "let_op": "Regels voor een boer ontstaan pas als de provincie ze opneemt in de omgevingsverordening, of het rijk in een wet of regeling."
+    },
+    "zhplg": {
+      "term": "ZH-PLG",
+      "uitleg": "Het Zuid-Hollands Programma Landelijk Gebied: het programma van de provincie Zuid-Holland waarin natuur, water en bodem, klimaat en landbouw in het landelijk gebied samen worden aangepakt, per deelgebied (zoals Groene Hart Noord) in een gebiedsgerichte aanpak.",
+      "let_op": "De Zuid-Hollandse uitwerking (stukken, regelingen, normen) is in dit dashboard nog niet opgenomen; alleen de kaarten.",
+      "bron": "zhplg_kaarten"
+    }
+  }
+}

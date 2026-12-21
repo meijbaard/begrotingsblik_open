@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-28",
+    "gemeente": "Bunschoten",
+    "bron": "Provincie Utrecht: Natuurbeheerplan 2027 (beheertypen, ambitiekaart, leefgebieden), groenblauwe dooradering per gemeente, Natura 2000-begrenzing",
+    "dienst": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Natuurbeheerplan_2027/MapServer",
+    "toelichting": "Vlakken tellen mee als hun zwaartepunt in de gemeente ligt; oppervlakte uit de omtrek. Huidig beheer en ambitie zijn twee kaarten van dezelfde grond. Namen van beheertypen uit de legenda van de provincie.",
+    "let_op": "De ambitiekaart is het doel van de provincie, geen verplichting voor de eigenaar: omvorming gebeurt vrijwillig, met subsidie (SNL/ANLb)."
+  },
+  "beheertypen": [
+    {
+      "code": "N04.02",
+      "naam": "Zoete Plas",
+      "huidig_ha": 615.9,
+      "ambitie_ha": 711.1,
+      "verschil_ha": 95.3
+    },
+    {
+      "code": "N13.01",
+      "naam": "Vochtig weidevogelgrasland",
+      "huidig_ha": 38.1,
+      "ambitie_ha": 38.1,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N12.02",
+      "naam": "Kruiden- en faunarijk grasland",
+      "huidig_ha": 20.5,
+      "ambitie_ha": 20.5,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N05.04",
+      "naam": "Dynamisch moeras",
+      "huidig_ha": 16.7,
+      "ambitie_ha": 16.6,
+      "verschil_ha": -0.1
+    },
+    {
+      "code": "N00.03",
+      "naam": null,
+      "huidig_ha": 0.0,
+      "ambitie_ha": 4.2,
+      "verschil_ha": 4.2
+    },
+    {
+      "code": "N05.02",
+      "naam": "Gemaaid rietland",
+      "huidig_ha": 4.0,
+      "ambitie_ha": 4.0,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N16.04",
+      "naam": "Vochtig bos met productie",
+      "huidig_ha": 3.3,
+      "ambitie_ha": 3.3,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N00.06",
+      "naam": null,
+      "huidig_ha": 2.4,
+      "ambitie_ha": 2.4,
+      "verschil_ha": 0.0
+    },
+    {
+      "code": "N12.06",
+      "naam": "Ruigteveld",
+      "huidig_ha": 0.6,
+      "ambitie_ha": 0.6,
+      "verschil_ha": 0.0
+    }
+  ],
+  "totaal": {
+    "huidig_ha": 701.5,
+    "ambitie_ha": 800.8
+  },
+  "prioriteiten": {
+    "Eemland": {
+      "prioriteit_1": [
+        "N10.01 Nat schraalland"
+      ],
+      "prioriteit_2": [
+        "N05.01 Moeras",
+        "N10.02 Vochtig hooiland",
+        "N12.03 Glanshaverhooiland",
+        "N14.01 Rivier- en beekbegeleidend bos"
+      ],
+      "prioriteit_3": [
+        "N13.01 Vochtig weidevogelgrasland, alleen ter versterking van weidevogelkerngebieden",
+        "N15.02 Dennen-, eiken- en beukenbos"
+      ],
+      "prioriteit_4": [
+        "N16.03 Droog Productiebos",
+        "N16.04 Vochtig Productiebos"
+      ]
+    }
+  },
+  "leefgebieden": [
+    {
+      "soort": "Dooradering",
+      "ha": 2645.1
+    },
+    {
+      "soort": "aanvalsplan grutto Open Grasland",
+      "ha": 2175.5
+    },
+    {
+      "soort": "Open Grasland",
+      "ha": 413.2
+    },
+    {
+      "soort": "botanisch grasland",
+      "ha": 6.6
+    },
+    {
+      "soort": "weidevogelkerngebied Open Grasland",
+      "ha": 0.0
+    }
+  ],
+  "zoekgebied_bos_ha": 0,
+  "anlb_gebieden": [
+    "Eemland WVV"
+  ],
+  "groenblauwe_dooradering": {
+    "gemeente_pct": 5.7,
+    "gemeente_groen_pct": 3.6,
+    "gemeente_blauw_pct": 2.11
+  },
+  "natura2000": [
+    {
+      "naam": "Eemmeer & Gooimeer Zuidoever",
+      "bescherming": "VR",
+      "afstand_km": 0.1
+    },
+    {
+      "naam": "Oostelijke Vechtplassen",
+      "bescherming": "VR",
+      "afstand_km": 12.9
+    }
+  ]
+}

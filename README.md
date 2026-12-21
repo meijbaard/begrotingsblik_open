@@ -1,1 +1,114 @@
-# begrotingsblik_open
+# Begrotingsblik (open)
+
+Gemeentefinanciën in één blik: waar het geld van een gemeente vandaan komt, waar
+het naartoe gaat en hoe de gemeente ervoor staat, naast andere gemeenten en naast
+open data over onder meer jeugd, Wmo, afval, opvang en stikstof.
+
+Deze repo bevat de **openbare variant**: een statische site met alleen openbare
+cijfers. Er is geen server-kant, geen database, geen login en geen AI. Een
+webserver die bestanden uitlevert is genoeg. Er staan geen namen van bestuurders,
+raadsleden of medewerkers in.
+
+Nu opgenomen: Amersfoort, Baarn, Bunnik, Bunschoten, De Bilt, Eemnes, Kaag en
+Braassem, Leusden, Soest, Woerden en Woudenberg. Kies een gemeente op de site, of
+geef haar mee in het adres: `/?gemeente=soest`.
+
+## Draaien
+
+Met Docker:
+
+```bash
+docker compose up -d --build
+```
+
+De site staat dan op <http://localhost:8080>.
+
+Zonder Docker, voor ontwikkeling (Node 22.18 of nieuwer):
+
+```bash
+cd app && npm ci && npm run dev
+```
+
+Zelf hosten zonder container kan ook. Bouw met `npm run build` in `app/`, zet de
+inhoud van `app/dist/` in de webmap en zet `data/`, `assets/` en `vendor/`
+ernaast. `deploy/nginx.conf` en `deploy/headers.conf` zijn een werkend voorbeeld.
+Zet voor een openbare site een reverse proxy met een certificaat voor de webserver.
+
+## Toetsen
+
+```bash
+(cd app && npm ci)
+bash scripts/test.sh
+```
+
+De eerste regel is eenmalig. Dit draait de rekenkernen, de somcontroles over de cijfers en de toets dat de
+site nergens een server-kant of een vreemde host aanroept. Alleen het kaartbeeld
+komt van buiten, van PDOK.
+
+## Hoe het in elkaar zit
+
+| Map | Wat |
+|---|---|
+| `app/` | De site: Vue 3, Vite en TypeScript. Het rekenwerk staat in `app/src/lib/`. |
+| `data/gemeenten/<slug>/` | De cijfers per gemeente uit begrotingen, jaarstukken en rapportages. |
+| `data/iv3`, `sociaal`, `jeugd`, `opvang`, `stikstof`, … | Open data per onderwerp, met een `bronnen.json` als er meer bronnen zijn. |
+| `scripts/genereer_*.mjs` | Berekenen de afgeleide cijfers uit de brongegevens. |
+| `scripts/valideer_*.mjs` | De somcontroles en de controle op bronvermelding. |
+| `deploy/` | Het Dockerfile en de nginx-instellingen. |
+| `vendor/leaflet/` | De kaartbibliotheek, versie 1.9.4. |
+
+## De cijfers
+
+De cijfers per gemeente zijn overgenomen uit openbare stukken: de begroting, de
+jaarstukken en de tussentijdse rapportages. Elk bestand noemt zijn bron. Zie je
+een fout, meld die dan of stel een verbetering voor: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Wat je moet weten voordat je ze gebruikt:
+
+- Dit is **geen officiële publicatie** van een gemeente. Bij verschil geldt het
+  vastgestelde stuk van de gemeente.
+- De cijfers zijn een momentopname. De gemeentecijfers zijn overgenomen uit de
+  bestanden van een eerdere versie van Begrotingsblik; ze zijn nog niet regel
+  voor regel vergeleken met de laatste stand van die versie.
+- Niet elke gemeente heeft evenveel gegevens. Wat ontbreekt, blijft leeg of
+  krijgt een melding; er wordt niets geschat zonder dat het erbij staat.
+- Toelichtingen zijn ingekort waar één persoon herkenbaar zou zijn, zoals bij
+  kleine aantallen in de zorg of een functie die maar één iemand heeft. De
+  bedragen in de rapportages zijn daarbij niet veranderd.
+- Vier somverschillen zijn bekend. Ze staan met hun verklaring in
+  `scripts/lib/valideer.mjs`.
+- De scripts die de open data ophalen (`fetch_*.py`, genoemd in de metadata van
+  sommige bestanden) staan nog niet in deze repo.
+
+### Bronnen
+
+Onder meer CBS (StatLine en de Iv3-leveringen), PDOK en het Kadaster, RIVM en
+AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK en SZW, Findo, BIJ12 en
+de provincies Utrecht en Zuid-Holland. De volledige lijst, met de voorwaarden per
+bron, staat in:
+
+- [`data/iv3/bronnen.json`](data/iv3/bronnen.json)
+- [`data/jeugd/bronnen.json`](data/jeugd/bronnen.json)
+- [`data/opvang/bronnen.json`](data/opvang/bronnen.json)
+- [`data/sociaal/bronnen.json`](data/sociaal/bronnen.json)
+- [`data/stikstof/bronnen.json`](data/stikstof/bronnen.json)
+
+De overige bestanden noemen hun bron in het bestand zelf. Op de site staat de
+bron bij de cijfers.
+
+## Licentie
+
+- **Code**: [EUPL-1.2](LICENSE) ([Nederlandse tekst](LICENSE.nl.txt)).
+- **Gegevens** in `data/`: hiervoor gelden de voorwaarden van de bron, vaak
+  CC BY 4.0. Houd de bronvermelding in stand als je ze hergebruikt. De EUPL geeft
+  je geen rechten op gegevens van anderen.
+- **Leaflet** in `vendor/leaflet/`: [BSD-2-Clause](vendor/leaflet/LICENSE).
+- **Naam en logo**: de naam Begrotingsblik en de bestanden in `assets/logo/`
+  vallen niet onder de EUPL. Je mag de code gebruiken en aanpassen, maar breng
+  een eigen versie uit onder een eigen naam en met een eigen logo. Naar
+  Begrotingsblik verwijzen als herkomst mag altijd.
+
+## Beveiliging
+
+Een kwetsbaarheid gevonden? Meld die niet in een openbaar issue, maar volgens
+[SECURITY.md](SECURITY.md).

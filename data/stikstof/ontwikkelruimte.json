@@ -1,0 +1,1964 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-09-03",
+    "bron": "AERIUS Register via open data — gereserveerde en beschikbare stikstofruimte",
+    "toelichting": "Stand van de stikstofbanken per hexagoon, gekoppeld aan de Natura 2000-gebieden van de depositiepagina en samengevat als verdeling. De bron ververst dagelijks.",
+    "let_op": "Waarden staan in mol per hectare per jaar en zijn niet optelbaar over hexagonen; daarom staat er geen totaal. Beschikbaar in het register is bovendien niet hetzelfde als vergunbaar. En dit is geen gemeentelijk cijfer: de banken liggen op stikstofgevoelige Natura 2000-natuur, niet binnen gemeentegrenzen."
+  },
+  "bankruimte": {
+    "peildatum": "2026-09-03",
+    "bron": "aerius_ruimte",
+    "gebieden": [
+      {
+        "id": "binnenveld",
+        "naam": "Binnenveld",
+        "hexagonen": 42,
+        "banken": [
+          {
+            "naam": "GSB (Gelderse Stikstof Bank)",
+            "beschikbaar": {
+              "hexagonen": 42,
+              "metRuimte": 41,
+              "mediaan": 0.04,
+              "p90": 0.06,
+              "maximum": 0.14
+            },
+            "gereserveerd": {
+              "hexagonen": 42,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 22,
+              "metRuimte": 17,
+              "mediaan": 0.95,
+              "p90": 1.15,
+              "maximum": 1.91
+            },
+            "gereserveerd": {
+              "hexagonen": 22,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "botshol",
+        "naam": "Botshol",
+        "hexagonen": 198,
+        "banken": [
+          {
+            "naam": "EceVI (Energietransitie, circulaire economie en verduurzaming industrie)",
+            "beschikbaar": {
+              "hexagonen": 153,
+              "metRuimte": 143,
+              "mediaan": 0.43,
+              "p90": 0.45,
+              "maximum": 0.47
+            },
+            "gereserveerd": {
+              "hexagonen": 153,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "kaag-en-braassem",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "coepelduynen",
+        "naam": "Coepelduynen",
+        "hexagonen": 240,
+        "banken": [
+          {
+            "naam": "HIC_RDAM (Haven Industrie Complex Rotterdam)",
+            "beschikbaar": {
+              "hexagonen": 25,
+              "metRuimte": 25,
+              "mediaan": 0.1,
+              "p90": 0.2,
+              "maximum": 0.24
+            },
+            "gereserveerd": {
+              "hexagonen": 25,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "peildatum": "2026-12-01",
+        "omgeving": [
+          "kaag-en-braassem"
+        ]
+      },
+      {
+        "id": "kennemerland-zuid",
+        "naam": "Kennemerland-Zuid",
+        "hexagonen": 8634,
+        "banken": [
+          {
+            "naam": "EceVI (Energietransitie, circulaire economie en verduurzaming industrie)",
+            "beschikbaar": {
+              "hexagonen": 4674,
+              "metRuimte": 3857,
+              "mediaan": 0.31,
+              "p90": 0.34,
+              "maximum": 0.36
+            },
+            "gereserveerd": {
+              "hexagonen": 4674,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "HIC_RDAM (Haven Industrie Complex Rotterdam)",
+            "beschikbaar": {
+              "hexagonen": 227,
+              "metRuimte": 227,
+              "mediaan": 0.07,
+              "p90": 0.1,
+              "maximum": 0.15
+            },
+            "gereserveerd": {
+              "hexagonen": 227,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "peildatum": "2026-12-01",
+        "omgeving": [
+          "kaag-en-braassem"
+        ]
+      },
+      {
+        "id": "kolland-overlangbroek",
+        "naam": "Kolland & Overlangbroek",
+        "hexagonen": 121,
+        "banken": [
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 121,
+              "metRuimte": 121,
+              "mediaan": 1.23,
+              "p90": 2.12,
+              "maximum": 4.12
+            },
+            "gereserveerd": {
+              "hexagonen": 121,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "GSB (Gelderse Stikstof Bank)",
+            "beschikbaar": {
+              "hexagonen": 2,
+              "metRuimte": 2,
+              "mediaan": 0.05,
+              "p90": 0.05,
+              "maximum": 0.05
+            },
+            "gereserveerd": {
+              "hexagonen": 2,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "meijendel-berkheide",
+        "naam": "Meijendel & Berkheide",
+        "hexagonen": 3012,
+        "banken": [
+          {
+            "naam": "HIC_RDAM (Haven Industrie Complex Rotterdam)",
+            "beschikbaar": {
+              "hexagonen": 1576,
+              "metRuimte": 1490,
+              "mediaan": 2.3,
+              "p90": 3.4,
+              "maximum": 3.81
+            },
+            "gereserveerd": {
+              "hexagonen": 1576,
+              "metRuimte": 239,
+              "mediaan": 0.01,
+              "p90": 0.01,
+              "maximum": 0.01
+            }
+          }
+        ],
+        "peildatum": "2026-12-01",
+        "omgeving": [
+          "kaag-en-braassem"
+        ]
+      },
+      {
+        "id": "naardermeer",
+        "naam": "Naardermeer",
+        "hexagonen": 685,
+        "banken": [
+          {
+            "naam": "EceVI (Energietransitie, circulaire economie en verduurzaming industrie)",
+            "beschikbaar": {
+              "hexagonen": 297,
+              "metRuimte": 285,
+              "mediaan": 0.49,
+              "p90": 0.53,
+              "maximum": 0.56
+            },
+            "gereserveerd": {
+              "hexagonen": 297,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 201,
+              "metRuimte": 201,
+              "mediaan": 0.04,
+              "p90": 0.06,
+              "maximum": 0.07
+            },
+            "gereserveerd": {
+              "hexagonen": 201,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "nieuwkoopse-plassen-de-haeck",
+        "naam": "Nieuwkoopse Plassen & De Haeck",
+        "hexagonen": 1089,
+        "banken": [
+          {
+            "naam": "HIC_RDAM (Haven Industrie Complex Rotterdam)",
+            "beschikbaar": {
+              "hexagonen": 132,
+              "metRuimte": 132,
+              "mediaan": 0.04,
+              "p90": 0.05,
+              "maximum": 0.06
+            },
+            "gereserveerd": {
+              "hexagonen": 132,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "peildatum": "2026-12-01",
+        "omgeving": [
+          "kaag-en-braassem"
+        ]
+      },
+      {
+        "id": "oostelijke-vechtplassen",
+        "naam": "Oostelijke Vechtplassen",
+        "hexagonen": 3724,
+        "banken": [
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 795,
+              "metRuimte": 787,
+              "mediaan": 0.01,
+              "p90": 0.04,
+              "maximum": 0.07
+            },
+            "gereserveerd": {
+              "hexagonen": 795,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "EceVI (Energietransitie, circulaire economie en verduurzaming industrie)",
+            "beschikbaar": {
+              "hexagonen": 159,
+              "metRuimte": 123,
+              "mediaan": 0.39,
+              "p90": 0.47,
+              "maximum": 0.49
+            },
+            "gereserveerd": {
+              "hexagonen": 159,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "rijntakken",
+        "naam": "Rijntakken",
+        "hexagonen": 5868,
+        "banken": [
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 4147,
+              "metRuimte": 4143,
+              "mediaan": 0.39,
+              "p90": 0.98,
+              "maximum": 11.81
+            },
+            "gereserveerd": {
+              "hexagonen": 4147,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "GSB (Gelderse Stikstof Bank)",
+            "beschikbaar": {
+              "hexagonen": 181,
+              "metRuimte": 77,
+              "mediaan": 0.04,
+              "p90": 0.25,
+              "maximum": 0.27
+            },
+            "gereserveerd": {
+              "hexagonen": 181,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          },
+          {
+            "naam": "legalisatie PAS-melders",
+            "beschikbaar": {
+              "hexagonen": 48,
+              "metRuimte": 7,
+              "mediaan": 0.02,
+              "p90": 0.02,
+              "maximum": 0.02
+            },
+            "gereserveerd": {
+              "hexagonen": 48,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "veluwe",
+        "naam": "Veluwe",
+        "hexagonen": 93148,
+        "banken": [
+          {
+            "naam": "GSB (Gelderse Stikstof Bank)",
+            "beschikbaar": {
+              "hexagonen": 89114,
+              "metRuimte": 89045,
+              "mediaan": 0.68,
+              "p90": 2.43,
+              "maximum": 157.41
+            },
+            "gereserveerd": {
+              "hexagonen": 89114,
+              "metRuimte": 501,
+              "mediaan": 0.01,
+              "p90": 0.06,
+              "maximum": 0.36
+            }
+          },
+          {
+            "naam": "De SSRS-bank",
+            "beschikbaar": {
+              "hexagonen": 20,
+              "metRuimte": 8,
+              "mediaan": 0.62,
+              "p90": 0.75,
+              "maximum": 0.75
+            },
+            "gereserveerd": {
+              "hexagonen": 20,
+              "metRuimte": 0,
+              "mediaan": 0,
+              "p90": 0,
+              "maximum": 0.0
+            }
+          }
+        ],
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      }
+    ],
+    "zonder_ruimte": [
+      {
+        "id": "broekvelden-vettenbroek-polder-stein",
+        "naam": "Broekvelden, Vettenbroek & Polder Stein",
+        "peildatum": "2026-12-01",
+        "omgeving": [
+          "kaag-en-braassem"
+        ]
+      },
+      {
+        "id": "uiterwaarden-lek",
+        "naam": "Uiterwaarden Lek",
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      },
+      {
+        "id": "zouweboezem",
+        "naam": "Zouweboezem",
+        "omgeving": [
+          "amersfoort",
+          "baarn",
+          "bunnik",
+          "bunschoten",
+          "de-bilt",
+          "eemnes",
+          "leusden",
+          "soest",
+          "woerden",
+          "woudenberg"
+        ]
+      }
+    ]
+  },
+  "kdw_ruimte": {
+    "scenario": "22",
+    "jaren": [
+      {
+        "jaar": 2025,
+        "gebieden": [
+          {
+            "gebied": "Binnenveld",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0045,
+            "mediane_marge": 89,
+            "klassen": {
+              "Geen overschrijding": 0.0045,
+              "0 - 250": 0.2947,
+              "250 - 500": 0.6499,
+              "500 - 750": 0.0026,
+              "750 - 1000": 0.0484
+            },
+            "receptoren": 10,
+            "controle": {
+              "aandeel_uit_marge": 0.0045,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Botshol",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0112,
+            "mediane_marge": 335,
+            "klassen": {
+              "Geen overschrijding": 0.0112,
+              "0 - 250": 0.1123,
+              "250 - 500": 0.6088,
+              "500 - 750": 0.2677
+            },
+            "receptoren": 23,
+            "controle": {
+              "aandeel_uit_marge": 0.135,
+              "verschil": 0.1238
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "kaag-en-braassem",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Coepelduynen",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9688,
+            "mediane_marge": 412,
+            "klassen": {
+              "Geen overschrijding": 0.9688,
+              "250 - 500": 0.0312
+            },
+            "receptoren": 25,
+            "controle": {
+              "aandeel_uit_marge": 0.9688,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kennemerland-Zuid",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.5829,
+            "mediane_marge": 554,
+            "klassen": {
+              "Geen overschrijding": 0.5829,
+              "0 - 250": 0.3083,
+              "250 - 500": 0.093,
+              "500 - 750": 0.0158
+            },
+            "receptoren": 635,
+            "controle": {
+              "aandeel_uit_marge": 0.8135,
+              "verschil": 0.2306
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kolland & Overlangbroek",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 294,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 18,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Meijendel & Berkheide",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.5306,
+            "mediane_marge": 538,
+            "klassen": {
+              "Geen overschrijding": 0.5306,
+              "0 - 250": 0.3728,
+              "250 - 500": 0.0966
+            },
+            "receptoren": 222,
+            "controle": {
+              "aandeel_uit_marge": 0.8756,
+              "verschil": 0.345
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Naardermeer",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4364,
+            "mediane_marge": 569,
+            "klassen": {
+              "Geen overschrijding": 0.4364,
+              "0 - 250": 0.5242,
+              "250 - 500": 0.039,
+              "500 - 750": 0.0004
+            },
+            "receptoren": 62,
+            "controle": {
+              "aandeel_uit_marge": 0.932,
+              "verschil": 0.4956
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Nieuwkoopse Plassen & De Haeck",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0537,
+            "mediane_marge": 539,
+            "klassen": {
+              "Geen overschrijding": 0.0537,
+              "0 - 250": 0.3533,
+              "250 - 500": 0.5083,
+              "500 - 750": 0.0805,
+              "750 - 1000": 0.0013,
+              "Meer dan 1000": 0.0028
+            },
+            "receptoren": 123,
+            "controle": {
+              "aandeel_uit_marge": 0.6027,
+              "verschil": 0.549
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Oostelijke Vechtplassen",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.6932,
+            "mediane_marge": 748,
+            "klassen": {
+              "Geen overschrijding": 0.6932,
+              "0 - 250": 0.2915,
+              "250 - 500": 0.0126,
+              "500 - 750": 0.0028
+            },
+            "receptoren": 380,
+            "controle": {
+              "aandeel_uit_marge": 0.9764,
+              "verschil": 0.2832
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Rijntakken",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9401,
+            "mediane_marge": 387,
+            "klassen": {
+              "Geen overschrijding": 0.9401,
+              "0 - 250": 0.0519,
+              "250 - 500": 0.0066,
+              "500 - 750": 0.0004,
+              "750 - 1000": 0.001
+            },
+            "receptoren": 1045,
+            "controle": {
+              "aandeel_uit_marge": 0.9676,
+              "verschil": 0.0275
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Uiterwaarden Lek",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9583,
+            "mediane_marge": 160,
+            "klassen": {
+              "Geen overschrijding": 0.9583,
+              "0 - 250": 0.0417
+            },
+            "receptoren": 24,
+            "controle": {
+              "aandeel_uit_marge": 0.9583,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Veluwe",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0001,
+            "mediane_marge": 1011,
+            "klassen": {
+              "Geen overschrijding": 0.0001,
+              "0 - 250": 0.0536,
+              "250 - 500": 0.1837,
+              "500 - 750": 0.4949,
+              "750 - 1000": 0.2438,
+              "Meer dan 1000": 0.0239
+            },
+            "receptoren": 6496,
+            "controle": {
+              "aandeel_uit_marge": 0.0011,
+              "verschil": 0.001
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Zouweboezem",
+            "jaar": 2025,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.3636,
+            "mediane_marge": 396,
+            "klassen": {
+              "Geen overschrijding": 0.3636,
+              "0 - 250": 0.5631,
+              "250 - 500": 0.0733
+            },
+            "receptoren": 11,
+            "controle": {
+              "aandeel_uit_marge": 0.8077,
+              "verschil": 0.4441
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 2030,
+        "gebieden": [
+          {
+            "gebied": "Binnenveld",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0045,
+            "mediane_marge": 191,
+            "klassen": {
+              "Geen overschrijding": 0.0045,
+              "0 - 250": 0.9446,
+              "250 - 500": 0.0026,
+              "500 - 750": 0.0484
+            },
+            "receptoren": 10,
+            "controle": {
+              "aandeel_uit_marge": 0.2237,
+              "verschil": 0.2192
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Botshol",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0112,
+            "mediane_marge": 436,
+            "klassen": {
+              "Geen overschrijding": 0.0112,
+              "0 - 250": 0.1342,
+              "250 - 500": 0.8546
+            },
+            "receptoren": 23,
+            "controle": {
+              "aandeel_uit_marge": 0.4169,
+              "verschil": 0.4057
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "kaag-en-braassem",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Coepelduynen",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9688,
+            "mediane_marge": 494,
+            "klassen": {
+              "Geen overschrijding": 0.9688,
+              "0 - 250": 0.0312
+            },
+            "receptoren": 25,
+            "controle": {
+              "aandeel_uit_marge": 0.9688,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kennemerland-Zuid",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7052,
+            "mediane_marge": 624,
+            "klassen": {
+              "Geen overschrijding": 0.7052,
+              "0 - 250": 0.2569,
+              "250 - 500": 0.0379
+            },
+            "receptoren": 635,
+            "controle": {
+              "aandeel_uit_marge": 0.8844,
+              "verschil": 0.1792
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kolland & Overlangbroek",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 509,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 18,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Meijendel & Berkheide",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7354,
+            "mediane_marge": 631,
+            "klassen": {
+              "Geen overschrijding": 0.7354,
+              "0 - 250": 0.2434,
+              "250 - 500": 0.0212
+            },
+            "receptoren": 222,
+            "controle": {
+              "aandeel_uit_marge": 0.9034,
+              "verschil": 0.168
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Naardermeer",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4642,
+            "mediane_marge": 700,
+            "klassen": {
+              "Geen overschrijding": 0.4642,
+              "0 - 250": 0.5277,
+              "250 - 500": 0.0077,
+              "500 - 750": 0.0004
+            },
+            "receptoren": 62,
+            "controle": {
+              "aandeel_uit_marge": 0.995,
+              "verschil": 0.5308
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Nieuwkoopse Plassen & De Haeck",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0551,
+            "mediane_marge": 563,
+            "klassen": {
+              "Geen overschrijding": 0.0551,
+              "0 - 250": 0.5902,
+              "250 - 500": 0.3506,
+              "500 - 750": 0.0013,
+              "750 - 1000": 0.0028
+            },
+            "receptoren": 123,
+            "controle": {
+              "aandeel_uit_marge": 0.644,
+              "verschil": 0.5889
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Oostelijke Vechtplassen",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7014,
+            "mediane_marge": 885,
+            "klassen": {
+              "Geen overschrijding": 0.7014,
+              "0 - 250": 0.2916,
+              "250 - 500": 0.0063,
+              "500 - 750": 0.0007
+            },
+            "receptoren": 380,
+            "controle": {
+              "aandeel_uit_marge": 0.993,
+              "verschil": 0.2916
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Rijntakken",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9827,
+            "mediane_marge": 538,
+            "klassen": {
+              "Geen overschrijding": 0.9827,
+              "0 - 250": 0.01,
+              "250 - 500": 0.0063,
+              "500 - 750": 0.001
+            },
+            "receptoren": 1045,
+            "controle": {
+              "aandeel_uit_marge": 0.992,
+              "verschil": 0.0093
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Uiterwaarden Lek",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 317,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 24,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Veluwe",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0019,
+            "mediane_marge": 120,
+            "klassen": {
+              "Geen overschrijding": 0.0019,
+              "0 - 250": 0.1968,
+              "250 - 500": 0.5889,
+              "500 - 750": 0.2042,
+              "750 - 1000": 0.0081,
+              "Meer dan 1000": 0.0001
+            },
+            "receptoren": 6496,
+            "controle": {
+              "aandeel_uit_marge": 0.0059,
+              "verschil": 0.004
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Zouweboezem",
+            "jaar": 2030,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4906,
+            "mediane_marge": 579,
+            "klassen": {
+              "Geen overschrijding": 0.4906,
+              "0 - 250": 0.5094
+            },
+            "receptoren": 11,
+            "controle": {
+              "aandeel_uit_marge": 0.8077,
+              "verschil": 0.3171
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 2035,
+        "gebieden": [
+          {
+            "gebied": "Binnenveld",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0609,
+            "mediane_marge": 119,
+            "klassen": {
+              "Geen overschrijding": 0.0609,
+              "0 - 250": 0.8882,
+              "250 - 500": 0.051
+            },
+            "receptoren": 10,
+            "controle": {
+              "aandeel_uit_marge": 0.4587,
+              "verschil": 0.3978
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Botshol",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0112,
+            "mediane_marge": 489,
+            "klassen": {
+              "Geen overschrijding": 0.0112,
+              "0 - 250": 0.3612,
+              "250 - 500": 0.6275
+            },
+            "receptoren": 23,
+            "controle": {
+              "aandeel_uit_marge": 0.4849,
+              "verschil": 0.4737
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "kaag-en-braassem",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Coepelduynen",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9688,
+            "mediane_marge": 547,
+            "klassen": {
+              "Geen overschrijding": 0.9688,
+              "0 - 250": 0.0312
+            },
+            "receptoren": 25,
+            "controle": {
+              "aandeel_uit_marge": 0.9688,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kennemerland-Zuid",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7578,
+            "mediane_marge": 663,
+            "klassen": {
+              "Geen overschrijding": 0.7578,
+              "0 - 250": 0.2248,
+              "250 - 500": 0.0174
+            },
+            "receptoren": 635,
+            "controle": {
+              "aandeel_uit_marge": 0.9083,
+              "verschil": 0.1505
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kolland & Overlangbroek",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 592,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 18,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Meijendel & Berkheide",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7943,
+            "mediane_marge": 682,
+            "klassen": {
+              "Geen overschrijding": 0.7943,
+              "0 - 250": 0.2057
+            },
+            "receptoren": 222,
+            "controle": {
+              "aandeel_uit_marge": 0.9365,
+              "verschil": 0.1422
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Naardermeer",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4642,
+            "mediane_marge": 776,
+            "klassen": {
+              "Geen overschrijding": 0.4642,
+              "0 - 250": 0.5355,
+              "250 - 500": 0.0,
+              "500 - 750": 0.0004
+            },
+            "receptoren": 62,
+            "controle": {
+              "aandeel_uit_marge": 0.995,
+              "verschil": 0.5308
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Nieuwkoopse Plassen & De Haeck",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0551,
+            "mediane_marge": 604,
+            "klassen": {
+              "Geen overschrijding": 0.0551,
+              "0 - 250": 0.6846,
+              "250 - 500": 0.2562,
+              "500 - 750": 0.0013,
+              "750 - 1000": 0.0028
+            },
+            "receptoren": 123,
+            "controle": {
+              "aandeel_uit_marge": 0.6704,
+              "verschil": 0.6153
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Oostelijke Vechtplassen",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7103,
+            "mediane_marge": 962,
+            "klassen": {
+              "Geen overschrijding": 0.7103,
+              "0 - 250": 0.2868,
+              "250 - 500": 0.0028
+            },
+            "receptoren": 380,
+            "controle": {
+              "aandeel_uit_marge": 0.9966,
+              "verschil": 0.2863
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Rijntakken",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9873,
+            "mediane_marge": 608,
+            "klassen": {
+              "Geen overschrijding": 0.9873,
+              "0 - 250": 0.0113,
+              "250 - 500": 0.0014
+            },
+            "receptoren": 1045,
+            "controle": {
+              "aandeel_uit_marge": 0.992,
+              "verschil": 0.0047
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Uiterwaarden Lek",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 386,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 24,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Veluwe",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0215,
+            "mediane_marge": 51,
+            "klassen": {
+              "Geen overschrijding": 0.0215,
+              "0 - 250": 0.2713,
+              "250 - 500": 0.6473,
+              "500 - 750": 0.0593,
+              "750 - 1000": 0.0006
+            },
+            "receptoren": 6496,
+            "controle": {
+              "aandeel_uit_marge": 0.0351,
+              "verschil": 0.0136
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Zouweboezem",
+            "jaar": 2035,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4906,
+            "mediane_marge": 635,
+            "klassen": {
+              "Geen overschrijding": 0.4906,
+              "0 - 250": 0.5094
+            },
+            "receptoren": 11,
+            "controle": {
+              "aandeel_uit_marge": 0.9267,
+              "verschil": 0.4361
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          }
+        ]
+      },
+      {
+        "jaar": 2040,
+        "gebieden": [
+          {
+            "gebied": "Binnenveld",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0609,
+            "mediane_marge": 172,
+            "klassen": {
+              "Geen overschrijding": 0.0609,
+              "0 - 250": 0.8908,
+              "250 - 500": 0.0484
+            },
+            "receptoren": 10,
+            "controle": {
+              "aandeel_uit_marge": 0.949,
+              "verschil": 0.8881
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Botshol",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0112,
+            "mediane_marge": 402,
+            "klassen": {
+              "Geen overschrijding": 0.0112,
+              "0 - 250": 0.5548,
+              "250 - 500": 0.434
+            },
+            "receptoren": 23,
+            "controle": {
+              "aandeel_uit_marge": 0.6585,
+              "verschil": 0.6473
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "kaag-en-braassem",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Coepelduynen",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.9688,
+            "mediane_marge": 573,
+            "klassen": {
+              "Geen overschrijding": 0.9688,
+              "0 - 250": 0.0312
+            },
+            "receptoren": 25,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0312
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kennemerland-Zuid",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.804,
+            "mediane_marge": 700,
+            "klassen": {
+              "Geen overschrijding": 0.804,
+              "0 - 250": 0.1869,
+              "250 - 500": 0.0092
+            },
+            "receptoren": 635,
+            "controle": {
+              "aandeel_uit_marge": 0.9375,
+              "verschil": 0.1335
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Kolland & Overlangbroek",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 662,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 18,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Meijendel & Berkheide",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.846,
+            "mediane_marge": 724,
+            "klassen": {
+              "Geen overschrijding": 0.846,
+              "0 - 250": 0.154
+            },
+            "receptoren": 222,
+            "controle": {
+              "aandeel_uit_marge": 0.9661,
+              "verschil": 0.1201
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Naardermeer",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4642,
+            "mediane_marge": 823,
+            "klassen": {
+              "Geen overschrijding": 0.4642,
+              "0 - 250": 0.5355,
+              "250 - 500": 0.0004
+            },
+            "receptoren": 62,
+            "controle": {
+              "aandeel_uit_marge": 0.9996,
+              "verschil": 0.5354
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Nieuwkoopse Plassen & De Haeck",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0702,
+            "mediane_marge": 624,
+            "klassen": {
+              "Geen overschrijding": 0.0702,
+              "0 - 250": 0.8267,
+              "250 - 500": 0.1002,
+              "500 - 750": 0.0028
+            },
+            "receptoren": 123,
+            "controle": {
+              "aandeel_uit_marge": 0.7269,
+              "verschil": 0.6567
+            },
+            "omgeving": [
+              "kaag-en-braassem"
+            ]
+          },
+          {
+            "gebied": "Oostelijke Vechtplassen",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.7156,
+            "mediane_marge": 1016,
+            "klassen": {
+              "Geen overschrijding": 0.7156,
+              "0 - 250": 0.2816,
+              "250 - 500": 0.0028
+            },
+            "receptoren": 380,
+            "controle": {
+              "aandeel_uit_marge": 0.9988,
+              "verschil": 0.2832
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Rijntakken",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.988,
+            "mediane_marge": 656,
+            "klassen": {
+              "Geen overschrijding": 0.988,
+              "0 - 250": 0.011,
+              "250 - 500": 0.001
+            },
+            "receptoren": 1045,
+            "controle": {
+              "aandeel_uit_marge": 0.9927,
+              "verschil": 0.0047
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Uiterwaarden Lek",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 1.0,
+            "mediane_marge": 436,
+            "klassen": {
+              "Geen overschrijding": 1.0
+            },
+            "receptoren": 24,
+            "controle": {
+              "aandeel_uit_marge": 1.0,
+              "verschil": 0.0
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Veluwe",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.0556,
+            "mediane_marge": 65,
+            "klassen": {
+              "Geen overschrijding": 0.0556,
+              "0 - 250": 0.5455,
+              "250 - 500": 0.3894,
+              "500 - 750": 0.0095
+            },
+            "receptoren": 6496,
+            "controle": {
+              "aandeel_uit_marge": 0.0819,
+              "verschil": 0.0263
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          },
+          {
+            "gebied": "Zouweboezem",
+            "jaar": 2040,
+            "scenario": "22",
+            "aandeel_geen_overschrijding": 0.4906,
+            "mediane_marge": 698,
+            "klassen": {
+              "Geen overschrijding": 0.4906,
+              "0 - 250": 0.5094
+            },
+            "receptoren": 11,
+            "controle": {
+              "aandeel_uit_marge": 0.9267,
+              "verschil": 0.4361
+            },
+            "omgeving": [
+              "amersfoort",
+              "baarn",
+              "bunnik",
+              "bunschoten",
+              "de-bilt",
+              "eemnes",
+              "leusden",
+              "soest",
+              "woerden",
+              "woudenberg"
+            ]
+          }
+        ]
+      }
+    ],
+    "duiding": {
+      "wat": "Het deel van het stikstofgevoelige areaal dat het RIVM classificeert als 'geen overschrijding' van de kritische depositiewaarde, met de mediane marge daar.",
+      "hoe": "Berekend door het RIVM voor scenario 22, hier per gebied en per doorgerekend jaar samengevat, gewogen op het oppervlak van elke receptor. Het aandeel komt uit de classificatie van de bron zelf (kdw_class); de mediane marge is afgeleid uit distance_to_kdw.",
+      "peildatum": "2025, 2030, 2035, 2040",
+      "bron": "rivm_open",
+      "eenheid": "aandeel (0–1) en mol N/ha/jaar",
+      "let_op": "Ecologische marge, geen vergunbare ruimte — en een doorgerekend zichtjaar is een beleidsaanname, geen stand van zaken. Let daarnaast op dat dezelfde bron twee antwoorden op deze vraag draagt: uit distance_to_kdw volgt een stelselmatig gunstiger aandeel dan uit de classificatie. Waarom is niet vastgesteld, dus staat hier het voorzichtige cijfer; het andere staat per gebied onder 'controle'."
+    }
+  }
+}

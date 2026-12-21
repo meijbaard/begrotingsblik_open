@@ -1,0 +1,47 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-09-03",
+    "bron": "Handmatig samengesteld op basis van het BBV, de Iv3-informatievoorschriften en de toelichting van het CBS",
+    "toelichting": "De begrippenlijst achter de Iv3-cijfers per gemeente. Bedoeld voor een bestuurder of raadslid: eerst wat het is, dan waar het misgaat.",
+    "let_op": "Uitleg is geen norm. Leidend zijn het Besluit begroting en verantwoording (BBV) en de Iv3-voorschriften van BZK."
+  },
+  "begrippen": {
+    "iv3": {
+      "term": "Iv3 (Informatie voor Derden)",
+      "uitleg": "De verplichte financiële levering van elke gemeente aan het CBS: de begroting, vier kwartalen en de jaarrekening, uitgesplitst naar taakveld en categorie. Het Rijk gebruikt het voor toezicht, EMU-saldo en de verdeling van het gemeentefonds; hier dient het als vergelijkingsbasis tussen gemeenten.",
+      "let_op": "Het CBS publiceert de levering onbewerkt en staat niet in voor de kwaliteit. Het blijft de eigen opgave van de gemeente.",
+      "bron": "cbs_iv3_gemeenten"
+    },
+    "taakveld": {
+      "term": "Taakveld",
+      "uitleg": "De landelijk voorgeschreven indeling van gemeentelijke taken in negen hoofdgroepen (0 bestuur en ondersteuning tot en met 8 volkshuisvesting en ruimtelijke ordening) en ruim vijftig onderdelen, zoals 6.3 Inkomensregelingen of 7.3 Afval. Elke gemeente moet er op leveren, hoe haar eigen programma-indeling ook luidt.",
+      "let_op": "Juist daarom is het taakveld de enige eerlijke vergelijkingsbasis: programma's verschillen per gemeente, taakvelden niet. Wel kan de toerekening van overhead en kapitaallasten per gemeente anders uitpakken."
+    },
+    "categorie": {
+      "term": "Categorie",
+      "uitleg": "De economische soort van een last of baat binnen een taakveld: salarissen, subsidies, inkomensoverdrachten van het Rijk, rente, mutaties reserves. De cijfers in dit dashboard zijn per taakveld opgeteld over alle categorieën.",
+      "let_op": "Er is geen totaalregel in de bron; het totaal is een optelling van deze pijplijn. Mutaties reserves (categorie 7.1) tellen mee op taakveld 0.10."
+    },
+    "verslagsoort": {
+      "term": "Verslagsoort",
+      "uitleg": "Welk document de cijfers dragen: de begroting, een van de vier kwartaalrapportages (cumulatief) of de jaarrekening. Dit dashboard gebruikt begroting en jaarrekening.",
+      "let_op": "Begroting en jaarrekening van hetzelfde jaar liggen bijna twee jaar uit elkaar in levermoment en zijn geen spiegelbeeld van elkaar; zie 'primitieve begroting'."
+    },
+    "primitieve_begroting": {
+      "term": "Primitieve begroting",
+      "uitleg": "De begroting zoals de raad haar in november vaststelt voor het komende jaar, vóór alle wijzigingen die gedurende het jaar volgen. De Iv3-begroting is deze primitieve begroting, geleverd vóór 15 november.",
+      "let_op": "Vergelijk hem niet met de 'begroting na wijziging' uit de eigen jaarstukken: die bevat de bijstellingen van het lopende jaar. Een verschil tussen Iv3-begroting en Iv3-jaarrekening is dus begrotingswijziging plus over- of onderschrijding samen."
+    },
+    "plaatsing": {
+      "term": "Plaatsing (1e en 2e)",
+      "uitleg": "Het CBS zet elke levering twee keer online: tien dagen na de inzendtermijn (1e plaatsing) en zeventig dagen later, met correcties van de gemeente (2e plaatsing). Dit dashboard neemt per verslagsoort de 2e plaatsing als die er is.",
+      "let_op": "Een recente jaarrekening kan alleen nog een 1e plaatsing hebben en later veranderen. Het veld 'plaatsing' bij elke levering zegt welke het is.",
+      "bron": "cbs_iv3_gemeenten"
+    },
+    "sub_taakveld": {
+      "term": "Sub-taakveld",
+      "uitleg": "Sinds verslagjaar 2023 splitst het BBV de zorgtaakvelden in onderdelen: 6.71a huishoudelijke hulp tot en met 6.82b jeugdreclassering. De oude codes 6.71, 6.72, 6.81 en 6.82 blijven bestaan en kunnen zelf ook een bedrag dragen.",
+      "let_op": "De klassieke indeling van 53 taakvelden is de oude code plus haar onderdelen; 6.73 en 6.74 (jeugdhulp met verblijf, GGZ en gesloten plaatsing) vallen daarbij onder 6.72. Zo rekent ook Findo."
+    }
+  }
+}

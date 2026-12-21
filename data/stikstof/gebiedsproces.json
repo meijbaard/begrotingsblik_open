@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-27",
+    "bron": "UPLG-stukken (memo's GS, WUR-quickscan, PON & Telos, Pels Rijcken) en de UPLG-kaarten",
+    "toelichting": "Het provinciale deel van het startpunt voor een gebiedsproces: waarom en wat, de regelingen, de sociale en juridische kanttekeningen, de stappen en de stikstofhefboom, voor elke gemeente in de provincie Utrecht. Wat alleen voor één gemeente geldt (het landschap, de kosten voor een bedrijf daar, de uitwerking per kaart) staat in data/stikstof/gebiedsproces/<gemeente>.json en wordt alleen bij die gemeente getoond. Cijfers per gebied komen uit data/stikstof/uplg/<gemeente>.json.",
+    "let_op": "De stappen voor de gemeente en de kansrijke gebieden zijn een voorstel om het gesprek te beginnen, geen besluit. De economische cijfers zijn een quickscan voor een gemiddeld melkveebedrijf zonder compensatie; voor intensieve veehouderij is geen doorrekening beschikbaar."
+  },
+  "waarom": "Nederland moet van het stikstofslot. Daarvoor zijn nieuwe normen nodig, zodat vergunningverlening weer mogelijk wordt. Dan kunnen boeren duurzaam innoveren, kan de woningbouw weer op gang komen en kan de natuur herstellen.",
+  "wat": "Een of meer gebiedsprocessen starten waarin boeren en natuurbeheerders aan de doelen gaan werken. De gemeente faciliteert: zij brengt partijen bij elkaar, zorgt dat procedures meewerken en houdt het gesprek met inwoners. De provincie voert de regie en is bevoegd gezag voor stikstof.",
+  "kansen": [
+    {
+      "laag": "groene_contour",
+      "titel": "Groene contour",
+      "wat": "Gebied waar nieuwe natuur kan komen als eigenaar en provincie dat willen, op vrijwillige basis. Kansrijk voor ruil in combinatie met extensivering elders.",
+      "wie": "Grondeigenaren, natuurbeheerders",
+      "bron": "uplg_kaarten"
+    },
+    {
+      "laag": "verdroging",
+      "titel": "Verdrogingsgevoelige natuur",
+      "wat": "Natuur die lijdt onder lage grondwaterstanden. Herstel vraagt aanpassing van het watersysteem eromheen, vaak op landbouwgrond in de omgeving. De Utrechtse Heuvelrug is volgens GS een belangrijke bron voor hydrologisch herstel.",
+      "wie": "Waterschap, natuurbeheerders, aangrenzende grondgebruikers",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 3"
+    },
+    {
+      "laag": "grondwaterbescherming",
+      "titel": "Grondwaterbescherming",
+      "wat": "Rond drinkwaterwinningen gelden extra regels voor bemesting en gewasbescherming. Een natuurlijke koppeling met extensivering.",
+      "wie": "Drinkwaterbedrijf, grondgebruikers",
+      "bron": "uplg_kaarten"
+    }
+  ],
+  "regelingen": [
+    {
+      "naam": "Utrechtse Monitor Duurzame Landbouw (UMDL)",
+      "voor": "Melkveehouders",
+      "wat": "Beloning voor duurzame prestaties, ook voor koolstofvastlegging. Circa 240 deelnemers, ruimte voor 300.",
+      "bedrag": "max. € 5.000 per jaar per bedrijf, tot 2029",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 5"
+    },
+    {
+      "naam": "Investeringssubsidies (Maatregelpakketten Landbouw, GLB)",
+      "voor": "Alle agrariërs",
+      "wat": "Voer- en managementmaatregelen en nieuwe staltechniek.",
+      "bedrag": "40–60% subsidie; pakketten samen € 37 mln incl. UMDL",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 5"
+    },
+    {
+      "naam": "Niet-productieve investeringen",
+      "voor": "Alle agrariërs",
+      "wat": "Groenblauwe dooradering, waterinfiltratiesystemen.",
+      "bedrag": "100% vergoed",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 5"
+    },
+    {
+      "naam": "Agrarisch natuur- en landschapsbeheer (ANLb)",
+      "voor": "Agrariërs via het agrarisch collectief",
+      "wat": "Beheer van landschapselementen, bufferzones en agrarisch waterbeheer; het rijk heeft fors extra middelen vrijgemaakt.",
+      "bedrag": "per beheerpakket; indexering vanaf 2026",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 5"
+    },
+    {
+      "naam": "Afwaardering van grond",
+      "voor": "Grondeigenaren",
+      "wat": "Vrijwillig, voor vernatting of agrarisch natuurbeheer, met kwalitatieve verplichting. Komt in de Subsidieregeling Leefomgeving Landelijk Gebied.",
+      "bedrag": "uit de maatregelpakketten",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 5–6"
+    },
+    {
+      "naam": "Sale and lease back, provinciale grondbank",
+      "voor": "Grondeigenaren",
+      "wat": "De provincie koopt grond en verpacht die langdurig terug. Circa 30% van de agrarische grond in Utrecht is pachtgrond.",
+      "bedrag": null,
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    },
+    {
+      "naam": "GLB-regeling extensivering",
+      "voor": "Melkveehouders",
+      "wat": "Vier jaar deelname, bedragen per hectare vergelijkbaar met de WUR-kosten. Tweede openstelling begin 2026.",
+      "bedrag": "per hectare",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    },
+    {
+      "naam": "Extensiveringsregeling melkveehouderij (opkoop fosfaatrechten)",
+      "voor": "Melkveehouders",
+      "wat": "Minder dieren per bedrijf; lag voor bij de Europese Commissie.",
+      "bedrag": "in de rijksbegroting 2026",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    },
+    {
+      "naam": "Ruimte voor ruimte en aanpak vrijkomende agrarische bebouwing",
+      "voor": "Stoppende agrariërs",
+      "wat": "Een erf of bedrijf naar een andere bestemming begeleiden.",
+      "bedrag": null,
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    },
+    {
+      "naam": "Extra ondersteuning PAS-melders",
+      "voor": "PAS-melders",
+      "wat": "Verplaatsen, omschakelen, innovatie en beëindiging.",
+      "bedrag": "circa € 15 mln",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    },
+    {
+      "naam": "Vraagbaak landbouw en landbouwcoaches",
+      "voor": "Agrariërs en hun gezinnen",
+      "wat": "Begeleiding in de volle breedte, ook bij stoppen of omschakelen.",
+      "bedrag": null,
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 6"
+    }
+  ],
+  "regelingen_let_op": "Stand van 25 november 2025 (oplegmemo GS). Openstelling en budget kunnen sindsdien veranderd zijn; check bij de provincie of het Ondernemersprogramma Landbouw.",
+  "sociaal": [
+    {
+      "punt": "Op korte termijn gaan de brede welvaart en het welzijn van melkveehouders achteruit: stress, vertrouwen in de overheid, werk en inkomen. Op lange termijn is het effect neutraal tot positief — maar alleen als de negatieve effecten op korte termijn worden opgevangen.",
+      "vindplaats": "p. 6–7, 13, 53"
+    },
+    {
+      "punt": "Het rapport rekent met 10 tot 30% stoppers onder de melkveehouders, bovenop een verwachte autonome krimp van een derde tot 2030.",
+      "vindplaats": "p. 32, 83"
+    },
+    {
+      "punt": "Vrijkomende agrarische bebouwing vergroot het risico op ondermijning: 1 op de 5 agrariërs is wel eens benaderd voor crimineel gebruik van een bedrijfsgebouw (onderzoek in andere provincies).",
+      "vindplaats": "p. 52"
+    },
+    {
+      "punt": "Stoppers zijn gebaat bij versnelde procedures voor herbestemming bij de gemeente; vergunningen, sloop en onderzoeken leveren de gemeente tijdelijk extra werk op.",
+      "vindplaats": "p. 66, 133, 144"
+    },
+    {
+      "punt": "Het voorzieningenniveau in het buitengebied staat al onder druk; het UPLG kan dat versterken of afremmen. Nodig: structurele investeringen in voorzieningen, verankerd in sociaal beleid.",
+      "vindplaats": "p. 60–61, 67"
+    }
+  ],
+  "sociaal_bron": "pon_seia",
+  "sociaal_let_op": "Provinciebreed onderzoek op het concept-UPLG (2024), zonder regionale uitsplitsing en alleen over melkveehouderij.",
+  "juridisch": [
+    {
+      "punt": "Het UPLG is 'een programma met een goede borging' met concrete en afdwingbare maatregelen, maar mist per Natura 2000-gebied de ecologische onderbouwing van de noodzakelijke daling.",
+      "vindplaats": "p. 9–10"
+    },
+    {
+      "punt": "Er is een aanzienlijk risico dat agrariërs aanspraak maken op nadeelcompensatie. Een overgangstermijn van minimaal drie tot vijf jaar ligt voor de hand.",
+      "vindplaats": "p. 19, 21"
+    },
+    {
+      "punt": "Handhavingsverzoeken blijven mogelijk, ook als het maatregelenpakket op orde is.",
+      "vindplaats": "p. 11"
+    },
+    {
+      "punt": "Het advies zegt niets over de rol van gemeenten, het omgevingsplan of instructieregels.",
+      "vindplaats": "hele stuk"
+    }
+  ],
+  "juridisch_bron": "pels_rijcken",
+  "stappen": [
+    {
+      "stap": "Een gedeeld beeld",
+      "wat": "Deze kaart en cijfers als gemeenschappelijk vertrekpunt: welke grond, welke opgaven, welke regelingen. Bespreek ze eerst met de provincie, die regie voert in het ULG-deelgebied.",
+      "wie": "Gemeente, provincie"
+    },
+    {
+      "stap": "Aansluiten bij het gebiedsproces",
+      "wat": "Het UPLG werkt met ULG-deelgebieden. Vraag in welk deelgebied de gemeente valt, waar dat proces staat en welke rol de gemeente erin krijgt.",
+      "wie": "Gemeente, provincie, waterschap"
+    },
+    {
+      "stap": "Een kansrijk gebied kiezen",
+      "wat": "Begin waar opgaven samenvallen. Zet op de Gebiedskaart beekdal, NNN en groene contour samen aan: waar ze elkaar raken, loont een gezamenlijke aanpak van water, natuur en landbouw het meest.",
+      "wie": "Gemeente, waterschap, natuurbeheerders"
+    },
+    {
+      "stap": "Boeren en natuurbeheerders uitnodigen",
+      "wat": "Via de agrarische collectieven, LTO en de natuurbeheerders in het gebied, niet via een lijst uit dit dashboard. De landbouwcoaches van de provincie kunnen helpen.",
+      "wie": "Gemeente (gastheer), provincie, collectief"
+    },
+    {
+      "stap": "De eigen procedures klaarzetten",
+      "wat": "Herbestemming van vrijkomende agrarische bebouwing, sloop en vergunningen snel en voorspelbaar maken. Dat verkleint de kans op ondermijning en is de grootste gemeentelijke hefboom.",
+      "wie": "Gemeente"
+    },
+    {
+      "stap": "Het sociale spoor",
+      "wat": "Aandacht voor de boer en het gezin: begeleiding, omscholing en voorzieningen in het buitengebied. De negatieve effecten op korte termijn bepalen of de winst op lange termijn er komt.",
+      "wie": "Gemeente (sociaal domein), provincie"
+    }
+  ],
+  "stappen_let_op": "Voorstel om het gesprek te beginnen, gebaseerd op de stukken; geen besluit en geen taakverdeling.",
+  "hefboom": {
+    "kop": "Wat een gebiedsproces hier wel en niet losmaakt",
+    "inleiding": "Het stikstofslot en het gebiedsproces zijn twee verschillende knoppen. Wie ze door elkaar haalt, belooft in het gebied iets wat het gebied niet kan leveren.",
+    "sporen": [
+      {
+        "titel": "Het stikstofslot gaat open via de norm, niet via het gebied",
+        "tekst": "De provincie haalt de stikstofreductie 'in belangrijke mate' uit de generieke aanpak: 46% minder ammoniak in 2035, geborgd met 42 kg per hectare voor grondgebonden bedrijven en stalnormen voor de rest. Dat is een opgave per bedrijf, die overal geldt. Zones met extra regels liggen alleen rond zes Natura 2000-gebieden.",
+        "bron": "gs_duiding_2026",
+        "vindplaats": "p. 1 en 3"
+      },
+      {
+        "titel": "Ook als iedereen de norm haalt, is de vergunning er nog niet",
+        "tekst": "Pels Rijcken concludeert dat het UPLG 'niet in alle gevallen een volwaardige oplossing zal bieden voor het weer kunnen verlenen van nieuwe natuurvergunningen': per Natura 2000-gebied moet aantoonbaar zijn dat de depositie genoeg daalt. De provincie schrijft zelf dat Utrecht zonder adequaat rijksbeleid 'niet overal van het slot' komt.",
+        "bron": "pels_rijcken",
+        "vindplaats": "p. 7 en 15"
+      },
+      {
+        "titel": "Waar de vergunning wél dichterbij komt",
+        "tekst": "Via de doelsturingsvergunning. In Utrecht heeft naar schatting 50 tot 60% van de bedrijven geen volledig dekkende vergunning. De provincie wil vanaf begin 2027 doelsturingsvergunningen verlenen, eerst aan PAS-melders, en vanaf medio 2028 vergunningen op basis van depositie vervangen. Dat is het spoor dat boeren weer zekerheid en financiering geeft.",
+        "bron": "pels_rijcken",
+        "vindplaats": "p. 8; memo GS p. 3; oplegmemo p. 1"
+      }
+    ],
+    "conclusie": "Voor de gemeente betekent dat twee gesprekken. In het gebied: water, natuur en landschap, met boeren en natuurbeheerders, waar de gemeente kan faciliteren. Met de provincie: de doelsturingsvergunning en de PAS-melders, want daar zit de sleutel voor innovatie op het bedrijf — en, via de depositie, voor de woningbouw. Hoeveel ruimte er op de nabije Natura 2000-gebieden is, staat op Ontwikkelruimte.",
+    "woningbouw_link": "/ontwikkelruimte"
+  },
+  "meetlat_let_op": "Een nulmeting uit openbare bronnen, geen monitoring van het gebiedsproces zelf. Elke nieuwe jaargang van de bron verschuift de stand; meet over een jaar opnieuw."
+}

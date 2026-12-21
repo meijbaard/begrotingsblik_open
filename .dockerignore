@@ -1,0 +1,8 @@
+*
+!app/
+!assets/
+!data/
+!vendor/
+!deploy/
+app/node_modules/
+app/dist/

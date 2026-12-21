@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-09-03",
+    "bron": "Handmatig bijgehouden beleidstijdlijn",
+    "toelichting": "De gedateerde besluiten en regelingen achter de sectie Opvang & nieuwkomers. Het veld status scheidt wat vaststaat van wat is aangekondigd; het veld controle zegt of de samenvatting op de brontekst zelf is gebaseerd of op berichtgeving erover.",
+    "let_op": "Deze tijdlijn is geen cijferbron. De aantallen die erin staan zijn de landelijke kaders waaruit de gemeentelijke opgaven volgen, en die kaders zijn niet met elkaar te verrekenen: een taakstelling gaat over personen en een opgave over opvangplaatsen.",
+    "gemeenten": "Elk item draagt een lijst 'gemeenten': de slugs van de gemeenten waarvoor het geldt, of '*' voor een landelijk of provinciebreed feit dat elke gemeente raakt. Een item zonder passende slug verschijnt op geen enkele pagina: een besluit over één gemeente hoort niet bij een andere terecht te komen.",
+    "per_gemeente": "Besluiten die over één gemeente gaan staan niet hier maar in data/gemeenten/<slug>/opvang_beleid.json. Dit bestand bevat alleen items met gemeenten ['*']."
+  },
+  "items": [
+    {
+      "id": "faciliteitenbesluit-vervalt",
+      "datum": "2025-07-01",
+      "titel": "Faciliteitenbesluit opvangcentra vervalt",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "De vergoeding voor gemeenten met een opvanglocatie loopt niet langer via het Faciliteitenbesluit maar als decentralisatie-uitkering uit het gemeentefonds. De rekenwijze blijft dezelfde.",
+      "gevolg_gemeente": "De bedragen veranderen niet, de route wel: het geld komt binnen via de circulaires van het gemeentefonds en is vrij besteedbaar.",
+      "bron": "meicirculaire_du_opvang",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "taakstelling-2026-i",
+      "datum": "2025-10-01",
+      "titel": "Taakstelling huisvesting eerste helft 2026 bekendgemaakt",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Het rijk verwacht dat in de eerste helft van 2026 voor 15.000 vergunninghouders woonruimte moet worden gevonden. Dat aantal wordt naar inwonertal over de gemeenten verdeeld.",
+      "gevolg_gemeente": "De opgave van een gemeente volgt uit haar inwonertal, verminderd of vermeerderd met de voorsprong of achterstand waarmee zij het halfjaar begint.",
+      "doelen": [
+        {
+          "omschrijving": "Landelijk te huisvesten vergunninghouders",
+          "waarde": "15.000 personen",
+          "jaar": 2026
+        },
+        {
+          "omschrijving": "Capaciteitsbehoefte van Nidos voor alleenstaande minderjarigen, naast de taakstelling",
+          "waarde": "circa 2.640 plekken",
+          "jaar": 2026
+        }
+      ],
+      "bron": "stcrt_taakstelling",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-33523.html",
+      "controle": "brontekst"
+    },
+    {
+      "id": "capaciteitsraming-2026-2028",
+      "datum": "2026-02-27",
+      "titel": "Capaciteitsraming en indicatieve verdeling 2026 tot 2028",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Er moeten 88.000 asielopvangplaatsen zijn op 1 juli 2028, waarvan 5.600 geschikt voor alleenstaande minderjarigen. De provinciale opgave van Utrecht is 7.542 plaatsen; daarvan zijn er 4.556 al beschikbaar op grond van bestuursovereenkomsten, zodat er 2.986 nog moeten komen. De verdeling per gemeente in de bijbehorende tabel is indicatief en nog geen opgave: de gemeenten van een provincie bepalen aan de regietafel zelf wie wat levert.",
+      "gevolg_gemeente": "Het indicatieve aantal is de gespreksinzet aan de provinciale regietafel, niet een verplichting die vandaag geldt.",
+      "doelen": [
+        {
+          "omschrijving": "Landelijk benodigde asielopvangplaatsen",
+          "waarde": "88.000 plaatsen",
+          "jaar": 2028
+        },
+        {
+          "omschrijving": "Waarvan geschikt voor alleenstaande minderjarigen",
+          "waarde": "5.600 plaatsen",
+          "jaar": 2028
+        },
+        {
+          "omschrijving": "Provinciale opgave Utrecht",
+          "waarde": "7.542 plaatsen, waarvan 2.986 nog benodigd",
+          "jaar": 2028
+        }
+      ],
+      "bron": "stcrt_spreidingswet_2026",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-9053.html",
+      "controle": "brontekst"
+    },
+    {
+      "id": "taakstelling-2026-ii",
+      "datum": "2026-04-01",
+      "titel": "Taakstelling huisvesting tweede helft 2026 bekendgemaakt",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Voor de tweede helft van 2026 verwacht het rijk 16.300 te huisvesten vergunninghouders, ruim negen procent meer dan in het halfjaar ervoor.",
+      "gevolg_gemeente": "Een hogere landelijke taakstelling betekent een hogere opgave per gemeente, ook als er lokaal niets verandert.",
+      "doelen": [
+        {
+          "omschrijving": "Landelijk te huisvesten vergunninghouders",
+          "waarde": "16.300 personen",
+          "jaar": 2026
+        },
+        {
+          "omschrijving": "Capaciteitsbehoefte van Nidos voor alleenstaande minderjarigen, naast de taakstelling",
+          "waarde": "circa 2.620 plekken",
+          "jaar": 2026
+        }
+      ],
+      "bron": "stcrt_taakstelling",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-12718.html",
+      "controle": "brontekst"
+    },
+    {
+      "id": "intrekking-spreidingswet-ingediend",
+      "datum": "2026-06-27",
+      "titel": "Initiatiefwetsvoorstel tot intrekking van de Spreidingswet ingediend",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Er is een initiatiefwetsvoorstel ingediend om de Spreidingswet in te trekken. Zolang dat voorstel niet door beide Kamers is aangenomen, blijft de wet gelden en blijven de opgaven staan.",
+      "gevolg_gemeente": "Een gemeente kan haar planning niet op een aangekondigde intrekking baseren. De opgave uit de capaciteitsraming loopt door tot een wet zegt dat hij dat niet doet.",
+      "bron": "rijksoverheid_spreidingswet",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "dfr-van-kracht",
+      "datum": "2026-07-01",
+      "titel": "Doelgroepflexibele regeling vervangt drie regelingen",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Eén regeling voor de financiering van opvang en huisvesting vervangt de losse regelingen voor Oekraïense ontheemden, asielzoekers en statushouders. Het rijk vergoedt op aanvraag de werkelijke kosten van investering en beheer, meerjarig, plus een vergoeding voor indirecte kosten.",
+      "gevolg_gemeente": "De gemeente bepaalt zelf welke doelgroep op welke locatie komt en kan een locatie dus flexibel inzetten. De begroting verandert van karakter: van een normbedrag per bezette plek naar werkelijke kosten op aanvraag.",
+      "bron": "dfr_regeling",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/08/kabinet-versimpelt-geldstroom-voor-gemeentelijke-opvang",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "prt-verdeling-opleveren",
+      "datum": "2026-11-30",
+      "titel": "Provincies leveren hun verdeling per gemeente op",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "Op 30 november 2026 ontving de minister de provinciale verslagen van de commissarissen van de Koning: het verslag van het overleg aan de regietafel, met de verdeling van de opgave over de gemeenten voor de komende twee jaar. Die verslagen zijn het uitgangspunt voor de verdeelbesluiten.",
+      "gevolg_gemeente": "Wat een gemeente aan de regietafel heeft aangeboden, is overgenomen in het verdeelbesluit. Waar het verslag niet sluitend was, heeft de minister de rest verdeeld.",
+      "bron": "verdeelbesluiten_2026",
+      "controle": "brontekst"
+    },
+    {
+      "id": "verdeelbesluiten-2026",
+      "datum": "2026-12-16",
+      "titel": "Verdeelbesluiten Spreidingswet 2026 genomen",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "De minister van Asiel en Migratie heeft twaalf verdeelbesluiten genomen, één per provincie. De plaatsen uit de provinciale verslagen zijn overgenomen; waar een verslag niet sluitend was, is de restopgave verdeeld volgens de Beleidsregel verdeelbesluiten. Daarbij zijn gemeenten uitgesloten die minstens hun indicatieve verdeling aanboden, die de afgelopen tien jaar uitzonderlijk veel asielopvang boden of uitzonderlijk veel Oekraïners opvangen, of die onderling hebben uitgeruild. Samen gaat het om 98.037 opvangplaatsen. De besluiten vervangen die van 20 december 2024.",
+      "gevolg_gemeente": "Een gemeente met een aantal in het verdeelbesluit heeft de wettelijke taak die plaatsen uiterlijk 1 juli 2027 mogelijk te maken; een gemeente zonder aantal heeft deze cyclus geen taak. Bezwaar kan binnen zes weken na bekendmaking. Uitruilen met andere gemeenten blijft mogelijk, en een gewijzigde opgave kan gevolgen hebben voor een lopend traject van interbestuurlijk toezicht.",
+      "doelen": [
+        {
+          "omschrijving": "Opvangplaatsen in de twaalf verdeelbesluiten samen",
+          "waarde": "98.037 plaatsen",
+          "jaar": 2027
+        },
+        {
+          "omschrijving": "Verdeelbesluit Provincie Utrecht",
+          "waarde": "7.060 reguliere en 482 amv-plaatsen",
+          "jaar": 2027
+        }
+      ],
+      "bron": "verdeelbesluiten_2026",
+      "controle": "brontekst"
+    },
+    {
+      "id": "booo-einde-dfr-verplicht",
+      "datum": "2026-12-31",
+      "titel": "Bekostigingsregeling ontheemden loopt af, nieuwe regeling wordt verplicht",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "gemeenten": [
+        "*"
+      ],
+      "samenvatting": "De bekostigingsregeling opvang ontheemden loopt op 31 december 2026 af. Vanaf 1 januari 2027 is de doelgroepflexibele regeling verplicht voor gemeenten.",
+      "gevolg_gemeente": "De vergoeding voor de opvang van Oekraïense ontheemden gaat over op de nieuwe systematiek. Voor een gemeente met een positief saldo op de oude regeling is dat het jaar waarin dat saldo wegvalt.",
+      "bron": "dfr_regeling",
+      "controle": "samenvatting"
+    }
+  ]
+}

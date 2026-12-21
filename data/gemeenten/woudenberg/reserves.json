@@ -1,0 +1,421 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-overlopende-kredieten",
+      "naam": "Reserve Overlopende kredieten",
+      "doel": "Met de najaarsnota 2020 is de reserve overlopende kredieten ingesteld.",
+      "jaren": {
+        "2025": {
+          "begin": 1004,
+          "storting": 620,
+          "onttrekking": 330,
+          "eind": 1295,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-dorpsvoorzieningen",
+      "naam": "Reserve Dorpsvoorzieningen",
+      "doel": "De reserve is bestemd ter dekking van (toekomstige) uitgaven op het gebied van gemeenschapsvoorzieningen.",
+      "jaren": {
+        "2025": {
+          "begin": 919,
+          "storting": 1000,
+          "resultaatbestemming": 1000,
+          "onttrekking": 217,
+          "eind": 1702,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-gebouwen",
+      "naam": "Reserve onderhoud gebouwen",
+      "doel": "Het doel van deze reserve is om de uitgaven voor het groot onderhoud van gemeentelijke gebouwen te bekostigen.",
+      "jaren": {
+        "2025": {
+          "begin": 597,
+          "storting": 1050,
+          "resultaatbestemming": 1000,
+          "onttrekking": 295,
+          "eind": 1352,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-kapitaallasten-cultuurhuis",
+      "naam": "Reserve kapitaallasten cultuurhuis",
+      "doel": "De reserve dient ter dekking van de afschrijvingslasten van het cultuurhuis.",
+      "jaren": {
+        "2025": {
+          "begin": 113,
+          "storting": 0,
+          "onttrekking": 113,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-kapitaallasten-machinepark-ow",
+      "naam": "Reserve kapitaallasten machinepark OW",
+      "doel": "Deze reserve is gevormd ter dekking van afschrijvingslasten van aanschaf en vervanging van groter materieel buitendienst.",
+      "jaren": {
+        "2025": {
+          "begin": 179,
+          "storting": 51,
+          "onttrekking": 59,
+          "eind": 172,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-huisvesting-basisonderwijs",
+      "naam": "Reserve huisvesting basisonderwijs",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 678,
+          "storting": 275,
+          "onttrekking": 346,
+          "eind": 608,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-wegen",
+      "naam": "Reserve wegen",
+      "doel": "De reserve is bestemd ter dekking van de kosten van het onderhoud van wegen welke het normale onderhoud te boven gaan.",
+      "jaren": {
+        "2025": {
+          "begin": 701,
+          "storting": 320,
+          "resultaatbestemming": 250,
+          "onttrekking": 0,
+          "eind": 1021,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-vervanging-speelvoorzieningen",
+      "naam": "Reserve vervanging speelvoorzieningen",
+      "doel": "Deze reserve is bedoeld voor een gelijkmatig uitgavenpatroon voor het onderhoud en de vervanging van speeltoestellen.",
+      "jaren": {
+        "2025": {
+          "begin": 152,
+          "storting": 0,
+          "onttrekking": 131,
+          "eind": 21,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-ict",
+      "naam": "Reserve ICT",
+      "doel": "De reserve is ingesteld ter dekking van de afschrijvingslasten van investeringen op gebied van ICT.",
+      "jaren": {
+        "2025": {
+          "begin": 112,
+          "storting": 83,
+          "onttrekking": 0,
+          "eind": 195,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-kunstwerken",
+      "naam": "Reserve Kunstwerken",
+      "doel": "Het doel van deze reserve te komen tot een gelijkmatig uitgavenpatroon voor het onderhoud van de civiele kunstwerken.",
+      "jaren": {
+        "2025": {
+          "begin": 246,
+          "storting": 32,
+          "onttrekking": 9,
+          "eind": 268,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-ibor",
+      "naam": "Reserve IBOR",
+      "doel": "Het totale IBOR budget valt iets gunstiger uit.",
+      "jaren": {
+        "2025": {
+          "begin": 161,
+          "storting": 47,
+          "onttrekking": 0,
+          "eind": 208,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-omgevingswet",
+      "naam": "Reserve Omgevingswet",
+      "doel": "Het kennisteam voor de invoering van de Omgevingswet is in 2015 van start gegaan.",
+      "jaren": {
+        "2025": {
+          "begin": 272,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 272,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-duurzaamheid",
+      "naam": "Reserve Duurzaamheid",
+      "doel": "In 2019 zijn met de decembercirculaire gelden beschikbaar gesteld voor het Energieloket en de Transitievisie Warmte.",
+      "jaren": {
+        "2025": {
+          "begin": 864,
+          "storting": 5,
+          "onttrekking": 111,
+          "eind": 758,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-kapitaalslast-centrumplan",
+      "naam": "Reserve Kapitaalslast Centrumplan",
+      "doel": "Met raadsbesluit van 17 maart 2016 is besloten een krediet beschikbaar te stellen voor centrumplan fase 2 en dit krediet te dekken uit de reserve dorpsvoorzieningen.",
+      "jaren": {
+        "2025": {
+          "begin": 565,
+          "storting": 0,
+          "onttrekking": 43,
+          "eind": 522,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-cofinanciering",
+      "naam": "Reserve cofinanciering",
+      "doel": "Met deze reserve komen er middelen beschikbaar om de medefinanciering die sommige subsidie vragen te dekken.",
+      "jaren": {
+        "2025": {
+          "begin": 366,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 366,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-omgevingsplan-en-visie",
+      "naam": "Reserve omgevingsplan en visie",
+      "doel": "Voor nieuwe of wijzigingen van bestaande omgevingsplannen wordt een reserve aangehouden van maximaal € 80.000.",
+      "jaren": {
+        "2025": {
+          "begin": 160,
+          "storting": 137,
+          "onttrekking": 33,
+          "eind": 264,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-opleidingskosten-personeel",
+      "naam": "Reserve opleidingskosten personeel",
+      "doel": "Deze reserve is gevormd met het doel om te komen tot een gelijkmatig uitgavenpatroon voor opleidingskosten van het personeel.",
+      "jaren": {
+        "2025": {
+          "begin": 59,
+          "storting": 14,
+          "onttrekking": 0,
+          "eind": 73,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-ontheemden",
+      "naam": "Reserve Ontheemden",
+      "doel": "Met de vorming van deze reserve spelen we in op mogelijke tijdelijke doorlopende kosten wanneer de opvang en daarmee rijksvergoedingen voor de opvang van Oekraïense ontheemden ophoud.",
+      "jaren": {
+        "2025": {
+          "begin": 300,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 300,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-sociaal-domein",
+      "naam": "Reserve sociaal domein",
+      "doel": "De reserve is bestemd om incidentele plussen en minnen binnen het sociaal domein op te kunnen vangen.",
+      "jaren": {
+        "2025": {
+          "begin": 677,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 677,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-sportaccommodaties",
+      "naam": "Reserve sportaccommodaties",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 242,
+          "storting": 56,
+          "onttrekking": 58,
+          "eind": 240,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-pensioenregeling-wethouders",
+      "naam": "Pensioenregeling wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "Deze voorziening is bedoeld om aan de pensioenverplichtingen van gewezen wethouders te kunnen voldoen.",
+      "jaren": {
+        "2025": {
+          "begin": 1359,
+          "toevoeging": 296,
+          "aanwending": 62,
+          "eind": 1593,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-wachtgeld-wethouders",
+      "naam": "Wachtgeld wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "Een wachtgelduitkering is gelimiteerd tot een duur van 3 jaar en 2 maanden; indien sprake is van een verlengde uitkering en de oud-wethouder is maximaal 5 jaar verwijderd van het bereiken van de pensioengerechtigde leeftijd, wordt de uitkering verstrekt tot he",
+      "jaren": {
+        "2025": {
+          "begin": 66,
+          "toevoeging": 0,
+          "aanwending": 66,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-sociaal-statuut",
+      "naam": "Sociaal statuut",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "Het komt voor dat van medewerkers met een vast of tijdelijk dienstverband het dienstverband wordt beëindigd.",
+      "jaren": {
+        "2025": {
+          "begin": 48,
+          "toevoeging": 1,
+          "aanwending": 48,
+          "eind": 1,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-verlofdagen",
+      "naam": "Verlofdagen",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "In 2022 heeft er een cao wijziging plaats gevonden waarbij het werknemers mogelijk wordt gemaakt om verlof te sparen.",
+      "jaren": {
+        "2025": {
+          "begin": 449,
+          "toevoeging": 99,
+          "aanwending": 0,
+          "eind": 549,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-reparatie-uitkering-ww",
+      "naam": "Reparatie-uitkering WW",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "De opbouw en de maximale duur van de WW-uitkering zijn per 1 januari 2016 verkort door wijzigingen in de Wet werk en zekerheid.",
+      "jaren": {
+        "2025": {
+          "begin": 20,
+          "toevoeging": 0,
+          "aanwending": 20,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-afbouwregeling-vergoeding-oud-papier",
+      "naam": "Afbouwregeling vergoeding oud papier",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "Vanaf het 4e 2023 kwartaal wordt het oud papier niet meer opgehaald door verenigingen.",
+      "jaren": {
+        "2025": {
+          "begin": 21,
+          "toevoeging": 0,
+          "aanwending": 14,
+          "eind": 7,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-egalisatie-afvalstoffenheffing",
+      "naam": "Egalisatie afvalstoffenheffing",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "Het doel van deze voorziening is om grote schommelingen in het tarief van de afvalstoffenheffing te voorkomen.",
+      "jaren": {
+        "2025": {
+          "begin": 353,
+          "toevoeging": 0,
+          "aanwending": 58,
+          "eind": 295,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-egalisatie-riolering",
+      "naam": "Egalisatie riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "Doel van deze voorziening is jaarlijks schommelende uitgaven van het gemeentelijk waterplan te egaliseren, en hiermee te voorkomen dat het rioolrecht steeds fluctueert.",
+      "jaren": {
+        "2025": {
+          "begin": 6556,
+          "toevoeging": 264,
+          "aanwending": 0,
+          "eind": 6820,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# De hele site in één container: docker compose up -d --build
+# Daarna op http://localhost:8080. Zet er voor een openbare site een
+# reverse proxy met een certificaat voor.
+services:
+  web:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true

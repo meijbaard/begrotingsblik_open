@@ -1,0 +1,138 @@
+{
+ "schema": "buig-budgetten/1",
+ "metadata": {
+  "jaar": 2025,
+  "soort": "definitief",
+  "keuze": "zoek-api",
+  "titel": "Specificatie definitieve budgetten bijstand en LKS 2025",
+  "uitgever": "ministerie van Sociale Zaken en Werkgelegenheid",
+  "document_id": "491b147d-a9e5-433f-bca2-aead03f5fec6",
+  "url": "https://open.overheid.nl/documenten/491b147d-a9e5-433f-bca2-aead03f5fec6/zip",
+  "pid": "https://open.overheid.nl/documenten/491b147d-a9e5-433f-bca2-aead03f5fec6",
+  "openbaarmakingsdatum": "2026-09-30",
+  "mutatiedatumtijd": "2026-09-30T08:59:54.812Z",
+  "sha256": "9b088248c8c3794b662212f549fc285e6c93099b4865ea6084d5485b2340ec18",
+  "xlsx": "Specificatie definitieve budgetten bijstand en LKS 2025.xlsx",
+  "xlsx_sha256": "fc99ab000f837b3a14a27b2ef3e5aa88e8b9996347690ec2b0795156093272b5",
+  "blad": "Data",
+  "kolommen": {
+   "totaal": "def_totaal_2025",
+   "lks": "def_LKS_2025",
+   "overig": "def_bijstand_2025"
+  },
+  "pdf": {
+   "id": "823f2922-1077-42f1-8015-6d676963a8dc",
+   "titel": "Definitieve budgetten 2025",
+   "url": "https://open.overheid.nl/documenten/823f2922-1077-42f1-8015-6d676963a8dc/pdf",
+   "pid": "https://open.overheid.nl/documenten/823f2922-1077-42f1-8015-6d676963a8dc",
+   "openbaarmakingsdatum": "2026-09-30",
+   "sha256": "d856347949b13fdc0a7f0e49f61ca16455a27749161f514eba15be49a2d2035f"
+  },
+  "zoek_api": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/zoek",
+  "opgehaald": "2026-12-01",
+  "eenheid": "euro",
+  "toelichting": "Definitief budget gebundelde uitkering (BUIG: bijstand, IOAW, IOAZ, Bbz-levensonderhoud en loonkostensubsidie) per gemeente, zoals SZW het vaststelde. Bedragen afgerond op hele euro's, zoals in de pdf; totaal_exact is het onafgeronde totaal uit de specificatie.",
+  "script": "scripts/fetch_buig_budgetten.py"
+ },
+ "gemeenten": {
+  "woudenberg": {
+   "code": "GM0351",
+   "naam": "Woudenberg",
+   "rij": 101,
+   "totaal_exact": 2197896.557176,
+   "totaal": 2197897,
+   "lks": 250192,
+   "overig": 1947704
+  },
+  "baarn": {
+   "code": "GM0308",
+   "naam": "Baarn",
+   "rij": 87,
+   "totaal_exact": 6814058.258301,
+   "totaal": 6814058,
+   "lks": 377879,
+   "overig": 6436179
+  },
+  "eemnes": {
+   "code": "GM0317",
+   "naam": "Eemnes",
+   "rij": 91,
+   "totaal_exact": 1592851.750336,
+   "totaal": 1592852,
+   "lks": 75306,
+   "overig": 1517545
+  },
+  "amersfoort": {
+   "code": "GM0307",
+   "naam": "Amersfoort",
+   "rij": 86,
+   "totaal_exact": 64974616.180549,
+   "totaal": 64974616,
+   "lks": 2811206,
+   "overig": 62163410
+  },
+  "leusden": {
+   "code": "GM0327",
+   "naam": "Leusden",
+   "rij": 93,
+   "totaal_exact": 6233818.721113,
+   "totaal": 6233819,
+   "lks": 328309,
+   "overig": 5905510
+  },
+  "soest": {
+   "code": "GM0342",
+   "naam": "Soest",
+   "rij": 98,
+   "totaal_exact": 13750567.770154,
+   "totaal": 13750568,
+   "lks": 597224,
+   "overig": 13153344
+  },
+  "bunnik": {
+   "code": "GM0312",
+   "naam": "Bunnik",
+   "rij": 89,
+   "totaal_exact": 2788848.503388,
+   "totaal": 2788849,
+   "lks": 269534,
+   "overig": 2519315
+  },
+  "de-bilt": {
+   "code": "GM0310",
+   "naam": "De Bilt",
+   "rij": 88,
+   "totaal_exact": 11778537.623036,
+   "totaal": 11778538,
+   "lks": 886150,
+   "overig": 10892388
+  },
+  "woerden": {
+   "code": "GM0632",
+   "naam": "Woerden",
+   "rij": 176,
+   "totaal_exact": 12427204.007532,
+   "totaal": 12427204,
+   "lks": 958205,
+   "overig": 11468999
+  },
+  "bunschoten": {
+   "code": "GM0313",
+   "naam": "Bunschoten",
+   "rij": 90,
+   "totaal_exact": 3692135.695681,
+   "totaal": 3692136,
+   "lks": 403570,
+   "overig": 3288566
+  },
+  "kaag-en-braassem": {
+   "code": "GM1884",
+   "naam": "Kaag en Braassem",
+   "rij": 307,
+   "totaal_exact": 6418598.586794,
+   "totaal": 6418599,
+   "lks": 521584,
+   "overig": 5897015
+  }
+ }
+}

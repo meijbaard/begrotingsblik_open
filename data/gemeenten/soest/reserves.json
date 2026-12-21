@@ -1,0 +1,269 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-aankopen-kunstwerken",
+      "naam": "Reserve aankopen kunstwerken",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 97,
+          "storting": 14,
+          "onttrekking": 13,
+          "eind": 98,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-dekkingsreserve",
+      "naam": "Dekkingsreserve",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 17277,
+          "storting": 215,
+          "onttrekking": 1064,
+          "eind": 16429,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-automatisering",
+      "naam": "Reserve automatisering",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 690,
+          "storting": 8,
+          "onttrekking": 0,
+          "eind": 697,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-groot-onderhoud-vervanging-verkeerslichten",
+      "naam": "Reserve groot onderhoud vervanging verkeerslichten",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 287,
+          "storting": 44,
+          "onttrekking": 0,
+          "eind": 330,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-egalisatiereserve-reinigingsheffing",
+      "naam": "Egalisatiereserve reinigingsheffing",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 696,
+          "storting": 562,
+          "onttrekking": 0,
+          "eind": 1258,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-bedrijfsreserve-soest",
+      "naam": "Bedrijfsreserve Soest",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 305,
+          "storting": 146,
+          "onttrekking": 66,
+          "eind": 385,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-vervanging-voertuigen-en-machines",
+      "naam": "Reserve vervanging voertuigen en machines",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 345,
+          "storting": 3,
+          "onttrekking": 348,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-gebouwen",
+      "naam": "Reserve onderhoud gebouwen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 7854,
+          "storting": 2162,
+          "onttrekking": 2282,
+          "eind": 7735,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-geoormerkte-beleidsuitgaven",
+      "naam": "Reserve geoormerkte beleidsuitgaven",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 3707,
+          "storting": 2994,
+          "onttrekking": 3707,
+          "eind": 2994,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-investeringsfonds",
+      "naam": "Reserve investeringsfonds",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 3563,
+          "storting": 2040,
+          "onttrekking": 5500,
+          "eind": 103,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-accommodatiebeleid",
+      "naam": "Reserve accommodatiebeleid",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 4361,
+          "storting": 907,
+          "onttrekking": 129,
+          "eind": 5138,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-riolering",
+      "naam": "Voorziening Riolering",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 10298,
+          "toevoeging": 1406,
+          "aanwending": 0,
+          "eind": 11704,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-onderhoud-wegen",
+      "naam": "Voorziening Onderhoud wegen",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 2128,
+          "toevoeging": 1195,
+          "aanwending": 933,
+          "eind": 2390,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-appa",
+      "naam": "Voorziening Appa",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1347,
+          "toevoeging": 1657,
+          "aanwending": 0,
+          "eind": 3005,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-grondexploitatie",
+      "naam": "Voorziening grondexploitatie",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 3896,
+          "toevoeging": 0,
+          "aanwending": 160,
+          "eind": 3737,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-soesterberg-noord-kamer-2",
+      "naam": "Soesterberg Noord Kamer 2",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 5500,
+          "aanwending": 373,
+          "eind": 5127,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-afgesloten-grex-werfterrein",
+      "naam": "Afgesloten grex werfterrein",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 13,
+          "toevoeging": 0,
+          "aanwending": 13,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-spaarverlof",
+      "naam": "Voorziening Spaarverlof",
+      "categorie": "onbekend",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 56,
+          "toevoeging": 0,
+          "aanwending": 0,
+          "eind": 56,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

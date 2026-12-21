@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "bron": "Overzicht referentiedata HR en VR (versie 06-2024), Ministerie van LVVN / natura2000.nl",
+    "url": "https://www.natura2000.nl/gebieden",
+    "peildatum": "2024-06",
+    "toelichting": "De referentiedatum is de datum waarop een gebied onder de bescherming van de Habitatrichtlijn is komen te vallen. Voor de meeste Habitatrichtlijngebieden is dat 7 december 2004, de datum van plaatsing op de lijst van gebieden van communautair belang. Voor Vogelrichtlijngebieden geldt de aanwijzingsdatum, of 10 juni 1994 als die datum eerder ligt.",
+    "let_op": "Deze tabel is informerend en heeft geen officiële status ondanks dat deze zorgvuldig is samengesteld. De officiële aanwijsbesluiten blijven leidend; die staan op natura2000.nl/gebieden.",
+    "waarvoor": "In het model voor de provinciale beleidsregels salderen is de referentiedatum bepalend voor de referentiesituatie (artikel 1 onder k). Wat ná die datum is vergund hoort niet bij de referentiesituatie en telt dus niet mee als saldeerbron."
+  },
+  "gebieden": [
+    {
+      "naam": "Veluwe",
+      "nummer": "57",
+      "regime": "VR+HR",
+      "datum_vr": "2000-03-24",
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Binnenveld",
+      "nummer": "65",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Lingegebied & Diefdijk-Zuid",
+      "nummer": "70",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Kolland & Overlangbroek",
+      "nummer": "81",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Uiterwaarden Lek",
+      "nummer": "82",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Botshol",
+      "nummer": "83",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Naardermeer",
+      "nummer": "94",
+      "regime": "VR+HR",
+      "datum_vr": "1986-10-29",
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Oostelijke Vechtplassen",
+      "nummer": "95",
+      "regime": "VR+HR",
+      "datum_vr": "2000-03-24",
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Nieuwkoopse Plassen & De Haeck",
+      "nummer": "103",
+      "regime": "VR+HR",
+      "datum_vr": "1997-02-14",
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Zouweboezem",
+      "nummer": "105",
+      "regime": "VR+HR",
+      "datum_vr": "1994-05-20",
+      "datum_hr": "2004-12-07"
+    },
+    {
+      "naam": "Rijntakken",
+      "nummer": "38/66-68",
+      "regime": "VR+HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07",
+      "let_op": "Rijntakken is samengesteld uit meerdere eerdere Vogelrichtlijngebieden en kent daardoor verschillende VR-peildata binnen één gebied; de bron waarschuwt daar zelf voor. Voor de deelgebieden langs de IJssel is de VR-datum 24-3-2000. Wie hier op salderen stuurt moet het aanwijsbesluit van het betreffende deelgebied erbij pakken."
+    },
+    {
+      "naam": "Kennemerland-Zuid",
+      "nummer": "88",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07",
+      "bron": "https://www.natura2000.nl/sites/default/files/documenten/gebieden/088/N2K088_DB%20HN%20Kennemerland-Zuid.pdf",
+      "bron_toelichting": "Gebiedspagina natura2000.nl (status Habitatrichtlijn, nr. 88); aanwijzingsbesluit: geplaatst op de communautaire lijst bij Beschikking 2004/813/EG van 7 december 2004. Niet uit het overzicht referentiedata 06-2024."
+    },
+    {
+      "naam": "Coepelduynen",
+      "nummer": "96",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07",
+      "bron": "https://www.natura2000.nl/sites/default/files/documenten/gebieden/096/n2k096_db_hn_coepelduynen.pdf",
+      "bron_toelichting": "Gebiedspagina natura2000.nl (status Habitatrichtlijn, nr. 96); aanwijzingsbesluit: geplaatst op de communautaire lijst bij Beschikking 2004/813/EG van 7 december 2004. Niet uit het overzicht referentiedata 06-2024."
+    },
+    {
+      "naam": "Meijendel & Berkheide",
+      "nummer": "97",
+      "regime": "HR",
+      "datum_vr": null,
+      "datum_hr": "2004-12-07",
+      "bron": "https://www.natura2000.nl/sites/default/files/documenten/gebieden/097/N2K097_DB%20HN%20Meijendel%20%26%20Berkheide.pdf",
+      "bron_toelichting": "Gebiedspagina natura2000.nl (status Habitatrichtlijn, nr. 97); aanwijzingsbesluit: geplaatst op de communautaire lijst bij Beschikking 2004/813/EG van 7 december 2004. Niet uit het overzicht referentiedata 06-2024."
+    },
+    {
+      "naam": "Broekvelden, Vettenbroek & Polder Stein",
+      "nummer": "104",
+      "regime": "VR+HR",
+      "datum_vr": "2000-03-24",
+      "datum_hr": null,
+      "bron": "https://www.natura2000.nl/sites/default/files/2026-08/Natura%202000-aanwijzingsbesluit%20Broekvelden%2C%20Vettenbroek%20%26%20Polder%20Stein.pdf",
+      "bron_toelichting": "Gebiedspagina natura2000.nl (status Habitatrichtlijn en Vogelrichtlijn, nr. 104); aanwijzingsbesluit: Vogelrichtlijngebied aangewezen op 24 maart 2000 (N/2000/312).",
+      "let_op": "Het Habitatrichtlijndeel (Polder Stein, NL2003039) stond in december 2004 op de communautaire lijst, werd daarna ingetrokken en is in mei 2019 opnieuw geplaatst. Het aanwijzingsbesluit noemt voor die herplaatsing geen dag, dus de HR-datum blijft leeg; welke datum als referentiedatum geldt, staat niet in de bron. Pak voor salderen het aanwijzingsbesluit erbij."
+    }
+  ]
+}

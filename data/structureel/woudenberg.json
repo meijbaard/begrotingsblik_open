@@ -1,0 +1,381 @@
+{
+ "schema": "structureel-register/1",
+ "gemeente": "woudenberg",
+ "bijgewerkt": "2026-12-09",
+ "peildatum": "jaarstukken 2019–2025, begroting 2027-2030, najaarsnota 2025",
+ "toelichting": "Met de hand overgenomen uit de openbare P&C-stukken van de gemeente. Elk getal noemt het stuk waar het uit komt. Bedragen × € 1.000, + = voordelig. Iv3 levert de primitieve begroting en de jaarrekening per jaar; dit register levert wat alleen in de stukken staat.",
+ "iv3_vanaf": "2019",
+ "bronnen": {
+  "jaarstukken": {
+   "titel": "Jaarstukken 2019–2025, gemeente Woudenberg (resultaatbepaling, incidentele baten en lasten, kengetal structurele exploitatieruimte)"
+  },
+  "begrotingen": {
+   "titel": "Programmabegrotingen 2024-2027, 2026-2029 en 2027-2030 (structureel begrotingssaldo)"
+  },
+  "kadernota": {
+   "titel": "Kadernota's 2020-2023, 2024-2027, 2025-2028 en 2026-2029; Kaderbrief 2027-2030 via de begroting 2027"
+  },
+  "rapportages": {
+   "titel": "Voorjaars- en najaarsrapportages 2020–2025, voorjaarsrapportage 2026"
+  }
+ },
+ "begrotingNW": {
+  "2019": {
+   "saldo": -435,
+   "bron": {
+    "doc": "Jaarstukken 2019"
+   }
+  },
+  "2020": {
+   "saldo": -369,
+   "bron": {
+    "doc": "Najaarsnota 2020"
+   }
+  },
+  "2021": {
+   "saldo": 5,
+   "bron": {
+    "doc": "Najaarsnota 2021"
+   }
+  },
+  "2022": {
+   "saldo": 1204,
+   "bron": {
+    "doc": "Najaarsnota 2022"
+   }
+  },
+  "2023": {
+   "saldo": 2010,
+   "bron": {
+    "doc": "Najaarsnota 2023"
+   }
+  },
+  "2024": {
+   "saldo": 2516,
+   "bron": {
+    "doc": "Najaarsnota 2024"
+   }
+  },
+  "2025": {
+   "saldo": 3277,
+   "bron": {
+    "doc": "Najaarsnota 2025"
+   }
+  }
+ },
+ "rekening": {
+  "2019": {
+   "resultaat": -667,
+   "resultaat_voor_bestemming": -2258,
+   "grondbedrijf": 328,
+   "incidenteel": -275,
+   "normale_bedrijfsvoering": -2311,
+   "exploitatieruimte": -1875,
+   "bron": {
+    "doc": "Jaarstukken 2019"
+   }
+  },
+  "2020": {
+   "resultaat": 123,
+   "resultaat_voor_bestemming": -666,
+   "grondbedrijf": -231,
+   "incidenteel": -452,
+   "normale_bedrijfsvoering": 17,
+   "exploitatieruimte": 30,
+   "bron": {
+    "doc": "Jaarstukken 2020"
+   }
+  },
+  "2021": {
+   "resultaat": 477,
+   "resultaat_voor_bestemming": 1568,
+   "grondbedrijf": 978,
+   "incidenteel": 342,
+   "normale_bedrijfsvoering": 248,
+   "exploitatieruimte": 1412,
+   "bron": {
+    "doc": "Jaarstukken 2021"
+   }
+  },
+  "2022": {
+   "resultaat": 3252,
+   "resultaat_voor_bestemming": 5188,
+   "grondbedrijf": 747,
+   "incidenteel": 1833,
+   "normale_bedrijfsvoering": 2608,
+   "exploitatieruimte": 1743,
+   "bron": {
+    "doc": "Jaarstukken 2022"
+   }
+  },
+  "2023": {
+   "resultaat": 4167,
+   "resultaat_voor_bestemming": 6127,
+   "grondbedrijf": 114,
+   "incidenteel": 3690,
+   "normale_bedrijfsvoering": 2323,
+   "exploitatieruimte": 2258,
+   "bron": {
+    "doc": "Jaarstukken 2023"
+   }
+  },
+  "2024": {
+   "resultaat": 3651,
+   "resultaat_voor_bestemming": 3478,
+   "grondbedrijf": 283,
+   "incidenteel": 2272,
+   "normale_bedrijfsvoering": 924,
+   "exploitatieruimte": 1066,
+   "bron": {
+    "doc": "Jaarstukken 2024"
+   }
+  },
+  "2025": {
+   "resultaat": 3627,
+   "resultaat_voor_bestemming": 3265,
+   "grondbedrijf": 680,
+   "incidenteel": 1087,
+   "normale_bedrijfsvoering": 1498,
+   "exploitatieruimte": 1632,
+   "bron": {
+    "doc": "Jaarstukken 2025"
+   }
+  }
+ },
+ "vintages": [
+  {
+   "id": "kn2020",
+   "document": "Kadernota 2020-2023",
+   "soort": "kadernota",
+   "periode": "2020-2023",
+   "saldo": {
+    "2020": -317,
+    "2021": -246,
+    "2022": -42,
+    "2023": 179
+   },
+   "toelichting": "vóór de bezuinigingsopgave van € 250.000 per jaar",
+   "bron": {
+    "doc": "Kadernota 2020"
+   }
+  },
+  {
+   "id": "kn2024",
+   "document": "Kadernota 2024-2027",
+   "soort": "kadernota",
+   "periode": "2024-2027",
+   "saldo": {
+    "2024": 408,
+    "2025": 222,
+    "2026": 270,
+    "2027": -376
+   },
+   "toelichting": "met mutaties algemene reserve; zonder: +868 / +692 / −530 / −1.176",
+   "bron": {
+    "doc": "Kadernota 2024"
+   }
+  },
+  {
+   "id": "b2024",
+   "document": "Begroting 2024-2027",
+   "soort": "begroting",
+   "periode": "2024-2027",
+   "saldo": {
+    "2024": 1276,
+    "2025": 172,
+    "2026": -1290,
+    "2027": -1415
+   },
+   "structureel": {
+    "2024": 384,
+    "2025": 442,
+    "2026": -1235,
+    "2027": -1415
+   },
+   "bron": {
+    "doc": "Begroting 2024"
+   }
+  },
+  {
+   "id": "kn2025",
+   "document": "Kadernota 2025-2028",
+   "soort": "kadernota",
+   "periode": "2025-2028",
+   "saldo": {
+    "2025": -148,
+    "2026": -1319,
+    "2027": -1117,
+    "2028": -978
+   },
+   "bron": {
+    "doc": "Kadernota 2025"
+   }
+  },
+  {
+   "id": "kn2026",
+   "document": "Kadernota 2026-2029",
+   "soort": "kadernota",
+   "periode": "2026-2029",
+   "saldo": {
+    "2026": -385,
+    "2027": -174,
+    "2028": -228,
+    "2029": -45
+   },
+   "toelichting": "na kerntakendiscussie zoals besloten; ervóór −1.050 / −1.481 / −2.112 / −1.929",
+   "bron": {
+    "doc": "Kadernota 2026"
+   }
+  },
+  {
+   "id": "b2026",
+   "document": "Begroting 2026-2029",
+   "soort": "begroting",
+   "periode": "2026-2029",
+   "saldo": {
+    "2026": 275,
+    "2027": 314,
+    "2028": 169,
+    "2029": 261
+   },
+   "structureel": {
+    "2026": 441,
+    "2027": 536,
+    "2028": 417,
+    "2029": 740
+   },
+   "toelichting": "S telt de stelpost herijking (−222/−444/−666) als incidenteel",
+   "bron": {
+    "doc": "Begroting 2026"
+   }
+  },
+  {
+   "id": "kb2027",
+   "document": "Kaderbrief 2027-2030",
+   "soort": "kaderbrief",
+   "periode": "2027-2030",
+   "saldo": {
+    "2027": -272,
+    "2028": -577,
+    "2029": -529,
+    "2030": -127
+   },
+   "bron": {
+    "doc": "Begroting 2027"
+   }
+  },
+  {
+   "id": "b2027",
+   "document": "Begroting 2027-2030",
+   "soort": "begroting",
+   "periode": "2027-2030",
+   "saldo": {
+    "2027": 111,
+    "2028": -58,
+    "2029": -113,
+    "2030": 153
+   },
+   "structureel": {
+    "2027": 101,
+    "2028": -248,
+    "2029": -81,
+    "2030": 407
+   },
+   "toelichting": "S telt de stelpost herijking (−222/−444) als incidentele last en de stelpost jeugd (+190) als incidentele bate",
+   "bron": {
+    "doc": "Begroting 2027"
+   }
+  }
+ ],
+ "rapportages": [
+  {
+   "jaar": "2023",
+   "titel": "Najaarsnota 2023",
+   "saldo": 2010,
+   "oekraine": 2990,
+   "zonder_oekraine": -980,
+   "bron": {
+    "doc": "Najaarsnota 2023"
+   }
+  },
+  {
+   "jaar": "2024",
+   "titel": "Najaarsnota 2024",
+   "saldo": 2516,
+   "oekraine": 3332,
+   "zonder_oekraine": -816,
+   "bron": {
+    "doc": "Najaarsnota 2024"
+   }
+  },
+  {
+   "jaar": "2025",
+   "titel": "Najaarsnota 2025",
+   "saldo": 3277,
+   "oekraine": 1830,
+   "zonder_oekraine": 1447,
+   "berekend": true,
+   "bron": {
+    "doc": "Najaarsnota 2025"
+   }
+  }
+ ],
+ "maatregelen": [
+  {
+   "naam": "Kerntakendiscussie 2025, zoals besloten (totaal)",
+   "bedragen": {
+    "2026": 665,
+    "2027": 1308,
+    "2028": 1884,
+    "2029": 1884
+   },
+   "bron": {
+    "doc": "Begroting 2026"
+   }
+  },
+  {
+   "naam": "waarvan OZB-verhoging",
+   "bedragen": {
+    "2026": 0,
+    "2027": 225,
+    "2028": 450,
+    "2029": 450
+   },
+   "bron": {
+    "doc": "Kadernota 2026"
+   }
+  }
+ ],
+ "conclusies": [],
+ "toelichting_reeksen": {
+  "au": "Elk jaar hoger dan primitief geraamd: de primitieve begroting rekent met de meicirculaire van het jaar ervoor, latere circulaires vallen steeds hoger uit.",
+  "toegang": "Ruim door de rijksvergoedingen voor de opvang van Oekraïners (taakveld 6.1), incidenteel.",
+  "jeugd": "Sinds 2024 elk half jaar bijgeraamd (najaar 2024 −1,05 mln jeugd en Wmo samen, voorjaar 2025 −1,1 mln), deels als incidentele 'meerzorg MetMaya'.",
+  "bestuur": "Pensioen- en wachtgeldvoorzieningen wethouders komen bijna elk jaar terug, met het label incidenteel.",
+  "grex": "Grondexploitaties: winstnemingen en voorzieningen, incidenteel van aard.",
+  "treasury": "Rente: de langlopende schuld daalde van € 18,1 mln (2019) naar nul; daarnaast rente op schatkistbankieren.",
+  "afschrijving": "De begroting raamt de volledige afschrijving in het jaar van de geplande investering; investeringen lopen later. De lasten komen dan later.",
+  "personeel_inhuur": "Elk jaar duurder dan geraamd tot en met 2024; in 2025 compenseert het salarisvoordeel de inhuur.",
+  "inhuur": "Vacatures worden ingevuld met duurdere inhuur; elk jaar boven de raming.",
+  "zorg": "Wmo- en jeugdzorg in natura; in 2024 en 2025 ruim € 1,6 mln boven de primitieve raming.",
+  "subsidie": "Het omslagpunt in 2024 is vooral een andere rubricering in de Iv3-levering, geen bezuiniging; lees deze reeks met voorzichtigheid.",
+  "voorziening": "Onder meer verliesvoorzieningen grondexploitaties, pensioen- en wachtgeld wethouders en de verlofvoorziening: posten die de jaarstukken incidenteel noemen.",
+  "uitkering": "Bijstand en minima; de tussenrapportages ramen de participatiewet sinds 2023 elk jaar netto bij."
+ },
+ "noten": {
+  "2021": "Primitieve begroting 2021: Iv3 en het taakveldenoverzicht in de jaarstukken tonen een tekort van € 706.000, het overzicht van baten en lasten toont 0. Hier staat de Iv3-waarde."
+ },
+ "toelichting_vergelijk": {
+  "au": {
+   "sociaal": "Op taakveld 6.1 staan de rijksvergoedingen voor de opvang van Oekraïners (2023 en 2024 elk € 6,5 mln). Die zijn hoger dan de kosten en drukken de netto lasten van dit cluster; zolang de opvang loopt, zegt de verhouding hier weinig.",
+   "participatie": "Netto, dus na de BUIG-uitkering van het Rijk op taakveld 6.3.",
+   "jeugd": "Het rekenmodel verdeelt jeugd op kenmerken van de bevolking, onder meer het aantal jongeren. Woudenberg geeft er sinds 2024 ruim 1,4 keer zoveel aan uit; bij de vergelijkbare gemeenten ligt dat rond 1,0.",
+   "bestuur": "Inclusief overhead en gebouwenbeheer (0.1–0.4). Woudenberg zit boven het rekenmodel, maar onder de vergelijkbare gemeenten: kleine gemeenten hebben relatief hoge vaste lasten.",
+   "irm": "Riolering en afval worden met heffingen gedekt en zijn netto bijna nul; leges en grondverkopen buiten de grondexploitatie drukken het netto bedrag."
+  },
+  "specifiek": {
+   "6.1": "Vooral de bekostigingsregeling opvang ontheemden Oekraïne (SPUK M16), op normbedragen: de vergoeding is hoger dan de kosten.",
+   "6.3": "Vooral de BUIG-uitkering voor bijstandsuitkeringen."
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-09-03",
+  "bron": "Handmatig bijgehouden begrippenlijst",
+  "toelichting": "De vaktermen van de sectie Opvang & nieuwkomers, uitgelegd in gewone taal. De pagina's verwijzen ernaar met <Begrip sleutel=\"...\" map=\"opvang\">.",
+  "let_op": "Het hele punt van deze lijst is dat drie groepen mensen in het debat één woord dragen. Wie 'nieuwkomers' zegt, bedoelt meestal één van de drie en rekent met de cijfers van een andere."
+ },
+ "begrippen": {
+  "vergunninghouder": {
+   "term": "Vergunninghouder (statushouder)",
+   "uitleg": "Iemand die asiel heeft aangevraagd en een verblijfsvergunning heeft gekregen. De gemeente moet zorgen voor woonruimte; het rijk verdeelt die opgave over gemeenten naar inwonertal.",
+   "let_op": "Niet hetzelfde als een asielzoeker, die nog in procedure zit en opvang van het COA krijgt, en niet hetzelfde als een Oekraïense ontheemde, die onder een eigen richtlijn valt. De drie tellingen zijn niet bij elkaar op te tellen.",
+   "bron": "bzk_huisvesting"
+  },
+  "taakstelling": {
+   "term": "Taakstelling huisvesting",
+   "uitleg": "Het aantal vergunninghouders dat een gemeente in een halfjaar aan woonruimte moet helpen. Het rijk maakt per halfjaar een landelijk aantal bekend en verdeelt dat naar inwonertal.",
+   "let_op": "Een taakstelling gaat over woningen, niet over opvangplekken. De opgave uit de Spreidingswet is een ander getal voor een andere groep.",
+   "bron": "stcrt_taakstelling"
+  },
+  "correcties": {
+   "term": "Correcties op de taakstelling",
+   "uitleg": "Bijstellingen die het rijk op een lopende taakstelling doorvoert, bijvoorbeeld na een herberekening of een gemeentelijke herindeling.",
+   "bron": "bzk_huisvesting"
+  },
+  "achterstand": {
+   "term": "Achterstand",
+   "uitleg": "Het aantal personen dat een gemeente aan het eind van de periode minder heeft gehuisvest dan de opgave. Het tekort schuift mee naar het volgende halfjaar.",
+   "let_op": "Een achterstand zegt niets over de bereidheid van een gemeente. Huisvesting hangt aan woningen die vrijkomen en aan de koppeling van kandidaten door het COA; een gemeente die morgen wil, kan pas als er een woning is en er iemand aan haar is toegewezen.",
+   "bron": "bzk_huisvesting"
+  },
+  "voorsprong": {
+   "term": "Voorsprong",
+   "uitleg": "Het aantal personen dat een gemeente meer heeft gehuisvest dan de opgave. Dat overschot wordt afgetrokken van de taakstelling van het volgende halfjaar.",
+   "let_op": "Een voorsprong kan de nieuwe opgave zelfs helemaal wegnemen; dan staat er voor dat halfjaar geen taak meer open.",
+   "bron": "bzk_huisvesting"
+  },
+  "asielzoeker": {
+   "term": "Asielzoeker",
+   "uitleg": "Iemand die asiel heeft aangevraagd en op een beslissing wacht. Het COA verzorgt de opvang; gemeenten stellen daarvoor locaties beschikbaar.",
+   "let_op": "Een asielzoeker telt niet mee in de taakstelling huisvesting. Dat gebeurt pas als de vergunning er is.",
+   "bron": "rijksoverheid_spreidingswet"
+  },
+  "opvangplek": {
+   "term": "Opvangplaats",
+   "uitleg": "Eén bed in een asielopvanglocatie. De Spreidingswet drukt de opgave van een gemeente uit in opvangplaatsen.",
+   "let_op": "Een opvangplaats is geen te huisvesten persoon. Een gemeente kan tegelijk een aantal indicatieve opvangplaatsen en een aantal te huisvesten vergunninghouders hebben; die twee getallen bij elkaar optellen levert een uitkomst op die niets beschrijft.",
+   "bron": "stcrt_spreidingswet_2026"
+  },
+  "amv": {
+   "term": "Alleenstaande minderjarige vreemdeling (amv)",
+   "uitleg": "Een kind of jongere onder de achttien die zonder ouder of voogd in Nederland asiel aanvraagt. Zij hebben kleinschalige opvang met begeleiding nodig; Nidos is hun voogd.",
+   "let_op": "In de Spreidingswet is het amv-aantal een deel van de opvangplaatsen van een gemeente en geen extra opgave. In de halfjaarlijkse taakstelling staat het amv-getal juist naast de taakstelling: dat is een landelijke capaciteitsbehoefte van Nidos.",
+   "bron": "stcrt_spreidingswet_2026"
+  },
+  "spreidingswet": {
+   "term": "Spreidingswet",
+   "uitleg": "De Wet gemeentelijke taak mogelijk maken asielopvangvoorzieningen, in werking sinds 1 februari 2024. De wet verdeelt de behoefte aan asielopvang over provincies en laat gemeenten binnen een provincie samen bepalen wie wat levert.",
+   "let_op": "Er loopt een initiatiefwetsvoorstel om de wet in te trekken. Tot dat voorstel is aangenomen blijft de wet gelden en blijven de opgaven staan.",
+   "bron": "rijksoverheid_spreidingswet"
+  },
+  "prt": {
+   "term": "Provinciale regietafel (PRT)",
+   "uitleg": "Het overleg waarin de gemeenten van een provincie met de provincie en het COA afspreken hoe zij de provinciale opgave samen halen: welke gemeente hoeveel plaatsen levert en wanneer.",
+   "bron": "rijksoverheid_spreidingswet"
+  },
+  "verdeelbesluit": {
+   "term": "Verdeelbesluit",
+   "uitleg": "Het besluit van de minister waarin per gemeente staat hoeveel opvangplaatsen zij mogelijk moet maken. De minister neemt het eens in de twee jaar per provincie. Wat de gemeenten aan de provinciale regietafel hebben afgesproken, wordt overgenomen; is die verdeling niet sluitend, dan verdeelt de minister de rest.",
+   "let_op": "Een indicatieve verdeling is nog geen verdeelbesluit. Het verdeelbesluit kan flink afwijken van de indicatieve verdeling, naar boven en naar beneden, en een opgave ook op nul zetten. Let ook op de amv-plaatsen: in het verdeelbesluit komen ze bovenop de reguliere plaatsen, in de indicatieve verdeling waren ze er een deel van.",
+   "bron": "verdeelbesluiten_2026"
+  },
+  "ontheemde": {
+   "term": "Ontheemde uit Oekraïne",
+   "uitleg": "Iemand die door de oorlog uit Oekraïne is gevlucht en in Nederland verblijft onder de Richtlijn Tijdelijke Bescherming. Gemeenten verzorgen de opvang.",
+   "let_op": "Ontheemden doorlopen geen asielprocedure. Ze tellen niet mee in de taakstelling huisvesting en niet in de opgave uit de Spreidingswet.",
+   "bron": "cbs_oekraine_maatwerk"
+  },
+  "richtlijn_tijdelijke_bescherming": {
+   "term": "Richtlijn Tijdelijke Bescherming",
+   "uitleg": "Een Europese regeling die mensen uit Oekraïne direct recht geeft op verblijf, werk, onderwijs en zorg, zonder asielaanvraag. De richtlijn wordt periodiek verlengd.",
+   "let_op": "Loopt de richtlijn af, dan verandert de rechtspositie van deze groep in één keer, en daarmee ook wat een gemeente moet doen en waarvoor zij vergoeding krijgt.",
+   "bron": "rijksoverheid_oekraine_csv"
+  },
+  "booo": {
+   "term": "Bekostigingsregeling opvang ontheemden (BooO)",
+   "uitleg": "De regeling waarmee het rijk gemeenten vergoedt voor de opvang van Oekraïense ontheemden, met een normbedrag per bezette plek en een vergoeding voor transitiekosten.",
+   "let_op": "Loopt tot en met 31 december 2026 en wordt daarna vervangen door de doelgroepflexibele regeling. De vergoedingssystematiek verandert dan van een normbedrag naar de werkelijke kosten op aanvraag.",
+   "bron": "dfr_regeling"
+  },
+  "dfr": {
+   "term": "Doelgroepflexibele regeling (DFR)",
+   "uitleg": "De regeling tijdelijke financiering opvang en huisvesting door gemeenten, sinds 1 juli 2026. Eén regeling voor Oekraïense ontheemden, asielzoekers en statushouders: het rijk vergoedt op aanvraag de werkelijke kosten van een locatie, meerjarig, en de gemeente bepaalt zelf welke doelgroep er komt.",
+   "let_op": "Verplicht vanaf 1 januari 2027. Dat de vergoeding op werkelijke kosten en op aanvraag werkt, betekent dat de begroting van 2027 er anders uitziet dan die van de jaren met een normbedrag per plek.",
+   "bron": "dfr_regeling"
+  },
+  "decentralisatie_uitkering": {
+   "term": "Decentralisatie-uitkering",
+   "uitleg": "Geld uit het gemeentefonds voor een bepaald doel, zonder verantwoordingsplicht over de besteding. De gemeente mag zelf bepalen wat ze ermee doet.",
+   "let_op": "Vrij besteedbaar is niet hetzelfde als vrijblijvend: de uitkering is berekend op een taak, en die taak blijft bestaan als het geld ergens anders naartoe gaat.",
+   "bron": "meicirculaire_du_opvang"
+  },
+  "brp": {
+   "term": "Basisregistratie Personen (BRP)",
+   "uitleg": "Het bevolkingsregister waarin staat wie waar woont. Wie zich als ingezetene bij een gemeente inschrijft, verschijnt in de cijfers van die gemeente.",
+   "let_op": "Inschrijving is geen opvangbezetting. In de BRP staat iemand die zelfstandig huurt naast iemand die in een gemeentelijke opvanglocatie zit; het onderscheid is er alleen bij benadering, via het type adres.",
+   "bron": "cbs_oekraine_maatwerk"
+  },
+  "faciliteitenbesluit": {
+   "term": "Faciliteitenbesluit opvangcentra",
+   "uitleg": "De oude regeling die gemeenten met een opvanglocatie een vergoeding gaf voor de extra taken die zo'n locatie meebrengt, berekend per opvangplek.",
+   "let_op": "Vervallen per 1 juli 2025. De vergoeding loopt sindsdien als decentralisatie-uitkering via het gemeentefonds, met dezelfde rekenwijze — dus de bedragen veranderden niet, de route wel.",
+   "bron": "meicirculaire_du_opvang"
+  }
+ }
+}

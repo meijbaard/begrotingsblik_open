@@ -1,0 +1,389 @@
+{
+ "schema": "buurtcijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-13",
+  "indeling": 2024,
+  "min_inwoners": 200,
+  "bron": "CBS: Kerncijfers wijken en buurten 2024 (85984NED), Nabijheid voorzieningen 2024 (86134NED); RIVM: Gezondheid per wijk en buurt 2024 (50150NED); PDOK: CBS wijk- en buurtkaart 2024",
+  "toelichting": "Openbare cijfers per buurt, buurtindeling 2024.",
+  "velden": {
+   "wmo_relatief": {
+    "label": "Wmo-cliënten per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "wmo",
+    "duiding": {
+     "wat": "Inwoners met een Wmo-maatwerkvoorziening, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "pct_65plus": {
+    "label": "Inwoners van 65 jaar of ouder",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "wmo",
+    "duiding": {
+     "wat": "Aandeel inwoners van 65 jaar of ouder.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "%",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "pct_eenpersoons": {
+    "label": "Eenpersoonshuishoudens",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel eenpersoonshuishoudens van alle huishoudens.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "%",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "bijstand_relatief": {
+    "label": "Bijstand per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een bijstandsuitkering, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "ww_relatief": {
+    "label": "WW per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een WW-uitkering, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "ao_relatief": {
+    "label": "Arbeidsongeschiktheid per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een arbeidsongeschiktheidsuitkering (WIA, WAO, Wajong), per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "eenzaam": {
+    "label": "Eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "beide",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich matig of sterk eenzaam voelt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sterk_eenzaam": {
+    "label": "Sterk eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich sterk eenzaam voelt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "langdurig_beperkt": {
+    "label": "Langdurig beperkt door gezondheid",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "beide",
+    "duiding": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "moeite_rondkomen": {
+    "label": "Moeite met rondkomen",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat moeite heeft om rond te komen van het huishoudinkomen.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "mantelzorger": {
+    "label": "Geeft mantelzorg",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen twaalf maanden mantelzorg gaf.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "vrijwilligerswerk": {
+    "label": "Doet vrijwilligerswerk",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat vrijwilligerswerk doet.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "regie": {
+    "label": "Regie over het eigen leven",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ met matig tot veel regie over het eigen leven.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "goed_ervaren": {
+    "label": "Ervaart gezondheid als (zeer) goed",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de eigen gezondheid goed of zeer goed noemt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "angst_depressie": {
+    "label": "Hoog risico op angststoornis of depressie",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ met een hoog risico op een angststoornis of depressie (Kessler-10).",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "overgewicht": {
+    "label": "Overgewicht",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ met een BMI van 25 of hoger.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "roken": {
+    "label": "Rookt",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat rookt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beweegrichtlijn": {
+    "label": "Voldoet aan de beweegrichtlijn",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat voldoet aan de Beweegrichtlijnen 2017 van de Gezondheidsraad.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "stress": {
+    "label": "(Heel) veel stress",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen vier weken (heel) veel stress ervoer.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "afstand_huisarts": {
+    "label": "Afstand tot huisartsenpraktijk",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpraktijk.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_hap": {
+    "label": "Afstand tot huisartsenpost",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpost.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_apotheek": {
+    "label": "Afstand tot apotheek",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde apotheek.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_ziekenhuis": {
+    "label": "Afstand tot ziekenhuis (excl. buitenpolikliniek)",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde ziekenhuis (excl. buitenpolikliniek).",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   }
+  }
+ },
+ "gemeente": {
+  "code": "GM0310",
+  "waarden": {
+   "wmo_relatief": 59,
+   "pct_65plus": 24.0,
+   "pct_eenpersoons": 37.0,
+   "bijstand_relatief": 16.0,
+   "ww_relatief": 7.0,
+   "ao_relatief": 36.0,
+   "eenzaam": 41.7,
+   "sterk_eenzaam": 10.6,
+   "langdurig_beperkt": 29.6,
+   "moeite_rondkomen": 11.7,
+   "mantelzorger": 15.2,
+   "vrijwilligerswerk": 30.4,
+   "regie": 89.6,
+   "goed_ervaren": 76.1,
+   "angst_depressie": 7.1,
+   "overgewicht": 43.9,
+   "roken": 13.8,
+   "beweegrichtlijn": 52.3,
+   "stress": 18.4,
+   "afstand_huisarts": 1.0,
+   "afstand_hap": 7.6,
+   "afstand_apotheek": 1.2,
+   "afstand_ziekenhuis": 5.4
+  }
+ },
+ "type": "FeatureCollection",
+ "features": [
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.11086,52.15774],[5.11235,52.15869],[5.11292,52.15837],[5.11164,52.15757],[5.11598,52.15592],[5.11521,52.1553],[5.11573,52.15514],[5.11726,52.15638],[5.11771,52.15607],[5.11748,52.1559],[5.11868,52.15515],[5.11841,52.15491],[5.11898,52.15467],[5.11987,52.15546],[5.12046,52.15526],[5.11981,52.15472],[5.12029,52.1545],[5.12108,52.15516],[5.12142,52.15503],[5.12182,52.15536],[5.12241,52.15516],[5.12126,52.1541],[5.12237,52.15357],[5.12193,52.15315],[5.12243,52.15288],[5.12209,52.15252],[5.12237,52.1524],[5.12313,52.15314],[5.13031,52.15049],[5.13399,52.15064],[5.13505,52.15021],[5.1363,52.15004],[5.13667,52.15027],[5.13811,52.14979],[5.13889,52.15041],[5.14132,52.14935],[5.14167,52.1497],[5.14351,52.14897],[5.14339,52.14886],[5.14397,52.14861],[5.14414,52.14878],[5.14507,52.14856],[5.14356,52.14719],[5.13121,52.14884],[5.13019,52.14925],[5.12939,52.14854],[5.12861,52.14889],[5.12825,52.14863],[5.12791,52.14878],[5.12741,52.14844],[5.12621,52.14879],[5.12472,52.14736],[5.11998,52.14929],[5.12237,52.15138],[5.12137,52.15164],[5.11482,52.15456],[5.11444,52.15436],[5.11144,52.15556],[5.11165,52.15572],[5.1114,52.15583],[5.11187,52.15633],[5.11027,52.15686],[5.10993,52.15649],[5.10958,52.15663],[5.1099,52.15693],[5.10833,52.15753],[5.1069,52.15626],[5.10574,52.15681],[5.10707,52.15799],[5.10668,52.15812],[5.10591,52.15762],[5.10545,52.15785],[5.10604,52.15833],[5.10554,52.15853],[5.10457,52.15775],[5.10332,52.15842],[5.10554,52.15999],[5.11086,52.15774]]]]},"properties":{"code":"BU03100101","naam":"Westbroek Kern","inwoners":1065,"w":{"wmo_relatief":26,"pct_65plus":19.0,"pct_eenpersoons":25.0,"bijstand_relatief":0.0,"ww_relatief":9.0,"ao_relatief":19.0,"eenzaam":35.0,"sterk_eenzaam":7.6,"langdurig_beperkt":24.6,"moeite_rondkomen":9.4,"mantelzorger":16.1,"vrijwilligerswerk":40.6,"regie":91.1,"goed_ervaren":80.6,"angst_depressie":5.1,"overgewicht":45.8,"roken":13.0,"beweegrichtlijn":48.5,"stress":15.8,"afstand_huisarts":0.7,"afstand_hap":10.9,"afstand_apotheek":5.1,"afstand_ziekenhuis":10.9}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.14823,52.17211],[5.15878,52.16727],[5.15985,52.16717],[5.15309,52.15671],[5.148,52.15163],[5.14901,52.1513],[5.14872,52.15116],[5.14398,52.14487],[5.15184,52.14608],[5.15475,52.14624],[5.14855,52.13472],[5.14809,52.13405],[5.14779,52.13412],[5.1479,52.13394],[5.14662,52.13182],[5.13258,52.13452],[5.11078,52.13664],[5.11334,52.13924],[5.12053,52.14554],[5.09489,52.15535],[5.11885,52.17241],[5.14733,52.17252],[5.14823,52.17211]],[[5.10457,52.15775],[5.10554,52.15853],[5.10604,52.15833],[5.10545,52.15785],[5.10591,52.15762],[5.10668,52.15812],[5.10707,52.15799],[5.10574,52.15681],[5.1069,52.15626],[5.10833,52.15753],[5.1099,52.15693],[5.10958,52.15663],[5.10993,52.15649],[5.11027,52.15686],[5.11187,52.15633],[5.1114,52.15583],[5.11165,52.15572],[5.11144,52.15556],[5.11444,52.15436],[5.11482,52.15456],[5.12137,52.15164],[5.12237,52.15138],[5.11998,52.14929],[5.12472,52.14736],[5.12621,52.14879],[5.12741,52.14844],[5.12791,52.14878],[5.12825,52.14863],[5.12861,52.14889],[5.12939,52.14854],[5.13019,52.14925],[5.13121,52.14884],[5.14356,52.14719],[5.14507,52.14856],[5.14414,52.14878],[5.14397,52.14861],[5.14339,52.14886],[5.14351,52.14897],[5.14167,52.1497],[5.14132,52.14935],[5.13889,52.15041],[5.13811,52.14979],[5.13667,52.15027],[5.1363,52.15004],[5.13505,52.15021],[5.13399,52.15064],[5.13031,52.15049],[5.12313,52.15314],[5.12237,52.1524],[5.12209,52.15252],[5.12243,52.15288],[5.12193,52.15315],[5.12237,52.15357],[5.12126,52.1541],[5.12241,52.15516],[5.12182,52.15536],[5.12142,52.15503],[5.12108,52.15516],[5.12029,52.1545],[5.11981,52.15472],[5.12046,52.15526],[5.11987,52.15546],[5.11898,52.15467],[5.11841,52.15491],[5.11868,52.15515],[5.11748,52.1559],[5.11771,52.15607],[5.11726,52.15638],[5.11573,52.15514],[5.11521,52.1553],[5.11598,52.15592],[5.11164,52.15757],[5.11292,52.15837],[5.11235,52.15869],[5.11086,52.15774],[5.10554,52.15999],[5.10332,52.15842],[5.10457,52.15775]]]]},"properties":{"code":"BU03100102","naam":"Westbroek Buitengebied","inwoners":115,"w":{},"klein":true}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.16677,52.17897],[5.18419,52.17796],[5.18212,52.17411],[5.18243,52.17401],[5.18216,52.17356],[5.18231,52.17351],[5.18072,52.17072],[5.18015,52.17085],[5.18032,52.17115],[5.17974,52.17125],[5.17985,52.17139],[5.17868,52.17165],[5.17875,52.17184],[5.17515,52.17266],[5.17327,52.16956],[5.17225,52.1698],[5.17055,52.16703],[5.16973,52.16725],[5.17045,52.16859],[5.17007,52.16866],[5.1751,52.177],[5.17474,52.17708],[5.17447,52.17662],[5.17382,52.17675],[5.17246,52.17445],[5.16741,52.17563],[5.16623,52.17364],[5.1649,52.17387],[5.16538,52.17491],[5.16492,52.17502],[5.16515,52.17531],[5.16348,52.17591],[5.16677,52.17897]]]]},"properties":{"code":"BU03100201","naam":"Hollandsche Rading Kern","inwoners":1350,"w":{"wmo_relatief":34,"pct_65plus":22.0,"pct_eenpersoons":31.0,"bijstand_relatief":0.0,"ww_relatief":7.0,"ao_relatief":37.0,"eenzaam":37.9,"sterk_eenzaam":8.9,"langdurig_beperkt":27.2,"moeite_rondkomen":9.8,"mantelzorger":16.2,"vrijwilligerswerk":31.6,"regie":91.5,"goed_ervaren":79.0,"angst_depressie":5.4,"overgewicht":45.4,"roken":13.0,"beweegrichtlijn":51.6,"stress":16.5,"afstand_huisarts":3.9,"afstand_hap":6.2,"afstand_apotheek":3.9,"afstand_ziekenhuis":6.2}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.2157,52.20397],[5.2163,52.20304],[5.21423,52.20079],[5.21325,52.19008],[5.21505,52.18875],[5.20706,52.1738],[5.20369,52.17416],[5.2015,52.1703],[5.19908,52.17077],[5.19879,52.17026],[5.19788,52.17043],[5.19768,52.17006],[5.19731,52.17013],[5.19744,52.17037],[5.19405,52.17111],[5.19264,52.16849],[5.18468,52.16714],[5.18358,52.16741],[5.17294,52.1651],[5.16722,52.1664],[5.15878,52.16727],[5.14733,52.17252],[5.11854,52.17239],[5.11529,52.17985],[5.12136,52.18096],[5.14321,52.17994],[5.14336,52.18027],[5.16674,52.17898],[5.16348,52.17591],[5.16515,52.17531],[5.16492,52.17502],[5.16538,52.17491],[5.1649,52.17387],[5.16623,52.17364],[5.16741,52.17563],[5.17246,52.17445],[5.17382,52.17675],[5.17447,52.17662],[5.17474,52.17708],[5.1751,52.177],[5.17007,52.16866],[5.17045,52.16859],[5.16973,52.16725],[5.17055,52.16703],[5.17225,52.1698],[5.17327,52.16956],[5.17515,52.17266],[5.17875,52.17184],[5.17868,52.17165],[5.17985,52.17139],[5.17974,52.17125],[5.18032,52.17115],[5.18015,52.17085],[5.18072,52.17072],[5.18231,52.17351],[5.18216,52.17356],[5.18243,52.17401],[5.18212,52.17411],[5.18419,52.17796],[5.18932,52.17768],[5.19259,52.17783],[5.2155,52.20427],[5.2157,52.20397]]]]},"properties":{"code":"BU03100202","naam":"Hollandsche Rading Buitengebied","inwoners":220,"w":{"wmo_relatief":64,"pct_65plus":23.0,"pct_eenpersoons":41.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":45.0,"eenzaam":38.0,"sterk_eenzaam":9.8,"langdurig_beperkt":28.8,"moeite_rondkomen":10.6,"mantelzorger":17.0,"vrijwilligerswerk":33.3,"regie":90.6,"goed_ervaren":78.1,"angst_depressie":6.5,"overgewicht":42.3,"roken":11.8,"beweegrichtlijn":55.4,"stress":18.0,"afstand_huisarts":4.6,"afstand_hap":7.1,"afstand_apotheek":4.7,"afstand_ziekenhuis":7.1}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.19119,52.16021],[5.19091,52.15961],[5.19231,52.15982],[5.19122,52.15779],[5.19155,52.15758],[5.19124,52.15698],[5.1904,52.1571],[5.19086,52.15796],[5.18974,52.15815],[5.18921,52.15713],[5.18883,52.15716],[5.1885,52.15653],[5.18474,52.15734],[5.185,52.15815],[5.18479,52.15816],[5.18443,52.15772],[5.18397,52.15779],[5.18013,52.15102],[5.17966,52.15111],[5.17896,52.15016],[5.17614,52.15073],[5.17576,52.15008],[5.17509,52.15024],[5.17521,52.15063],[5.1722,52.15123],[5.17216,52.15161],[5.1695,52.15221],[5.17016,52.15332],[5.16969,52.15344],[5.16879,52.15454],[5.16912,52.15531],[5.16879,52.15541],[5.16892,52.15564],[5.16562,52.15627],[5.16793,52.15998],[5.17222,52.15908],[5.17267,52.15981],[5.17906,52.15904],[5.17928,52.15944],[5.18407,52.15886],[5.18566,52.15892],[5.18535,52.1583],[5.18625,52.15852],[5.18648,52.159],[5.18852,52.15939],[5.18914,52.16054],[5.19119,52.16021]]]]},"properties":{"code":"BU03100301","naam":"Maartensdijk Kern","inwoners":4490,"w":{"wmo_relatief":65,"pct_65plus":25.0,"pct_eenpersoons":34.0,"bijstand_relatief":13.0,"ww_relatief":7.0,"ao_relatief":42.0,"eenzaam":42.3,"sterk_eenzaam":10.6,"langdurig_beperkt":32.4,"moeite_rondkomen":11.7,"mantelzorger":16.0,"vrijwilligerswerk":32.4,"regie":88.4,"goed_ervaren":73.5,"angst_depressie":6.8,"overgewicht":51.5,"roken":13.8,"beweegrichtlijn":45.3,"stress":17.5,"afstand_huisarts":0.5,"afstand_hap":9.1,"afstand_apotheek":0.5,"afstand_ziekenhuis":9.1}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.16951,52.16256],[5.16562,52.15627],[5.16373,52.1567],[5.16472,52.15861],[5.16591,52.16007],[5.16777,52.16298],[5.16951,52.16256]]]]},"properties":{"code":"BU03100302","naam":"Industrieweg-Tolakkerweg","inwoners":185,"w":{},"klein":true}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.20418,52.17409],[5.20706,52.1738],[5.19943,52.15963],[5.19363,52.14839],[5.15184,52.14608],[5.14398,52.14487],[5.14872,52.15116],[5.14901,52.1513],[5.148,52.15163],[5.15309,52.15671],[5.15985,52.16717],[5.16722,52.1664],[5.17294,52.1651],[5.18358,52.16741],[5.18468,52.16714],[5.19264,52.16849],[5.19405,52.17111],[5.19744,52.17037],[5.19731,52.17013],[5.19768,52.17006],[5.19788,52.17043],[5.19879,52.17026],[5.19908,52.17077],[5.2015,52.1703],[5.20369,52.17416],[5.20418,52.17409]],[[5.16472,52.15861],[5.16373,52.1567],[5.16892,52.15564],[5.16879,52.15541],[5.16912,52.15531],[5.16879,52.15454],[5.16969,52.15344],[5.17016,52.15332],[5.1695,52.15221],[5.17216,52.15161],[5.1722,52.15123],[5.17521,52.15063],[5.17509,52.15024],[5.17576,52.15008],[5.17614,52.15073],[5.17896,52.15016],[5.17966,52.15111],[5.18013,52.15102],[5.18397,52.15779],[5.18443,52.15772],[5.18479,52.15816],[5.185,52.15815],[5.18474,52.15734],[5.1885,52.15653],[5.18883,52.15716],[5.18921,52.15713],[5.18974,52.15815],[5.19086,52.15796],[5.1904,52.1571],[5.19124,52.15698],[5.19155,52.15758],[5.19122,52.15779],[5.19231,52.15982],[5.19091,52.15961],[5.19119,52.16021],[5.18914,52.16054],[5.18852,52.15939],[5.18648,52.159],[5.18625,52.15852],[5.18535,52.1583],[5.18566,52.15892],[5.18407,52.15886],[5.17928,52.15944],[5.17906,52.15904],[5.17267,52.15981],[5.17222,52.15908],[5.16793,52.15998],[5.16951,52.16256],[5.16777,52.16298],[5.16591,52.16007],[5.16472,52.15861]]]]},"properties":{"code":"BU03100303","naam":"Maartensdijk Buitengebied","inwoners":225,"w":{"wmo_relatief":null,"pct_65plus":20.0,"pct_eenpersoons":29.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":0.0,"eenzaam":37.6,"sterk_eenzaam":8.0,"langdurig_beperkt":26.7,"moeite_rondkomen":8.3,"mantelzorger":15.8,"vrijwilligerswerk":33.2,"regie":91.0,"goed_ervaren":81.4,"angst_depressie":5.5,"overgewicht":40.6,"roken":13.3,"beweegrichtlijn":52.0,"stress":16.7,"afstand_huisarts":2.1,"afstand_hap":9.0,"afstand_apotheek":2.2,"afstand_ziekenhuis":8.9}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.15154,52.13481],[5.15216,52.13463],[5.14594,52.12534],[5.14847,52.12454],[5.14876,52.12501],[5.14975,52.12478],[5.14997,52.12504],[5.15123,52.12482],[5.1515,52.12532],[5.15118,52.12535],[5.15237,52.12729],[5.15301,52.12714],[5.15343,52.12796],[5.15499,52.12767],[5.15402,52.12595],[5.15472,52.1258],[5.15648,52.12609],[5.15689,52.12678],[5.15766,52.1266],[5.15736,52.12606],[5.15936,52.12548],[5.15988,52.12637],[5.16067,52.12614],[5.1603,52.12536],[5.16056,52.1253],[5.16013,52.12452],[5.15984,52.12459],[5.15944,52.12387],[5.15894,52.12397],[5.15757,52.12174],[5.15686,52.12196],[5.15643,52.12125],[5.15334,52.12186],[5.1513,52.12065],[5.15005,52.1209],[5.14959,52.12081],[5.14969,52.121],[5.14919,52.12112],[5.14906,52.12095],[5.14679,52.12156],[5.14673,52.12041],[5.14373,52.12091],[5.14297,52.12067],[5.14262,52.12084],[5.1422,52.12019],[5.14193,52.12026],[5.14189,52.121],[5.14153,52.12107],[5.14247,52.12248],[5.14185,52.12262],[5.14332,52.12508],[5.14343,52.12522],[5.14404,52.12509],[5.14463,52.12593],[5.14637,52.12694],[5.15078,52.13487],[5.15154,52.13481]]]]},"properties":{"code":"BU03100401","naam":"Groenekan Kern","inwoners":1300,"w":{"wmo_relatief":19,"pct_65plus":17.0,"pct_eenpersoons":28.0,"bijstand_relatief":0.0,"ww_relatief":8.0,"ao_relatief":15.0,"eenzaam":33.8,"sterk_eenzaam":6.9,"langdurig_beperkt":24.0,"moeite_rondkomen":7.7,"mantelzorger":17.0,"vrijwilligerswerk":35.6,"regie":92.7,"goed_ervaren":84.3,"angst_depressie":4.6,"overgewicht":39.8,"roken":11.8,"beweegrichtlijn":55.2,"stress":16.4,"afstand_huisarts":0.8,"afstand_hap":7.6,"afstand_apotheek":2.8,"afstand_ziekenhuis":6.0}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.19191,52.14558],[5.18149,52.12858],[5.18165,52.12855],[5.1816,52.12808],[5.17823,52.12301],[5.17704,52.1227],[5.17372,52.11739],[5.17424,52.11726],[5.1738,52.11674],[5.17409,52.11659],[5.17268,52.11441],[5.17194,52.11461],[5.16654,52.10635],[5.15854,52.10775],[5.15801,52.1081],[5.15728,52.10813],[5.1568,52.10859],[5.15038,52.11088],[5.14901,52.1135],[5.14915,52.11347],[5.14861,52.11535],[5.14939,52.1177],[5.14931,52.11849],[5.14853,52.11953],[5.14673,52.12041],[5.14679,52.12156],[5.14906,52.12095],[5.14919,52.12112],[5.14969,52.121],[5.14959,52.12081],[5.15005,52.1209],[5.1513,52.12065],[5.15334,52.12186],[5.15643,52.12125],[5.15686,52.12196],[5.15757,52.12174],[5.15894,52.12397],[5.15944,52.12387],[5.15984,52.12459],[5.16013,52.12452],[5.16056,52.1253],[5.1603,52.12536],[5.16067,52.12614],[5.15988,52.12637],[5.15936,52.12548],[5.15736,52.12606],[5.15766,52.1266],[5.15689,52.12678],[5.15648,52.12609],[5.15472,52.1258],[5.15402,52.12595],[5.15499,52.12767],[5.15343,52.12796],[5.15301,52.12714],[5.15237,52.12729],[5.15118,52.12535],[5.1515,52.12532],[5.15123,52.12482],[5.14997,52.12504],[5.14975,52.12478],[5.14876,52.12501],[5.14847,52.12454],[5.14594,52.12534],[5.15216,52.13463],[5.15078,52.13487],[5.14637,52.12694],[5.14463,52.12593],[5.14404,52.12509],[5.14343,52.12522],[5.14185,52.12262],[5.14247,52.12248],[5.1416,52.12117],[5.14016,52.12058],[5.1404,52.12099],[5.12652,52.1246],[5.10709,52.13321],[5.11022,52.1359],[5.11078,52.13664],[5.13258,52.13452],[5.14662,52.13182],[5.1479,52.13394],[5.14779,52.13412],[5.14809,52.13405],[5.14855,52.13472],[5.15475,52.14624],[5.19363,52.14839],[5.19191,52.14558]]]]},"properties":{"code":"BU03100402","naam":"Groenekan Buitengebied","inwoners":655,"w":{"wmo_relatief":12,"pct_65plus":21.0,"pct_eenpersoons":30.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":15.0,"eenzaam":33.9,"sterk_eenzaam":6.8,"langdurig_beperkt":24.6,"moeite_rondkomen":8.6,"mantelzorger":16.2,"vrijwilligerswerk":33.1,"regie":92.4,"goed_ervaren":82.6,"angst_depressie":5.1,"overgewicht":40.6,"roken":13.1,"beweegrichtlijn":54.8,"stress":16.9,"afstand_huisarts":1.8,"afstand_hap":7.8,"afstand_apotheek":2.4,"afstand_ziekenhuis":6.2}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.18631,52.13638],[5.19565,52.13374],[5.19631,52.13351],[5.19608,52.13325],[5.19849,52.13248],[5.19917,52.1323],[5.19945,52.13258],[5.20043,52.13231],[5.19931,52.13091],[5.19848,52.13058],[5.19748,52.12957],[5.19557,52.12934],[5.19605,52.12863],[5.19964,52.12947],[5.20066,52.1301],[5.20374,52.13089],[5.2044,52.13028],[5.20532,52.13063],[5.20571,52.1306],[5.20557,52.1304],[5.1783,52.12312],[5.1816,52.12808],[5.18165,52.12855],[5.18149,52.12858],[5.18631,52.13638]]]]},"properties":{"code":"BU03100505","naam":"De Leijen","inwoners":4835,"w":{"wmo_relatief":85,"pct_65plus":31.0,"pct_eenpersoons":40.0,"bijstand_relatief":21.0,"ww_relatief":8.0,"ao_relatief":50.0,"eenzaam":45.7,"sterk_eenzaam":12.3,"langdurig_beperkt":34.7,"moeite_rondkomen":13.2,"mantelzorger":15.7,"vrijwilligerswerk":27.1,"regie":87.9,"goed_ervaren":70.7,"angst_depressie":8.1,"overgewicht":48.0,"roken":14.0,"beweegrichtlijn":49.4,"stress":18.7,"afstand_huisarts":0.8,"afstand_hap":9.1,"afstand_apotheek":1.2,"afstand_ziekenhuis":5.7}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.22671,52.15414],[5.22928,52.13673],[5.20557,52.1304],[5.21484,52.14192],[5.22671,52.15414]]]]},"properties":{"code":"BU03100601","naam":"Bilthoven Noord I","inwoners":2815,"w":{"wmo_relatief":21,"pct_65plus":26.0,"pct_eenpersoons":19.0,"bijstand_relatief":0.0,"ww_relatief":11.0,"ao_relatief":7.0,"eenzaam":31.2,"sterk_eenzaam":5.4,"langdurig_beperkt":21.4,"moeite_rondkomen":4.4,"mantelzorger":15.8,"vrijwilligerswerk":36.9,"regie":94.4,"goed_ervaren":86.7,"angst_depressie":3.0,"overgewicht":29.5,"roken":8.3,"beweegrichtlijn":62.5,"stress":14.4,"afstand_huisarts":1.7,"afstand_hap":8.5,"afstand_apotheek":1.6,"afstand_ziekenhuis":6.7}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.22071,52.1479],[5.21484,52.14192],[5.20571,52.1306],[5.20532,52.13063],[5.2044,52.13028],[5.20374,52.13089],[5.20066,52.1301],[5.19964,52.12947],[5.19605,52.12863],[5.19557,52.12934],[5.19748,52.12957],[5.19848,52.13058],[5.19931,52.13091],[5.20043,52.13231],[5.19945,52.13258],[5.19917,52.1323],[5.19849,52.13248],[5.19608,52.13325],[5.19631,52.13351],[5.19565,52.13374],[5.19187,52.13473],[5.19431,52.13663],[5.20252,52.13425],[5.2028,52.13449],[5.20623,52.13866],[5.20156,52.13984],[5.20177,52.14014],[5.20056,52.14116],[5.2008,52.14194],[5.20066,52.14234],[5.20212,52.14449],[5.20306,52.14549],[5.20654,52.14637],[5.21775,52.14744],[5.22025,52.14824],[5.22071,52.1479]]]]},"properties":{"code":"BU03100602","naam":"Bilthoven Noord II","inwoners":2215,"w":{"wmo_relatief":46,"pct_65plus":32.0,"pct_eenpersoons":35.0,"bijstand_relatief":0.0,"ww_relatief":5.0,"ao_relatief":18.0,"eenzaam":35.1,"sterk_eenzaam":7.1,"langdurig_beperkt":25.5,"moeite_rondkomen":6.9,"mantelzorger":15.1,"vrijwilligerswerk":33.6,"regie":92.8,"goed_ervaren":82.8,"angst_depressie":3.8,"overgewicht":31.9,"roken":10.2,"beweegrichtlijn":58.7,"stress":15.1,"afstand_huisarts":1.3,"afstand_hap":9.1,"afstand_apotheek":1.3,"afstand_ziekenhuis":6.4}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.21539,52.1885],[5.216,52.18806],[5.21208,52.17637],[5.21218,52.17623],[5.22099,52.17826],[5.22122,52.17457],[5.2227,52.17469],[5.22291,52.17022],[5.2238,52.16668],[5.22389,52.16538],[5.225,52.1657],[5.2267,52.15416],[5.22071,52.1479],[5.22025,52.14824],[5.21775,52.14744],[5.20654,52.14637],[5.20306,52.14549],[5.20212,52.14449],[5.20066,52.14234],[5.2008,52.14194],[5.20056,52.14116],[5.20177,52.14014],[5.20156,52.13984],[5.20623,52.13866],[5.20252,52.13425],[5.19431,52.13663],[5.19187,52.13473],[5.18628,52.13638],[5.19379,52.14866],[5.19943,52.15963],[5.21505,52.18875],[5.21539,52.1885]]]]},"properties":{"code":"BU03100603","naam":"Ridderoordsche Bossen","inwoners":280,"w":{"wmo_relatief":114,"pct_65plus":41.0,"pct_eenpersoons":25.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":214.0,"eenzaam":40.2,"sterk_eenzaam":12.6,"langdurig_beperkt":23.3,"moeite_rondkomen":13.5,"mantelzorger":17.1,"vrijwilligerswerk":26.5,"regie":90.4,"goed_ervaren":76.4,"angst_depressie":7.6,"overgewicht":44.2,"roken":12.8,"beweegrichtlijn":56.4,"stress":16.8,"afstand_huisarts":3.0,"afstand_hap":9.3,"afstand_apotheek":3.0,"afstand_ziekenhuis":8.1}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.2293,52.13664],[5.22957,52.13459],[5.229,52.13166],[5.22738,52.13206],[5.22338,52.13193],[5.22187,52.13238],[5.22165,52.13139],[5.22102,52.13144],[5.21924,52.13088],[5.21838,52.13081],[5.21825,52.13108],[5.21694,52.13141],[5.21646,52.12833],[5.21669,52.12814],[5.21747,52.12541],[5.21808,52.12504],[5.21803,52.12468],[5.21753,52.12407],[5.20403,52.12712],[5.20506,52.12806],[5.20498,52.12829],[5.20523,52.1285],[5.20432,52.12878],[5.20464,52.12917],[5.20289,52.12969],[5.2293,52.13664]]]]},"properties":{"code":"BU03100701","naam":"Bilthoven Centrum","inwoners":3915,"w":{"wmo_relatief":69,"pct_65plus":32.0,"pct_eenpersoons":42.0,"bijstand_relatief":5.0,"ww_relatief":8.0,"ao_relatief":26.0,"eenzaam":41.0,"sterk_eenzaam":9.3,"langdurig_beperkt":30.1,"moeite_rondkomen":9.6,"mantelzorger":14.9,"vrijwilligerswerk":30.0,"regie":90.6,"goed_ervaren":76.4,"angst_depressie":5.6,"overgewicht":39.7,"roken":12.1,"beweegrichtlijn":51.5,"stress":16.9,"afstand_huisarts":0.8,"afstand_hap":7.6,"afstand_apotheek":0.8,"afstand_ziekenhuis":5.7}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.2074,52.12631],[5.20082,52.11983],[5.19879,52.12046],[5.19947,52.12129],[5.20002,52.12113],[5.20039,52.1216],[5.19899,52.12204],[5.19932,52.1224],[5.2,52.12228],[5.20032,52.12269],[5.20067,52.12261],[5.20088,52.12287],[5.20051,52.12299],[5.20093,52.12354],[5.20046,52.12382],[5.20067,52.12407],[5.20125,52.1239],[5.20143,52.12414],[5.20196,52.12423],[5.2036,52.12633],[5.20325,52.1264],[5.20346,52.12678],[5.20403,52.12712],[5.2074,52.12631]]]]},"properties":{"code":"BU03100702","naam":"Overbosch","inwoners":700,"w":{"wmo_relatief":117,"pct_65plus":36.0,"pct_eenpersoons":29.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":29.0,"eenzaam":31.4,"sterk_eenzaam":6.2,"langdurig_beperkt":26.8,"moeite_rondkomen":4.3,"mantelzorger":18.2,"vrijwilligerswerk":36.3,"regie":91.8,"goed_ervaren":82.4,"angst_depressie":3.4,"overgewicht":35.3,"roken":8.9,"beweegrichtlijn":59.7,"stress":13.9,"afstand_huisarts":1.0,"afstand_hap":8.2,"afstand_apotheek":1.0,"afstand_ziekenhuis":4.5}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.22338,52.13193],[5.22738,52.13206],[5.229,52.13166],[5.22947,52.12954],[5.23023,52.12262],[5.22841,52.12281],[5.21589,52.11796],[5.21138,52.11659],[5.20808,52.1153],[5.20343,52.11247],[5.20308,52.11286],[5.19879,52.11167],[5.19812,52.11133],[5.19825,52.11127],[5.19811,52.11117],[5.1954,52.11149],[5.19311,52.11201],[5.20329,52.11621],[5.2034,52.11907],[5.20082,52.11983],[5.2074,52.12631],[5.21753,52.12407],[5.21803,52.12468],[5.21808,52.12504],[5.21747,52.12541],[5.21669,52.12814],[5.21646,52.12833],[5.21694,52.13141],[5.21825,52.13108],[5.21838,52.13081],[5.21924,52.13088],[5.22102,52.13144],[5.22165,52.13139],[5.22187,52.13238],[5.22338,52.13193]]]]},"properties":{"code":"BU03100703","naam":"Noord Houdringe","inwoners":15,"w":{},"klein":true}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.20297,52.12966],[5.20464,52.12917],[5.20432,52.12878],[5.20523,52.1285],[5.20498,52.12829],[5.20506,52.12806],[5.20346,52.12678],[5.20325,52.1264],[5.2036,52.12633],[5.20196,52.12423],[5.20143,52.12414],[5.20125,52.1239],[5.20064,52.12403],[5.20046,52.12382],[5.20093,52.12354],[5.20051,52.12299],[5.20088,52.12287],[5.20067,52.12261],[5.20032,52.12269],[5.2,52.12228],[5.19918,52.12228],[5.19899,52.12204],[5.20039,52.1216],[5.20002,52.12113],[5.19947,52.12129],[5.19879,52.12046],[5.2034,52.11907],[5.20329,52.11621],[5.19311,52.11201],[5.19065,52.11266],[5.19097,52.11332],[5.19046,52.11347],[5.19025,52.1132],[5.18644,52.11426],[5.18666,52.11461],[5.18635,52.11469],[5.1859,52.11413],[5.18524,52.11416],[5.18395,52.11457],[5.18316,52.1144],[5.18837,52.12223],[5.19048,52.1222],[5.19197,52.12312],[5.19426,52.12392],[5.19549,52.12584],[5.19545,52.12632],[5.19359,52.12669],[5.19298,52.12704],[5.20297,52.12966]]]]},"properties":{"code":"BU03100801","naam":"Tuindorp","inwoners":2720,"w":{"wmo_relatief":51,"pct_65plus":22.0,"pct_eenpersoons":32.0,"bijstand_relatief":7.0,"ww_relatief":11.0,"ao_relatief":37.0,"eenzaam":40.3,"sterk_eenzaam":9.9,"langdurig_beperkt":29.5,"moeite_rondkomen":10.8,"mantelzorger":15.5,"vrijwilligerswerk":29.8,"regie":90.6,"goed_ervaren":77.0,"angst_depressie":6.4,"overgewicht":41.4,"roken":13.3,"beweegrichtlijn":55.7,"stress":18.4,"afstand_huisarts":1.0,"afstand_hap":7.9,"afstand_apotheek":0.9,"afstand_ziekenhuis":4.3}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.19359,52.12669],[5.19545,52.12632],[5.19549,52.12584],[5.19426,52.12392],[5.19197,52.12312],[5.19048,52.1222],[5.18837,52.12223],[5.18316,52.1144],[5.18259,52.11476],[5.18266,52.11486],[5.18074,52.11534],[5.18097,52.11566],[5.17973,52.11597],[5.17949,52.11561],[5.17911,52.11571],[5.1789,52.1154],[5.17609,52.11597],[5.17828,52.11864],[5.17964,52.1217],[5.1795,52.12198],[5.18065,52.12374],[5.19298,52.12704],[5.19359,52.12669]]]]},"properties":{"code":"BU03100802","naam":"Brandenburg","inwoners":5725,"w":{"wmo_relatief":84,"pct_65plus":19.0,"pct_eenpersoons":42.0,"bijstand_relatief":52.0,"ww_relatief":7.0,"ao_relatief":52.0,"eenzaam":50.9,"sterk_eenzaam":16.0,"langdurig_beperkt":33.3,"moeite_rondkomen":19.0,"mantelzorger":14.0,"vrijwilligerswerk":25.2,"regie":85.7,"goed_ervaren":69.4,"angst_depressie":11.6,"overgewicht":51.1,"roken":18.6,"beweegrichtlijn":48.9,"stress":22.9,"afstand_huisarts":0.6,"afstand_hap":7.1,"afstand_apotheek":0.6,"afstand_ziekenhuis":4.3}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.1795,52.12198],[5.17964,52.1217],[5.17828,52.11864],[5.17609,52.11597],[5.1738,52.11674],[5.17424,52.11726],[5.17372,52.11739],[5.17704,52.1227],[5.18065,52.12374],[5.1795,52.12198]]]]},"properties":{"code":"BU03100803","naam":"Larenstein","inwoners":0,"w":{},"klein":true}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.1801,52.11587],[5.18097,52.11566],[5.18074,52.11534],[5.181,52.11521],[5.18266,52.11486],[5.18259,52.11476],[5.18288,52.11469],[5.18304,52.11441],[5.18424,52.1145],[5.18407,52.11421],[5.18458,52.11388],[5.18362,52.11226],[5.18303,52.11164],[5.1834,52.11155],[5.18332,52.11143],[5.18309,52.11149],[5.18208,52.10991],[5.1815,52.11006],[5.18142,52.10993],[5.1819,52.1098],[5.18152,52.10928],[5.1808,52.1091],[5.18129,52.10893],[5.17954,52.10643],[5.17967,52.1064],[5.17949,52.10612],[5.17931,52.10617],[5.17891,52.10559],[5.17889,52.10577],[5.17862,52.10586],[5.1784,52.10558],[5.17122,52.10698],[5.16861,52.10773],[5.17014,52.1087],[5.1728,52.11139],[5.17618,52.11594],[5.1789,52.1154],[5.17911,52.11571],[5.17949,52.11561],[5.17973,52.11597],[5.1801,52.11587]]]]},"properties":{"code":"BU03100901","naam":"De Bilt West","inwoners":4765,"w":{"wmo_relatief":59,"pct_65plus":24.0,"pct_eenpersoons":42.0,"bijstand_relatief":17.0,"ww_relatief":10.0,"ao_relatief":40.0,"eenzaam":43.8,"sterk_eenzaam":11.4,"langdurig_beperkt":31.2,"moeite_rondkomen":12.5,"mantelzorger":14.4,"vrijwilligerswerk":30.0,"regie":88.9,"goed_ervaren":74.1,"angst_depressie":7.7,"overgewicht":44.7,"roken":14.6,"beweegrichtlijn":52.2,"stress":19.5,"afstand_huisarts":1.0,"afstand_hap":5.7,"afstand_apotheek":0.7,"afstand_ziekenhuis":3.1}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.17426,52.11652],[5.17618,52.11594],[5.1728,52.11139],[5.17014,52.1087],[5.16861,52.10773],[5.16767,52.10804],[5.17194,52.11461],[5.17268,52.11441],[5.17409,52.11659],[5.17426,52.11652]]]]},"properties":{"code":"BU03100902","naam":"Weltevreden","inwoners":30,"w":{},"klein":true}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.16861,52.10773],[5.17122,52.10698],[5.1784,52.10558],[5.17812,52.10526],[5.17857,52.10514],[5.17784,52.1039],[5.17613,52.1027],[5.17368,52.09897],[5.17524,52.09851],[5.17201,52.09378],[5.16988,52.09394],[5.16611,52.09373],[5.16343,52.09407],[5.16352,52.09421],[5.16196,52.09453],[5.16179,52.0943],[5.16132,52.09438],[5.16061,52.09478],[5.15898,52.09625],[5.15767,52.0978],[5.15777,52.09795],[5.15753,52.09791],[5.15731,52.09834],[5.1564,52.09815],[5.15617,52.09859],[5.16191,52.10722],[5.16654,52.10635],[5.16767,52.10804],[5.16861,52.10773]]]]},"properties":{"code":"BU03100903","naam":"De Bilt Zuid","inwoners":1260,"w":{"wmo_relatief":15,"pct_65plus":20.0,"pct_eenpersoons":24.0,"bijstand_relatief":0.0,"ww_relatief":8.0,"ao_relatief":8.0,"eenzaam":31.3,"sterk_eenzaam":5.7,"langdurig_beperkt":21.6,"moeite_rondkomen":6.0,"mantelzorger":16.3,"vrijwilligerswerk":35.8,"regie":93.9,"goed_ervaren":86.1,"angst_depressie":4.1,"overgewicht":36.1,"roken":9.7,"beweegrichtlijn":61.6,"stress":16.0,"afstand_huisarts":1.9,"afstand_hap":4.7,"afstand_apotheek":1.2,"afstand_ziekenhuis":3.1}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.18637,52.11468],[5.18666,52.11461],[5.18644,52.11426],[5.19025,52.1132],[5.19046,52.11347],[5.19097,52.11332],[5.19065,52.11266],[5.19155,52.11245],[5.18648,52.10525],[5.18583,52.10295],[5.18607,52.10249],[5.17993,52.10332],[5.1773,52.10317],[5.17721,52.10343],[5.17784,52.1039],[5.17857,52.10514],[5.17812,52.10526],[5.17862,52.10586],[5.17889,52.10577],[5.17891,52.10559],[5.17931,52.10617],[5.17949,52.10612],[5.17967,52.1064],[5.17954,52.10643],[5.18129,52.10893],[5.1808,52.1091],[5.18152,52.10928],[5.1819,52.1098],[5.18142,52.10993],[5.1815,52.11006],[5.18208,52.10991],[5.18309,52.11149],[5.1834,52.11155],[5.18303,52.11164],[5.18362,52.11226],[5.18458,52.11388],[5.18407,52.11421],[5.18421,52.11445],[5.1859,52.11413],[5.18637,52.11468]]]]},"properties":{"code":"BU03101001","naam":"De Bilt Oost","inwoners":4350,"w":{"wmo_relatief":49,"pct_65plus":19.0,"pct_eenpersoons":47.0,"bijstand_relatief":16.0,"ww_relatief":9.0,"ao_relatief":39.0,"eenzaam":45.5,"sterk_eenzaam":12.8,"langdurig_beperkt":29.4,"moeite_rondkomen":14.3,"mantelzorger":14.0,"vrijwilligerswerk":26.5,"regie":88.2,"goed_ervaren":75.1,"angst_depressie":9.0,"overgewicht":45.9,"roken":16.7,"beweegrichtlijn":52.1,"stress":21.4,"afstand_huisarts":0.6,"afstand_hap":6.1,"afstand_apotheek":0.4,"afstand_ziekenhuis":2.5}}},
+ {"type":"Feature","geometry":{"type":"MultiPolygon","coordinates":[[[[5.23023,52.12262],[5.23044,52.11922],[5.23093,52.11679],[5.21822,52.11367],[5.21925,52.11072],[5.21927,52.11017],[5.21975,52.10962],[5.21984,52.109],[5.22111,52.10688],[5.22024,52.10699],[5.22233,52.10389],[5.21081,52.10073],[5.21198,52.09888],[5.21141,52.09831],[5.21273,52.09767],[5.21232,52.097],[5.20861,52.09362],[5.20985,52.09092],[5.21059,52.09031],[5.20723,52.08644],[5.20552,52.08683],[5.20671,52.08627],[5.20552,52.0849],[5.19827,52.08565],[5.18991,52.08624],[5.18617,52.09293],[5.18475,52.09309],[5.18264,52.09433],[5.1807,52.09461],[5.18056,52.09313],[5.17681,52.09336],[5.17672,52.09391],[5.17601,52.09408],[5.17586,52.09341],[5.17201,52.09378],[5.17524,52.09851],[5.17368,52.09897],[5.17613,52.1027],[5.17721,52.10343],[5.1773,52.10317],[5.17993,52.10332],[5.18607,52.10249],[5.18583,52.10295],[5.18648,52.10525],[5.1915,52.11239],[5.1954,52.11149],[5.19811,52.11117],[5.19825,52.11127],[5.19812,52.11133],[5.19879,52.11167],[5.20308,52.11286],[5.20343,52.11247],[5.20808,52.1153],[5.21138,52.11659],[5.21589,52.11796],[5.22841,52.12281],[5.23023,52.12262]]]]},"properties":{"code":"BU03101002","naam":"Beerschoten-Oostbroek","inwoners":465,"w":{"wmo_relatief":58,"pct_65plus":28.0,"pct_eenpersoons":36.0,"bijstand_relatief":0.0,"ww_relatief":0.0,"ao_relatief":22.0,"eenzaam":36.3,"sterk_eenzaam":9.2,"langdurig_beperkt":24.3,"moeite_rondkomen":11.2,"mantelzorger":15.2,"vrijwilligerswerk":32.8,"regie":91.5,"goed_ervaren":81.9,"angst_depressie":5.2,"overgewicht":38.1,"roken":14.2,"beweegrichtlijn":58.9,"stress":16.4,"afstand_huisarts":1.7,"afstand_hap":5.4,"afstand_apotheek":1.4,"afstand_ziekenhuis":2.4}}}
+ ]
+}

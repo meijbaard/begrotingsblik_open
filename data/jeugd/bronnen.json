@@ -1,0 +1,124 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-11-27",
+  "bron": "Handmatig bijgehouden bronregister",
+  "toelichting": "De vindplaatsen achter alle cijfers in de sectie Jeugd. Elke bronregel op elke pagina verwijst naar een sleutel hier, zodat een gewijzigde URL op één plek verandert.",
+  "let_op": "Dit bestand beschrijft wáár de data vandaan komt, niet welke data er al binnen is. De kosten komen niet uit deze map maar uit de Iv3-laag (data/iv3/); die bron staat in het bronregister daar."
+ },
+ "bronnen": [
+  {
+   "sleutel": "cbs_85099",
+   "naam": "Kerncijfers over jeugdzorg",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85099NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-10-30",
+   "toelichting": "Jongeren met jeugdzorg en trajecten in natura per vorm, per gemeente volgens het woonplaatsbeginsel, per halfjaar en per jaar vanaf 2021. Gebaseerd op de Beleidsinformatie Jeugd die aanbieders aanleveren. Aantallen afgerond op vijftallen. De cijfers over 2015–2020 staan wegens een trendbreuk in een andere tabel en zijn hier niet opgenomen."
+  },
+  {
+   "sleutel": "cbs_85098",
+   "naam": "Indicatoren jeugdzorg in natura; gemeenten",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85098NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-16",
+   "toelichting": "Vijf percentages per gemeente, met daarnaast het gemiddelde per grootteklasse van gemeenten, zodat gemeenten van dezelfde omvang te vergelijken zijn. Op 16 november 2026 heeft het CBS de percentages over 2025 gecorrigeerd: die waren te hoog door te lage bevolkingsaantallen."
+  },
+  {
+   "sleutel": "cbs_85097",
+   "naam": "Jeugdhulptrajecten in natura; verwijzer, regio (gemeente)",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85097NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-10-30",
+   "toelichting": "Trajecten jeugdhulp in natura naar verwijzer, met begin, duur en reden van beëindiging. Dit dashboard neemt het totaal over en per verwijzer alleen het aantal trajecten en het aantal begonnen trajecten."
+  },
+  {
+   "sleutel": "cbs_85094",
+   "naam": "Trajecten jeugdzorg in natura; regio (gemeente), op peildatum",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85094NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-10-30",
+   "toelichting": "De stand van lopende trajecten op 30 juni en 31 december, per vorm van jeugdzorg."
+  },
+  {
+   "sleutel": "cbs_gebieden",
+   "naam": "Gebieden in Nederland 2024",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85755NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2024-01-01",
+   "toelichting": "Welke gemeente in welke jeugdzorgregio valt. Dit is de indeling van het CBS; de werkelijke inkoopsamenwerking van een gemeente kan daarvan afwijken."
+  },
+  {
+   "sleutel": "cbs_nieuws_2025",
+   "naam": "Minder jongeren met jeugdzorg in 2025",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/nieuws/2026/18/minder-jongeren-met-jeugdzorg-in-2025",
+   "wijze": "handmatig",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-04-30",
+   "toelichting": "Het CBS-nieuwsbericht bij de voorlopige jaarcijfers 2025, met de kanttekening dat verschillen tussen gemeenten deels voortkomen uit hoe gemeenten de jeugdzorg organiseren."
+  },
+  {
+   "sleutel": "cbs_86454",
+   "naam": "Armoede van kinderen; persoons- en huishoudenskenmerken, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86454NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Aandeel kinderen tot 18 jaar in armoede en langdurig in armoede, per gemeente, vanaf 2018, volgens de herziene armoededefinitie."
+  },
+  {
+   "sleutel": "cbs_84780",
+   "naam": "Voortijdig schoolverlaters; geslacht, woonregio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/84780NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Jongeren van 12 tot 23 jaar die het onderwijs verlaten zonder startkwalificatie, per schooljaar en woongemeente. Percentages afgerond op hele procenten, aantallen op tientallen."
+  },
+  {
+   "sleutel": "cbs_85655",
+   "naam": "Verdachten; delict, leeftijd, geslacht en woongemeente",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85655NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Geregistreerde verdachten van misdrijven per 10.000 inwoners van de leeftijdsgroep, naar woongemeente. Dit dashboard neemt de groepen 12 tot 18 en 18 tot 23 jaar."
+  },
+  {
+   "sleutel": "duo_verzuim",
+   "naam": "Verzuim per gemeente, per provincie en landelijk",
+   "instantie": "Dienst Uitvoering Onderwijs (DUO)",
+   "url": "https://www.duo.nl/open_onderwijsdata/onderwijs-algemeen/verzuim/verzuim-gemeente.jsp",
+   "wijze": "download",
+   "licentie": "Open data van DUO, bronvermelding",
+   "toelichting": "Meldingen van relatief en absoluut verzuim die gemeenten per schooljaar aan DUO doorgeven, met het aantal leer- en kwalificatieplichtigen dat de gemeente opgeeft. Aantallen onder de 5 publiceert DUO niet. Dit dashboard rekent per 1.000 leerplichtigen met DUO's eigen noemer."
+  },
+  {
+   "sleutel": "ggd_jeugd",
+   "naam": "Leefstijl jongeren (middelbare scholieren 2e en 4e leerjaar); regio's, 2023 (Gezondheidsmonitor Jeugd)",
+   "instantie": "GGD'en, GGD GHOR Nederland en RIVM, gepubliceerd op de derden-StatLine van het CBS",
+   "url": "https://dataderden.cbs.nl/ODataApi/odata/20381NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Vragenlijstonderzoek onder leerlingen in klas 2 en 4 van het voortgezet onderwijs, per gemeente, GGD-regio en Nederland, met 95%-betrouwbaarheidsintervallen. Eens per vier jaar."
+  },
+  {
+   "sleutel": "ggd_jongvolwassenen",
+   "naam": "Gezondheidsmonitor Jongvolwassenen 2024; regio",
+   "instantie": "GGD'en, GGD GHOR Nederland en RIVM, gepubliceerd op de derden-StatLine van het CBS",
+   "url": "https://dataderden.cbs.nl/ODataApi/odata/50140NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Vragenlijstonderzoek onder jongvolwassenen van 16 tot 26 jaar, per gemeente, GGD-regio en Nederland, met 95%-betrouwbaarheidsintervallen."
+  }
+ ]
+}

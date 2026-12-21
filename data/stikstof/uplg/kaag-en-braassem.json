@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-12-01",
+    "gemeente": "Kaag en Braassem",
+    "provincie": "Zuid-Holland",
+    "programma": "ZH-PLG",
+    "bron_sleutel": "zhplg_kaarten",
+    "bron": "Provincie Zuid-Holland, open geodata: Zuid-Hollands Programma Landelijk Gebied (deel- en kerngebieden), NNN, Natuurbeheerplan 2027 en werkingsgebieden omgevingsbeleid",
+    "dienst": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
+    "viewer": "https://opendata.zuid-holland.nl/geonetwork/srv/dut/catalog.search#/home",
+    "toelichting": "Kaartlagen van het ZH-PLG binnen en rond de gemeente. Hectares landbouwgrond = BRP-percelen (peiljaar zie percelen) waarvan het zwaartepunt in de laag ligt; een orde van grootte, geen kadastrale oppervlakte.",
+    "let_op": "Zegt niets over wie de grond gebruikt of bezit."
+  },
+  "landbouwgrond_ha": 4233.7,
+  "lagen": [
+    {
+      "laag": "nnn",
+      "groep": "natuur",
+      "label": "Natuurnetwerk Nederland (NNN)",
+      "uitleg": "Het Natuurnetwerk Nederland zoals de provincie Zuid-Holland het begrenst.",
+      "laagnummer": "landelijk_gebied:NNN",
+      "features": 82,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 55.2,
+      "aandeel_landbouw": 0.013,
+      "onderverdelingen": [
+        {
+          "onderverdeling": null,
+          "ha_landbouw": 55.2
+        }
+      ]
+    },
+    {
+      "laag": "nnn_te_verwerven",
+      "groep": "natuur",
+      "label": "NNN — nog te verwerven of in te richten",
+      "uitleg": "Delen van het NNN die volgens de provincie nog verworven of ingericht moeten worden.",
+      "laagnummer": "landelijk_gebied:NNN_TE_VERWERVEN_IN_TE_RICHTEN",
+      "features": 7,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 2.2,
+      "aandeel_landbouw": 0.0005,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Te verwerven of in te richten",
+          "ha_landbouw": 2.2
+        }
+      ]
+    },
+    {
+      "laag": "weidevogel",
+      "groep": "natuur",
+      "label": "Belangrijk en kansrijk weidevogelgebied",
+      "uitleg": "Werkingsgebied uit het omgevingsbeleid van de provincie Zuid-Holland.",
+      "laagnummer": "omgevingsbeleid:BELANGRIJK_EN_KANSRIJK_WEIDEVOGELGEBIED",
+      "features": 60,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 1726.0,
+      "aandeel_landbouw": 0.4077,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Belangrijk weidevogelgebied",
+          "ha_landbouw": 1377.5
+        },
+        {
+          "onderverdeling": "Kansrijk weidevogelgebied",
+          "ha_landbouw": 348.6
+        }
+      ]
+    },
+    {
+      "laag": "agrarisch_zoekgebied",
+      "groep": "natuur",
+      "label": "Zoekgebied agrarisch natuurbeheer (Natuurbeheerplan 2027)",
+      "uitleg": "Waar agrarisch natuur- en landschapsbeheer (ANLb) volgens het Natuurbeheerplan 2027 kan.",
+      "laagnummer": "landelijk_gebied:NBP_2027_AGRARISCH_ZOEKGEBIED",
+      "features": 49,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 4176.8,
+      "aandeel_landbouw": 0.9866,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Dooradering",
+          "ha_landbouw": 4176.8
+        },
+        {
+          "onderverdeling": "Open akkerland",
+          "ha_landbouw": 699.4
+        },
+        {
+          "onderverdeling": "Open grasland",
+          "ha_landbouw": 2176.1
+        }
+      ]
+    },
+    {
+      "laag": "n2000_gevoelig",
+      "groep": "stikstof",
+      "label": "Natura 2000 — stikstofgevoelig",
+      "uitleg": "",
+      "laagnummer": "landelijk_gebied:NATURA2000_STIKSTOFGEVOELIG",
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "grondwaterbescherming",
+      "groep": "water",
+      "label": "Grondwaterbeschermingsgebied",
+      "uitleg": "Werkingsgebied uit het omgevingsbeleid: rond drinkwaterwinningen gelden extra regels.",
+      "laagnummer": "omgevingsbeleid:GRONDWATERBESCHERMINGSGEBIED",
+      "features": 0,
+      "raakt_landbouwgrond": false,
+      "ha_landbouw": 0,
+      "aandeel_landbouw": 0.0,
+      "onderverdelingen": []
+    },
+    {
+      "laag": "deelgebied",
+      "groep": "gebied",
+      "label": "ZH-PLG-deelgebied (gebiedsgerichte aanpak)",
+      "uitleg": "De deelgebieden van de gebiedsgerichte aanpak van het Zuid-Hollands Programma Landelijk Gebied.",
+      "laagnummer": "grenzen:ZHPLG_DEELGEBIEDEN",
+      "features": 4,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 4232.7,
+      "aandeel_landbouw": 0.9998,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Duin Horst en Weide",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Duin- en Bollenstreek",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Groene Hart Noord",
+          "ha_landbouw": 4232.7
+        },
+        {
+          "onderverdeling": "Nieuwkoopse Plassen en omgeving",
+          "ha_landbouw": 0
+        }
+      ]
+    },
+    {
+      "laag": "kerngebied",
+      "groep": "gebied",
+      "label": "ZH-PLG-kerngebied",
+      "uitleg": "De kerngebieden van het Zuid-Hollands Programma Landelijk Gebied.",
+      "laagnummer": "grenzen:ZHPLG_KERNGEBIEDEN",
+      "features": 2,
+      "raakt_landbouwgrond": true,
+      "ha_landbouw": 4232.7,
+      "aandeel_landbouw": 0.9998,
+      "onderverdelingen": [
+        {
+          "onderverdeling": "Kust en duinen",
+          "ha_landbouw": 0
+        },
+        {
+          "onderverdeling": "Veenweiden",
+          "ha_landbouw": 4232.7
+        }
+      ]
+    }
+  ]
+}

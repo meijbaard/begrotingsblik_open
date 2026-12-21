@@ -1,0 +1,21 @@
+{
+  "name": "Begrotingsblik",
+  "short_name": "Begrotingsblik",
+  "description": "Grip op gemeentelijke financiën.",
+  "icons": [
+    {
+      "src": "/assets/logo/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/logo/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ca8a04",
+  "background_color": "#fafaf9",
+  "display": "standalone",
+  "start_url": "/"
+}

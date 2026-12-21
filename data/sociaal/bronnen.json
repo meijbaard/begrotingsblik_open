@@ -1,0 +1,189 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-11-30",
+  "bron": "Handmatig bijgehouden bronregister",
+  "toelichting": "De vindplaatsen achter de cijfers in de domeinen Wmo, Afval, Inclusie, Gezondheid, Onderwijs, Vrije tijd, Wonen en Buitenruimte. Elke bronregel en elke duiding verwijst naar een sleutel hier.",
+  "let_op": "Dit bestand zegt wáár de data vandaan komt, niet welke data er al binnen is. cbs_iv3_gemeenten staat hier ook omdat de kosten per inwoner op deze pagina's uit de Iv3-laag komen; het is dezelfde regel als in data/iv3/bronnen.json."
+ },
+ "bronnen": [
+  {
+   "sleutel": "cbs_wmo",
+   "naam": "Wmo-cliënten en Wmo-voorzieningen; regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85896NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Inwoners met een Wmo-maatwerkvoorziening per type en leeftijd (85896NED), en stand, instroom en uitstroom van voorzieningen (86051NED), per gemeente vanaf 2017. Uit de Gemeentelijke Monitor Sociaal Domein: registraties die gemeenten aanleveren."
+  },
+  {
+   "sleutel": "cbs_wmo_uitgaven",
+   "naam": "Gemeentelijke uitgaven Wmo-maatwerkvoorzieningen; regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/84580NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Begrote en gerealiseerde uitgaven aan Wmo-maatwerkvoorzieningen per type, per gemeente, zoals de gemeente ze aan het CBS opgaf. Niet hetzelfde als de jaarrekening."
+  },
+  {
+   "sleutel": "cbs_afval",
+   "naam": "Huishoudelijk afval per gemeente per inwoner",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/83452NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Ingezameld huishoudelijk afval per soort, in kg per inwoner, per gemeente vanaf 2001. Opgave van de gemeenten aan het CBS; geen landelijk totaal in deze tabel."
+  },
+  {
+   "sleutel": "cbs_laag_inkomen",
+   "naam": "Laag en langdurig laag inkomen; huishoudenskenmerken, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86202NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Aandeel huishoudens onder de lage-inkomensgrens en onder 120% van het sociaal minimum, per gemeente, 2011–2024. Het laatste jaar is voorlopig en voor kleine gemeenten soms nog leeg."
+  },
+  {
+   "sleutel": "rivm_ggd_2024",
+   "naam": "Gezondheidsmonitor; bevolking 18 jaar of ouder, regio, 2024",
+   "instantie": "RIVM, GGD'en en CBS",
+   "url": "https://statline.rivm.nl/#/RIVM/nl/dataset/50142NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "De enquête zelf: per gemeente, GGD-regio en Nederland, met het 95%-betrouwbaarheidsinterval. Gezondheid, leefstijl, eenzaamheid, beperkingen, mantelzorg en vrijwilligerswerk."
+  },
+  {
+   "sleutel": "rivm_buurt",
+   "naam": "Gezondheid per wijk en buurt; 2012/2016/2020/2022/2024 (indeling 2024)",
+   "instantie": "RIVM",
+   "url": "https://statline.rivm.nl/#/RIVM/nl/dataset/50150NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Modelschatting van het RIVM per gemeente, wijk en buurt, op basis van de Gezondheidsmonitor en registergegevens. Levert de buurtkaart en het verloop sinds 2012. Een schatting, geen meting per buurt."
+  },
+  {
+   "sleutel": "cbs_nabijheid",
+   "naam": "Nabijheid voorzieningen; afstand locatie",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/80305ned",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Gemiddelde afstand over de weg tot huisarts, huisartsenpost, apotheek en ziekenhuis, per gemeente (80305ned, vanaf 2006) en per buurt (86134NED, 2024)."
+  },
+  {
+   "sleutel": "cbs_kwb",
+   "naam": "Kerncijfers wijken en buurten 2024",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85984NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "Per buurt: inwoners naar leeftijd, huishoudens en Wmo-cliënten per 1.000 inwoners. Kleine buurten krijgen geen cijfer."
+  },
+  {
+   "sleutel": "pdok_gemeenten",
+   "naam": "CBS Gebiedsindelingen 2025 (gemeenten, gegeneraliseerd)",
+   "instantie": "PDOK / CBS",
+   "url": "https://www.pdok.nl/introductie/-/article/cbs-gebiedsindelingen",
+   "wijze": "wfs",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "De gemeentegrenzen onder de regiokaarten."
+  },
+  {
+   "sleutel": "pdok_buurten",
+   "naam": "CBS Wijken en Buurten 2024",
+   "instantie": "PDOK / CBS",
+   "url": "https://www.pdok.nl/introductie/-/article/cbs-wijken-en-buurten",
+   "wijze": "wfs",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-11-30",
+   "toelichting": "De buurtgrenzen onder de buurtkaarten, indeling 2024, dezelfde indeling als de buurtcijfers."
+  },
+  {
+   "sleutel": "cbs_iv3_gemeenten",
+   "naam": "CBS dataderden — Gemeenten <jaar> onbewerkte Iv3-data",
+   "instantie": "CBS",
+   "url": "https://dataderden.cbs.nl/ODataCatalog/Tables?$filter=substringof('Gemeenten%20',Title)",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "toelichting": "Eén tabel per verslagjaar (2024: 45067NED) met de onbewerkte Iv3-leveringen van alle gemeenten: begroting, vier kwartalen en jaarrekening, per taakveld en categorie, in duizenden euro's. Elke levering wordt twee keer geplaatst: de 1e plaatsing 10 dagen na de inzendtermijn, de 2e plaatsing 70 dagen later met correcties. De pijplijn neemt per verslagsoort de 2e plaatsing als die er is. Het CBS bewerkt niets en staat niet in voor de kwaliteit; het zijn de eigen leveringen van de gemeenten."
+  },
+  {
+   "sleutel": "cbs_woningvoorraad",
+   "naam": "Voorraad woningen en niet-woningen; mutaties, gebruiksfunctie, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/81955NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Woningvoorraad op 1 januari en 31 december en nieuwbouw per jaar, per gemeente, uit de Basisregistratie Adressen en Gebouwen (BAG)."
+  },
+  {
+   "sleutel": "cbs_woningeigendom",
+   "naam": "Voorraad woningen; eigendom, type verhuurder, bewoning, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/86286NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Woningen naar eigendom: koop, huur van een corporatie, overige verhuurders, per gemeente op 1 januari."
+  },
+  {
+   "sleutel": "cbs_woz",
+   "naam": "Gemiddelde WOZ-waarde van woningen; eigendom, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85036NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Gemiddelde WOZ-waarde van woningen per gemeente, uit de Landelijke Voorziening WOZ."
+  },
+  {
+   "sleutel": "cbs_leerlingen",
+   "naam": "Leerlingen en studenten; onderwijssoort, woonregio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85701NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Leerlingen en studenten van basisonderwijs tot universiteit op 1 oktober, naar de gemeente waar ze wonen. Uit de registers van DUO."
+  },
+  {
+   "sleutel": "cbs_zonnestroom",
+   "naam": "Zonnestroom; vermogen en vermogensklasse, bedrijven en woningen, regio",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85005NED",
+   "wijze": "odata",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Installaties met zonnepanelen en hun vermogen per gemeente, bij woningen apart, uit de registratie bij de netbeheerders."
+  },
+  {
+   "sleutel": "duo_mbo",
+   "naam": "Mbo-studenten per instelling, naar woongemeente",
+   "instantie": "Dienst Uitvoering Onderwijs",
+   "url": "https://onderwijsdata.duo.nl/dataset/mbo-studenten-per-instelling",
+   "wijze": "csv",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-10",
+   "toelichting": "Mbo-studenten (bol en bbl) per instelling en plaats van de instelling, naar woongemeente, leeftijd en leerweg, op 1 oktober. DUO vervangt aantallen van 1 tot 4 door -1; die tellen hier niet mee."
+  },
+  {
+   "sleutel": "duo_po",
+   "naam": "Leerlingen po per vestiging, prognoses bo en sbo per vestiging, adressen basisonderwijs",
+   "instantie": "Dienst Uitvoering Onderwijs",
+   "url": "https://onderwijsdata.duo.nl/dataset/poleerlingen-v1",
+   "wijze": "csv",
+   "licentie": "CC BY 4.0",
+   "bijgewerkt": "2026-12-12",
+   "toelichting": "Leerlingen per basisschool op 1 oktober (poleerlingen), de prognose per school (wpoprognoses) en de gemeente waar de school staat (adressen_bo). DUO vervangt aantallen van 1 tot 4 door -1; die tellen niet mee."
+  }
+ ]
+}

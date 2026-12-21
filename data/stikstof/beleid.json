@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-27",
+    "bron": "Handmatig bijgehouden, op basis van kamerbrieven en provinciale besluiten",
+    "toelichting": "De beleidslijn achter het stikstofvraagstuk en het UPLG, als gedateerde feiten met status. Bedoeld om in een overleg te kunnen nazoeken wat vaststaat, wat is aangekondigd en wat nog in onderhandeling is.",
+    "let_op": "Alle items in dit bestand staan op controle 'samenvatting': ze zijn samengesteld uit berichtgeving en officiële samenvattingen, nog niet regel voor regel tegen de brontekst gelegd. Leg ze naast het originele stuk voordat je ze in een advies of raadsvoorstel gebruikt.",
+    "gemeenten": "Wat een item voor één gemeente betekent, staat in data/stikstof/beleid/<gemeente>.json (gevolg_gemeente per item-id) en vervangt daar de algemene tekst. Dit bestand noemt zelf geen gemeente."
+  },
+  "items": [
+    {
+      "id": "rijk-2026-03-27",
+      "datum": "2026-03-27",
+      "titel": "Kamerbrief samenhangende aanpak landbouw, natuur en stikstof",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "samenvatting": "Het kabinet zet de lijn uit voor een aanpak waarin landbouw, natuur en stikstof in samenhang worden opgepakt, gebouwd op zeven pijlers.",
+      "gevolg_gemeente": "Nog geen directe verplichting; wel het kader waarbinnen de provincie haar programma afmaakt.",
+      "bron": "kamerbrief_ve",
+      "url": "https://www.rijksoverheid.nl/documenten/2026/03/27/samenhangende-aanpak-landbouw-natuur-en-stikstof",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-04-23",
+      "datum": "2026-04-23",
+      "titel": "Kamerbrief stand van zaken uitwerking",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "samenvatting": "Tussenstand van de uitwerking van de samenhangende aanpak, in aanloop naar het pakket van juni.",
+      "bron": "kamerbrief_ve",
+      "url": "https://www.rijksoverheid.nl/documenten/kamerstukken/2026/04/23/kamerbriefstandvanzakenuitwerkingsamenhangendeaanpaklandbouwnatuurenstikstof",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-06-26",
+      "datum": "2026-06-26",
+      "titel": "Stikstofpakket kabinet — van KDW naar sectorale emissiedoelen",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "Het kabinet presenteert een samenhangend pakket om vergunningverlening stapsgewijs weer op gang te brengen. De centrale verschuiving: weg van wettelijke doelen gebaseerd op de kritische depositiewaarde, naar sectorale emissiereductiedoelen, in combinatie met natuurherstel, zonering rond kwetsbare Natura 2000-gebieden, bedrijfsspecifieke normen en een rekenkundige ondergrens. Het kabinet benadrukt dat het pakket alleen als geheel werkt.",
+      "gevolg_gemeente": "Als het pakket landt, verandert de grondslag waarop projecten worden getoetst. Voor woningbouw en infrastructuur is vooral de rekenkundige ondergrens en de zonering rond Natura 2000 van belang. Zolang de wetgeving niet rond is, verandert er in de vergunningpraktijk niets.",
+      "doelen": [
+        {
+          "omschrijving": "Minder ammoniakemissie uit de landbouw ten opzichte van 2019",
+          "waarde": "42–46%",
+          "jaar": 2035
+        }
+      ],
+      "bron": "kamerbrief_ve",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-06-26-onderhandeling",
+      "datum": "2026-06-26",
+      "titel": "Nog open in de coalitie: zones, grondgebondenheid, emissieplafonds en dierrechten",
+      "spoor": "rijk",
+      "status": "in_onderhandeling",
+      "samenvatting": "Over de zones rond Natura 2000-gebieden, de maatregelen binnen die zones, grondgebondenheid, emissieplafonds en uitbreiding van dierrechten wordt tussen de coalitiepartijen nog onderhandeld.",
+      "gevolg_gemeente": "Juist de onderdelen die ruimtelijk het meest ingrijpen voor het buitengebied liggen nog open. Plannen die op een specifieke zonering rekenen, staan op losse grond.",
+      "bron": "kamerbrief_ve",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-06-pasmelders",
+      "datum": "2026-06-01",
+      "titel": "Programma Maatwerk PAS-melders",
+      "spoor": "rijk",
+      "status": "vastgesteld",
+      "samenvatting": "Programma dat PAS-melders perspectief op legalisatie moet bieden, met een vaste route en termijnen. Door uitspraken van de Raad van State en de rechtbank Den Haag zijn de juridische mogelijkheden voor legalisatie op dit moment beperkt, vooral door het additionaliteitsvereiste.",
+      "gevolg_gemeente": "Gemeenten met PAS-melders in het buitengebied krijgen te maken met bedrijven die tegen deze termijnen aanlopen; de gemeente is doorgaans niet bevoegd gezag, maar wel eerste aanspreekpunt.",
+      "doelen": [
+        {
+          "omschrijving": "Aanleveren ontbrekende gegevens door PAS-melders",
+          "jaar": 2026,
+          "waarde": "uiterlijk 1 oktober 2026"
+        },
+        {
+          "omschrijving": "Provincies informeren bedrijven over de uitkomst van de verificatie",
+          "jaar": 2027,
+          "waarde": "uiterlijk 15 januari 2027"
+        },
+        {
+          "omschrijving": "PAS-melders leveren een plan van aanpak voor legalisatie",
+          "jaar": 2028,
+          "waarde": "vóór 1 maart 2028"
+        }
+      ],
+      "bron": "bij12_nda",
+      "url": "https://www.bij12.nl/onderwerp/stikstof/legalisatieprogramma-pas-meldingen/pas-melders/",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "prov-2025-10-31",
+      "datum": "2025-10-31",
+      "titel": "Ontwerp-UPLG 2026–2035 ter inzage",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Het ontwerp van het Utrechts Programma Landelijk Gebied gaat ter inzage; gemeenten, waterschappen en inwoners kunnen een zienswijze indienen.",
+      "gevolg_gemeente": "Het zienswijzemoment is geweest; wat de gemeente toen heeft ingebracht is de basis voor de eigen positie in de uitvoeringsfase.",
+      "bron": "uplg",
+      "url": "https://www.stateninformatie.provincie-utrecht.nl/Documenten/1-Ontwerp-Utrechts-Programma-Landelijk-Gebied-2026-2035.pdf",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "prov-2026-07-14",
+      "datum": "2026-07-14",
+      "titel": "UPLG 2026–2035 vastgesteld door Gedeputeerde Staten",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Het definitieve Utrechts Programma Landelijk Gebied is vastgesteld. Het programma werkt langs vier thema's — water en bodem, natuur, klimaat en landbouw — met de grootste urgentie bij natuurherstel in Natura 2000-gebieden en de doelen voor schoon water uit de Kaderrichtlijn Water. Het bevat een samenhangend maatregelpakket dat vergunningverlening in stappen mogelijk moet maken, en introduceert een Natuurherstelstrategie. Boeren kunnen op het eigen bedrijf kiezen met welke maatregelen zij hun emissie terugbrengen: voer- en managementmaatregelen, innovatie of extensivering.",
+      "gevolg_gemeente": "Dit is het kader waarbinnen de gebiedsprocessen in het Utrechtse buitengebied lopen. Voor de gemeente is relevant welke maatregelpakketten op haar grondgebied landen en welke rol zij in het gebiedsproces krijgt.",
+      "bron": "gs_duiding_2026",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "prov-2026-sturing",
+      "datum": "2026-07-14",
+      "titel": "Utrecht stuurt op ammoniakemissie per hectare, het rijk op fosfaatrechten",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Het UPLG normeert de hele bedrijfsemissie per hectare (42 kg NH₃/ha/jaar); het rijk normeert stal en mestopslag per fosfaatrecht (0,164 kg NH₃ en 92 kg CO₂-eq in 2035) plus 2,6 GVE/ha grondgebondenheid. GS zien praktische bezwaren: ongunstig voor kleinschalige melkveehouders, minder prikkel tot extensivering, niet door te voeren in een doelsturingsvergunning, en een bedrijf kan met drie of vier normen te maken krijgen.",
+      "gevolg_gemeente": "Voor bedrijven in het buitengebied kunnen twee normen naast elkaar komen te staan. Bij vragen van ondernemers is dit het punt waar de meeste verwarring ontstaat; het is ook het punt waarop provincie en rijk nog tot elkaar moeten komen.",
+      "bron": "gs_duiding_2026",
+      "controle": "brontekst"
+    },
+    {
+      "id": "prov-2026-11-omgevingsvisie",
+      "datum": "2026-11-19",
+      "titel": "Provinciale Staten stellen de gewijzigde Omgevingsverordening vast (UPLG-regels)",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Op 19 november 2026 hebben Provinciale Staten de gewijzigde Omgevingsverordening vastgesteld, en daarmee de normen uit het UPLG: een emissieplafond van 42 kg NH₃/ha/jaar voor grondgebonden veehouderij (als het reductiepad per 1-1-2029 onvoldoende is), emissieplafonds per dierplaats (bestaande stallen 80%, nieuwe 90–95% lager dan traditioneel), een stikstofreductiezone van 250 m rond zes Natura 2000-gebieden en een bemestingsverbod binnen het habitatrichtlijndeel.",
+      "gevolg_gemeente": "De regels gelden nu voor bedrijven. De 42 kg/ha-norm en de stalnormen gelden provinciebreed; de extra regels van de stikstofreductiezone alleen binnen 250 m rond zes Natura 2000-gebieden. Het UPLG werkt hiermee juridisch door in de ruimtelijke praktijk.",
+      "bron": "gs_duiding_2026",
+      "controle": "brontekst"
+    },
+    {
+      "id": "eu-krw-2027",
+      "datum": "2027-12-22",
+      "titel": "Einddatum Kaderrichtlijn Water",
+      "spoor": "europa",
+      "status": "vastgesteld",
+      "samenvatting": "Uiterlijk in 2027 moeten waterlichamen voldoen aan de doelen van de Kaderrichtlijn Water. In het UPLG staat deze opgave qua urgentie naast het natuurherstel.",
+      "gevolg_gemeente": "Raakt aan riolering, afkoppelen, erfafspoeling en het gemeentelijk rioleringsplan — posten die in de gemeentebegroting landen.",
+      "bron": "uplg",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-11-bedrijfsnormen",
+      "datum": "2026-12-03",
+      "titel": "Internetconsultatie: emissienormen per veehouderij (wijziging Omgevingsregeling)",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "Het kabinet wil dat er vanaf 2035 normen gelden voor wat een veehouderij maximaal mag uitstoten, voor ammoniak en voor broeikasgassen. Daarvoor wil het de Omgevingsregeling aanpassen; reageren op het voorstel kan tot 3 december 2026. Voor biologische en extensieve bedrijven wordt bekeken of aanpassingen of uitzonderingen nodig zijn. De normen houden rekening met wat technisch mogelijk is in stal en bedrijfsvoering.",
+      "gevolg_gemeente": "Geen gemeentelijke bevoegdheid, maar wel vragen van ondernemers: wat betekent een norm per bedrijf voor de stal die ik nu wil bouwen? De consultatie is ook het moment voor een gemeentelijke reactie als het buitengebied dat vraagt.",
+      "doelen": [
+        {
+          "omschrijving": "Normen voor maximale uitstoot van ammoniak en broeikasgassen per veehouderij",
+          "jaar": 2035,
+          "waarde": "vanaf 2035"
+        }
+      ],
+      "bron": "rijk_stikstofplannen",
+      "url": "https://www.internetconsultatie.nl/wijziging_or_milieuregels_veehouderijen/b1",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-11-grondgebonden",
+      "datum": "2026-11-27",
+      "titel": "Maximaal aantal koeien per hectare (grondgebonden melkveehouderij)",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "Het kabinet wil een maximumaantal koeien per hectare: volgens de duiding van GS een grondgebondenheidsnorm van 2,6 GVE per hectare in 2035. Melkveehouders kunnen samenwerken met akkerbouwers om aan de norm te voldoen.",
+      "gevolg_gemeente": "In een graslandgemeente raakt dit vrijwel elk melkveebedrijf. Meer grond nodig betekent druk op de grondmarkt in het buitengebied — ook op grond die de gemeente voor andere doelen op het oog heeft.",
+      "bron": "rijk_stikstofplannen",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-11-zones",
+      "datum": "2026-11-27",
+      "titel": "Zones rond Natura 2000 en kwetsbare watergebieden: strengere regels voor melkvee en akkerbouw",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "In en vlakbij kwetsbare natuur- en watergebieden wil het kabinet extra regels, met een volwaardig extensieve landbouw in de zones en gemiddeld 20 procentpunt extra emissiereductie. Voor Utrecht naar verwachting 500 m rond zeven gebieden en 1000 m rond Nieuwkoopse Plassen; publicatie januari 2027.",
+      "gevolg_gemeente": "Zolang er geen kaart is, valt niet te zeggen welke percelen in de gemeente erin vallen. Op de Landbouwkaart staan daarom de Natura 2000-grenzen, niet een zelfgetekende zone.",
+      "bron": "rijk_stikstofplannen",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "prov-2025-11-wur",
+      "datum": "2025-11-25",
+      "titel": "WUR-quickscan economische impact melkveehouderij, met oplegmemo GS",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Voor een gemiddeld melkveebedrijf per landschap rekent de WUR de kosten van de UPLG-maatregelen door, zonder compensatie. Beperkte mestaanwending in de overgangszone weegt het zwaarst. GS vullen aan met de regelingen die de kosten opvangen.",
+      "gevolg_gemeente": "De quickscan rekent per UPLG-landschap met een gemiddeld melkveebedrijf, zonder compensatie of subsidie. Welk landschap en welke bedragen voor deze gemeente gelden, staat op de pagina Gebiedsproces als de gemeente een eigen uitwerking heeft.",
+      "bron": "wur_quickscan",
+      "controle": "brontekst"
+    },
+    {
+      "id": "prov-2026-03-pels",
+      "datum": "2026-03-08",
+      "titel": "Juridisch advies Pels Rijcken over het UPLG",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Het UPLG is 'een programma met een goede borging' met afdwingbare maatregelen, maar mist per Natura 2000-gebied de ecologische onderbouwing van de noodzakelijke daling. Er is een aanzienlijk risico op nadeelcompensatie; een overgangstermijn van drie tot vijf jaar ligt voor de hand.",
+      "gevolg_gemeente": "Het advies gaat niet in op gemeenten. Wel relevant: handhavingsverzoeken blijven mogelijk, ook als het maatregelenpakket op orde is.",
+      "bron": "pels_rijcken",
+      "controle": "brontekst"
+    },
+    {
+      "id": "rijk-2027-01-zones",
+      "datum": "2027-01-31",
+      "titel": "Publicatie zonering rond Natura 2000 door het rijk",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "De precieze invulling van de zones per gebied wordt in januari 2027 gepubliceerd. Voor Utrecht naar verwachting 500 m rond onder meer Binnenveld, 1000 m rond Nieuwkoopse Plassen en De Haeck.",
+      "bron": "gs_duiding_2026",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "eu-2027-natuurplan",
+      "datum": "2027-06-30",
+      "titel": "Definitief Natuurplan (Natuurherstelverordening), verwacht rond de zomer van 2027",
+      "spoor": "europa",
+      "status": "voorgenomen",
+      "samenvatting": "Voor de natuurdoelen uit de Europese Natuurherstelverordening komt rond de zomer van 2027 meer duidelijkheid in het definitieve Natuurplan. Het UPLG anticipeert daarop via de VHR-opgaven.",
+      "gevolg_gemeente": "De natuurdoelen kunnen na 2027 worden aangescherpt; wat nu in het Natuurbeheerplan en het UPLG staat, is het vertrekpunt.",
+      "bron": "gs_duiding_2026",
+      "controle": "brontekst"
+    }
+  ],
+  "rollen": [
+    {
+      "partij": "Rijk (LVVN)",
+      "rol": "Stelsel en middelen",
+      "toelichting": "Stelt de wettelijke doelen en instrumenten vast en stelt middelen beschikbaar. Bepaalt de landelijke sturingskeuze."
+    },
+    {
+      "partij": "Provincie Utrecht",
+      "rol": "Regie op het gebied",
+      "toelichting": "Stelt het UPLG vast, voert de gebiedsprocessen, is bevoegd gezag voor natuurvergunningen en verankert maatregelen in de Omgevingsverordening."
+    },
+    {
+      "partij": "Waterschap",
+      "rol": "Water en bodem",
+      "toelichting": "Peilbeheer, waterkwaliteit en KRW-maatregelen; medeondertekenaar van gebiedsafspraken."
+    },
+    {
+      "partij": "Gemeente",
+      "rol": "Ruimtelijk en maatschappelijk",
+      "toelichting": "Bestemmingsplan/omgevingsplan, vergunningen voor bouwen en milieu buiten de natuurvergunning, en het gesprek met inwoners en ondernemers in het buitengebied. Geen bevoegd gezag voor stikstofdepositie."
+    }
+  ],
+  "middelen": [],
+  "uitleg": {
+    "kop": "Het UPLG in gewone taal",
+    "inleiding": "Voor wie niet dagelijks met stikstof bezig is: wat het UPLG is, waarom het er is, en wat het wel en niet regelt. Feiten met een datum staan in de tijdlijn hieronder, met hun status.",
+    "vragen": [
+      {
+        "vraag": "Wat is het UPLG?",
+        "antwoord": "Het Utrechts Programma Landelijk Gebied is het plan van de provincie Utrecht voor het buitengebied, voor 2026 tot en met 2035. Het legt vast hoe natuur, water, klimaat en landbouw samen verder moeten, en welke maatregelen daarvoor in welk gebied komen. Gedeputeerde Staten stelden het definitieve programma vast op 14 juli 2026.",
+        "bron": "uplg"
+      },
+      {
+        "vraag": "Waarom is het nodig?",
+        "antwoord": "Drie problemen tegelijk. Er komt te veel stikstof op kwetsbare natuur terecht, waardoor de natuur achteruitgaat en vergunningen voor boeren, bouwers en wegen vastlopen. Het water moet volgens Europese afspraken uiterlijk in 2027 schoon genoeg zijn. En het buitengebied moet bijdragen aan minder broeikasgassen, onder meer in veenweidegebied. Wie die drie los aanpakt, krijgt maatregelen die elkaar in de weg zitten; vandaar één programma.",
+        "bron": "uplg"
+      },
+      {
+        "vraag": "Moet een boer nu iets van het UPLG?",
+        "antwoord": "Sinds 19 november 2026 wel, voor een deel. Het UPLG zelf is een programma en bindt alleen de provincie. Maar Provinciale Staten hebben de normen ervan opgenomen in de Omgevingsverordening, en die geldt voor bedrijven: een plafond van 42 kg ammoniak per hectare voor grondgebonden veehouderij (als stok achter de deur vanaf het peilmoment 2029), normen voor stallen, en extra regels in de 250 m-zone rond zes Natura 2000-gebieden. Hóe een boer de uitstoot omlaag brengt, kiest hij zelf: met voer en management, met innovatie in de stal, of door te extensiveren.",
+        "bron": "uplg"
+      },
+      {
+        "vraag": "Hoe verhoudt het UPLG zich tot de plannen van het kabinet?",
+        "antwoord": "Het doel is hetzelfde: 46% minder ammoniak uit de landbouw in 2035 ten opzichte van 2019. De uitwerking verschilt. Utrecht normeert de hele bedrijfsemissie per hectare (42 kg) en kiest een zone van 250 m rond zes Natura 2000-gebieden. Het rijk wil een norm voor stal en mestopslag per fosfaatrecht, een maximum van 2,6 GVE per hectare en zones van 500 tot 1000 meter. Voor één bedrijf kunnen dat drie of vier normen worden; provincie en rijk moeten nog tot elkaar komen.",
+        "bron": "gs_duiding_2026"
+      },
+      {
+        "vraag": "Wat doet de gemeente?",
+        "antwoord": "De gemeente is géén bevoegd gezag voor stikstof; dat is de provincie. De gemeente gaat over het omgevingsplan — waar mag een stal staan, wat mag er op een erf na bedrijfsbeëindiging — en is voor veel ondernemers en inwoners het eerste aanspreekpunt. In het gebiedsproces zit de gemeente aan tafel naast provincie, waterschap en de sector.",
+        "bron": "uplg"
+      },
+      {
+        "vraag": "Wat staat vast en wat niet?",
+        "antwoord": "Vast staan het UPLG als programma (Gedeputeerde Staten, 14 juli 2026), de regels voor bedrijven in de Omgevingsverordening (Provinciale Staten, 19 november 2026: 42 kg ammoniak per hectare, de stalnormen, de 250 m-zone en het bemestingsverbod in Natura 2000) en de Europese einddatum voor schoon water (2027). Nog niet vast: de rijksnormen per bedrijf, de grondgebondenheidsnorm van 2,6 GVE/ha en de rijkszones rond Natura 2000. Gebruik in een raadsvoorstel alleen wat in de tijdlijn als 'vastgesteld' staat.",
+        "bron": "gs_duiding_2026"
+      }
+    ]
+  }
+}

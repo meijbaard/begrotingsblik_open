@@ -1,0 +1,13 @@
+{
+  "metadata": {
+    "gemeente": "woudenberg",
+    "gegenereerd_op": "2026-11-27",
+    "bron": "Handmatig bijgehouden, op basis van kamerbrieven en provinciale besluiten",
+    "toelichting": "Wat de items uit de stikstoftijdlijn (data/stikstof/beleid.json) voor Woudenberg betekenen. Per item-id vervangt de tekst hier het algemene 'gevolg_gemeente'; alleen bij Woudenberg getoond."
+  },
+  "gevolg_gemeente": {
+    "prov-2026-11-omgevingsvisie": "De regels gelden nu voor bedrijven. Woudenberg ligt niet in een stikstofreductiezone; de 42 kg/ha-norm en de stalnormen gelden wel provinciebreed. Het UPLG werkt hiermee juridisch door in de ruimtelijke praktijk.",
+    "rijk-2026-11-grondgebonden": "In een graslandgemeente als Woudenberg raakt dit vrijwel elk melkveebedrijf. Meer grond nodig betekent druk op de grondmarkt in het buitengebied.",
+    "prov-2025-11-wur": "Voor de Gelderse Vallei (waaronder Woudenberg): referentiebedrijf 78 koeien op 43 ha; de generieke ammoniaknorm kost circa € 9.900 per jaar, groenblauwe dooradering circa € 10.000 (zonder vergoeding)."
+  }
+}

@@ -1,0 +1,1401 @@
+{
+ "schema": "iv3-taakvelden/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-01",
+  "bron": "cbs_iv3_gemeenten",
+  "toelichting": "Codes en namen uit de dimensie TaakveldBalanspost van de CBS-tabellen 'Gemeenten <jaar> onbewerkte Iv3-data'. Sub-taakvelden (letters) verwijzen met 'ouder' naar het klassieke taakveld waar ze bij horen; de klassieke 53-indeling is ouder plus kinderen.",
+  "let_op": "Twee herindelingen van het sociaal domein. 2023: de zorgtaakvelden krijgen lettercodes (6.71a…6.82b) naast de oudercodes, die zelf een bedrag kunnen dragen — tel altijd ouder én kinderen. 2025: 6.2 en 6.6 vervallen en de zorgtaakvelden krijgen nieuwe codes (6.21…6.92, 'indeling': 2025), hier op de klassieke 53 afgebeeld. Daarbij is 6.91/6.92 (coördinatie en beleid WMO/Jeugd) naar 6.71/6.72 gerekend: een keuze, geen feit. Vergelijk binnen hoofdgroep 6 over 2024/2025 alleen het totaal, niet de losse taakvelden.",
+  "tabellen": {
+   "2017": "45038NED",
+   "2018": "45042NED",
+   "2019": "45046NED",
+   "2020": "45050NED",
+   "2021": "45054NED",
+   "2022": "45059NED",
+   "2023": "45063NED",
+   "2024": "45067NED",
+   "2025": "45071NED",
+   "2026": "45078NED"
+  },
+  "per_jaar": {
+   "2017": 53,
+   "2018": 53,
+   "2019": 53,
+   "2020": 53,
+   "2021": 53,
+   "2022": 53,
+   "2023": 71,
+   "2024": 71,
+   "2025": 69,
+   "2026": 69
+  }
+ },
+ "hoofdgroepen": {
+  "0": "Bestuur en ondersteuning",
+  "1": "Veiligheid",
+  "2": "Verkeer, vervoer en waterstaat",
+  "3": "Economie",
+  "4": "Onderwijs",
+  "5": "Sport, cultuur en recreatie",
+  "6": "Sociaal domein",
+  "7": "Volksgezondheid en milieu",
+  "8": "Volkshuisvesting, ruimtelijke ordening en stedelijke vernieuwing"
+ },
+ "klassiek": [
+  "0.1",
+  "0.2",
+  "0.3",
+  "0.4",
+  "0.5",
+  "0.61",
+  "0.62",
+  "0.63",
+  "0.64",
+  "0.7",
+  "0.8",
+  "0.9",
+  "0.10",
+  "0.11",
+  "1.1",
+  "1.2",
+  "2.1",
+  "2.2",
+  "2.3",
+  "2.4",
+  "2.5",
+  "3.1",
+  "3.2",
+  "3.3",
+  "3.4",
+  "4.1",
+  "4.2",
+  "4.3",
+  "5.1",
+  "5.2",
+  "5.3",
+  "5.4",
+  "5.5",
+  "5.6",
+  "5.7",
+  "6.1",
+  "6.2",
+  "6.3",
+  "6.4",
+  "6.5",
+  "6.6",
+  "6.71",
+  "6.72",
+  "6.81",
+  "6.82",
+  "7.1",
+  "7.2",
+  "7.3",
+  "7.4",
+  "7.5",
+  "8.1",
+  "8.2",
+  "8.3"
+ ],
+ "taakvelden": {
+  "0.1": {
+   "naam": "Bestuur",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.2": {
+   "naam": "Burgerzaken",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.3": {
+   "naam": "Beheer overige gebouwen en gronden",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.4": {
+   "naam": "Overhead",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.5": {
+   "naam": "Treasury",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.61": {
+   "naam": "OZB woningen",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.62": {
+   "naam": "OZB niet-woningen",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.63": {
+   "naam": "Parkeerbelasting",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.64": {
+   "naam": "Belastingen overig",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.7": {
+   "naam": "Algemene uitkeringen en overige uitkeringen gemeentefonds",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.8": {
+   "naam": "Overige baten en lasten",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.9": {
+   "naam": "Vennootschapsbelasting",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.10": {
+   "naam": "Mutaties reserves",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "0.11": {
+   "naam": "Resultaat van de rekening van baten en lasten",
+   "hoofdgroep": "0",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "1.1": {
+   "naam": "Crisisbeheersing en brandweer",
+   "hoofdgroep": "1",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "1.2": {
+   "naam": "Openbare orde en veiligheid",
+   "hoofdgroep": "1",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "2.1": {
+   "naam": "Verkeer en vervoer",
+   "hoofdgroep": "2",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "2.2": {
+   "naam": "Parkeren",
+   "hoofdgroep": "2",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "2.3": {
+   "naam": "Recreatieve havens",
+   "hoofdgroep": "2",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "2.4": {
+   "naam": "Economische havens en waterwegen",
+   "hoofdgroep": "2",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "2.5": {
+   "naam": "Openbaar vervoer",
+   "hoofdgroep": "2",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "3.1": {
+   "naam": "Economische ontwikkeling",
+   "hoofdgroep": "3",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "3.2": {
+   "naam": "Fysieke bedrijfsinfrastructuur",
+   "hoofdgroep": "3",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "3.3": {
+   "naam": "Bedrijvenloket en bedrijfsregelingen",
+   "hoofdgroep": "3",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "3.4": {
+   "naam": "Economische promotie",
+   "hoofdgroep": "3",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "4.1": {
+   "naam": "Openbaar basisonderwijs",
+   "hoofdgroep": "4",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "4.2": {
+   "naam": "Onderwijshuisvesting",
+   "hoofdgroep": "4",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "4.3": {
+   "naam": "Onderwijsbeleid en leerlingzaken",
+   "hoofdgroep": "4",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.1": {
+   "naam": "Sportbeleid en activering",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.2": {
+   "naam": "Sportaccommodaties",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.3": {
+   "naam": "Cultuurpresentatie, cultuurproductie en cultuurparticipatie",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.4": {
+   "naam": "Musea",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.5": {
+   "naam": "Cultureel erfgoed",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.6": {
+   "naam": "Media",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "5.7": {
+   "naam": "Openbaar groen en (openlucht) recreatie",
+   "hoofdgroep": "5",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.1": {
+   "naam": "Samenkracht en burgerparticipatie",
+   "hoofdgroep": "6",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.2": {
+   "naam": "Wijkteams",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "6.3": {
+   "naam": "Inkomensregelingen",
+   "hoofdgroep": "6",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.4": {
+   "naam": "WSW en beschut werk",
+   "hoofdgroep": "6",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.5": {
+   "naam": "Arbeidsparticipatie",
+   "hoofdgroep": "6",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.6": {
+   "naam": "Maatwerkvoorziening (WMO)",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "6.71": {
+   "naam": "Maatwerkdienstverlening 18+",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "6.72": {
+   "naam": "Maatwerkdienstverlening 18-",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "6.81": {
+   "naam": "Geëscaleerde zorg 18+",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "6.82": {
+   "naam": "Geëscaleerde zorg 18-",
+   "hoofdgroep": "6",
+   "geldig_tot": 2024,
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+   ]
+  },
+  "7.1": {
+   "naam": "Volksgezondheid",
+   "hoofdgroep": "7",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "7.2": {
+   "naam": "Riolering",
+   "hoofdgroep": "7",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "7.3": {
+   "naam": "Afval",
+   "hoofdgroep": "7",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "7.4": {
+   "naam": "Milieubeheer",
+   "hoofdgroep": "7",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "7.5": {
+   "naam": "Begraafplaatsen en crematoria",
+   "hoofdgroep": "7",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "8.1": {
+   "naam": "Ruimte en leefomgeving",
+   "hoofdgroep": "8",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "8.2": {
+   "naam": "Grondexploitatie (niet-bedrijventerreinen)",
+   "hoofdgroep": "8",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "8.3": {
+   "naam": "Wonen en bouwen",
+   "hoofdgroep": "8",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ]
+  },
+  "6.71a": {
+   "naam": "Huishoudelijke hulp (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.71b": {
+   "naam": "Begeleiding (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.71c": {
+   "naam": "Dagbesteding (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.71d": {
+   "naam": "Overige maatwerkarrangementen (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.72a": {
+   "naam": "Jeugdhulp begeleiding",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.72b": {
+   "naam": "Jeugdhulp behandeling",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.72c": {
+   "naam": "Jeugdhulp dagbesteding",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.72d": {
+   "naam": "Jeugdhulp zonder verblijf overig",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.73a": {
+   "naam": "Pleegzorg",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.73b": {
+   "naam": "Gezinsgericht",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.73c": {
+   "naam": "Jeugdhulp met verblijf overig",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.74a": {
+   "naam": "Jeugd behandeling GGZ zonder verblijf",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.74b": {
+   "naam": "Jeugdhulp crisis/LTA/GGZ-verblijf",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.74c": {
+   "naam": "Gesloten plaatsing",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.81a": {
+   "naam": "Beschermd wonen (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.81",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.81b": {
+   "naam": "Maatschappelijke- en vrouwenopvang",
+   "hoofdgroep": "6",
+   "ouder": "6.81",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.82a": {
+   "naam": "Jeugdbescherming",
+   "hoofdgroep": "6",
+   "ouder": "6.82",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.82b": {
+   "naam": "Jeugdreclassering",
+   "hoofdgroep": "6",
+   "ouder": "6.82",
+   "indeling": 2023,
+   "geldig_vanaf": 2023,
+   "geldig_tot": 2024,
+   "jaren": [
+    2023,
+    2024
+   ]
+  },
+  "6.21": {
+   "naam": "Toegang en eerstelijnsvoorzieningen WMO",
+   "hoofdgroep": "6",
+   "ouder": "6.2",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.22": {
+   "naam": "Toegang en eerstelijnsvoorzieningen Jeugd",
+   "hoofdgroep": "6",
+   "ouder": "6.2",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.23": {
+   "naam": "Toegang en eerstelijnsvoorzieningen Integraal",
+   "hoofdgroep": "6",
+   "ouder": "6.2",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.60": {
+   "naam": "Hulpmiddelen en diensten (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.6",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.711": {
+   "naam": "Huishoudelijke hulp (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.712": {
+   "naam": "Begeleiding (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.713": {
+   "naam": "Dagbesteding (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.714": {
+   "naam": "Overige maatwerkarrangementen (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.751": {
+   "naam": "Jeugdhulp ambulant lokaal",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.752": {
+   "naam": "Jeugdhulp ambulant regionaal",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.753": {
+   "naam": "Jeugdhulp ambulant landelijk",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.761": {
+   "naam": "Jeugdhulp met verblijf lokaal",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.762": {
+   "naam": "Jeugdhulp met verblijf regionaal",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.763": {
+   "naam": "Jeugdhulp met verblijf landelijk",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.791": {
+   "naam": "PGB WMO",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.792": {
+   "naam": "PGB Jeugd",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.811": {
+   "naam": "Beschermd wonen (WMO)",
+   "hoofdgroep": "6",
+   "ouder": "6.81",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.812": {
+   "naam": "Maatschappelijke- en vrouwenopvang",
+   "hoofdgroep": "6",
+   "ouder": "6.81",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.821": {
+   "naam": "Jeugdbescherming",
+   "hoofdgroep": "6",
+   "ouder": "6.82",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.822": {
+   "naam": "Jeugdreclassering",
+   "hoofdgroep": "6",
+   "ouder": "6.82",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.91": {
+   "naam": "Coördinatie en beleid WMO",
+   "hoofdgroep": "6",
+   "ouder": "6.71",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  },
+  "6.92": {
+   "naam": "Coördinatie en beleid Jeugd",
+   "hoofdgroep": "6",
+   "ouder": "6.72",
+   "indeling": 2025,
+   "geldig_vanaf": 2025,
+   "jaren": [
+    2025,
+    2026
+   ]
+  }
+ }
+}

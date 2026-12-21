@@ -1,0 +1,1288 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-08-25",
+    "monitorversie": "M25",
+    "bron": "RIVM/AERIUS open data (depositie en habitatvlakken) en PDOK (gebiedsgrenzen)",
+    "toelichting": "Depositie per Natura 2000-gebied, samengevat uit de AERIUS-hexagonen en de habitatvlakken daarbinnen. De KDW is die van het meest gevoelige habitattype in het gebied; het aandeel overbelast areaal legt elk habitatvlak tegen zijn eigen KDW.",
+    "let_op": "Cijfers uit verschillende AERIUS-versies horen niet in één reeks: een nieuwe versie herrekent ook de historie. Voeg een jaar dus toe met de versie erbij, en overschrijf een bestaande reeks niet met een nieuwe jaargang.",
+    "zichtjaren_bron": "RIVM stikstofdashboard (dash:nitro)",
+    "zichtjaren_scenarios": [
+      "20",
+      "22"
+    ],
+    "buitenland_bron": "RIVM stikstofdashboard via https://data.rivm.nl/geo/wfs",
+    "buitenland_peiljaar": "2026"
+  },
+  "gebieden": [
+    {
+      "id": "binnenveld",
+      "naam": "Binnenveld",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 786,
+      "kdw_habitattype": "Blauwgraslanden",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1422,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1286,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1323,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1307,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1097,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 1011,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 938,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.8466,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 58 habitatvlakken in 42 hexagonen, samen 13.2 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Utrecht",
+      "buitenland": {
+        "totaal": 96.13,
+        "per_land": {
+          "België": 61.8,
+          "Duitsland": 34.33
+        },
+        "per_sector": {
+          "Landbouw": 62.07,
+          "Industrie": 18.22,
+          "Wegverkeer": 12.69,
+          "Overig": 3.14
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "botshol",
+      "naam": "Botshol",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 500,
+      "kdw_habitattype": "Overgangs- en trilvenen (veenmosrietlanden)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1215,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1182,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1141,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1130,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 984,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 912,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 856,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.6375,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 295 habitatvlakken in 198 hexagonen, samen 63.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Utrecht",
+      "buitenland": {
+        "totaal": 60.45,
+        "per_land": {
+          "België": 42.76,
+          "Duitsland": 17.69
+        },
+        "per_sector": {
+          "Landbouw": 36.04,
+          "Industrie": 13.86,
+          "Wegverkeer": 8.67,
+          "Overig": 1.88
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "kaag-en-braassem",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "broekvelden-vettenbroek-polder-stein",
+      "naam": "Broekvelden, Vettenbroek & Polder Stein",
+      "provincies": [
+        "Zuid-Holland"
+      ],
+      "gemeenten": [],
+      "kdw": 1571,
+      "kdw_habitattype": "Glanshaver- en vossenstaarthooilanden (grote vossenstaart)",
+      "depositie": [
+        {
+          "jaar": 2024,
+          "waarde": 1141,
+          "versie": "opendata-2026-12"
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.0,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 1 habitatvlakken in 1 hexagonen, samen 0.0 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "omgeving": [
+        "kaag-en-braassem"
+      ],
+      "bevoegd_gezag": "Provincie Zuid-Holland",
+      "buitenland": {
+        "totaal": 27.94,
+        "per_land": {
+          "België": 22.24,
+          "Duitsland": 5.71
+        },
+        "per_sector": {
+          "Landbouw": 18.98,
+          "Industrie": 6.51,
+          "Wegverkeer": 1.85,
+          "Overig": 0.6
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      }
+    },
+    {
+      "id": "coepelduynen",
+      "naam": "Coepelduynen",
+      "provincies": [
+        "Zuid-Holland"
+      ],
+      "gemeenten": [],
+      "kdw": 1071,
+      "kdw_habitattype": "Grijze duinen (kalkrijk)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 867,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 818,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2024,
+          "waarde": 747,
+          "versie": "opendata-2026-12"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 802,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 716,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 662,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 621,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.0081,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 459 habitatvlakken in 240 hexagonen, samen 170.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "omgeving": [
+        "kaag-en-braassem"
+      ],
+      "bevoegd_gezag": "Provincie Zuid-Holland",
+      "buitenland": {
+        "totaal": 49.75,
+        "per_land": {
+          "België": 36.41,
+          "Duitsland": 13.34
+        },
+        "per_sector": {
+          "Landbouw": 29.28,
+          "Industrie": 11.52,
+          "Wegverkeer": 7.42,
+          "Overig": 1.54
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      }
+    },
+    {
+      "id": "kennemerland-zuid",
+      "naam": "Kennemerland-Zuid",
+      "provincies": [
+        "Zuid-Holland"
+      ],
+      "gemeenten": [],
+      "kdw": 786,
+      "kdw_habitattype": "Grijze duinen (heischraal)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1055,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 991,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2024,
+          "waarde": 934,
+          "versie": "opendata-2026-12"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 974,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 863,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 802,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 753,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.1965,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 25922 habitatvlakken in 8634 hexagonen, samen 9293.0 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "omgeving": [
+        "kaag-en-braassem"
+      ],
+      "bevoegd_gezag": "Provincie Noord-Holland",
+      "buitenland": {
+        "totaal": 53.26,
+        "per_land": {
+          "België": 37.02,
+          "Duitsland": 16.24
+        },
+        "per_sector": {
+          "Landbouw": 31.27,
+          "Industrie": 12.22,
+          "Wegverkeer": 8.07,
+          "Overig": 1.7
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      }
+    },
+    {
+      "id": "kolland-overlangbroek",
+      "naam": "Kolland & Overlangbroek",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 1857,
+      "kdw_habitattype": "Vochtige alluviale bossen (beekbegeleidende bossen)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1644,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1657,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1538,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1549,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1344,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 1261,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 1190,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.1223,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 121 habitatvlakken in 121 hexagonen, samen 51.6 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Utrecht",
+      "buitenland": {
+        "totaal": 104.55,
+        "per_land": {
+          "België": 72.62,
+          "Duitsland": 31.93
+        },
+        "per_sector": {
+          "Landbouw": 67.25,
+          "Industrie": 20.23,
+          "Wegverkeer": 13.73,
+          "Overig": 3.34
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "meijendel-berkheide",
+      "naam": "Meijendel & Berkheide",
+      "provincies": [
+        "Zuid-Holland"
+      ],
+      "gemeenten": [],
+      "kdw": 929,
+      "kdw_habitattype": "Grijze duinen (kalkarm)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1055,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 992,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2024,
+          "waarde": 941,
+          "versie": "opendata-2026-12"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 974,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 864,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 801,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 749,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.2012,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 10015 habitatvlakken in 3012 hexagonen, samen 2906.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "omgeving": [
+        "kaag-en-braassem"
+      ],
+      "bevoegd_gezag": "Provincie Zuid-Holland",
+      "buitenland": {
+        "totaal": 61.54,
+        "per_land": {
+          "België": 46.01,
+          "Duitsland": 15.52
+        },
+        "per_sector": {
+          "Landbouw": 36.89,
+          "Industrie": 13.67,
+          "Wegverkeer": 9.1,
+          "Overig": 1.88
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      }
+    },
+    {
+      "id": "naardermeer",
+      "naam": "Naardermeer",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 500,
+      "kdw_habitattype": "Zwakgebufferde vennen",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1293,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1173,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1215,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1202,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1049,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 968,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 905,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.181,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 1482 habitatvlakken in 636 hexagonen, samen 496.2 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Noord-Holland",
+      "buitenland": {
+        "totaal": 68.27,
+        "per_land": {
+          "België": 45.91,
+          "Duitsland": 22.36
+        },
+        "per_sector": {
+          "Landbouw": 41.29,
+          "Industrie": 15.15,
+          "Wegverkeer": 9.65,
+          "Overig": 2.17
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "nieuwkoopse-plassen-de-haeck",
+      "naam": "Nieuwkoopse Plassen & De Haeck",
+      "provincies": [
+        "Zuid-Holland"
+      ],
+      "gemeenten": [
+        "woerden"
+      ],
+      "kdw": 500,
+      "kdw_habitattype": "Vochtige heiden (laagveengebied)",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1122,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1052,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2024,
+          "waarde": 1003,
+          "versie": "opendata-2026-12"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1041,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 906,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 840,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 789,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.595,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 1822 habitatvlakken in 1089 hexagonen, samen 386.4 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "omgeving": [
+        "kaag-en-braassem"
+      ],
+      "bevoegd_gezag": "Provincie Zuid-Holland",
+      "buitenland": {
+        "totaal": 62.76,
+        "per_land": {
+          "België": 46.7,
+          "Duitsland": 16.07
+        },
+        "per_sector": {
+          "Landbouw": 37.45,
+          "Industrie": 14.59,
+          "Wegverkeer": 8.82,
+          "Overig": 1.9
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      }
+    },
+    {
+      "id": "oostelijke-vechtplassen",
+      "naam": "Oostelijke Vechtplassen",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [
+        "de-bilt"
+      ],
+      "kdw": 500,
+      "kdw_habitattype": "Kranswierwateren",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1191,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1098,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1117,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1108,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 965,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 890,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 834,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.0585,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 6491 habitatvlakken in 3724 hexagonen, samen 1710.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Noord-Holland",
+      "buitenland": {
+        "totaal": 68.02,
+        "per_land": {
+          "België": 47.41,
+          "Duitsland": 20.62
+        },
+        "per_sector": {
+          "Landbouw": 41.32,
+          "Industrie": 15.11,
+          "Wegverkeer": 9.46,
+          "Overig": 2.13
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "rijntakken",
+      "naam": "Rijntakken",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 1286,
+      "kdw_habitattype": "Dotterbloemgrasland van veen en klei",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1260,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1150,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1172,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1169,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1003,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 930,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 876,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.033,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 547 habitatvlakken in 451 hexagonen, samen 176.1 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Gelderland",
+      "buitenland": {
+        "totaal": 144.89,
+        "per_land": {
+          "Duitsland": 87.88,
+          "België": 57.01
+        },
+        "per_sector": {
+          "Landbouw": 108.28,
+          "Industrie": 17.43,
+          "Wegverkeer": 14.89,
+          "Overig": 4.29
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "uiterwaarden-lek",
+      "naam": "Uiterwaarden Lek",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 1286,
+      "kdw_habitattype": "Stroomdalgraslanden",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1288,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1175,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1202,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1212,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1044,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 972,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 917,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.0181,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 99 habitatvlakken in 63 hexagonen, samen 25.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Utrecht",
+      "buitenland": {
+        "totaal": 84.31,
+        "per_land": {
+          "België": 66.68,
+          "Duitsland": 17.63
+        },
+        "per_sector": {
+          "Landbouw": 52.65,
+          "Industrie": 18.35,
+          "Wegverkeer": 10.87,
+          "Overig": 2.44
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "veluwe",
+      "naam": "Veluwe",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 500,
+      "kdw_habitattype": "Zwakgebufferde vennen",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1776,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1830,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1657,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1635,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1390,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 1296,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 1206,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.9982,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 30475 habitatvlakken in 18243 hexagonen, samen 15643.4 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Gelderland",
+      "buitenland": {
+        "totaal": 139.72,
+        "per_land": {
+          "Duitsland": 76.4,
+          "België": 63.32
+        },
+        "per_sector": {
+          "Landbouw": 98.14,
+          "Industrie": 20.4,
+          "Wegverkeer": 16.69,
+          "Overig": 4.5
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    },
+    {
+      "id": "zouweboezem",
+      "naam": "Zouweboezem",
+      "provincies": [
+        "Utrecht"
+      ],
+      "gemeenten": [],
+      "kdw": 786,
+      "kdw_habitattype": "Blauwgraslanden",
+      "depositie": [
+        {
+          "jaar": 2020,
+          "waarde": 1436,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1386,
+          "versie": "M25"
+        },
+        {
+          "jaar": 2023,
+          "waarde": 1348,
+          "versie": "dashboard-s20"
+        },
+        {
+          "jaar": 2025,
+          "waarde": 1360,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2030,
+          "waarde": 1175,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2035,
+          "waarde": 1099,
+          "versie": "dashboard-s22",
+          "prognose": true
+        },
+        {
+          "jaar": 2040,
+          "waarde": 1037,
+          "versie": "dashboard-s22",
+          "prognose": true
+        }
+      ],
+      "overbelast_pct": {
+        "waarde": 0.1517,
+        "duiding": {
+          "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
+          "hoe": "Berekend met AERIUS (M25): 61 habitatvlakken in 59 hexagonen, samen 21.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2023",
+          "bron": "aerius_depositie",
+          "eenheid": "aandeel (0–1)",
+          "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
+        }
+      },
+      "bevoegd_gezag": "Provincie Utrecht",
+      "buitenland": {
+        "totaal": 95.59,
+        "per_land": {
+          "België": 74.94,
+          "Duitsland": 20.65
+        },
+        "per_sector": {
+          "Landbouw": 59.52,
+          "Industrie": 20.71,
+          "Wegverkeer": 12.53,
+          "Overig": 2.83
+        },
+        "duiding": {
+          "wat": "De bijdrage van buitenlandse bronnen aan de stikstofdepositie op dit gebied, uitgesplitst naar bronland en sector.",
+          "hoe": "Berekend door het RIVM en hier opgeteld over alle buitenlandse broncellen. Elke broncel levert een gemiddelde bijdrage over de receptoren van dit gebied; die bijdragen tellen op. Gemodelleerd, geen meting.",
+          "peildatum": "2026",
+          "bron": "clo_depositie",
+          "eenheid": "mol N/ha/jaar",
+          "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
+        }
+      },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ]
+    }
+  ]
+}

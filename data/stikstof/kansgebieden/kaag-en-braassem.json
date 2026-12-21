@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-12-03",
+    "gemeente": "Kaag en Braassem",
+    "bron": "Eigen analyse op de ZH-PLG-kaarten van de provincie Zuid-Holland en de BRP-gewaspercelen (RVO, via PDOK)",
+    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Kaag en Braassem, Aalsmeer, Alphen aan den Rijn, Haarlemmermeer, Leiderdorp, Nieuwkoop, Teylingen, Uithoorn. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+    "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Zuid-Holland (Aalsmeer (Noord-Holland), Haarlemmermeer (Noord-Holland), Uithoorn (Noord-Holland)) bestaan de ZH-PLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
+  },
+  "methode": {
+    "cel_m": 500,
+    "raster": {
+      "crs": "EPSG:28992",
+      "oorsprong_rd": [
+        0,
+        0
+      ],
+      "cel_m": 500,
+      "uitleg": "Cel (i, j) beslaat RD x 500·i tot 500·(i+1) en y 500·j tot 500·(j+1), onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
+      "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
+    },
+    "min_landbouw_ha": 2.0,
+    "min_opgaven": 3,
+    "min_eigen_ha": 5.0,
+    "min_deelbaar_ha": 40.0,
+    "opgaven": {
+      "nnn": "Natuurnetwerk (NNN)",
+      "nnn_te_verwerven": "NNN nog te verwerven of in te richten",
+      "weidevogel": "Belangrijk en kansrijk weidevogelgebied",
+      "drinkwater": "Drinkwaterbescherming"
+    },
+    "niet_meegeteld": [
+      "Zoekgebied agrarisch natuurbeheer (beslaat vrijwel alle landbouwgrond)",
+      "ZH-PLG deel- en kerngebieden (een indeling, geen opgave)",
+      "Natura 2000 stikstofgevoelig (niet in de set)"
+    ]
+  },
+  "regio": [
+    {
+      "slug": "kaag-en-braassem",
+      "naam": "Kaag en Braassem",
+      "uplg": true
+    },
+    {
+      "slug": "aalsmeer",
+      "naam": "Aalsmeer",
+      "uplg": false
+    },
+    {
+      "slug": "alphen-aan-den-rijn",
+      "naam": "Alphen aan den Rijn",
+      "uplg": true
+    },
+    {
+      "slug": "haarlemmermeer",
+      "naam": "Haarlemmermeer",
+      "uplg": false
+    },
+    {
+      "slug": "leiderdorp",
+      "naam": "Leiderdorp",
+      "uplg": true
+    },
+    {
+      "slug": "nieuwkoop",
+      "naam": "Nieuwkoop",
+      "uplg": true
+    },
+    {
+      "slug": "teylingen",
+      "naam": "Teylingen",
+      "uplg": true
+    },
+    {
+      "slug": "uithoorn",
+      "naam": "Uithoorn",
+      "uplg": false
+    }
+  ],
+  "gebieden": []
+}

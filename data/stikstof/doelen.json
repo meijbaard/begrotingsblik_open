@@ -1,0 +1,455 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-27",
+    "bron": "Memo GS 14-07-2026 (duiding UPLG en Kamerbrief), WUR-quickscan en oplegmemo, rijksthemapagina stikstofplannen (27-11-2026)",
+    "toelichting": "Welke doelen en regels raken welke soort grond, welk bedrijf en welk gebied. Een doel met een kaartlaag geldt alleen binnen die UPLG-laag; de kaart toont het dan alleen bij een perceel dat erin ligt. Rijksdoelen gelden per sector of per bedrijf.",
+    "let_op": "De UPLG-normen zijn op 19-11-2026 met de Omgevingsverordening vastgesteld door Provinciale Staten, ongewijzigd ten opzichte van het UPLG. Cijfers uit de WUR-quickscan gaan uit van het ontwerp-UPLG (40 kg/ha)."
+  },
+  "bedrijfstypen": {
+    "melkvee": "Melkveehouderij",
+    "intensief": "Intensieve veehouderij (varkens, pluimvee, kalveren)",
+    "akkerbouw": "Akkerbouw",
+    "alle": "Alle landbouwbedrijven",
+    "natuurbeheerder": "Natuurbeheerders en grondeigenaren"
+  },
+  "doelen": [
+    {
+      "id": "uplg-generiek-46",
+      "spoor": "provincie",
+      "wat": "Minder ammoniakuitstoot uit de landbouw, provinciebreed ('de deken')",
+      "waarde": "46% minder in 2035 t.o.v. 2019",
+      "jaar": 2035,
+      "niveau": "sector",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "Het generieke spoor van het UPLG. Volgens GS komt de benodigde stikstofreductie voor de natuur 'in belangrijke mate' uit deze deken, niet uit zones.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 1 en 3",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-42kg",
+      "spoor": "provincie",
+      "wat": "Emissieplafond ammoniak voor grondgebonden veehouderij (hele bedrijfsemissie)",
+      "waarde": "42 kg NH₃/ha/jaar",
+      "jaar": 2029,
+      "niveau": "bedrijf",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "'Stok achter de deur': gaat pas in als het reductiepad op 1 januari 2029 of daarna onvoldoende gehaald wordt. Halen via voer- en managementmaatregelen, gemonitord met de KringloopWijzer. In het ontwerp en in de WUR-quickscan was dit 40 kg.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 1",
+      "beleid": "prov-2026-11-omgevingsvisie",
+      "controle": "brontekst"
+    },
+    {
+      "id": "uplg-stallen",
+      "spoor": "provincie",
+      "wat": "Emissieplafond per dierplaats voor niet-grondgebonden veehouderij",
+      "waarde": "bestaand 80%, nieuw 90–95% lager dan traditioneel",
+      "jaar": null,
+      "niveau": "bedrijf",
+      "grond": [],
+      "bedrijven": [
+        "intensief"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "Stalinnovatie met de beste beschikbare techniek. Pels Rijcken wijst erop dat de verordening de techniek niet voorschrijft, wat tot handhavingsdiscussies kan leiden.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 1",
+      "beleid": "prov-2026-11-omgevingsvisie",
+      "controle": "brontekst"
+    },
+    {
+      "id": "uplg-zone-250",
+      "spoor": "provincie",
+      "wat": "Stikstofreductiezone 250 m: beperkte mestaanwending",
+      "waarde": "max. 100 kg N/ha/jaar dierlijke mest, geen kunstmest",
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee",
+        "akkerbouw"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "stikstofreductiezone",
+      "uitleg": "Rond zes stikstofgevoelige Natura 2000-gebieden (o.a. Binnenveld). Alternatief: emissiefactor 17 kg/ha bij uitrijden. Normen vanaf januari 2027, met compensatie via afwaardering van grond.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2",
+      "beleid": "prov-2026-11-omgevingsvisie",
+      "controle": "brontekst"
+    },
+    {
+      "id": "uplg-bemestingsverbod",
+      "spoor": "provincie",
+      "wat": "Bemestingsverbod binnen Natura 2000 (habitatrichtlijndeel)",
+      "waarde": null,
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland",
+        "Natuurterrein"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "stikstofexclusie",
+      "uitleg": "Alleen afwijken als een natuurdoel bemesting nodig maakt. Pels Rijcken: risico op nadeelcompensatie, overweeg verwerving in plaats van regel.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-maatwerk",
+      "spoor": "provincie",
+      "wat": "Maatwerk voor bedrijven met een groot aandeel in de depositie op een nabij Natura 2000-gebied",
+      "waarde": "circa 50 bedrijven, vanaf begin 2027",
+      "jaar": 2027,
+      "niveau": "bedrijf",
+      "grond": [],
+      "bedrijven": [
+        "melkvee",
+        "intensief"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "Verduurzamen, omschakelen, verplaatsen of beëindigen. Welke bedrijven dat zijn, staat hier bewust niet.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2; aantal: Pels Rijcken p. 8",
+      "controle": "brontekst"
+    },
+    {
+      "id": "uplg-keuze",
+      "spoor": "provincie",
+      "wat": "Eigen keuze in maatregelen, met ondersteuning (Ondernemersprogramma Landbouw, UMDL)",
+      "waarde": null,
+      "jaar": 2035,
+      "niveau": "bedrijf",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "De boer kiest hoe: voer en management, innovatie of extensivering. Investeringssubsidie 40–60%, niet-productieve investeringen 100%.",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 2 en 5",
+      "controle": "brontekst"
+    },
+    {
+      "id": "uplg-nnn",
+      "spoor": "provincie",
+      "wat": "Afronding Natuurnetwerk Nederland",
+      "waarde": null,
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland",
+        "Natuurterrein"
+      ],
+      "bedrijven": [
+        "natuurbeheerder",
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "nnn",
+      "uitleg": "Speerpunt voor de Gelderse Vallei, naast herstel van beeksystemen en extensivering. Landbouwgrond binnen het NNN is de plek waar natuurontwikkeling en grondruil samenkomen.",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 4",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-groene-contour",
+      "spoor": "provincie",
+      "wat": "Natuurontwikkeling in de groene contour, op vrijwillige basis",
+      "waarde": null,
+      "jaar": null,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "natuurbeheerder",
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "groene_contour",
+      "uitleg": "Buiten het NNN, waar nieuwe natuur kan komen als eigenaar en provincie dat willen. Kansrijk voor ruil en functieverandering in een gebiedsproces.",
+      "bron": "uplg_kaarten",
+      "controle": "samenvatting",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-vhr-647",
+      "spoor": "provincie",
+      "wat": "VHR-opgave: agrarische grond met functie natuur",
+      "waarde": "647 ha provinciebreed, waarvan 530 ha grasland",
+      "jaar": null,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "natuurbeheerder",
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "essentieel",
+      "uitleg": "De 'essentiële percelen natuur'. In beginsel vrijwillige verwerving tegen toereikende compensatie.",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 6",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-anlb",
+      "spoor": "provincie",
+      "wat": "Extra agrarisch natuurbeheer (ANLb)",
+      "waarde": "10.600 ha provinciebreed",
+      "jaar": null,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee",
+        "akkerbouw"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "Vrijwillig en vergoed, dus geen negatief inkomenseffect verwacht. Ook voor beheer van bufferzones langs beken.",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 6–7, 12",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-beekdalen",
+      "spoor": "provincie",
+      "wat": "Aanpak beekdalen: herstel beeksystemen, extra bufferstroken",
+      "waarde": null,
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee",
+        "akkerbouw"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "waterberging",
+      "uitleg": "In het UPLG alleen voor de Gelderse Vallei (maatregelpakket 6). Ook ruimte voor waterberging; incidentele schade wordt vergoed op basis van de Waterwet.",
+      "bron": "wur_quickscan",
+      "vindplaats": "p. 5 (tabel 2) en p. 9",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "uplg-gbda",
+      "spoor": "provincie",
+      "wat": "Groenblauwe dooradering (houtwallen, oevers, bufferstroken)",
+      "waarde": "aanleg 100% vergoed",
+      "jaar": null,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "De WUR rekent met 5% van het bedrijfsareaal (gemiddeld € 4.650 per ha zonder vergoeding); langjarig beheer via ANLb.",
+      "bron": "wur_oplegmemo",
+      "vindplaats": "p. 2, 3",
+      "controle": "brontekst",
+      "thema": [
+        "natuur"
+      ]
+    },
+    {
+      "id": "eu-krw-2027",
+      "spoor": "europa",
+      "wat": "Schoon oppervlakte- en grondwater (Kaderrichtlijn Water)",
+      "waarde": "uiterlijk 2027",
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland",
+        "Natuurterrein"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "vastgesteld",
+      "kaartlaag": "toestroom",
+      "uitleg": "Wat in het toestroomgebied van een KRW-beek op het land gebeurt, komt in de beek. De uitwerking van de KRW-opgave volgt later (GS, 14-07-2026).",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 1",
+      "beleid": "eu-krw-2027",
+      "controle": "brontekst"
+    },
+    {
+      "id": "rijk-sector-2035",
+      "spoor": "rijk",
+      "wat": "Minder stikstofuitstoot uit de landbouw",
+      "waarde": "42–46% minder in 2035 t.o.v. 2019",
+      "jaar": 2035,
+      "niveau": "sector",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "alle"
+      ],
+      "status": "voorgenomen",
+      "uitleg": "Volgens GS ligt dit 'volledig in elkaars verlengde' met het UPLG.",
+      "bron": "rijk_stikstofplannen",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-bedrijfsnorm-2035",
+      "spoor": "rijk",
+      "wat": "Emissienorm per bedrijf: stal en mestopslag",
+      "waarde": "melkvee 0,164 kg NH₃ en 92 kg CO₂-eq per fosfaatrecht (2035); intensief per dierplaats, hoogte Q1 2027",
+      "jaar": 2035,
+      "niveau": "bedrijf",
+      "grond": [],
+      "bedrijven": [
+        "melkvee",
+        "intensief"
+      ],
+      "status": "voorgenomen",
+      "uitleg": "Normeert alleen stal en mestopslag, de UPLG-norm de hele bedrijfsemissie: een bedrijf kan zo met drie of vier normen te maken krijgen. Omgevingsregeling in consultatie tot 3 december 2026.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2–3",
+      "beleid": "rijk-2026-11-bedrijfsnormen",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-grondgebonden",
+      "spoor": "rijk",
+      "wat": "Grondgebondenheid melkveehouderij",
+      "waarde": "2,6 GVE/ha in 2035",
+      "jaar": 2035,
+      "niveau": "bedrijf",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee"
+      ],
+      "status": "voorgenomen",
+      "uitleg": "Ter vergelijking: het WUR-referentiebedrijf in de Gelderse Vallei heeft 1,81 koe per ha (melkkoeien, geen GVE). Samenwerking met een akkerbouwer telt mee.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2; WUR p. 3",
+      "beleid": "rijk-2026-11-grondgebonden",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-zones-n2000",
+      "spoor": "rijk",
+      "wat": "Zones rond Natura 2000 met extensieve landbouw",
+      "waarde": "500 m (o.a. Binnenveld), 1000 m (Nieuwkoopse Plassen); publicatie januari 2027",
+      "jaar": 2027,
+      "niveau": "gebied",
+      "grond": [
+        "Grasland",
+        "Bouwland"
+      ],
+      "bedrijven": [
+        "melkvee",
+        "akkerbouw"
+      ],
+      "status": "voorgenomen",
+      "uitleg": "Aanvullend gemiddeld 20 procentpunt emissiereductie. De kaart is er nog niet; de provincie vindt een bredere zone dan 250 m voor stikstof niet te onderbouwen.",
+      "bron": "gs_duiding_2026",
+      "vindplaats": "p. 2–3",
+      "beleid": "rijk-2026-11-zones",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "pas-melders",
+      "spoor": "rijk",
+      "wat": "Legalisatie PAS-melders: plan van aanpak",
+      "waarde": "vóór 1 maart 2028",
+      "jaar": 2028,
+      "niveau": "bedrijf",
+      "grond": [],
+      "bedrijven": [
+        "melkvee",
+        "intensief"
+      ],
+      "status": "vastgesteld",
+      "uitleg": "Provinciale extra ondersteuning circa € 15 mln (verplaatsen, omschakelen, innovatie, beëindiging). Welke bedrijven het zijn, staat hier bewust niet.",
+      "bron": "bij12_nda",
+      "beleid": "rijk-2026-06-pasmelders",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "nbp-ambitie",
+      "spoor": "provincie",
+      "wat": "Natuurdoel per plek volgens de ambitiekaart (Natuurbeheerplan 2027)",
+      "waarde": "prioriteit per deelgebied",
+      "jaar": null,
+      "niveau": "gebied",
+      "grond": [
+        "Natuurterrein"
+      ],
+      "bedrijven": [
+        "natuurbeheerder"
+      ],
+      "status": "vastgesteld",
+      "thema": [
+        "natuur"
+      ],
+      "uitleg": "Wat de natuur op een plek moet worden. Omvorming is vrijwillig en wordt gesubsidieerd (SNL); de ambitie bepaalt waarvoor subsidie mogelijk is.",
+      "bron": "natuurbeheerplan",
+      "controle": "samenvatting"
+    }
+  ]
+}

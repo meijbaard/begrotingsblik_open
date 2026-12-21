@@ -1,0 +1,2495 @@
+{
+ "2022": {
+  "voorjaar": {
+   "titel": "Voorjaarsnota 2022 - Afwijkingenrapportage",
+   "bron": "Voorjaarsnota2022_Bijlage1 - Voorjaarsnota 2022.pdf",
+   "saldo_begin": 1221,
+   "saldo_eind": 2437,
+   "programmas": {
+    "p0": {
+     "mutatie": -156,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Verkiezingen",
+       "bedrag": -61,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Uitvoering Integraal Ruimtelijk Perspectief U10",
+       "bedrag": -50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: accountantsbudget van overhead naar gemeenteraad",
+       "bedrag": -46,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": 54,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Veiligheidsregio Utrecht",
+       "bedrag": 54
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Budgetverschuiving: registratiesysteem MOOR kabels en leidingen (lasten en leges beide +36.100)",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": []
+    },
+    "p4": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": []
+    },
+    "p5": {
+     "mutatie": -30,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Budgetverschuiving: formatie Kunst en collectiebeheer",
+       "bedrag": -30,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -612,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Onderwijsroute inburgeringswet (lasten en SPUK-baten gelijk)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Hotel- en accommodatieregeling statushouders (HAR)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Opvang Oekrainers",
+       "bedrag": -335,
+       "soort": "incidenteel",
+       "toelichting": "Kosten voor de opvang van circa 100 vluchtelingen: inrichting gemeentehuis (200.000), leefgeld (30.000), projectleiding (80.000) en startkrediet structurele opvang (25.000). Rijksvergoeding wordt verwacht maar is nog niet als baat geraamd."
+      },
+      {
+       "naam": "Re-integratie, schuldenbeleid en bijzondere bijstand",
+       "bedrag": -109,
+       "soort": "incidenteel",
+       "toelichting": "Het aantal bijstandsgerechtigden stijgt, wat leidt tot hogere uitvoeringskosten bij de RDWI; daarnaast meer beroep op schulddienstverlening door vroegsignalering en gezamenlijke huisbezoeken."
+      },
+      {
+       "naam": "Parlementaire ondervragingscommissie kinderopvangtoeslag (POK)",
+       "bedrag": -168,
+       "soort": "structureel",
+       "toelichting": "Rijksmiddelen uit de decembercirculaire 2021 voor versterking van de gemeentelijke dienstverlening naar aanleiding van de toeslagenaffaire, beschikbaar tot en met 2027."
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": -361,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Inzameling en verwerking huishoudelijk afval",
+       "bedrag": -15,
+       "soort": "structureel"
+      },
+      {
+       "naam": "GGD regio Utrecht",
+       "bedrag": -87,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: handhavingstaken ODRU naar milieubeleid",
+       "bedrag": -260,
+       "soort": "structureel",
+       "toelichting": "Het tijdelijke ODRU-urencontract uit 2011 liep af; de uren worden omgezet naar gegarandeerde uren en verschuiven daarmee van het budget omgevingsvergunningen (p8) naar milieubeleid (p7)."
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": 260,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Budgetverschuiving: handhavingstaken ODRU naar milieubeleid",
+       "bedrag": 260,
+       "soort": "structureel",
+       "toelichting": "Tegenboeking van de verschuiving naar programma 7: het budget voor de ODRU-uren verdwijnt uit het budget voor omgevingsvergunningen."
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 2061,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Uitvoering verbeterprogramma financien CBR",
+       "bedrag": -250,
+       "soort": "incidenteel",
+       "toelichting": "Extra middelen voor optimalisatie van de financiele administratie, procesbeschrijvingen en aanvullende inzet van de accountant, na de bevindingen bij de jaarrekening 2020. Dekking uit de reserve personele knelpunten is niet mogelijk."
+      },
+      {
+       "naam": "Intensivering informatieveiligheid RID",
+       "bedrag": -43,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Werving en selectie",
+       "bedrag": -60,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Algemene uitkering (september- en decembercirculaire 2021)",
+       "bedrag": 2338,
+       "toelichting": "De algemene uitkering stijgt door de september- en decembercirculaire 2021 naar 61,3 miljoen, vooral door de uitkeringsfactor en taakmutaties waaronder extra jeugdmiddelen, verminderd met eerder ingerekende stelposten."
+      },
+      {
+       "naam": "Budgetverschuiving: accountantsbudget naar gemeenteraad",
+       "bedrag": 46,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: formatie Kunst en collectiebeheer naar p5",
+       "bedrag": 30,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: detachering (lasten en baten beide -50.000)",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    }
+   }
+  },
+  "najaar": {
+   "titel": "Najaarsnota 2022 - Afwijkingenrapportage",
+   "bron": "Najaarsnota2022_Bijlage1 - Najaarsnota 2022.pdf",
+   "saldo_begin": 2437,
+   "saldo_eind": 2616,
+   "programmas": {
+    "p0": {
+     "mutatie": -489,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "APPA-uitkering vertrekkende wethouders",
+       "bedrag": -480,
+       "soort": "incidenteel",
+       "toelichting": "Eenmalige storting in de voorziening voor APPA-uitkeringen en pensioenen na de collegewisseling."
+      },
+      {
+       "naam": "Wethouder minder januari-mei",
+       "bedrag": 44,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Uitbreiding formatie college juni-december",
+       "bedrag": -53,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": -36,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Extra middelen capaciteit BOA's (meicirculaire 2022)",
+       "bedrag": -36,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": -114,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Budgetverschuiving: invulling taakstelling assetmanagement",
+       "bedrag": -114,
+       "soort": "structureel",
+       "toelichting": "De taakstelling assetmanagement wordt ingevuld door formatiereductie; het bedrag wordt op programma 2 als last opgevoerd en op de programma's 5, 7 en 8 afgeraamd."
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": 25,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Correctie negatief begrote baten",
+       "bedrag": 25,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p4": {
+     "mutatie": -177,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Huurverhoging Lichtruim",
+       "bedrag": -27,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Leerlingenvervoer",
+       "bedrag": -150,
+       "toelichting": "Overschrijding door nagekomen facturen uit 2021 (74.000), doorvoering van de NEA-index (21.000) en hogere kosten bij contractverlenging door brandstofprijzen en personeelskrapte (55.000)."
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": -114,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Onderhoud groen (droogte)",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Onderhoud voertuigen en materieel",
+       "bedrag": -79,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Onderhoud bomen (storm Eunice en droogte)",
+       "bedrag": -44,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling assetmanagement",
+       "bedrag": 23,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -2237,
+     "reserve": -170,
+     "posten": [
+      {
+       "naam": "Ambtelijke ondersteuning POK (decembercirculaire 2021)",
+       "bedrag": -50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Uitvoeringskosten inburgering (decembercirculaire 2021)",
+       "bedrag": -17,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Inburgering IU (meicirculaire 2022)",
+       "bedrag": -14,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Einde lening inburgeringsplicht (meicirculaire 2022)",
+       "bedrag": -7,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Energietoeslag (meicirculaire 2022)",
+       "bedrag": -1274,
+       "soort": "incidenteel",
+       "toelichting": "Het Rijk stelt 1,27 miljoen beschikbaar voor de energietoeslag van 800 euro per huishouden met een laag inkomen; de last komt in dit programma, de dekking loopt via de algemene uitkering."
+      },
+      {
+       "naam": "Jeugdhulp: continuiteitsregeling cruciale jeugdzorg (meicirculaire 2022)",
+       "bedrag": 16,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Tafeltje Dekje (technisch, saldo nul)",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Extra kosten medisch advies",
+       "bedrag": -25,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Coronacompensatie Biga Groep",
+       "bedrag": 26,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Apparaatskosten RDWI",
+       "bedrag": -119,
+       "soort": "incidenteel",
+       "toelichting": "De uitvoeringskosten van de RDWI stijgen doordat gemeenten sinds 2022 verantwoordelijk zijn voor de Inburgeringswet; de rijksvergoeding maakt de uitvoering per saldo neutraal."
+      },
+      {
+       "naam": "Dividenduitkering Biga Groep / taakstelling subsidie Wsw",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "Het dividend van 104.504 uit het positieve resultaat van Biga compenseert precies de taakstelling van 100.000 op de Wsw-subsidie."
+      },
+      {
+       "naam": "Jeugdhulp",
+       "bedrag": -655,
+       "toelichting": "Kostenstijging door loon- en prijsindexatie, reele tarieven voor regionale jeugdhulp met verblijf en bijstelling van het Yeph-budget; bovendien zitten meer Biltse kinderen in de duurste verblijfszorg."
+      },
+      {
+       "naam": "Tafeltje Dekje (dekking uit algemene middelen)",
+       "bedrag": -50
+      },
+      {
+       "naam": "Budgetverschuiving: extra bijzondere bijstand",
+       "bedrag": -69,
+       "soort": "incidenteel",
+       "toelichting": "Extra bijzondere bijstand; gedekt uit de post onvoorzien."
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": -119,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Uitvoeringskosten klimaatakkoord (meicirculaire 2022)",
+       "bedrag": -290,
+       "soort": "incidenteel",
+       "toelichting": "Taakmutatie in de algemene uitkering voor de uitvoering van het klimaatakkoord; de lasten worden in dit programma geraamd, de dekking staat bij de algemene dekkingsmiddelen."
+      },
+      {
+       "naam": "Toezicht en handhaving EPBD III (meicirculaire 2022)",
+       "bedrag": -5,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Prenataal huisbezoek (meicirculaire 2022)",
+       "bedrag": 5,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: gedeeltelijke invulling taakstelling buitendienst",
+       "bedrag": 132,
+       "soort": "structureel",
+       "toelichting": "Een deel van de taakstelling buitendienst wordt ingevuld door formatiereductie; het bedrag verschuift van overhead naar programma 7."
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling assetmanagement",
+       "bedrag": 39,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": -183,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Beheer Aeres Mavo",
+       "bedrag": -200,
+       "soort": "incidenteel",
+       "toelichting": "Het voormalige schoolgebouw wordt tijdelijk gebruikt voor onderwijs aan asielzoekerskinderen uit Zeist; de beheerkosten voor 2022 worden geraamd op 200.000, Zeist betaalt naar rato mee."
+      },
+      {
+       "naam": "Continuering huurteam",
+       "bedrag": -15,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Schapenweide",
+       "bedrag": -20,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling assetmanagement",
+       "bedrag": 52,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 3827,
+     "reserve": -34,
+     "posten": [
+      {
+       "naam": "Algemene uitkering 2021 en eerder",
+       "bedrag": 425,
+       "soort": "incidenteel",
+       "toelichting": "De decembercirculaire 2021 was in de jaarrekening 2021 niet rechtmatig verwerkt; de extra middelen over 2019-2021 worden nu alsnog in 2022 verantwoord."
+      },
+      {
+       "naam": "Algemene uitkering 2022 (meicirculaire 2022)",
+       "bedrag": 3975,
+       "soort": "incidenteel",
+       "toelichting": "De algemene uitkering stijgt tot ruim 65 miljoen door taakmutaties, aanvullende uitkeringen en een hogere uitkeringsfactor; het saldo-effect op de najaarsnota is ruim 2,3 miljoen voordelig."
+      },
+      {
+       "naam": "Salarislasten en inhuur",
+       "bedrag": -500,
+       "toelichting": "Hoog ziekteverzuim en moeilijk vervulbare vacatures leiden tot extra inhuur die circa anderhalf keer zo duur is als vast personeel; 247.000 wordt gedekt uit de reserve personele knelpunten."
+      },
+      {
+       "naam": "Proceskosten juridische zaken",
+       "bedrag": -10
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling buitendienst",
+       "bedrag": -132,
+       "soort": "structureel",
+       "toelichting": "Tegenboeking van de verschuiving naar programma 7."
+      },
+      {
+       "naam": "Budgetverschuiving: extra bijzondere bijstand (dekking uit onvoorzien)",
+       "bedrag": 69,
+       "soort": "incidenteel"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "2023": {
+  "voorjaar": {
+   "titel": "Voorjaarsnota 2023 - Afwijkingenrapportage",
+   "bron": "Voorjaarsnota2023_Bijlage1 - Voorjaarsnota 2023.pdf",
+   "saldo_begin": -375,
+   "saldo_eind": -2364,
+   "programmas": {
+    "p0": {
+     "mutatie": -39,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Rekenkamercommissie",
+       "bedrag": -18,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Accountant",
+       "bedrag": -20,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie uitgebreide gevarenverzekering",
+       "bedrag": -1,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": -339,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "BOA-middelen",
+       "bedrag": -10,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering bijdrage Veiligheidsregio Utrecht",
+       "bedrag": -329,
+       "soort": "incidenteel",
+       "toelichting": "De VRU-bijdrage stijgt in 2023 met 328.716 door hogere loon- en prijsontwikkeling; dit wordt gedekt uit de stelpost indexering, het structurele effect komt in de kadernota."
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie uitgebreide gevarenverzekering",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": 251,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Verkeersregelinstallaties",
+       "bedrag": 95,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Beheerplannen wegen en bruggen",
+       "bedrag": 156,
+       "soort": "structureel",
+       "toelichting": "Bij de uitwerking van de in november vastgestelde beheerplannen wegen en bruggen blijkt structureel minder budget nodig."
+      },
+      {
+       "naam": "Budgetverschuiving: subsidie toegankelijkheid bushaltes (lasten en baten 225.250)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": []
+    },
+    "p4": {
+     "mutatie": -405,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Onderwijshuisvesting (spoedaanvragen)",
+       "bedrag": -394,
+       "soort": "structureel",
+       "toelichting": "Spoedaanvragen voor tijdelijke huisvesting: vervangende lokalen voor de Berg en Bosch school, extra ruimte voor de VO-scholen door hogere aanmeldingen en uitbreiding van de gymcapaciteit voor Het Nieuwe Lyceum."
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie uitgebreide gevarenverzekering",
+       "bedrag": -10,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: NPO-gelden (lasten en baten 375.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": -177,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Beheer en exploitatie Sporthal De Bilt",
+       "bedrag": -56,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Uitvoering motie slavernij (Keti Koti)",
+       "bedrag": -25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: overheadkosten SRO naar programma 5",
+       "bedrag": -75,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering Regionaal Historisch Centrum",
+       "bedrag": -19,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie uitgebreide gevarenverzekering",
+       "bedrag": -3,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuivingen subsidies (SPUK sport BTW 180.000 en sportakkoord 5.000, saldo nul)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -3680,
+     "reserve": 1300,
+     "posten": [
+      {
+       "naam": "Energiearmoede",
+       "bedrag": -300,
+       "soort": "incidenteel",
+       "toelichting": "Inzet van 1 fte en maatregelen tegen armoede (kwijtschelding, ontbijt via Rode Kruis, menstruatieproducten, U-pas), gedekt uit de bestemmingsreserve armoedebestrijding."
+      },
+      {
+       "naam": "Medisch advies",
+       "bedrag": -25,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Tafeltje Dekje",
+       "bedrag": -50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Taakstellingen subsidies Welzijn/Sociaal Domein",
+       "bedrag": -39,
+       "soort": "structureel"
+      },
+      {
+       "naam": "MENS De Bilt",
+       "bedrag": -163,
+       "soort": "incidenteel",
+       "toelichting": "De extra inzet tegen wachtlijsten bij het CJG wordt voortgezet (100.000) en de overheadkosten stijgen mee met de personele groei van MENS De Bilt."
+      },
+      {
+       "naam": "Vroegsignalering schulden",
+       "bedrag": -28,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Beschermd Wonen (lasten en baten 112.213)",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Jeugdhulp",
+       "bedrag": -3000,
+       "toelichting": "Het budget wordt bijgesteld op het realisatieniveau 2022: specialistisch verblijf blijft duur en de ambulante jeugdhulp stijgt fors. Structureel 2 miljoen, incidenteel 1 miljoen gedekt uit de reserves sociaal domein en crisis- en herstelplan corona."
+      },
+      {
+       "naam": "Energiekosten Sociaal Warenhuis De Bilt",
+       "bedrag": -35,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Septembercirculaire: participatie IPS-regeling",
+       "bedrag": 15,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Septembercirculaire: uitvoeringskosten SVB PGB trekkingsrechten",
+       "bedrag": 56
+      },
+      {
+       "naam": "Septembercirculaire: asiel en inburgering",
+       "bedrag": -106,
+       "soort": "incidenteel",
+       "toelichting": "Taakmutatie uit de septembercirculaire 2022 voor asiel en inburgering; het bedrag wordt aan het betreffende budget toegevoegd en gedekt uit de algemene uitkering."
+      },
+      {
+       "naam": "Budgetverschuiving: indexering MENS De Bilt (nieuwe CAO)",
+       "bedrag": -250,
+       "soort": "structureel",
+       "toelichting": "MENS De Bilt krijgt door de nieuwe CAO een indexering van 5 procent tegenover 3 procent in de begroting; gedekt uit de stelpost indexering."
+      },
+      {
+       "naam": "Budgetverschuiving: armoedebeleid en energiemaatregelen naar programma 7",
+       "bedrag": 300,
+       "soort": "incidenteel",
+       "toelichting": "De subsidie energiemaatregelen stond ten onrechte op sociaal domein en verhuist naar volksgezondheid en milieu."
+      },
+      {
+       "naam": "Budgetverschuiving: vakapplicatie uitgaande subsidies",
+       "bedrag": -55
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie gevarenverzekering",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: project Oekraine (lasten en baten 3.758.450)",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "Het bestedingstijdvak van de bekostigingsregeling opvang ontheemden is verlengd tot eind 2023; alle kosten worden geacht door het Rijk te worden gedekt."
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": -1150,
+     "reserve": 800,
+     "posten": [
+      {
+       "naam": "Uitbesteed onderhoud begraafplaatsen",
+       "bedrag": -50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Energiesteun maatschappelijke organisaties",
+       "bedrag": -800,
+       "soort": "incidenteel",
+       "toelichting": "Subsidieregeling voor maatschappelijke organisaties met hoge energiekosten, gedekt uit de bestemmingsreserve ondersteuning maatschappelijke instellingen."
+      },
+      {
+       "naam": "Budgetverschuiving: armoedebeleid en energiemaatregelen vanuit programma 6",
+       "bedrag": -300,
+       "soort": "incidenteel",
+       "toelichting": "Tegenboeking van de verschuiving vanuit sociaal domein."
+      },
+      {
+       "naam": "Budgetverschuivingen subsidies (brede SPUK sport/gezondheid 380.000, energiearmoede 697.500, EUCF 17.606; saldo nul)",
+       "bedrag": 0
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie gevarenverzekering",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": -110,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Gevarenverzekering Aeres mavo",
+       "bedrag": -60,
+       "soort": "structureel"
+      },
+      {
+       "naam": "September-/decembercirculaire: Wet kwaliteitsborging bouw",
+       "bedrag": -24,
+       "soort": "structureel"
+      },
+      {
+       "naam": "September-/decembercirculaire: Wet goed verhuurderschap",
+       "bedrag": -26,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering premie gevarenverzekering",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 1561,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Taakstellingen subsidies Welzijn/Sociaal Domein",
+       "bedrag": -23,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Taxaties gemeentelijke gebouwen en inventarissen",
+       "bedrag": -25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Septembercirculaire: centrale financiering GDI",
+       "bedrag": 19,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Algemene uitkering septembercirculaire 2022",
+       "bedrag": 934,
+       "soort": "structureel",
+       "toelichting": "De algemene uitkering stijgt met 933.998 door taakmutaties (asiel/inburgering, participatie, PGB-trekkingsrechten, GDI) en de integratie-uitkering Wet kwaliteitsborging bouw."
+      },
+      {
+       "naam": "Algemene uitkering decembercirculaire 2022",
+       "bedrag": -86,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: dekking indexering uit stelpost (VRU, gevarenverzekering, RHC, MENS)",
+       "bedrag": 612,
+       "toelichting": "De hogere indexeringen op VRU, verzekeringspremie, Regionaal Historisch Centrum en MENS De Bilt worden gedekt uit de stelpost loon- en prijsstijging; van de 2,5 miljoen resteert daarna circa 0,9 miljoen."
+      },
+      {
+       "naam": "Budgetverschuiving: CAO gemeenteambtenaren (stelpost, saldo nul)",
+       "bedrag": 0,
+       "soort": "structureel",
+       "toelichting": "Voor de nieuwe CAO met circa 9 procent stijging wordt 1 miljoen uit de stelpost aan de salarisbudgetten toegevoegd; verdeling over de programma's volgt later."
+      },
+      {
+       "naam": "Budgetverschuiving: overheadkosten SRO naar programma 5",
+       "bedrag": 75,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: vakapplicatie uitgaande subsidies (dekking overhead)",
+       "bedrag": 55
+      }
+     ]
+    }
+   }
+  },
+  "najaar": {
+   "titel": "Najaarsnota 2023 - Afwijkingenrapportage",
+   "bron": "Najaarsnota Bijlage 1 - Najaarsnota 2023 - def (1).pdf",
+   "saldo_begin": -2364,
+   "saldo_eind": -5847,
+   "programmas": {
+    "p0": {
+     "mutatie": -338,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Accountantscontrole SiSa-regelingen",
+       "bedrag": -26,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Julianalaan 1 Bilthoven",
+       "bedrag": -23,
+       "soort": "structureel"
+      },
+      {
+       "naam": "APPA-uitkering (wachtgeld)",
+       "bedrag": 135,
+       "soort": "incidenteel",
+       "toelichting": "De lasten en de benodigde voorziening voor APPA-uitkeringen vallen lager uit."
+      },
+      {
+       "naam": "Indexering APPA-pensioen",
+       "bedrag": -210,
+       "soort": "incidenteel",
+       "toelichting": "De pensioenen van oud-wethouders volgen de ABP-indexering en stegen per 1 januari 2023 met 12 procent, waardoor de voorziening moet worden opgehoogd."
+      },
+      {
+       "naam": "Brandverzekering",
+       "bedrag": 25,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Verkiezingen november 2023",
+       "bedrag": -100,
+       "soort": "incidenteel",
+       "toelichting": "Door de val van het kabinet zijn er vervroegde Tweede Kamerverkiezingen op 22 november 2023; de organisatiekosten in 2023 worden geraamd op 100.000."
+      },
+      {
+       "naam": "Meicirculaire: Wet nieuwe procedure vaststelling verkiezingsuitslag",
+       "bedrag": -8,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -14,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -47,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -69,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: overdracht APPA-pensioen (lasten en baten 876.730)",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "De verzekeraar stopt met de koopsompolis voor pensioenen van oud-wethouders; het ontvangen bedrag wordt direct in de voorziening APPA gestort."
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": -140,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 33,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -97,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -19,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -56,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": -53,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 63,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering onderhoud groen en reiniging BIGA",
+       "bedrag": -38,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -22,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -64,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling buitendienst",
+       "bedrag": 8,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": -18,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -5,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -13,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p4": {
+     "mutatie": 114,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Huurverhoging Lichtruim onderwijs",
+       "bedrag": -40,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Kapitaallasten onderwijsgebouwen",
+       "bedrag": 150,
+       "soort": "structureel",
+       "toelichting": "De in het coalitieakkoord geraamde kapitaallasten voor toekomstige onderwijshuisvesting zijn in 2023 en 2024 nog niet nodig; de investeringskredieten worden pas bij de begroting 2024 aangevraagd."
+      },
+      {
+       "naam": "Leerlingenvervoer",
+       "bedrag": 29,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 135,
+       "soort": "incidenteel",
+       "toelichting": "Aandeel van dit programma in het gemeentebrede voordeel op kapitaallasten, doordat investeringskredieten doorschuiven."
+      },
+      {
+       "naam": "Meicirculaire: leerlingenvervoer Oekraine",
+       "bedrag": -59,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: leerlingenvervoer (structureel effect NJN 2022)",
+       "bedrag": -76,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -7,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -19,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: huurverhoging Lichtruim (lasten en baten 80.000)",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": -2,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Tolakkerweg 219 Maartensdijk",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Huren en pachten sportterreinen",
+       "bedrag": 25,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Water geven (droogte)",
+       "bedrag": -35,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Tegemoetkoming verhuur sportaccommodaties",
+       "bedrag": 50,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Kapitaallasten 2023 (sportaccommodaties)",
+       "bedrag": 185,
+       "soort": "incidenteel",
+       "toelichting": "Aandeel van dit programma in het gemeentebrede voordeel op kapitaallasten door doorschuivende investeringen."
+      },
+      {
+       "naam": "Kapitaallasten 2023 (openbaar groen)",
+       "bedrag": 6,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering onderhoud sportaccommodaties",
+       "bedrag": -32,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering onderhoud groen en reiniging BIGA",
+       "bedrag": -38,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -35,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -24,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -72,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling buitendienst",
+       "bedrag": -18,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuivingen subsidies (zwembadenergie, bibliotheeknetwerk, brede SPUK; saldo nul)",
+       "bedrag": 0
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -4490,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Weltevreden 4 De Bilt",
+       "bedrag": 16,
+       "soort": "structureel"
+      },
+      {
+       "naam": "RDWI begrotingswijziging 2023",
+       "bedrag": -816,
+       "soort": "structureel",
+       "toelichting": "Hogere lasten door inflatie, stijging wettelijk minimumloon, CAO SGO en meer inburgeraars. Bij de septembercirculaire wordt circa 953.000 compensatie verwacht, die nog niet is geraamd."
+      },
+      {
+       "naam": "Incidentele subsidies subsidieprogramma",
+       "bedrag": -21,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Jeugdzorg",
+       "bedrag": -2600,
+       "soort": "structureel",
+       "toelichting": "De uitgaven stijgen op basis van de eerste twee kwartalen 2,6 miljoen boven 2022, vooral bij ambulante jeugdhulp: langere trajecten, hogere kosten per jeugdige en verschuiving naar specialistische begeleiding."
+      },
+      {
+       "naam": "Regionale samenwerking ZOU",
+       "bedrag": -55,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Wmo - regiotaxi",
+       "bedrag": 280,
+       "soort": "structureel",
+       "toelichting": "Onderdeel van de herberekening van de Wmo-budgetten op basis van demografie en nieuwe contractvoorwaarden; per saldo geeft de Wmo-herberekening in 2023 een voordeel van 107.048."
+      },
+      {
+       "naam": "Wmo - begeleiding",
+       "bedrag": 174,
+       "soort": "structureel",
+       "toelichting": "Onderdeel van dezelfde herberekening en herallocatie van de Wmo-budgetten."
+      },
+      {
+       "naam": "Wmo - dagbesteding",
+       "bedrag": 58,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Wmo - huishoudelijke hulp",
+       "bedrag": -404,
+       "soort": "structureel",
+       "toelichting": "Onderdeel van de herberekening van de Wmo-budgetten; huishoudelijke hulp valt duurder uit dan begroot."
+      },
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 30,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: flankerend beleid energiearmoede",
+       "bedrag": -71,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: dienstverlening aanpak armoede en schulden",
+       "bedrag": -57,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: loon- en prijsbijstelling participatie",
+       "bedrag": -10,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: loon- en prijsbijstelling Voogdij 18+",
+       "bedrag": -89,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: compensatieregeling voogdij 18+",
+       "bedrag": 52,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: werkdrukverlaging jeugdbescherming",
+       "bedrag": 18,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: voorschoolse educatie",
+       "bedrag": -4,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: taal voor ontheemden uit Oekraine",
+       "bedrag": -31,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: maatschappelijke begeleiding",
+       "bedrag": -36,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: einde lening inburgeringsplicht",
+       "bedrag": -5,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: participatie (IU)",
+       "bedrag": -61,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpak energiearmoede vanuit programma 7",
+       "bedrag": -698,
+       "soort": "incidenteel",
+       "toelichting": "Bij de voorjaarsnota stond de aanpak energiearmoede op programma 7; deze hoort op programma 6 en wordt teruggeboekt."
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -7,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -42,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -112,
+       "soort": "structureel",
+       "toelichting": "Aandeel van dit programma in de verdeling van de bij de voorjaarsnota beschikbaar gestelde 1 miljoen voor de nieuwe CAO."
+      },
+      {
+       "naam": "Budgetverschuivingen subsidies (isolatievouchers, IDO, OV-ambassadeurs; saldo nul)",
+       "bedrag": 0
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": 646,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Zaterdagopenstelling milieustraat",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Toegangssysteem milieustraat",
+       "bedrag": -5,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Eenmalige bijdrage algemene reserve GR ODRU",
+       "bedrag": -19,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Plaagdierbestrijding",
+       "bedrag": 25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 46,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpak energiearmoede naar programma 6",
+       "bedrag": 698,
+       "soort": "incidenteel",
+       "toelichting": "Tegenboeking van de verschuiving naar sociaal domein."
+      },
+      {
+       "naam": "Budgetverschuiving: indexering afvalinzameling",
+       "bedrag": -35,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering onderhoud begraafplaatsen BIGA",
+       "bedrag": -8,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -22,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -15,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -54,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling buitendienst",
+       "bedrag": 50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuivingen subsidies (CDOKE, lokaal preventieakkoord, brede SPUK; saldo nul)",
+       "bedrag": 0
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": -248,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Beheerskosten Aeres mavo",
+       "bedrag": 25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Projectleider flexwonen",
+       "bedrag": -22,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Kapitaallasten 2023",
+       "bedrag": 10,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: voorschoolse voorziening peuters (DU)",
+       "bedrag": -5,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire: Wet goed verhuurderschap",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Budgetverschuiving: indexering aanvragen woonruimte-urgenties",
+       "bedrag": -2,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen",
+       "bedrag": -31,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten",
+       "bedrag": -57,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO",
+       "bedrag": -151,
+       "soort": "structureel",
+       "toelichting": "Aandeel van dit programma in de verdeling van de 1 miljoen CAO-middelen over de programma's."
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 1046,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Taakstelling buitendienst",
+       "bedrag": -100,
+       "soort": "structureel",
+       "toelichting": "Het bij de voorjaarsnota gemelde voordeel op wegen (155.000) bleek voor 100.000 een invulling van de bestaande taakstelling buitendienst; dat deel had niet als voordeel mogen worden verwerkt."
+      },
+      {
+       "naam": "Vaste lasten inkoopbureau",
+       "bedrag": -12,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Kapitaallasten 2023 (vervallen ingerekend voordeel)",
+       "bedrag": -200,
+       "soort": "incidenteel",
+       "toelichting": "Het in de begroting al ingerekende voordeel van 200.000 vervalt nu de werkelijke kapitaallasten per programma zijn berekend; per saldo resteert gemeentebreed circa 300.000 voordeel."
+      },
+      {
+       "naam": "Saldo stelpost indexering",
+       "bedrag": -208,
+       "soort": "structureel",
+       "toelichting": "De stelpost indexering van 2,5 miljoen is met de aanvragen bij voor- en najaarsnota overschreden; het negatieve saldo komt ten laste van het resultaat."
+      },
+      {
+       "naam": "Meicirculaire: GDI-voorzieningen 2022",
+       "bedrag": 19,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Algemene uitkering (meicirculaire 2023)",
+       "bedrag": 304,
+       "soort": "incidenteel",
+       "toelichting": "De algemene uitkering stijgt met 304.408 naar 68,6 miljoen; omdat de taakmutaties en uitkeringen 359.920 bedragen is het saldo-effect 55.512 nadelig."
+      },
+      {
+       "naam": "Budgetverschuiving: dekking indexeringen uit stelpost",
+       "bedrag": 1093,
+       "soort": "structureel",
+       "toelichting": "De indexeringsaanvragen bij deze najaarsnota worden gedekt uit de stelpost indexering; daarna resteert een negatief saldo op die stelpost van 207.791."
+      },
+      {
+       "naam": "Budgetverschuiving: energiekosten gebouwen (overhead)",
+       "bedrag": -189,
+       "soort": "structureel",
+       "toelichting": "De energielasten van de gemeentelijke gebouwen stijgen sterker dan de begrote indexering; het aandeel overhead bedraagt 188.630."
+      },
+      {
+       "naam": "Budgetverschuiving: pensioenpremie en werkgeverslasten (overhead)",
+       "bedrag": -161,
+       "soort": "structureel",
+       "toelichting": "De pensioenpremie steeg van 21,5 naar 23 procent en de premiegrens voor sociale verzekeringen ging omhoog; gemeentebreed kost dit circa 400.000 per jaar."
+      },
+      {
+       "naam": "Budgetverschuiving: aanpassing salarisbudgetten nieuwe CAO (overhead)",
+       "bedrag": -390,
+       "soort": "structureel",
+       "toelichting": "Aandeel overhead in de verdeling van de CAO-middelen over de programma's."
+      },
+      {
+       "naam": "Budgetverschuiving: dekking CAO-middelen uit stelpost",
+       "bedrag": 1000,
+       "soort": "structureel",
+       "toelichting": "De bij de voorjaarsnota beschikbaar gestelde 1 miljoen voor de nieuwe CAO wordt nu over de programma's verdeeld."
+      },
+      {
+       "naam": "Budgetverschuiving: indexering belastingsamenwerking BghU",
+       "bedrag": -71,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Budgetverschuiving: taakstelling buitendienst",
+       "bedrag": -40,
+       "soort": "structureel"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "2024": {
+  "voorjaar": {
+   "titel": "Voorjaarsnota 2024 - Afwijkingenrapportage",
+   "bron": "Bijlage 1 Voorjaarsnota 2024 def raad.pdf",
+   "saldo_begin": 1135,
+   "saldo_eind": 328,
+   "programmas": {
+    "p0": {
+     "mutatie": -11,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Aanpassing bijdrage GGDrU",
+       "bedrag": -11,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": -116,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Bluswatervoorziening",
+       "bedrag": -45,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Verhoging gemeentelijke bijdrage VRU",
+       "bedrag": -39,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Nieuwe brandweerpost Westbroek-Tienhoven",
+       "bedrag": -32,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": -430,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Indexering (BIGA reiniging, bewegwijzering)",
+       "bedrag": -40,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Energie openbare verlichting",
+       "bedrag": -325,
+       "soort": "structureel",
+       "toelichting": "Bij de heraanbesteding van de energielevering per 2023 vielen de tarieven drie tot vier keer hoger uit; de stroom voor reclame-uitingen (15.000) wordt doorbelast aan de exploitanten."
+      },
+      {
+       "naam": "Zwerfafvalsubsidie reiniging openbare ruimte (lasten en baten 50.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie provincie toegankelijk maken bushaltes (lasten en baten 72.202)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Verkeersregelinstallaties",
+       "bedrag": -65,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": -13,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Technische wijziging grondexploitaties met resultaateffect",
+       "bedrag": -13,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p4": {
+     "mutatie": 148,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Peuteraanbod uitbreiden",
+       "bedrag": -12,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie Nationaal Programma Onderwijs (lasten en baten 200.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Uitbreiding leerplichtcapaciteit",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Verhoging huurinkomsten onderwijshuisvesting",
+       "bedrag": 175,
+       "soort": "incidenteel",
+       "toelichting": "Scholen betalen de servicekosten van de gehuurde ruimten aan de Rembrandtlaan/Jan van Eijcklaan terug en de huurinkomsten van het Lichtruim waren te laag begroot."
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": 46,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Indexering onderhoud groen BIGA",
+       "bedrag": -37,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Verschuiving rijkssubsidie Brede Regeling Combinatiefuncties",
+       "bedrag": 128,
+       "soort": "structureel",
+       "toelichting": "De rijksbijdrage voor combinatiefuncties loopt sinds 2023 via een SPUK in plaats van het gemeentefonds en wordt daardoor anders in de begroting verantwoord."
+      },
+      {
+       "naam": "Vervallen pachtopbrengsten",
+       "bedrag": -15,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Reparatie in plaats van vervanging warmtepomp zwembad",
+       "bedrag": -30,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -113,
+     "reserve": 200,
+     "posten": [
+      {
+       "naam": "Aanpassing begroting onderzoek en advisering wonen en zorg",
+       "bedrag": -21,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Aanpassing bijdrage GGDrU",
+       "bedrag": -11,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Armoedebestrijding",
+       "bedrag": -200,
+       "soort": "incidenteel",
+       "toelichting": "Het restant van de bestemmingsreserve (energie)armoede wordt in 2024 ingezet voor de U-pas, de Voedselbank, ontbijttassen en menstruatieproducten; de dekking komt uit die reserve."
+      },
+      {
+       "naam": "Correctie begrotingswijziging PGB dagbesteding",
+       "bedrag": -10,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Extra personele inzet Steunpunt Vluchtelingen",
+       "bedrag": -80,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Jeugdhulp (regionaal verblijfsvierkant ZOU)",
+       "bedrag": -400,
+       "soort": "incidenteel",
+       "toelichting": "De prognose voor het regionale verblijfsvierkant valt 400.000 hoger uit door indexering en plaatsing van kinderen in duurdere zorgconcepten."
+      },
+      {
+       "naam": "Lokaal maatwerk Beschermd Wonen (lasten en baten 186.483)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie aanpak energiearmoede (lasten en baten 254.503)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Terugdraaien indexering bijdrage RDWI",
+       "bedrag": 712,
+       "soort": "incidenteel",
+       "toelichting": "De RDWI-begroting wordt al integraal overgenomen, waardoor de aparte indexering van de bijdrage in de gemeentebegroting dubbel was en kan vervallen."
+      },
+      {
+       "naam": "Terugdraaien stelpost RDWI (BUIG)",
+       "bedrag": -100,
+       "soort": "incidenteel",
+       "toelichting": "Het aantal bijstandsgerechtigden stijgt weer licht, waardoor de stelpost die rekening hield met een voordeel op de BUIG-afrekening wordt teruggedraaid."
+      },
+      {
+       "naam": "Terugdraaien indexering subsidie Regiotaxi",
+       "bedrag": -2,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": -1138,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Aanpassing bijdrage GGDrU",
+       "bedrag": -229,
+       "soort": "incidenteel",
+       "toelichting": "Verwerking van de vastgestelde GGDrU-begroting; gemeentebreed 250.000 extra lasten voor HR, jeugdgezondheidszorg en informatievoorziening, waarvan het grootste deel op dit programma landt."
+      },
+      {
+       "naam": "CDOKE (klimaat- en energiebeleid)",
+       "bedrag": -350,
+       "soort": "incidenteel",
+       "toelichting": "De rijksbijdrage voor uitvoering van het klimaatakkoord leidt tot 710.000 lasten tegenover 360.000 geraamde baten in 2024, omdat de subsidie over twee jaar mag worden besteed."
+      },
+      {
+       "naam": "Energie rioolbeheer",
+       "bedrag": -20
+      },
+      {
+       "naam": "Indexering afvalinzameling en begraafplaatsonderhoud",
+       "bedrag": -130,
+       "soort": "structureel",
+       "toelichting": "Het contract met Prezero is met 6 procent geindexeerd en dat met BIGA met 6,5 procent, tegenover 3,8 procent in de begroting; daarnaast groeit het aantal aansluitingen met 220."
+      },
+      {
+       "naam": "Onttrekking voorziening riolering komt te vervallen",
+       "bedrag": -231,
+       "soort": "structureel",
+       "toelichting": "In de tariefberekening voor de rioolheffing was een onttrekking uit de voorziening niet meegenomen; dit wordt bij deze voorjaarsnota hersteld."
+      },
+      {
+       "naam": "Stijging uurtarief ODRU",
+       "bedrag": -53,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie Nationaal Isolatieprogramma (lasten en baten 692.499)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie Proeftuin aardgasvrije wijken (lasten en baten 150.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidieregeling sanering verkeerslawaai (lasten en baten 38.550)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Lasten Vitalere Organisatie naar juiste taakveld",
+       "bedrag": -127,
+       "soort": "structureel",
+       "toelichting": "Een deel van het budget Vitale Organisatie verschuift vanuit de stelpost bij Overzichten naar dit programma, waar de maatregelen daadwerkelijk worden uitgevoerd."
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": -391,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Extra kosten procedure bestemmingsplan Utrechtseweg 341",
+       "bedrag": -175,
+       "soort": "incidenteel",
+       "toelichting": "De juridische bijstand, aanvullend onderzoek en ambtelijke uren overstijgen de overeengekomen exploitatiebijdrage van 376.000 met circa 175.000."
+      },
+      {
+       "naam": "Overdracht sloopmeldingen ODRU",
+       "bedrag": -72,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Technische wijziging grondexploitaties met resultaateffect",
+       "bedrag": -31,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Lasten Vitalere Organisatie naar juiste taakveld",
+       "bedrag": -113,
+       "soort": "structureel",
+       "toelichting": "Verschuiving van budget Vitale Organisatie vanuit de stelpost bij Overzichten naar dit programma."
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 1012,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Implementatiekosten nieuw financieel pakket",
+       "bedrag": -200,
+       "soort": "incidenteel",
+       "toelichting": "In 2024 wordt een regionaal aanbesteed financieel systeem geimplementeerd; er is een externe projectleider ingehuurd omdat interne capaciteit ontbreekt."
+      },
+      {
+       "naam": "Indelingscommissie HR21",
+       "bedrag": -65,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Lasten Vitalere Organisatie naar juiste taakveld",
+       "bedrag": 239,
+       "soort": "structureel",
+       "toelichting": "Tegenboeking van de verschuivingen naar de programma's 7 en 8 vanuit de stelpost Vitale Organisatie."
+      },
+      {
+       "naam": "Algemene uitkering (september- en decembercirculaire 2023)",
+       "bedrag": 1038,
+       "toelichting": "De septembercirculaire 2023 verhoogt de algemene uitkering met 657.471 en de decembercirculaire met 380.230."
+      }
+     ]
+    }
+   }
+  },
+  "najaar": {
+   "titel": "Najaarsnota 2024 - Afwijkingenrapportage",
+   "bron": "Najaarsnota bijlage1_Najaarsnota 2024.pdf",
+   "saldo_begin": 328,
+   "saldo_eind": -4886,
+   "programmas": {
+    "p0": {
+     "mutatie": -81,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Onderbesteding budget juridische zaken",
+       "bedrag": 8,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Onderbesteding budget wijkgericht werken",
+       "bedrag": 41,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "APPA-uitkering (wachtgeld)",
+       "bedrag": 78,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Indexering APPA-pensioen",
+       "bedrag": -74,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Implementatiekosten raads- en bestuursinformatiesysteem",
+       "bedrag": -59,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Onderzoek naar Joods vastgoed",
+       "bedrag": -30,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Tijdelijke fietsenstalling gemeentehuis",
+       "bedrag": -44,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": []
+    },
+    "p2": {
+     "mutatie": 0,
+     "reserve": 0,
+     "posten": []
+    },
+    "p3": {
+     "mutatie": -110,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Doorontwikkeling Utrecht Science Park Bilthoven (lasten en baten 154.000)",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "Provinciale subsidie van 154.000 voor procesbegeleiding, toegekend onder de voorwaarde van 30 procent gemeentelijke cofinanciering."
+      },
+      {
+       "naam": "Beschikbaar stellen middelen cofinanciering USPB",
+       "bedrag": -66,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Afrekening bijdrage Stichting Ondernemersfonds",
+       "bedrag": -44,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p4": {
+     "mutatie": 2,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Herverdeling subsidies o.b.v. subsidieprogramma 2024",
+       "bedrag": 2,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Correctie voorjaarsnota NPO-gelden (lasten en baten 117.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": -188,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Herverdeling subsidies o.b.v. subsidieprogramma 2024 (saldo over TV 5.1, 5.3, 5.6 en 5.7)",
+       "bedrag": 34,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Aanpassing financiering buurtsportcoaches (subsidie naar DVO, saldo nul)",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Aanpassing tegemoetkoming huurders zwembad (saldo nul)",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "SPUK uitkering sport (btw-compensatie, lasten en baten 176.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Lagere lasten onderhoud sportvelden",
+       "bedrag": 50,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Afrekening 2023 Regionaal Historisch Centrum Vecht en Venen",
+       "bedrag": -40,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Verhoging bijdrage 2024 RHCVV",
+       "bedrag": -40,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Subsidie versteviging bibliotheeknetwerk Kunstenhuis Idea (lasten en baten 172.000)",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "Rijks-SPUK van 172.000 voor ruimere openingstijden en meer activiteiten; er is circa 43.000 cofinanciering nodig."
+      },
+      {
+       "naam": "Kosten stormschade valwind 24 augustus",
+       "bedrag": -33,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Correctie Brede Regeling Combinatiefuncties",
+       "bedrag": -128,
+       "soort": "incidenteel",
+       "toelichting": "De rijksbijdrage voor combinatiefuncties bleek bij de voorjaarsnota dubbel begroot; die post wordt nu hersteld."
+      },
+      {
+       "naam": "Incidentele subsidies naar taakveld cultuur",
+       "bedrag": -31,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -5462,
+     "reserve": 91,
+     "posten": [
+      {
+       "naam": "Toegenomen jeugdhulpkosten",
+       "bedrag": -4780,
+       "soort": "structureel",
+       "toelichting": "Het aantal kinderen in jeugdhulp en de kosten per traject stijgen fors, vooral bij jeugdhulp begeleiding, behandeling en GGZ zonder verblijf; de zorg is al ingezet en in 2024 nauwelijks nog om te buigen."
+      },
+      {
+       "naam": "Onderhoud rolstoelen en vervoer",
+       "bedrag": -92,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Opvang statushouders en AMV-ers",
+       "bedrag": -23,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Afrekening 2023 WEB-gelden",
+       "bedrag": 30,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Adviseur maatschappelijk vastgoed",
+       "bedrag": -48,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "IZA-resultaat (lasten en baten 75.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Tafeltje Dekje (dubbel begroot)",
+       "bedrag": 40,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Incidentele subsidies naar cultuur",
+       "bedrag": 31,
+       "soort": "structureel"
+      },
+      {
+       "naam": "OV-ambassadeurs, administratieve wijziging",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Aanpassing bijdrage GGDrU",
+       "bedrag": -7,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Organisatiekosten regionale samenwerking ZOU (incidenteel)",
+       "bedrag": -24,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Organisatiekosten regionale samenwerking ZOU (structureel)",
+       "bedrag": -21,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Invoering spreidingswet",
+       "bedrag": -25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Medische keuringen gehandicaptenparkeerkaart/-plaats",
+       "bedrag": -12,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Verlaging budget Wmo woonvoorzieningen",
+       "bedrag": 75,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Beschermd wonen gestopt",
+       "bedrag": 54,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Beschermd wonen (lasten en baten 34.583)",
+       "bedrag": 0,
+       "soort": "structureel"
+      },
+      {
+       "naam": "PGB dagbesteding",
+       "bedrag": 5,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Clientenraad sociale zaken",
+       "bedrag": 1,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Informatiepunten digitale overheid (lasten en baten 40.382)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Cofinanciering versteviging bibliotheeknetwerk",
+       "bedrag": -21,
+       "soort": "incidenteel",
+       "toelichting": "Gemeentelijk aandeel in de cofinanciering van de bibliotheek-SPUK; de helft wordt gedekt uit de bestemmingsreserve cultuur uit coronamiddelen."
+      },
+      {
+       "naam": "RDWI",
+       "bedrag": -495,
+       "soort": "structureel",
+       "toelichting": "De eerste begrotingswijziging van de RDWI leidt tot circa 225.000 hogere lasten, met binnen de BUIG een stijging van 338.000 door 7 procent hogere uitkeringsnormen, plus circa 269.000 lagere baten."
+      },
+      {
+       "naam": "Bijstandsuitkering BBZ",
+       "bedrag": -148,
+       "soort": "structureel",
+       "toelichting": "Twee BBZ-posten voor kredietverstrekking aan zelfstandigen vervallen omdat de regeling per 2023 is opgeheven; daarnaast is de rijksafrekening over 2022 verwerkt."
+      },
+      {
+       "naam": "Herverdeling Stichting MENS",
+       "bedrag": 81,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Herverdeling subsidies o.b.v. subsidieprogramma 2024",
+       "bedrag": -36,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Meicirculaire 2024 (diverse taakmutaties)",
+       "bedrag": -48
+      },
+      {
+       "naam": "Budgetneutrale verschuivingen binnen sociaal domein (saldo nul)",
+       "bedrag": 0,
+       "toelichting": "Onder meer correctie van de taakveldverdeling begeleiding (150.000), overheveling jeugdhulpvervoer (277.000) en loon- en prijsbijstelling Voogdij 18+ (91.839)."
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": 166,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Nazorgfonds Maarsbergen",
+       "bedrag": 108,
+       "soort": "incidenteel",
+       "toelichting": "Het nazorgfonds voor de voormalige stortplaats wordt opgeheven nu een stabiele eindsituatie is bereikt; het gemeentelijke aandeel in het restant valt vrij."
+      },
+      {
+       "naam": "GGDrU",
+       "bedrag": -42,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Participatie in Brandenburg West (lasten en baten 100.900)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Gemeentebreed ecologisch onderzoek (lasten en baten 50.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Duurzaamheid: lagere lasten door beperkte capaciteit",
+       "bedrag": 100,
+       "toelichting": "Door gebrek aan capaciteit kunnen niet alle energietransitieprojecten starten, waardoor de begrote lasten voor 2024 met 100.000 naar beneden worden bijgesteld."
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": -193,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Correctie budget cofinanciering USPB",
+       "bedrag": 33,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Secretaris omgevingstafel",
+       "bedrag": -54,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Extra budget invoering Omgevingswet (meicirculaire 2024)",
+       "bedrag": -172,
+       "soort": "incidenteel",
+       "toelichting": "Uitkering uit de meicirculaire 2024 voor uitvoeringskosten van de Omgevingswet; de last komt op dit programma, de baat in de algemene uitkering."
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 562,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Wet Open Overheid",
+       "bedrag": 120,
+       "soort": "incidenteel",
+       "toelichting": "De actieve openbaarmaking start pas per 1 november 2024, waardoor de kosten voor software en opleidingen doorschuiven naar 2025."
+      },
+      {
+       "naam": "Informatiebeveiliging",
+       "bedrag": 160,
+       "soort": "incidenteel",
+       "toelichting": "De overstap naar de E5-licentie van MS365 vond pas in september plaats, waardoor licentiekosten en projectkosten lager uitvallen of naar 2025 schuiven."
+      },
+      {
+       "naam": "Dividenduitkering (niet gehaalde verhoging)",
+       "bedrag": -110,
+       "soort": "structureel",
+       "toelichting": "De bij de maatregelen ingeboekte dividendverhoging van 250.000 wordt niet volledig gehaald doordat het BIGA-dividend anders wordt ingezet, namelijk voor innovatie ten behoeve van BIGA-clienten."
+      },
+      {
+       "naam": "Dividenduitkering SRO",
+       "bedrag": 150,
+       "soort": "incidenteel",
+       "toelichting": "SRO De Bilt keert na het vierde winstjaar op rij 300.000 dividend uit aan haar aandeelhouders; het gemeentelijke aandeel bedraagt 150.000."
+      },
+      {
+       "naam": "Secretaris omgevingstafel (overheveling naar programma 8)",
+       "bedrag": 54,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Algemene uitkering (meicirculaire 2024)",
+       "bedrag": 188,
+       "soort": "incidenteel",
+       "toelichting": "De algemene uitkering stijgt met bijna 190.000; omdat de taakmutaties en uitkeringen 220.029 bedragen is het saldo-effect 32.057 nadelig."
+      }
+     ]
+    }
+   }
+  }
+ },
+ "2025": {
+  "najaar": {
+   "titel": "Najaarsnota 2025 - Afwijkingenrapportage",
+   "bron": "Najaarsnota.Bijlage1_-_Najaarsnota_2025.pdf",
+   "saldo_begin": -1600,
+   "saldo_eind": -1575,
+   "programmas": {
+    "p0": {
+     "mutatie": -1400,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Onderbesteding Accommodatieplan 2025",
+       "bedrag": 50,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Vertraging verkoop gemeentelijk vastgoed",
+       "bedrag": -1450,
+       "soort": "incidenteel",
+       "toelichting": "De verkoop van drie panden (Dorpsweg 127, Dokter Welfferweg 36/38 en Tolakkerweg 219) loopt langzamer dan voorzien, waardoor de begrote opbrengst naar latere jaren verschuift."
+      }
+     ]
+    },
+    "p1": {
+     "mutatie": -95,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Stimuleringssubsidie proeflokalen OOV en samenwerking Bibob (lasten en baten 80.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Straatcoaches Lichtruim",
+       "bedrag": -60,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Hekwerk Lichtruim",
+       "bedrag": -23,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Extra inzet veiligheid bij raads- en commissieavonden en demonstraties AZC",
+       "bedrag": -12,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p2": {
+     "mutatie": 344,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Kosten aansprakelijkheid",
+       "bedrag": -41,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Technische wijziging bermbeheer",
+       "bedrag": 105,
+       "soort": "structureel",
+       "toelichting": "Het budget voor bermbeheer stond onder Wegen maar hoort volgens de taakveldindeling bij openbaar groen; het verschuift daarom naar programma 5."
+      },
+      {
+       "naam": "Aanbestedingsresultaat elektriciteit openbare verlichting",
+       "bedrag": 280,
+       "soort": "structureel",
+       "toelichting": "Door de grootschalige aanbesteding en gedaalde energietarieven ontstaat een structureel overschot op het energiebudget van de openbare verlichting."
+      },
+      {
+       "naam": "Onderzoek verkeersveiligheid rotondes (lasten en baten 8.400)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p3": {
+     "mutatie": -19,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Actualisatie grondexploitaties (Larenstein)",
+       "bedrag": -19,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p4": {
+     "mutatie": -342,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Autonome ontwikkeling huur Lichtruim voor onderwijshuisvesting",
+       "bedrag": -70,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Tijdelijke huisvesting Bosbergschool",
+       "bedrag": -272,
+       "soort": "incidenteel",
+       "toelichting": "Nieuwbouw naast de bestaande school bleek niet mogelijk; tijdelijke huisvesting in units tijdens de bouw is de veiligste en meest praktische oplossing."
+      }
+     ]
+    },
+    "p5": {
+     "mutatie": -376,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Afkoopsom Vaessen (onderhoudscontract zwembad)",
+       "bedrag": -207,
+       "soort": "incidenteel",
+       "toelichting": "Het meerjarige onderhoudscontract met de aannemer wordt afgekocht en het onderhoud gaat naar SRO; dat verlaagt de jaarlijkse lasten met 24.000, waardoor de afkoopsom in negen jaar is terugverdiend."
+      },
+      {
+       "naam": "Vervanging leidingwerk en graafwerkzaamheden SCHC",
+       "bedrag": -111,
+       "soort": "incidenteel",
+       "toelichting": "De plastic hogedrukleidingen zijn poreus geworden en veroorzaken leidingbreuk; vervanging stond pas voor 2031 gepland."
+      },
+      {
+       "naam": "Technische wijziging bermbeheer",
+       "bedrag": -105,
+       "soort": "structureel",
+       "toelichting": "Tegenboeking van de verschuiving vanuit programma 2 naar taakveld openbaar groen."
+      },
+      {
+       "naam": "Opnemen subsidie Lorentzweg (lasten en baten 25.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Exploitatievergoeding SRO",
+       "bedrag": 47,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p6": {
+     "mutatie": -776,
+     "reserve": 272,
+     "posten": [
+      {
+       "naam": "Subsidie aanpak energiearmoede (lasten en baten 144.057)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Doorbelasting inhuur WvGGZ",
+       "bedrag": 97,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Isolatievouchers (aframing lasten en baten 85.750)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Inzet jongerencoaches 12-",
+       "bedrag": -100,
+       "soort": "incidenteel",
+       "toelichting": "Jongerencoaches van MENS voor kinderen tot 12 jaar in Bilthoven Zuid tegen jeugdoverlast; gedekt door een onttrekking uit de bestemmingsreserve Armoede."
+      },
+      {
+       "naam": "Opvang Oekraine (SPUK, lasten en baten 3.740.500)",
+       "bedrag": 0,
+       "soort": "incidenteel",
+       "toelichting": "De opvang van ontheemden was nog niet in de begroting opgenomen; om rechtmatigheidsredenen worden de specifieke uitkering en de lasten alsnog geraamd."
+      },
+      {
+       "naam": "RDWI 1e begrotingswijziging",
+       "bedrag": -488,
+       "soort": "incidenteel",
+       "toelichting": "Hogere uitgaven aan bijzondere bijstand en individuele studietoeslag; het aantal aanvragen voor de studietoeslag groeit fors, vooral onder studenten van de Hogeschool Utrecht."
+      },
+      {
+       "naam": "Uitvoering spreidingswet",
+       "bedrag": -75,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Autonome ontwikkeling huishoudelijke hulp",
+       "bedrag": -110,
+       "soort": "incidenteel",
+       "toelichting": "Een nieuwe prognose op basis van de betalingen tot augustus laat een kostenstijging ten opzichte van de begroting zien."
+      },
+      {
+       "naam": "Autonome ontwikkeling mantelzorgwaardering",
+       "bedrag": 20,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Autonome ontwikkeling Regiotaxi",
+       "bedrag": 190,
+       "soort": "incidenteel",
+       "toelichting": "Opstartproblemen bij de Regiotaxi leidden tot boetes voor de vervoerder en daarmee tot lagere kosten dan begroot."
+      },
+      {
+       "naam": "Formatie brede herstel toeslagenwet",
+       "bedrag": -15,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Projectleider maatschappelijk vastgoed",
+       "bedrag": -48,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Onkostenvergoeding dorps- en wijkondersteuners",
+       "bedrag": -30,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Stelpost onkostenvergoeding dorps- en wijkondersteuners (dekking)",
+       "bedrag": 30,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Overheveling ZorgNed naar Stichting MENS",
+       "bedrag": -75,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidieregeling energiebesparende maatregelen maatschappelijke instellingen",
+       "bedrag": -172,
+       "soort": "incidenteel",
+       "toelichting": "Restant van de toegekende subsidies moet nog worden uitbetaald; gedekt door onttrekking uit de reserve ondersteuning maatschappelijke instellingen."
+      }
+     ]
+    },
+    "p7": {
+     "mutatie": -297,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Begroting GGDrU",
+       "bedrag": -19,
+       "soort": "structureel"
+      },
+      {
+       "naam": "Subsidie CDOKE",
+       "bedrag": -400,
+       "soort": "incidenteel",
+       "toelichting": "Een deel van de CDOKE-subsidie was al als baat geraamd zonder de bijbehorende lasten; nu beide worden opgenomen ontstaat een nadeel van 400.000."
+      },
+      {
+       "naam": "Opbrengst en kosten afval (oud papier)",
+       "bedrag": 90,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Participatie Brandenburg West (lasten en baten 20.473)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Subsidie geluidssanering (aframing lasten en baten 28.700)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Vrijval boekwaarde uitbreiding begraafplaats",
+       "bedrag": -23,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Vertraging teruggave archiefbescheiden ODRU",
+       "bedrag": 55,
+       "soort": "incidenteel"
+      }
+     ]
+    },
+    "p8": {
+     "mutatie": 2404,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Actualisatie grondexploitaties",
+       "bedrag": 142,
+       "soort": "incidenteel",
+       "toelichting": "Doorwerking van de bij de jaarrekening 2024 geactualiseerde grondexploitaties in de begroting 2025, per saldo een voordeel door bijstelling van de tussentijdse winstnemingen."
+      },
+      {
+       "naam": "Bijstelling opbrengst leges omgevingsvergunningen",
+       "bedrag": -500,
+       "soort": "incidenteel",
+       "toelichting": "Door de Wet kwaliteitsborging voor het Bouwen is de vergunningplicht voor een deel van de bouwactiviteiten vervallen en daarmee de grondslag om leges te heffen."
+      },
+      {
+       "naam": "Verkoop grond Schapenweide",
+       "bedrag": 2961,
+       "soort": "incidenteel",
+       "toelichting": "Een ongebruikt deel van de gemeentelijke begraafplaats is verkocht ten behoeve van woningbouw; de boekwaarde valt vrij, er zijn verkoopkosten en er is een verplichting tot herinrichting."
+      },
+      {
+       "naam": "Storting in voorziening ontwikkeling Schapenweide",
+       "bedrag": -200,
+       "soort": "incidenteel",
+       "toelichting": "Voor de in de koopovereenkomst afgesproken verplaatsing van een vijverschaal en versterking van de groenstructuur wordt een voorziening gevormd."
+      },
+      {
+       "naam": "Opnemen subsidie transitie landschap (lasten en baten 56.000)",
+       "bedrag": 0,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Technische wijziging software omgevingsdocumenten (binnen programma, saldo nul)",
+       "bedrag": 0,
+       "soort": "structureel"
+      }
+     ]
+    },
+    "p9": {
+     "mutatie": 310,
+     "reserve": 0,
+     "posten": [
+      {
+       "naam": "Inhuur directie",
+       "bedrag": -25,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Regeling voor Vervroegde Uittreding (RVU)",
+       "bedrag": -70,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Dividenduitkering SRO 2024",
+       "bedrag": 100,
+       "soort": "incidenteel",
+       "toelichting": "SRO De Bilt heeft in 2024 opnieuw winst gemaakt en keert daarover in 2025 dividend uit."
+      },
+      {
+       "naam": "Afhandeling Woo-verzoeken",
+       "bedrag": -9,
+       "soort": "incidenteel"
+      },
+      {
+       "naam": "Meicirculaire 2025",
+       "bedrag": 313,
+       "soort": "structureel",
+       "toelichting": "De algemene uitkering stijgt met ruim 7 ton; na aftrek van taakmutaties en uitkeringen van 396.918 resteert een voordelig saldo-effect van 313.289."
+      }
+     ]
+    }
+   }
+  }
+ }
+}

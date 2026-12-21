@@ -1,0 +1,492 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-01",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0484": {
+   "naam": "Alphen aan den Rijn",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007402",
+   "inwoners": 117284,
+   "inwoners_jaar": 2026
+  },
+  "GM0307": {
+   "naam": "Amersfoort",
+   "slug": "amersfoort",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007403",
+   "inwoners": 163764,
+   "inwoners_jaar": 2026
+  },
+  "GM0308": {
+   "naam": "Baarn",
+   "slug": "baarn",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007398",
+   "inwoners": 25435,
+   "inwoners_jaar": 2026
+  },
+  "GM0203": {
+   "naam": "Barneveld",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007399",
+   "inwoners": 63926,
+   "inwoners_jaar": 2026
+  },
+  "GM0312": {
+   "naam": "Bunnik",
+   "slug": "bunnik",
+   "jeugdregio": "JZ23",
+   "grootteklasse": "A007397",
+   "inwoners": 16402,
+   "inwoners_jaar": 2026
+  },
+  "GM0313": {
+   "naam": "Bunschoten",
+   "slug": "bunschoten",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007398",
+   "inwoners": 22905,
+   "inwoners_jaar": 2026
+  },
+  "GM0310": {
+   "naam": "De Bilt",
+   "slug": "de-bilt",
+   "jeugdregio": "JZ23",
+   "grootteklasse": "A007398",
+   "inwoners": 43687,
+   "inwoners_jaar": 2026
+  },
+  "GM0736": {
+   "naam": "De Ronde Venen",
+   "slug": null,
+   "jeugdregio": "JZ19",
+   "grootteklasse": "A007398",
+   "inwoners": 45749,
+   "inwoners_jaar": 2026
+  },
+  "GM0228": {
+   "naam": "Ede",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007402",
+   "inwoners": 125331,
+   "inwoners_jaar": 2026
+  },
+  "GM0317": {
+   "naam": "Eemnes",
+   "slug": "eemnes",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007397",
+   "inwoners": 10065,
+   "inwoners_jaar": 2026
+  },
+  "GM0534": {
+   "naam": "Hillegom",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 23078,
+   "inwoners_jaar": 2026
+  },
+  "GM0321": {
+   "naam": "Houten",
+   "slug": null,
+   "jeugdregio": "JZ26",
+   "grootteklasse": "A007399",
+   "inwoners": 50952,
+   "inwoners_jaar": 2026
+  },
+  "GM0353": {
+   "naam": "IJsselstein",
+   "slug": null,
+   "jeugdregio": "JZ26",
+   "grootteklasse": "A007398",
+   "inwoners": 33171,
+   "inwoners_jaar": 2026
+  },
+  "GM1884": {
+   "naam": "Kaag en Braassem",
+   "slug": "kaag-en-braassem",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 29467,
+   "inwoners_jaar": 2026
+  },
+  "GM0537": {
+   "naam": "Katwijk",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007399",
+   "inwoners": 67149,
+   "inwoners_jaar": 2026
+  },
+  "GM0546": {
+   "naam": "Leiden",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007402",
+   "inwoners": 130328,
+   "inwoners_jaar": 2026
+  },
+  "GM0547": {
+   "naam": "Leiderdorp",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 27973,
+   "inwoners_jaar": 2026
+  },
+  "GM0327": {
+   "naam": "Leusden",
+   "slug": "leusden",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007398",
+   "inwoners": 32287,
+   "inwoners_jaar": 2026
+  },
+  "GM0553": {
+   "naam": "Lisse",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 23842,
+   "inwoners_jaar": 2026
+  },
+  "GM0331": {
+   "naam": "Lopik",
+   "slug": null,
+   "jeugdregio": "JZ26",
+   "grootteklasse": "A007397",
+   "inwoners": 14802,
+   "inwoners_jaar": 2026
+  },
+  "GM0335": {
+   "naam": "Montfoort",
+   "slug": null,
+   "jeugdregio": "JZ19",
+   "grootteklasse": "A007397",
+   "inwoners": 13795,
+   "inwoners_jaar": 2026
+  },
+  "GM0356": {
+   "naam": "Nieuwegein",
+   "slug": null,
+   "jeugdregio": "JZ26",
+   "grootteklasse": "A007399",
+   "inwoners": 68257,
+   "inwoners_jaar": 2026
+  },
+  "GM0569": {
+   "naam": "Nieuwkoop",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 29728,
+   "inwoners_jaar": 2026
+  },
+  "GM0267": {
+   "naam": "Nijkerk",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007398",
+   "inwoners": 46283,
+   "inwoners_jaar": 2026
+  },
+  "GM0575": {
+   "naam": "Noordwijk",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 46453,
+   "inwoners_jaar": 2026
+  },
+  "GM0579": {
+   "naam": "Oegstgeest",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 26095,
+   "inwoners_jaar": 2026
+  },
+  "GM0589": {
+   "naam": "Oudewater",
+   "slug": null,
+   "jeugdregio": "JZ19",
+   "grootteklasse": "A007397",
+   "inwoners": 10513,
+   "inwoners_jaar": 2026
+  },
+  "GM0339": {
+   "naam": "Renswoude",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007397",
+   "inwoners": 5908,
+   "inwoners_jaar": 2026
+  },
+  "GM0340": {
+   "naam": "Rhenen",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007398",
+   "inwoners": 20457,
+   "inwoners_jaar": 2026
+  },
+  "GM0279": {
+   "naam": "Scherpenzeel",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007397",
+   "inwoners": 10674,
+   "inwoners_jaar": 2026
+  },
+  "GM0342": {
+   "naam": "Soest",
+   "slug": "soest",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007398",
+   "inwoners": 47853,
+   "inwoners_jaar": 2026
+  },
+  "GM1904": {
+   "naam": "Stichtse Vecht",
+   "slug": null,
+   "jeugdregio": "JZ19",
+   "grootteklasse": "A007399",
+   "inwoners": 66196,
+   "inwoners_jaar": 2026
+  },
+  "GM1525": {
+   "naam": "Teylingen",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 38739,
+   "inwoners_jaar": 2026
+  },
+  "GM0344": {
+   "naam": "Utrecht",
+   "slug": null,
+   "jeugdregio": "JZ22",
+   "grootteklasse": "A007404",
+   "inwoners": 378121,
+   "inwoners_jaar": 2026
+  },
+  "GM1581": {
+   "naam": "Utrechtse Heuvelrug",
+   "slug": null,
+   "jeugdregio": "JZ23",
+   "grootteklasse": "A007399",
+   "inwoners": 51107,
+   "inwoners_jaar": 2026
+  },
+  "GM0345": {
+   "naam": "Veenendaal",
+   "slug": null,
+   "jeugdregio": "JZ21",
+   "grootteklasse": "A007399",
+   "inwoners": 70779,
+   "inwoners_jaar": 2026
+  },
+  "GM1961": {
+   "naam": "Vijfheerenlanden",
+   "slug": null,
+   "jeugdregio": "JZ26",
+   "grootteklasse": "A007399",
+   "inwoners": 63246,
+   "inwoners_jaar": 2026
+  },
+  "GM0626": {
+   "naam": "Voorschoten",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 25975,
+   "inwoners_jaar": 2026
+  },
+  "GM0289": {
+   "naam": "Wageningen",
+   "slug": null,
+   "jeugdregio": "JZ28",
+   "grootteklasse": "A007398",
+   "inwoners": 42779,
+   "inwoners_jaar": 2026
+  },
+  "GM0352": {
+   "naam": "Wijk bij Duurstede",
+   "slug": null,
+   "jeugdregio": "JZ23",
+   "grootteklasse": "A007398",
+   "inwoners": 23707,
+   "inwoners_jaar": 2026
+  },
+  "GM0632": {
+   "naam": "Woerden",
+   "slug": "woerden",
+   "jeugdregio": "JZ19",
+   "grootteklasse": "A007399",
+   "inwoners": 54199,
+   "inwoners_jaar": 2026
+  },
+  "GM0351": {
+   "naam": "Woudenberg",
+   "slug": "woudenberg",
+   "jeugdregio": "JZ20",
+   "grootteklasse": "A007397",
+   "inwoners": 15099,
+   "inwoners_jaar": 2026
+  },
+  "GM0355": {
+   "naam": "Zeist",
+   "slug": null,
+   "jeugdregio": "JZ23",
+   "grootteklasse": "A007399",
+   "inwoners": 66648,
+   "inwoners_jaar": 2026
+  },
+  "GM0638": {
+   "naam": "Zoeterwoude",
+   "slug": null,
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007397",
+   "inwoners": 10355,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ18": {
+   "naam": "Holland Rijnland",
+   "leden": [
+    "Alphen aan den Rijn",
+    "Hillegom",
+    "Kaag en Braassem",
+    "Katwijk",
+    "Leiden",
+    "Leiderdorp",
+    "Lisse",
+    "Nieuwkoop",
+    "Noordwijk",
+    "Oegstgeest",
+    "Teylingen",
+    "Voorschoten",
+    "Zoeterwoude"
+   ]
+  },
+  "JZ19": {
+   "naam": "Utrecht West",
+   "leden": [
+    "De Ronde Venen",
+    "Montfoort",
+    "Oudewater",
+    "Stichtse Vecht",
+    "Woerden"
+   ]
+  },
+  "JZ20": {
+   "naam": "Eemland",
+   "leden": [
+    "Amersfoort",
+    "Baarn",
+    "Bunschoten",
+    "Eemnes",
+    "Leusden",
+    "Soest",
+    "Woudenberg"
+   ]
+  },
+  "JZ21": {
+   "naam": "Food Valley",
+   "leden": [
+    "Barneveld",
+    "Ede",
+    "Nijkerk",
+    "Renswoude",
+    "Rhenen",
+    "Scherpenzeel",
+    "Veenendaal"
+   ]
+  },
+  "JZ22": {
+   "naam": "Utrecht Stad",
+   "leden": [
+    "Utrecht"
+   ]
+  },
+  "JZ23": {
+   "naam": "Zuidoost Utrecht",
+   "leden": [
+    "Bunnik",
+    "De Bilt",
+    "Utrechtse Heuvelrug",
+    "Wijk bij Duurstede",
+    "Zeist"
+   ]
+  },
+  "JZ26": {
+   "naam": "Lekstroom",
+   "leden": [
+    "Houten",
+    "IJsselstein",
+    "Lopik",
+    "Nieuwegein",
+    "Vijfheerenlanden"
+   ]
+  },
+  "JZ28": {
+   "naam": "Centraal Gelderland",
+   "leden": [
+    "Arnhem",
+    "Doesburg",
+    "Duiven",
+    "Lingewaard",
+    "Overbetuwe",
+    "Renkum",
+    "Rheden",
+    "Rozendaal",
+    "Wageningen",
+    "Westervoort",
+    "Zevenaar"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

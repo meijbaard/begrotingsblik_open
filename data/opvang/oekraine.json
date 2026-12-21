@@ -1,0 +1,1693 @@
+{
+ "schema": "opvang-oekraine/1",
+ "landelijk": [
+  {
+   "datum": "2022-03-03",
+   "ingeschreven": 0,
+   "bedden_in_gebruik": 250,
+   "bedden_beschikbaar": 1350
+  },
+  {
+   "datum": "2022-03-07",
+   "ingeschreven": 0,
+   "bedden_in_gebruik": 1375,
+   "bedden_beschikbaar": 1965
+  },
+  {
+   "datum": "2022-03-10",
+   "ingeschreven": 0,
+   "bedden_in_gebruik": 3214,
+   "bedden_beschikbaar": 8864
+  },
+  {
+   "datum": "2022-03-14",
+   "ingeschreven": 0,
+   "bedden_in_gebruik": 7034,
+   "bedden_beschikbaar": 18924
+  },
+  {
+   "datum": "2022-03-17",
+   "ingeschreven": 0,
+   "bedden_in_gebruik": 8529,
+   "bedden_beschikbaar": 23405
+  },
+  {
+   "datum": "2022-03-21",
+   "ingeschreven": 3221,
+   "bedden_in_gebruik": 13055,
+   "bedden_beschikbaar": 24538
+  },
+  {
+   "datum": "2022-03-24",
+   "ingeschreven": 7220,
+   "bedden_in_gebruik": 15021,
+   "bedden_beschikbaar": 27048
+  },
+  {
+   "datum": "2022-03-28",
+   "ingeschreven": 11020,
+   "bedden_in_gebruik": 18369,
+   "bedden_beschikbaar": 29053
+  },
+  {
+   "datum": "2022-03-31",
+   "ingeschreven": 17518,
+   "bedden_in_gebruik": 21113,
+   "bedden_beschikbaar": 31820
+  },
+  {
+   "datum": "2022-04-04",
+   "ingeschreven": 21764,
+   "bedden_in_gebruik": 22907,
+   "bedden_beschikbaar": 31862
+  },
+  {
+   "datum": "2022-04-07",
+   "ingeschreven": 27934,
+   "bedden_in_gebruik": 24708,
+   "bedden_beschikbaar": 33925
+  },
+  {
+   "datum": "2022-04-11",
+   "ingeschreven": 31340,
+   "bedden_in_gebruik": 27842,
+   "bedden_beschikbaar": 41743
+  },
+  {
+   "datum": "2022-04-14",
+   "ingeschreven": 37070,
+   "bedden_in_gebruik": 29031,
+   "bedden_beschikbaar": 41247
+  },
+  {
+   "datum": "2022-04-19",
+   "ingeschreven": 39460,
+   "bedden_in_gebruik": 30049,
+   "bedden_beschikbaar": 40059
+  },
+  {
+   "datum": "2022-04-21",
+   "ingeschreven": 42440,
+   "bedden_in_gebruik": 31251,
+   "bedden_beschikbaar": 41378
+  },
+  {
+   "datum": "2022-04-25",
+   "ingeschreven": 45460,
+   "bedden_in_gebruik": 31782,
+   "bedden_beschikbaar": 42374
+  },
+  {
+   "datum": "2022-04-28",
+   "ingeschreven": 47930,
+   "bedden_in_gebruik": 32956,
+   "bedden_beschikbaar": 43792
+  },
+  {
+   "datum": "2022-05-02",
+   "ingeschreven": 49810,
+   "bedden_in_gebruik": 34305,
+   "bedden_beschikbaar": 46064
+  },
+  {
+   "datum": "2022-05-06",
+   "ingeschreven": 52930,
+   "bedden_in_gebruik": 35450,
+   "bedden_beschikbaar": 45314
+  },
+  {
+   "datum": "2022-05-09",
+   "ingeschreven": 53400,
+   "bedden_in_gebruik": 35216,
+   "bedden_beschikbaar": 45251
+  },
+  {
+   "datum": "2022-05-12",
+   "ingeschreven": 55750,
+   "bedden_in_gebruik": 35684,
+   "bedden_beschikbaar": 45162
+  },
+  {
+   "datum": "2022-05-16",
+   "ingeschreven": 56860,
+   "bedden_in_gebruik": 36678,
+   "bedden_beschikbaar": 45462
+  },
+  {
+   "datum": "2022-05-19",
+   "ingeschreven": 58600,
+   "bedden_in_gebruik": 37775,
+   "bedden_beschikbaar": 45934
+  },
+  {
+   "datum": "2022-05-23",
+   "ingeschreven": 59610,
+   "bedden_in_gebruik": 38407,
+   "bedden_beschikbaar": 46851
+  },
+  {
+   "datum": "2022-05-26",
+   "ingeschreven": 61060,
+   "bedden_in_gebruik": 40522,
+   "bedden_beschikbaar": 49393
+  },
+  {
+   "datum": "2022-05-30",
+   "ingeschreven": 61230,
+   "bedden_in_gebruik": 40906,
+   "bedden_beschikbaar": 49155
+  },
+  {
+   "datum": "2022-06-02",
+   "ingeschreven": 62260,
+   "bedden_in_gebruik": 41332,
+   "bedden_beschikbaar": 50596
+  },
+  {
+   "datum": "2022-06-07",
+   "ingeschreven": 62970,
+   "bedden_in_gebruik": 41503,
+   "bedden_beschikbaar": 47854
+  },
+  {
+   "datum": "2022-06-09",
+   "ingeschreven": 63750,
+   "bedden_in_gebruik": 41824,
+   "bedden_beschikbaar": 47729
+  },
+  {
+   "datum": "2022-06-13",
+   "ingeschreven": 64480,
+   "bedden_in_gebruik": 43198,
+   "bedden_beschikbaar": 48500
+  },
+  {
+   "datum": "2022-06-17",
+   "ingeschreven": 65380,
+   "bedden_in_gebruik": 44386,
+   "bedden_beschikbaar": 49866
+  },
+  {
+   "datum": "2022-06-20",
+   "ingeschreven": 65550,
+   "bedden_in_gebruik": 43785,
+   "bedden_beschikbaar": 49798
+  },
+  {
+   "datum": "2022-06-23",
+   "ingeschreven": 66330,
+   "bedden_in_gebruik": 45444,
+   "bedden_beschikbaar": 50637
+  },
+  {
+   "datum": "2022-06-30",
+   "ingeschreven": 67520,
+   "bedden_in_gebruik": 47706,
+   "bedden_beschikbaar": 52122
+  },
+  {
+   "datum": "2022-07-04",
+   "ingeschreven": 67930,
+   "bedden_in_gebruik": 47426,
+   "bedden_beschikbaar": 52658
+  },
+  {
+   "datum": "2022-07-07",
+   "ingeschreven": 68420,
+   "bedden_in_gebruik": 48496,
+   "bedden_beschikbaar": 52767
+  },
+  {
+   "datum": "2022-07-11",
+   "ingeschreven": 68730,
+   "bedden_in_gebruik": 49397,
+   "bedden_beschikbaar": 53579
+  },
+  {
+   "datum": "2022-07-14",
+   "ingeschreven": 69250,
+   "bedden_in_gebruik": 49315,
+   "bedden_beschikbaar": 52929
+  },
+  {
+   "datum": "2022-07-18",
+   "ingeschreven": 69650,
+   "bedden_in_gebruik": 50948,
+   "bedden_beschikbaar": 54138
+  },
+  {
+   "datum": "2022-07-21",
+   "ingeschreven": 70230,
+   "bedden_in_gebruik": 52736,
+   "bedden_beschikbaar": 56820
+  },
+  {
+   "datum": "2022-07-25",
+   "ingeschreven": 70660,
+   "bedden_in_gebruik": 53532,
+   "bedden_beschikbaar": 57259
+  },
+  {
+   "datum": "2022-07-28",
+   "ingeschreven": 71440,
+   "bedden_in_gebruik": 53127,
+   "bedden_beschikbaar": 57076
+  },
+  {
+   "datum": "2022-08-01",
+   "ingeschreven": 71910,
+   "bedden_in_gebruik": 54749,
+   "bedden_beschikbaar": 58143
+  },
+  {
+   "datum": "2022-08-04",
+   "ingeschreven": 72660,
+   "bedden_in_gebruik": 55688,
+   "bedden_beschikbaar": 59384
+  },
+  {
+   "datum": "2022-08-08",
+   "ingeschreven": 73120,
+   "bedden_in_gebruik": 55855,
+   "bedden_beschikbaar": 59492
+  },
+  {
+   "datum": "2022-08-11",
+   "ingeschreven": 73590,
+   "bedden_in_gebruik": 54147,
+   "bedden_beschikbaar": 57566
+  },
+  {
+   "datum": "2022-08-15",
+   "ingeschreven": 73930,
+   "bedden_in_gebruik": 56499,
+   "bedden_beschikbaar": 60227
+  },
+  {
+   "datum": "2022-08-18",
+   "ingeschreven": 74330,
+   "bedden_in_gebruik": 57416,
+   "bedden_beschikbaar": 60484
+  },
+  {
+   "datum": "2022-08-22",
+   "ingeschreven": 74590,
+   "bedden_in_gebruik": 57534,
+   "bedden_beschikbaar": 60856
+  },
+  {
+   "datum": "2022-08-25",
+   "ingeschreven": 75220,
+   "bedden_in_gebruik": 58182,
+   "bedden_beschikbaar": 61204
+  },
+  {
+   "datum": "2022-08-29",
+   "ingeschreven": 75490,
+   "bedden_in_gebruik": 59487,
+   "bedden_beschikbaar": 62097
+  },
+  {
+   "datum": "2022-09-01",
+   "ingeschreven": 76090,
+   "bedden_in_gebruik": 59014,
+   "bedden_beschikbaar": 61336
+  },
+  {
+   "datum": "2022-09-05",
+   "ingeschreven": 76470,
+   "bedden_in_gebruik": 59389,
+   "bedden_beschikbaar": 62231
+  },
+  {
+   "datum": "2022-09-08",
+   "ingeschreven": 77030,
+   "bedden_in_gebruik": 60569,
+   "bedden_beschikbaar": 62691
+  },
+  {
+   "datum": "2022-09-12",
+   "ingeschreven": 77350,
+   "bedden_in_gebruik": 61037,
+   "bedden_beschikbaar": 62574
+  },
+  {
+   "datum": "2022-09-15",
+   "ingeschreven": 77720,
+   "bedden_in_gebruik": 59931,
+   "bedden_beschikbaar": 62069
+  },
+  {
+   "datum": "2022-09-19",
+   "ingeschreven": 77920,
+   "bedden_in_gebruik": 60174,
+   "bedden_beschikbaar": 62310
+  },
+  {
+   "datum": "2022-09-22",
+   "ingeschreven": 78420,
+   "bedden_in_gebruik": 60060,
+   "bedden_beschikbaar": 62739
+  },
+  {
+   "datum": "2022-09-26",
+   "ingeschreven": 78650,
+   "bedden_in_gebruik": 59776,
+   "bedden_beschikbaar": 62133
+  },
+  {
+   "datum": "2022-09-29",
+   "ingeschreven": 79140,
+   "bedden_in_gebruik": 59935,
+   "bedden_beschikbaar": 62251
+  },
+  {
+   "datum": "2022-10-03",
+   "ingeschreven": 79350,
+   "bedden_in_gebruik": 60611,
+   "bedden_beschikbaar": 62713
+  },
+  {
+   "datum": "2022-10-06",
+   "ingeschreven": 79830,
+   "bedden_in_gebruik": 60150,
+   "bedden_beschikbaar": 62686
+  },
+  {
+   "datum": "2022-10-10",
+   "ingeschreven": 80160,
+   "bedden_in_gebruik": 61040,
+   "bedden_beschikbaar": 63398
+  },
+  {
+   "datum": "2022-10-13",
+   "ingeschreven": 80540,
+   "bedden_in_gebruik": 61256,
+   "bedden_beschikbaar": 63815
+  },
+  {
+   "datum": "2022-10-17",
+   "ingeschreven": 80930,
+   "bedden_in_gebruik": 61230,
+   "bedden_beschikbaar": 63660
+  },
+  {
+   "datum": "2022-10-20",
+   "ingeschreven": 81340,
+   "bedden_in_gebruik": 61937,
+   "bedden_beschikbaar": 64472
+  },
+  {
+   "datum": "2022-10-24",
+   "ingeschreven": 81510,
+   "bedden_in_gebruik": 62447,
+   "bedden_beschikbaar": 64900
+  },
+  {
+   "datum": "2022-11-03",
+   "ingeschreven": 82330,
+   "bedden_in_gebruik": 62970,
+   "bedden_beschikbaar": 64910
+  },
+  {
+   "datum": "2022-11-11",
+   "ingeschreven": 83980,
+   "bedden_in_gebruik": 64940,
+   "bedden_beschikbaar": 66780
+  },
+  {
+   "datum": "2022-11-18",
+   "ingeschreven": 84630,
+   "bedden_in_gebruik": 65630,
+   "bedden_beschikbaar": 67470
+  },
+  {
+   "datum": "2022-11-25",
+   "ingeschreven": 85210,
+   "bedden_in_gebruik": 65740,
+   "bedden_beschikbaar": 67860
+  },
+  {
+   "datum": "2022-12-02",
+   "ingeschreven": 85710,
+   "bedden_in_gebruik": 68100,
+   "bedden_beschikbaar": 70710
+  },
+  {
+   "datum": "2022-12-09",
+   "ingeschreven": 86160,
+   "bedden_in_gebruik": 66580,
+   "bedden_beschikbaar": 69030
+  },
+  {
+   "datum": "2022-12-16",
+   "ingeschreven": 86710,
+   "bedden_in_gebruik": 67450,
+   "bedden_beschikbaar": 69450
+  },
+  {
+   "datum": "2022-12-30",
+   "ingeschreven": 86850,
+   "bedden_in_gebruik": 67960,
+   "bedden_beschikbaar": 69840
+  },
+  {
+   "datum": "2023-01-06",
+   "ingeschreven": 87880,
+   "bedden_in_gebruik": 67720,
+   "bedden_beschikbaar": 69650
+  },
+  {
+   "datum": "2023-01-13",
+   "ingeschreven": 88170,
+   "bedden_in_gebruik": 67930,
+   "bedden_beschikbaar": 69890
+  },
+  {
+   "datum": "2023-01-20",
+   "ingeschreven": 88510,
+   "bedden_in_gebruik": 68790,
+   "bedden_beschikbaar": 70660
+  },
+  {
+   "datum": "2023-01-27",
+   "ingeschreven": 88920,
+   "bedden_in_gebruik": 69060,
+   "bedden_beschikbaar": 70830
+  },
+  {
+   "datum": "2023-02-03",
+   "ingeschreven": 89350,
+   "bedden_in_gebruik": 69830,
+   "bedden_beschikbaar": 71560
+  },
+  {
+   "datum": "2023-02-10",
+   "ingeschreven": 89730,
+   "bedden_in_gebruik": 70180,
+   "bedden_beschikbaar": 71950
+  },
+  {
+   "datum": "2023-02-17",
+   "ingeschreven": 90110,
+   "bedden_in_gebruik": 70170,
+   "bedden_beschikbaar": 72010
+  },
+  {
+   "datum": "2023-02-24",
+   "ingeschreven": 90470,
+   "bedden_in_gebruik": 70560,
+   "bedden_beschikbaar": 72080
+  },
+  {
+   "datum": "2023-03-03",
+   "ingeschreven": 90830,
+   "bedden_in_gebruik": 71110,
+   "bedden_beschikbaar": 73040
+  },
+  {
+   "datum": "2023-03-10",
+   "ingeschreven": 91150,
+   "bedden_in_gebruik": 71560,
+   "bedden_beschikbaar": 73550
+  },
+  {
+   "datum": "2023-03-17",
+   "ingeschreven": 91280,
+   "bedden_in_gebruik": 72260,
+   "bedden_beschikbaar": 74130
+  },
+  {
+   "datum": "2023-03-24",
+   "ingeschreven": 91540,
+   "bedden_in_gebruik": 72440,
+   "bedden_beschikbaar": 73980
+  },
+  {
+   "datum": "2023-03-31",
+   "ingeschreven": 91770,
+   "bedden_in_gebruik": 72350,
+   "bedden_beschikbaar": 73930
+  },
+  {
+   "datum": "2023-04-07",
+   "ingeschreven": 91930,
+   "bedden_in_gebruik": 72200,
+   "bedden_beschikbaar": 74200
+  },
+  {
+   "datum": "2023-04-14",
+   "ingeschreven": 91980,
+   "bedden_in_gebruik": 72710,
+   "bedden_beschikbaar": 75020
+  },
+  {
+   "datum": "2023-04-21",
+   "ingeschreven": 92350,
+   "bedden_in_gebruik": 74100,
+   "bedden_beschikbaar": 76170
+  },
+  {
+   "datum": "2023-04-28",
+   "ingeschreven": 92520,
+   "bedden_in_gebruik": 74380,
+   "bedden_beschikbaar": 76590
+  },
+  {
+   "datum": "2023-05-05",
+   "ingeschreven": 92530,
+   "bedden_in_gebruik": 74710,
+   "bedden_beschikbaar": 76900
+  },
+  {
+   "datum": "2023-05-12",
+   "ingeschreven": 92770,
+   "bedden_in_gebruik": 75180,
+   "bedden_beschikbaar": 78010
+  },
+  {
+   "datum": "2023-05-19",
+   "ingeschreven": 92940,
+   "bedden_in_gebruik": 75620,
+   "bedden_beschikbaar": 78320
+  },
+  {
+   "datum": "2023-05-26",
+   "ingeschreven": 93320,
+   "bedden_in_gebruik": 75970,
+   "bedden_beschikbaar": 78470
+  },
+  {
+   "datum": "2023-06-02",
+   "ingeschreven": 93510,
+   "bedden_in_gebruik": 75370,
+   "bedden_beschikbaar": 77910
+  },
+  {
+   "datum": "2023-06-09",
+   "ingeschreven": 93730,
+   "bedden_in_gebruik": 75610,
+   "bedden_beschikbaar": 78250
+  },
+  {
+   "datum": "2023-06-16",
+   "ingeschreven": 94000,
+   "bedden_in_gebruik": 75900,
+   "bedden_beschikbaar": 78350
+  },
+  {
+   "datum": "2023-06-23",
+   "ingeschreven": 94390,
+   "bedden_in_gebruik": 76390,
+   "bedden_beschikbaar": 78550
+  },
+  {
+   "datum": "2023-06-30",
+   "ingeschreven": 94830,
+   "bedden_in_gebruik": 76050,
+   "bedden_beschikbaar": 78230
+  },
+  {
+   "datum": "2023-07-07",
+   "ingeschreven": 95280,
+   "bedden_in_gebruik": 77171,
+   "bedden_beschikbaar": 79375
+  },
+  {
+   "datum": "2023-07-14",
+   "ingeschreven": 95710,
+   "bedden_in_gebruik": 77710,
+   "bedden_beschikbaar": 79510
+  },
+  {
+   "datum": "2023-07-28",
+   "ingeschreven": 96530,
+   "bedden_in_gebruik": 79250,
+   "bedden_beschikbaar": 80420
+  },
+  {
+   "datum": "2023-08-04",
+   "ingeschreven": 96920,
+   "bedden_in_gebruik": 79425,
+   "bedden_beschikbaar": 80710
+  },
+  {
+   "datum": "2023-08-11",
+   "ingeschreven": 97140,
+   "bedden_in_gebruik": 79660,
+   "bedden_beschikbaar": 80940
+  },
+  {
+   "datum": "2023-08-18",
+   "ingeschreven": 97440,
+   "bedden_in_gebruik": 79910,
+   "bedden_beschikbaar": 80990
+  },
+  {
+   "datum": "2023-08-25",
+   "ingeschreven": 97610,
+   "bedden_in_gebruik": 80170,
+   "bedden_beschikbaar": 81290
+  },
+  {
+   "datum": "2023-09-01",
+   "ingeschreven": 98010,
+   "bedden_in_gebruik": 80390,
+   "bedden_beschikbaar": 81614
+  },
+  {
+   "datum": "2023-09-08",
+   "ingeschreven": 98440,
+   "bedden_in_gebruik": 81100,
+   "bedden_beschikbaar": 81930
+  },
+  {
+   "datum": "2023-09-15",
+   "ingeschreven": 98920,
+   "bedden_in_gebruik": 81330,
+   "bedden_beschikbaar": 82330
+  },
+  {
+   "datum": "2023-09-22",
+   "ingeschreven": 99480,
+   "bedden_in_gebruik": 81858,
+   "bedden_beschikbaar": 82797
+  },
+  {
+   "datum": "2023-09-29",
+   "ingeschreven": 100050,
+   "bedden_in_gebruik": 81980,
+   "bedden_beschikbaar": 82900
+  },
+  {
+   "datum": "2023-10-06",
+   "ingeschreven": 100560,
+   "bedden_in_gebruik": 82146,
+   "bedden_beschikbaar": 82900
+  },
+  {
+   "datum": "2023-10-13",
+   "ingeschreven": 101190,
+   "bedden_in_gebruik": 82280,
+   "bedden_beschikbaar": 82980
+  },
+  {
+   "datum": "2023-10-20",
+   "ingeschreven": 101800,
+   "bedden_in_gebruik": 82940,
+   "bedden_beschikbaar": 83660
+  },
+  {
+   "datum": "2023-10-29",
+   "ingeschreven": 102340,
+   "bedden_in_gebruik": 83850,
+   "bedden_beschikbaar": 84420
+  },
+  {
+   "datum": "2023-11-03",
+   "ingeschreven": 102870,
+   "bedden_in_gebruik": 84210,
+   "bedden_beschikbaar": 84810
+  },
+  {
+   "datum": "2023-11-10",
+   "ingeschreven": 103310,
+   "bedden_in_gebruik": 85120,
+   "bedden_beschikbaar": 85960
+  },
+  {
+   "datum": "2023-11-17",
+   "ingeschreven": 103850,
+   "bedden_in_gebruik": 85090,
+   "bedden_beschikbaar": 85920
+  },
+  {
+   "datum": "2023-11-24",
+   "ingeschreven": 104260,
+   "bedden_in_gebruik": 85610,
+   "bedden_beschikbaar": 86660
+  },
+  {
+   "datum": "2023-12-01",
+   "ingeschreven": 104670,
+   "bedden_in_gebruik": 85840,
+   "bedden_beschikbaar": 87340
+  },
+  {
+   "datum": "2023-12-08",
+   "ingeschreven": 105010,
+   "bedden_in_gebruik": 87220,
+   "bedden_beschikbaar": 88230
+  },
+  {
+   "datum": "2023-12-15",
+   "ingeschreven": 105240,
+   "bedden_in_gebruik": 87500,
+   "bedden_beschikbaar": 88420
+  },
+  {
+   "datum": "2024-01-05",
+   "ingeschreven": 105650,
+   "bedden_in_gebruik": 87410,
+   "bedden_beschikbaar": 88060
+  },
+  {
+   "datum": "2024-01-12",
+   "ingeschreven": 105890,
+   "bedden_in_gebruik": 88350,
+   "bedden_beschikbaar": 89020
+  },
+  {
+   "datum": "2024-01-19",
+   "ingeschreven": 106150,
+   "bedden_in_gebruik": 88910,
+   "bedden_beschikbaar": 89500
+  },
+  {
+   "datum": "2024-01-26",
+   "ingeschreven": 106440,
+   "bedden_in_gebruik": 89270,
+   "bedden_beschikbaar": 89700
+  },
+  {
+   "datum": "2024-02-02",
+   "ingeschreven": 106920,
+   "bedden_in_gebruik": 89830,
+   "bedden_beschikbaar": 90340
+  },
+  {
+   "datum": "2024-02-09",
+   "ingeschreven": 107180,
+   "bedden_in_gebruik": 90370,
+   "bedden_beschikbaar": 90700
+  },
+  {
+   "datum": "2024-02-16",
+   "ingeschreven": 107460,
+   "bedden_in_gebruik": 90600,
+   "bedden_beschikbaar": 90760
+  },
+  {
+   "datum": "2024-02-23",
+   "ingeschreven": 107740,
+   "bedden_in_gebruik": 90680,
+   "bedden_beschikbaar": 90850
+  },
+  {
+   "datum": "2024-03-01",
+   "ingeschreven": 107980,
+   "bedden_in_gebruik": 90560,
+   "bedden_beschikbaar": 90980
+  },
+  {
+   "datum": "2024-03-08",
+   "ingeschreven": 108240,
+   "bedden_in_gebruik": 91250,
+   "bedden_beschikbaar": 91640
+  },
+  {
+   "datum": "2024-03-15",
+   "ingeschreven": 108560,
+   "bedden_in_gebruik": 91220,
+   "bedden_beschikbaar": 91790
+  },
+  {
+   "datum": "2024-03-22",
+   "ingeschreven": 108900,
+   "bedden_in_gebruik": 91520,
+   "bedden_beschikbaar": 92060
+  },
+  {
+   "datum": "2024-03-29",
+   "ingeschreven": 109240,
+   "bedden_in_gebruik": 91960,
+   "bedden_beschikbaar": 92580
+  },
+  {
+   "datum": "2024-04-05",
+   "ingeschreven": 109380,
+   "bedden_in_gebruik": 91550,
+   "bedden_beschikbaar": 92420
+  },
+  {
+   "datum": "2024-04-12",
+   "ingeschreven": 109610,
+   "bedden_in_gebruik": 91870,
+   "bedden_beschikbaar": 92750
+  },
+  {
+   "datum": "2024-04-19",
+   "ingeschreven": 109690,
+   "bedden_in_gebruik": 91810,
+   "bedden_beschikbaar": 92850
+  },
+  {
+   "datum": "2024-04-26",
+   "ingeschreven": 109980,
+   "bedden_in_gebruik": 90960,
+   "bedden_beschikbaar": 92090
+  },
+  {
+   "datum": "2024-05-03",
+   "ingeschreven": 110140,
+   "bedden_in_gebruik": 90050,
+   "bedden_beschikbaar": 91150
+  },
+  {
+   "datum": "2024-05-10",
+   "ingeschreven": 110210,
+   "bedden_in_gebruik": 88900,
+   "bedden_beschikbaar": 90070
+  },
+  {
+   "datum": "2024-05-17",
+   "ingeschreven": 110460,
+   "bedden_in_gebruik": 88530,
+   "bedden_beschikbaar": 89730
+  },
+  {
+   "datum": "2024-05-24",
+   "ingeschreven": 110700,
+   "bedden_in_gebruik": 88820,
+   "bedden_beschikbaar": 89960
+  },
+  {
+   "datum": "2024-05-31",
+   "ingeschreven": 111010,
+   "bedden_in_gebruik": 89480,
+   "bedden_beschikbaar": 90610
+  },
+  {
+   "datum": "2024-06-07",
+   "ingeschreven": 111320,
+   "bedden_in_gebruik": 89640,
+   "bedden_beschikbaar": 90870
+  },
+  {
+   "datum": "2024-06-14",
+   "ingeschreven": 111650,
+   "bedden_in_gebruik": 89920,
+   "bedden_beschikbaar": 90970
+  },
+  {
+   "datum": "2024-06-21",
+   "ingeschreven": 112010,
+   "bedden_in_gebruik": 90120,
+   "bedden_beschikbaar": 91220
+  },
+  {
+   "datum": "2024-06-28",
+   "ingeschreven": 112350,
+   "bedden_in_gebruik": 90020,
+   "bedden_beschikbaar": 91030
+  },
+  {
+   "datum": "2024-07-05",
+   "ingeschreven": 112600,
+   "bedden_in_gebruik": 90330,
+   "bedden_beschikbaar": 91300
+  },
+  {
+   "datum": "2024-07-12",
+   "ingeschreven": 112940,
+   "bedden_in_gebruik": 90740,
+   "bedden_beschikbaar": 91400
+  },
+  {
+   "datum": "2024-07-19",
+   "ingeschreven": 113330,
+   "bedden_in_gebruik": 90400,
+   "bedden_beschikbaar": 90960
+  },
+  {
+   "datum": "2024-07-26",
+   "ingeschreven": 113710,
+   "bedden_in_gebruik": 90440,
+   "bedden_beschikbaar": 90850
+  },
+  {
+   "datum": "2024-08-02",
+   "ingeschreven": 114020,
+   "bedden_in_gebruik": 90640,
+   "bedden_beschikbaar": 90880
+  },
+  {
+   "datum": "2024-08-09",
+   "ingeschreven": 114290,
+   "bedden_in_gebruik": 90870,
+   "bedden_beschikbaar": 91090
+  },
+  {
+   "datum": "2024-08-16",
+   "ingeschreven": 114550,
+   "bedden_in_gebruik": 91940,
+   "bedden_beschikbaar": 92170
+  },
+  {
+   "datum": "2024-08-23",
+   "ingeschreven": 114780,
+   "bedden_in_gebruik": 91010,
+   "bedden_beschikbaar": 91230
+  },
+  {
+   "datum": "2024-08-30",
+   "ingeschreven": 115140,
+   "bedden_in_gebruik": 91160,
+   "bedden_beschikbaar": 91420
+  },
+  {
+   "datum": "2024-09-06",
+   "ingeschreven": 115330,
+   "bedden_in_gebruik": 90910,
+   "bedden_beschikbaar": 91110
+  },
+  {
+   "datum": "2024-09-13",
+   "ingeschreven": 115500,
+   "bedden_in_gebruik": 90870,
+   "bedden_beschikbaar": 91150
+  },
+  {
+   "datum": "2024-09-20",
+   "ingeschreven": 115840,
+   "bedden_in_gebruik": 90740,
+   "bedden_beschikbaar": 91000
+  },
+  {
+   "datum": "2024-09-27",
+   "ingeschreven": 116160,
+   "bedden_in_gebruik": 90770,
+   "bedden_beschikbaar": 91060
+  },
+  {
+   "datum": "2024-10-04",
+   "ingeschreven": 116410,
+   "bedden_in_gebruik": 90710,
+   "bedden_beschikbaar": 91030
+  },
+  {
+   "datum": "2024-10-11",
+   "ingeschreven": 116590,
+   "bedden_in_gebruik": 90990,
+   "bedden_beschikbaar": 91280
+  },
+  {
+   "datum": "2024-10-18",
+   "ingeschreven": 116920,
+   "bedden_in_gebruik": 91530,
+   "bedden_beschikbaar": 91870
+  },
+  {
+   "datum": "2024-10-25",
+   "ingeschreven": 117170,
+   "bedden_in_gebruik": 91380,
+   "bedden_beschikbaar": 91680
+  },
+  {
+   "datum": "2024-11-01",
+   "ingeschreven": 117480,
+   "bedden_in_gebruik": 91990,
+   "bedden_beschikbaar": 92540
+  },
+  {
+   "datum": "2024-11-08",
+   "ingeschreven": 117640,
+   "bedden_in_gebruik": 92480,
+   "bedden_beschikbaar": 92810
+  },
+  {
+   "datum": "2024-11-15",
+   "ingeschreven": 117860,
+   "bedden_in_gebruik": 92360,
+   "bedden_beschikbaar": 92730
+  },
+  {
+   "datum": "2024-11-21",
+   "ingeschreven": 118070,
+   "bedden_in_gebruik": 92220,
+   "bedden_beschikbaar": 92640
+  },
+  {
+   "datum": "2024-11-29",
+   "ingeschreven": 118340,
+   "bedden_in_gebruik": 92430,
+   "bedden_beschikbaar": 92960
+  },
+  {
+   "datum": "2024-12-06",
+   "ingeschreven": 118430,
+   "bedden_in_gebruik": 92700,
+   "bedden_beschikbaar": 93130
+  },
+  {
+   "datum": "2024-12-13",
+   "ingeschreven": 118730,
+   "bedden_in_gebruik": 92730,
+   "bedden_beschikbaar": 93200
+  },
+  {
+   "datum": "2024-12-27",
+   "ingeschreven": 118940,
+   "bedden_in_gebruik": 93040,
+   "bedden_beschikbaar": 93310
+  },
+  {
+   "datum": "2025-01-03",
+   "ingeschreven": 118880,
+   "bedden_in_gebruik": 91390,
+   "bedden_beschikbaar": 91650
+  },
+  {
+   "datum": "2025-01-10",
+   "ingeschreven": 119060,
+   "bedden_in_gebruik": 91950,
+   "bedden_beschikbaar": 92270
+  },
+  {
+   "datum": "2025-01-17",
+   "ingeschreven": 119380,
+   "bedden_in_gebruik": 92100,
+   "bedden_beschikbaar": 92450
+  },
+  {
+   "datum": "2025-01-24",
+   "ingeschreven": 119660,
+   "bedden_in_gebruik": 92300,
+   "bedden_beschikbaar": 92630
+  },
+  {
+   "datum": "2025-01-31",
+   "ingeschreven": 119900,
+   "bedden_in_gebruik": 92470,
+   "bedden_beschikbaar": 92760
+  },
+  {
+   "datum": "2025-02-07",
+   "ingeschreven": 120090,
+   "bedden_in_gebruik": 92570,
+   "bedden_beschikbaar": 92870
+  },
+  {
+   "datum": "2025-02-14",
+   "ingeschreven": 120430,
+   "bedden_in_gebruik": 93370,
+   "bedden_beschikbaar": 93650
+  },
+  {
+   "datum": "2025-02-21",
+   "ingeschreven": 120490,
+   "bedden_in_gebruik": 93460,
+   "bedden_beschikbaar": 93640
+  },
+  {
+   "datum": "2025-02-28",
+   "ingeschreven": 120680,
+   "bedden_in_gebruik": 93680,
+   "bedden_beschikbaar": 93850
+  },
+  {
+   "datum": "2025-03-07",
+   "ingeschreven": 120820,
+   "bedden_in_gebruik": 93770,
+   "bedden_beschikbaar": 93970
+  },
+  {
+   "datum": "2025-03-14",
+   "ingeschreven": 121000,
+   "bedden_in_gebruik": 94150,
+   "bedden_beschikbaar": 94300
+  },
+  {
+   "datum": "2025-03-21",
+   "ingeschreven": 121290,
+   "bedden_in_gebruik": 94670,
+   "bedden_beschikbaar": 94530
+  },
+  {
+   "datum": "2025-03-28",
+   "ingeschreven": 121490,
+   "bedden_in_gebruik": 95170,
+   "bedden_beschikbaar": 95370
+  },
+  {
+   "datum": "2025-04-04",
+   "ingeschreven": 121700,
+   "bedden_in_gebruik": 94480,
+   "bedden_beschikbaar": 94650
+  },
+  {
+   "datum": "2025-04-11",
+   "ingeschreven": 121900,
+   "bedden_in_gebruik": 94700,
+   "bedden_beschikbaar": 94870
+  },
+  {
+   "datum": "2025-04-18",
+   "ingeschreven": 122010,
+   "bedden_in_gebruik": 95010,
+   "bedden_beschikbaar": 95160
+  },
+  {
+   "datum": "2025-04-24",
+   "ingeschreven": 122080,
+   "bedden_in_gebruik": 94880,
+   "bedden_beschikbaar": 95060
+  },
+  {
+   "datum": "2025-05-02",
+   "ingeschreven": 122410,
+   "bedden_in_gebruik": 94910,
+   "bedden_beschikbaar": 95200
+  },
+  {
+   "datum": "2025-05-11",
+   "ingeschreven": 122650,
+   "bedden_in_gebruik": 95550,
+   "bedden_beschikbaar": 95850
+  },
+  {
+   "datum": "2025-05-19",
+   "ingeschreven": 122890,
+   "bedden_in_gebruik": 95650,
+   "bedden_beschikbaar": 95900
+  },
+  {
+   "datum": "2025-05-28",
+   "ingeschreven": 123120,
+   "bedden_in_gebruik": 95670,
+   "bedden_beschikbaar": 95990
+  },
+  {
+   "datum": "2025-05-30",
+   "ingeschreven": 123360,
+   "bedden_in_gebruik": 95850,
+   "bedden_beschikbaar": 96180
+  },
+  {
+   "datum": "2025-06-06",
+   "ingeschreven": 123720,
+   "bedden_in_gebruik": 95330,
+   "bedden_beschikbaar": 95670
+  },
+  {
+   "datum": "2025-06-13",
+   "ingeschreven": 124010,
+   "bedden_in_gebruik": 95610,
+   "bedden_beschikbaar": 95860
+  },
+  {
+   "datum": "2025-06-20",
+   "ingeschreven": 124390,
+   "bedden_in_gebruik": 95630,
+   "bedden_beschikbaar": 95860
+  },
+  {
+   "datum": "2025-06-29",
+   "ingeschreven": 124780,
+   "bedden_in_gebruik": 95310,
+   "bedden_beschikbaar": 95530
+  },
+  {
+   "datum": "2025-08-03",
+   "ingeschreven": 126330,
+   "bedden_in_gebruik": 96830,
+   "bedden_beschikbaar": 97000
+  },
+  {
+   "datum": "2025-08-10",
+   "ingeschreven": 126510,
+   "bedden_in_gebruik": 97200,
+   "bedden_beschikbaar": 97340
+  },
+  {
+   "datum": "2025-08-17",
+   "ingeschreven": 126750,
+   "bedden_in_gebruik": 97230,
+   "bedden_beschikbaar": 97330
+  },
+  {
+   "datum": "2025-08-24",
+   "ingeschreven": 127020,
+   "bedden_in_gebruik": 97220,
+   "bedden_beschikbaar": 97350
+  },
+  {
+   "datum": "2025-08-31",
+   "ingeschreven": 127150,
+   "bedden_in_gebruik": 97260,
+   "bedden_beschikbaar": 97430
+  },
+  {
+   "datum": "2025-09-07",
+   "ingeschreven": 127280,
+   "bedden_in_gebruik": 97620,
+   "bedden_beschikbaar": 97770
+  },
+  {
+   "datum": "2025-09-28",
+   "ingeschreven": 128550,
+   "bedden_in_gebruik": 97810,
+   "bedden_beschikbaar": 97910
+  },
+  {
+   "datum": "2025-11-02",
+   "ingeschreven": 130320,
+   "bedden_in_gebruik": 96700,
+   "bedden_beschikbaar": 96830
+  },
+  {
+   "datum": "2025-12-07",
+   "ingeschreven": 131330,
+   "bedden_in_gebruik": 97240,
+   "bedden_beschikbaar": 97580
+  },
+  {
+   "datum": "2026-01-18",
+   "ingeschreven": 132220,
+   "bedden_in_gebruik": 98060,
+   "bedden_beschikbaar": 98280
+  },
+  {
+   "datum": "2026-01-31",
+   "ingeschreven": 133000,
+   "bedden_in_gebruik": 98210,
+   "bedden_beschikbaar": 98440
+  },
+  {
+   "datum": "2026-02-28",
+   "ingeschreven": 134120,
+   "bedden_in_gebruik": 98040,
+   "bedden_beschikbaar": 98220
+  },
+  {
+   "datum": "2026-03-31",
+   "ingeschreven": 135330,
+   "bedden_in_gebruik": 98000,
+   "bedden_beschikbaar": 98110
+  },
+  {
+   "datum": "2026-04-30",
+   "ingeschreven": 136480,
+   "bedden_in_gebruik": 95800,
+   "bedden_beschikbaar": 95960
+  },
+  {
+   "datum": "2026-05-31",
+   "ingeschreven": 137580,
+   "bedden_in_gebruik": 97570,
+   "bedden_beschikbaar": 97740
+  },
+  {
+   "datum": "2026-06-30",
+   "ingeschreven": 138890,
+   "bedden_in_gebruik": 96910,
+   "bedden_beschikbaar": 97120
+  }
+ ],
+ "peilingen": [
+  {
+   "peildatum": "2025-11-01",
+   "nederland": {
+    "totaal": 130140,
+    "leeftijd": {
+     "0 tot 4 jaar": 1426,
+     "4 tot 12 jaar": 11806,
+     "12 tot 18 jaar": 12055,
+     "18 tot 25 jaar": 20445,
+     "25 tot 45 jaar": 49785,
+     "45 tot 65 jaar": 27425,
+     "65 jaar of ouder": 7198
+    },
+    "adresbewoning": {
+     "zelfstandig": 50046,
+     "inwonend": 2084,
+     "overig": 78010
+    },
+    "huisvesting": {
+     "voorheen_onbewoond": 75256,
+     "voorheen_bewoond": 54884
+    },
+    "inwoners": 18131719,
+    "per_1000": 7.2
+   },
+   "gemeenten": {
+    "amersfoort": {
+     "totaal": 648,
+     "leeftijd": {
+      "0 tot 4 jaar": 5,
+      "4 tot 12 jaar": 45,
+      "12 tot 18 jaar": 101,
+      "18 tot 25 jaar": 80,
+      "25 tot 45 jaar": 251,
+      "45 tot 65 jaar": 114,
+      "65 jaar of ouder": 52
+     },
+     "adresbewoning": {
+      "zelfstandig": 89,
+      "inwonend": 16,
+      "overig": 543
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 467,
+      "voorheen_bewoond": 181
+     },
+     "naam": "Amersfoort",
+     "gemeentecode": "GM0307",
+     "inwoners": 163890,
+     "per_1000": 4.0
+    },
+    "baarn": {
+     "totaal": 119,
+     "leeftijd": {
+      "0 tot 4 jaar": 0,
+      "4 tot 12 jaar": 13,
+      "12 tot 18 jaar": 10,
+      "18 tot 25 jaar": 12,
+      "25 tot 45 jaar": 34,
+      "45 tot 65 jaar": 32,
+      "65 jaar of ouder": 18
+     },
+     "adresbewoning": {
+      "zelfstandig": 40,
+      "inwonend": 3,
+      "overig": 76
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 39,
+      "voorheen_bewoond": 80
+     },
+     "naam": "Baarn",
+     "gemeentecode": "GM0308",
+     "inwoners": 25365,
+     "per_1000": 4.7
+    },
+    "de-bilt": {
+     "totaal": 202,
+     "leeftijd": {
+      "0 tot 4 jaar": 2,
+      "4 tot 12 jaar": 26,
+      "12 tot 18 jaar": 21,
+      "18 tot 25 jaar": 34,
+      "25 tot 45 jaar": 67,
+      "45 tot 65 jaar": 38,
+      "65 jaar of ouder": 14
+     },
+     "adresbewoning": {
+      "zelfstandig": 67,
+      "inwonend": 1,
+      "overig": 134
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 166,
+      "voorheen_bewoond": 36
+     },
+     "naam": "De Bilt",
+     "gemeentecode": "GM0310",
+     "inwoners": 43726,
+     "per_1000": 4.6
+    },
+    "bunnik": {
+     "totaal": 92,
+     "leeftijd": {
+      "0 tot 4 jaar": 3,
+      "4 tot 12 jaar": 15,
+      "12 tot 18 jaar": 4,
+      "18 tot 25 jaar": 15,
+      "25 tot 45 jaar": 36,
+      "45 tot 65 jaar": 15,
+      "65 jaar of ouder": 4
+     },
+     "adresbewoning": {
+      "zelfstandig": 42,
+      "inwonend": 0,
+      "overig": 50
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 4,
+      "voorheen_bewoond": 88
+     },
+     "naam": "Bunnik",
+     "gemeentecode": "GM0312",
+     "inwoners": 16407,
+     "per_1000": 5.6
+    },
+    "bunschoten": {
+     "totaal": 90,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 16,
+      "12 tot 18 jaar": 11,
+      "18 tot 25 jaar": 9,
+      "25 tot 45 jaar": 33,
+      "45 tot 65 jaar": 15,
+      "65 jaar of ouder": 5
+     },
+     "adresbewoning": {
+      "zelfstandig": 14,
+      "inwonend": 0,
+      "overig": 76
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 77,
+      "voorheen_bewoond": 13
+     },
+     "naam": "Bunschoten",
+     "gemeentecode": "GM0313",
+     "inwoners": 22877,
+     "per_1000": 3.9
+    },
+    "eemnes": {
+     "totaal": 94,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 15,
+      "12 tot 18 jaar": 17,
+      "18 tot 25 jaar": 4,
+      "25 tot 45 jaar": 35,
+      "45 tot 65 jaar": 17,
+      "65 jaar of ouder": 5
+     },
+     "adresbewoning": {
+      "zelfstandig": 79,
+      "inwonend": 0,
+      "overig": 15
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 94,
+      "voorheen_bewoond": 0
+     },
+     "naam": "Eemnes",
+     "gemeentecode": "GM0317",
+     "inwoners": 10111,
+     "per_1000": 9.3
+    },
+    "leusden": {
+     "totaal": 264,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 27,
+      "12 tot 18 jaar": 25,
+      "18 tot 25 jaar": 33,
+      "25 tot 45 jaar": 101,
+      "45 tot 65 jaar": 67,
+      "65 jaar of ouder": 10
+     },
+     "adresbewoning": {
+      "zelfstandig": 24,
+      "inwonend": 0,
+      "overig": 240
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 212,
+      "voorheen_bewoond": 52
+     },
+     "naam": "Leusden",
+     "gemeentecode": "GM0327",
+     "inwoners": 32197,
+     "per_1000": 8.2
+    },
+    "soest": {
+     "totaal": 216,
+     "leeftijd": {
+      "0 tot 4 jaar": 4,
+      "4 tot 12 jaar": 28,
+      "12 tot 18 jaar": 24,
+      "18 tot 25 jaar": 19,
+      "25 tot 45 jaar": 73,
+      "45 tot 65 jaar": 43,
+      "65 jaar of ouder": 25
+     },
+     "adresbewoning": {
+      "zelfstandig": 157,
+      "inwonend": 1,
+      "overig": 58
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 106,
+      "voorheen_bewoond": 110
+     },
+     "naam": "Soest",
+     "gemeentecode": "GM0342",
+     "inwoners": 47917,
+     "per_1000": 4.5
+    },
+    "woudenberg": {
+     "totaal": 241,
+     "leeftijd": {
+      "0 tot 4 jaar": 8,
+      "4 tot 12 jaar": 32,
+      "12 tot 18 jaar": 36,
+      "18 tot 25 jaar": 28,
+      "25 tot 45 jaar": 79,
+      "45 tot 65 jaar": 45,
+      "65 jaar of ouder": 13
+     },
+     "adresbewoning": {
+      "zelfstandig": 37,
+      "inwonend": 0,
+      "overig": 204
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 129,
+      "voorheen_bewoond": 112
+     },
+     "naam": "Woudenberg",
+     "gemeentecode": "GM0351",
+     "inwoners": 15071,
+     "per_1000": 16.0
+    },
+    "woerden": {
+     "totaal": 258,
+     "leeftijd": {
+      "0 tot 4 jaar": 3,
+      "4 tot 12 jaar": 33,
+      "12 tot 18 jaar": 38,
+      "18 tot 25 jaar": 29,
+      "25 tot 45 jaar": 87,
+      "45 tot 65 jaar": 39,
+      "65 jaar of ouder": 29
+     },
+     "adresbewoning": {
+      "zelfstandig": 81,
+      "inwonend": 1,
+      "overig": 176
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 208,
+      "voorheen_bewoond": 50
+     },
+     "naam": "Woerden",
+     "gemeentecode": "GM0632",
+     "inwoners": 54212,
+     "per_1000": 4.8
+    },
+    "kaag-en-braassem": {
+     "totaal": 234,
+     "leeftijd": {
+      "0 tot 4 jaar": 0,
+      "4 tot 12 jaar": 17,
+      "12 tot 18 jaar": 14,
+      "18 tot 25 jaar": 34,
+      "25 tot 45 jaar": 100,
+      "45 tot 65 jaar": 55,
+      "65 jaar of ouder": 14
+     },
+     "adresbewoning": {
+      "zelfstandig": 132,
+      "inwonend": 1,
+      "overig": 101
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 204,
+      "voorheen_bewoond": 30
+     },
+     "naam": "Kaag en Braassem",
+     "gemeentecode": "GM1884",
+     "inwoners": 29436,
+     "per_1000": 7.9
+    }
+   },
+   "publicatie": {
+    "titel": "CBS, Oekraïense vluchtelingen, 1 november 2025",
+    "url": "https://www.cbs.nl/-/media/_excel/2026/06/november2025---oekraensevluchtelingen---demografie.xlsx"
+   }
+  }
+ ],
+ "metadata": {
+  "gegenereerd_op": "2026-12-01",
+  "bron": "CBS maatwerk 'Oekraïense vluchtelingen' (per gemeente) en Rijksoverheid, cijfers opvang vluchtelingen uit Oekraïne (landelijk)",
+  "herkomst": {
+   "gemeenten": "https://www.cbs.nl/-/media/_excel/2026/06/november2025---oekraensevluchtelingen---demografie.xlsx",
+   "landelijk": "https://www.rijksoverheid.nl/site/binaries/site-content/components/charts/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland/30-06-2026-cijfers-opvang-vluchtelingen-oekraine.csv"
+  },
+  "toelichting": "Inschrijvingen per gemeente uit de Basisregistratie Personen, en landelijk het aantal opvangbedden. Twee tellingen met een eigen definitie, naast elkaar.",
+  "let_op": "Oekraïense ontheemden vallen onder de Richtlijn Tijdelijke Bescherming. Niet optellen bij de taakstelling huisvesting vergunninghouders of bij de opvangplaatsen uit de Spreidingswet, en de landelijke bedden niet verrekenen met de gemeentelijke inschrijvingen: dat zijn andere tellingen.",
+  "klein": 10,
+  "velden": {
+   "totaal": {
+    "label": "Ingeschreven Oekraïners",
+    "duiding": {
+     "wat": "Het aantal mensen met de Oekraïense nationaliteit dat sinds 24 februari 2022 in deze gemeente staat ingeschreven.",
+     "hoe": "Geteld in de Basisregistratie Personen door het CBS.",
+     "peildatum": "2025-11-01",
+     "bron": "cbs_oekraine_maatwerk",
+     "eenheid": "personen",
+     "let_op": "Inschrijving is geen opvangbezetting: wie zelfstandig huurt of bij familie woont, staat hier ook in."
+    }
+   },
+   "per_1000": {
+    "label": "Per 1.000 inwoners",
+    "duiding": {
+     "wat": "Het aantal ingeschreven Oekraïners per duizend inwoners van de gemeente.",
+     "hoe": "Berekend door het CBS uit de inschrijvingen en het inwonertal.",
+     "peildatum": "2025-11-01",
+     "bron": "cbs_oekraine_maatwerk",
+     "eenheid": "personen per 1.000 inwoners"
+    }
+   },
+   "adresbewoning": {
+    "label": "Type adresbewoning",
+    "duiding": {
+     "wat": "Woont iemand zelfstandig, in bij andere Oekraïners, of anders (waaronder een opvanglocatie).",
+     "hoe": "Afgeleid uit de adresgegevens in de Basisregistratie Personen.",
+     "peildatum": "2025-11-01",
+     "bron": "cbs_oekraine_maatwerk",
+     "eenheid": "personen",
+     "let_op": "'Overig' is geen synoniem voor gemeentelijke opvang; het bevat elk adres dat niet zelfstandig of inwonend is."
+    }
+   },
+   "huisvesting": {
+    "label": "Voorheen onbewoonde adressen",
+    "duiding": {
+     "wat": "Hoeveel Oekraïners wonen op een adres dat op 1 januari 2022 leegstond, en hoeveel op een adres dat toen al bewoond was.",
+     "hoe": "Afgeleid door het CBS door adressen te vergelijken met 1 januari 2022.",
+     "peildatum": "2025-11-01",
+     "bron": "cbs_oekraine_maatwerk",
+     "eenheid": "personen",
+     "let_op": "Een voorheen bewoond adres betekent niet dat er iemand is verdrongen; het gaat vaak om inwoning bij bewoners."
+    }
+   },
+   "bedden_in_gebruik": {
+    "label": "Bedden in gebruik (landelijk)",
+    "duiding": {
+     "wat": "Het aantal bezette opvangplekken voor ontheemden in Nederland.",
+     "hoe": "Opgave van gemeenten aan het ministerie van Justitie en Veiligheid.",
+     "peildatum": "2026-06-30",
+     "bron": "rijksoverheid_oekraine_csv",
+     "eenheid": "bedden",
+     "let_op": "Alleen landelijk beschikbaar. Er bestaat geen openbare reeks per gemeente, dus dit cijfer staat nooit naast een gemeentecijfer."
+    }
+   },
+   "bedden_beschikbaar": {
+    "label": "Beschikbare bedden (landelijk)",
+    "duiding": {
+     "wat": "Het aantal gerealiseerde opvangplekken voor ontheemden, bezet en onbezet samen.",
+     "hoe": "Opgave van gemeenten aan het ministerie van Justitie en Veiligheid.",
+     "peildatum": "2026-06-30",
+     "bron": "rijksoverheid_oekraine_csv",
+     "eenheid": "bedden"
+    }
+   }
+  }
+ }
+}

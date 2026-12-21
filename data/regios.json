@@ -1,0 +1,401 @@
+{
+  "schema": "regios/1",
+  "toelichting": "Het register van provincies en samenwerkingsregio's: per gemeente de provincie en de regio's, per regio de leden. De eerste scheiding op elke pagina die buren of een omgeving toont is de provincie, de tweede de regio. Met de hand bijgehouden; scripts/regios.test.mjs houdt data/gemeenten/index.json en data/iv3/vergelijking.json hiermee gelijk. 'volledig': false betekent dat alleen de leden die het dashboard kent erin staan; de leden van zo'n regio tellen dan niet als volledige vergelijkingsgroep.",
+  "regios": {
+    "regio-amersfoort": {
+      "naam": "Regio Amersfoort",
+      "leden": [
+        "Amersfoort",
+        "Baarn",
+        "Barneveld",
+        "Bunschoten",
+        "Eemnes",
+        "Leusden",
+        "Nijkerk",
+        "Soest",
+        "Woudenberg"
+      ],
+      "volledig": true
+    },
+    "holland-rijnland": {
+      "naam": "Holland Rijnland",
+      "leden": [
+        "Alphen aan den Rijn",
+        "Hillegom",
+        "Kaag en Braassem",
+        "Katwijk",
+        "Leiden",
+        "Leiderdorp",
+        "Lisse",
+        "Nieuwkoop",
+        "Noordwijk",
+        "Oegstgeest",
+        "Teylingen",
+        "Voorschoten",
+        "Zoeterwoude"
+      ],
+      "volledig": true
+    },
+    "u16": {
+      "naam": "U16",
+      "leden": [
+        "Bunnik",
+        "De Bilt",
+        "Woerden"
+      ],
+      "volledig": false
+    },
+    "foodvalley": {
+      "naam": "Regio Foodvalley",
+      "leden": [
+        "Barneveld",
+        "Renswoude",
+        "Rhenen",
+        "Scherpenzeel",
+        "Veenendaal"
+      ],
+      "volledig": false
+    }
+  },
+  "gemeenten": {
+    "Alphen aan den Rijn": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Amersfoort": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Baarn",
+        "Barneveld",
+        "Bunschoten",
+        "Leusden",
+        "Nijkerk",
+        "Soest",
+        "Zeist"
+      ]
+    },
+    "Baarn": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Amersfoort",
+        "Bunschoten",
+        "De Bilt",
+        "Eemnes",
+        "Hilversum",
+        "Laren",
+        "Soest",
+        "Zeist"
+      ]
+    },
+    "Barneveld": {
+      "provincie": "Gelderland",
+      "regios": [
+        "foodvalley",
+        "regio-amersfoort"
+      ]
+    },
+    "Bunnik": {
+      "provincie": "Utrecht",
+      "regios": [
+        "u16"
+      ],
+      "buren": [
+        "Houten",
+        "Utrecht",
+        "Utrechtse Heuvelrug",
+        "Wijk bij Duurstede",
+        "Zeist"
+      ]
+    },
+    "Bunschoten": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Amersfoort",
+        "Baarn",
+        "Eemnes",
+        "Nijkerk",
+        "Zeewolde"
+      ]
+    },
+    "De Bilt": {
+      "provincie": "Utrecht",
+      "regios": [
+        "u16"
+      ],
+      "buren": [
+        "Baarn",
+        "Hilversum",
+        "Stichtse Vecht",
+        "Utrecht",
+        "Wijdemeren",
+        "Zeist"
+      ]
+    },
+    "De Ronde Venen": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Eemnes": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Baarn",
+        "Blaricum",
+        "Bunschoten",
+        "Laren",
+        "Zeewolde"
+      ]
+    },
+    "Hillegom": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Houten": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "IJsselstein": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Kaag en Braassem": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ],
+      "buren": [
+        "Aalsmeer",
+        "Alphen aan den Rijn",
+        "Haarlemmermeer",
+        "Leiderdorp",
+        "Nieuwkoop",
+        "Teylingen",
+        "Uithoorn"
+      ]
+    },
+    "Katwijk": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Leiden": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Leiderdorp": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Leusden": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Amersfoort",
+        "Barneveld",
+        "Woudenberg",
+        "Zeist"
+      ]
+    },
+    "Lisse": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Lopik": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Montfoort": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Nieuwegein": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Nieuwkoop": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Nijkerk": {
+      "provincie": "Gelderland",
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    "Noordwijk": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Oegstgeest": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Oudewater": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Renswoude": {
+      "provincie": "Utrecht",
+      "regios": [
+        "foodvalley"
+      ]
+    },
+    "Rhenen": {
+      "provincie": "Utrecht",
+      "regios": [
+        "foodvalley"
+      ]
+    },
+    "Scherpenzeel": {
+      "provincie": "Gelderland",
+      "regios": [
+        "foodvalley"
+      ]
+    },
+    "Soest": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Amersfoort",
+        "Baarn",
+        "Zeist"
+      ]
+    },
+    "Stichtse Vecht": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Teylingen": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Utrecht": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Utrechtse Heuvelrug": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Veenendaal": {
+      "provincie": "Utrecht",
+      "regios": [
+        "foodvalley"
+      ]
+    },
+    "Vijfheerenlanden": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Voorschoten": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    },
+    "Wijk bij Duurstede": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Woerden": {
+      "provincie": "Utrecht",
+      "regios": [
+        "u16"
+      ],
+      "buren": [
+        "Bodegraven-Reeuwijk",
+        "De Ronde Venen",
+        "Montfoort",
+        "Nieuwkoop",
+        "Stichtse Vecht",
+        "Utrecht"
+      ]
+    },
+    "Woudenberg": {
+      "provincie": "Utrecht",
+      "regios": [
+        "regio-amersfoort"
+      ],
+      "buren": [
+        "Barneveld",
+        "Leusden",
+        "Renswoude",
+        "Scherpenzeel",
+        "Utrechtse Heuvelrug",
+        "Zeist"
+      ]
+    },
+    "Zeist": {
+      "provincie": "Utrecht",
+      "regios": []
+    },
+    "Zoeterwoude": {
+      "provincie": "Zuid-Holland",
+      "regios": [
+        "holland-rijnland"
+      ]
+    }
+  },
+  "bestuursorganen": {
+    "Provincie Utrecht": {
+      "soort": "provincie",
+      "provincies": [
+        "Utrecht"
+      ]
+    },
+    "Waterschap Vallei en Veluwe": {
+      "soort": "waterschap",
+      "provincies": [
+        "Utrecht",
+        "Gelderland"
+      ]
+    },
+    "Provincie Zuid-Holland": {
+      "soort": "provincie",
+      "provincies": [
+        "Zuid-Holland"
+      ]
+    },
+    "Hoogheemraadschap van Rijnland": {
+      "soort": "waterschap",
+      "provincies": [
+        "Zuid-Holland",
+        "Noord-Holland"
+      ]
+    }
+  }
+}

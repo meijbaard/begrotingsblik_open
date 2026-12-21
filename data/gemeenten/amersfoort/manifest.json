@@ -1,0 +1,20 @@
+{
+ "schema": "findata/1",
+ "slug": "amersfoort",
+ "naam": "Amersfoort",
+ "inwoners": 163000,
+ "bron": "Jaarstukken 2022-2025 · Meerjarenbegrotingen 2022-2029 · Kadernota 2026",
+ "dataVersie": "2026-08-13-v2",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "weerstand",
+  "participatie",
+  "arbeidsmarkt",
+  "werk_iv3",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

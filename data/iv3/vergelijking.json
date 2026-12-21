@@ -1,0 +1,39 @@
+{
+ "schema": "iv3-vergelijking/1",
+ "toelichting": "Met de hand bijgehouden. 'buren': per gemeente (slug van het dashboard) een vaste lijst buren voor het blok 'Naast vergelijkbare gemeenten' op Benchmark regio, op naam zoals in data/iv3/index.json; staat een gemeente hier niet, dan kiest het dashboard de gemeenten uit de Iv3-selectie met 0,6 tot 1,4 keer haar inwonertal. 'regios': samenwerkingsverbanden waarmee een lid zich kan vergelijken, met alle leden op naam. Een gemeente krijgt de keuze voor elke regio waarin ze zelf staat.",
+ "buren": {},
+ "regios": {
+  "regio-amersfoort": {
+   "naam": "Regio Amersfoort",
+   "gemeenten": [
+    "Amersfoort",
+    "Baarn",
+    "Barneveld",
+    "Bunschoten",
+    "Eemnes",
+    "Leusden",
+    "Nijkerk",
+    "Soest",
+    "Woudenberg"
+   ]
+  },
+  "holland-rijnland": {
+   "naam": "Holland Rijnland",
+   "gemeenten": [
+    "Alphen aan den Rijn",
+    "Hillegom",
+    "Kaag en Braassem",
+    "Katwijk",
+    "Leiden",
+    "Leiderdorp",
+    "Lisse",
+    "Nieuwkoop",
+    "Noordwijk",
+    "Oegstgeest",
+    "Teylingen",
+    "Voorschoten",
+    "Zoeterwoude"
+   ]
+  }
+ }
+}

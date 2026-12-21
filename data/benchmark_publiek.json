@@ -1,0 +1,1763 @@
+{
+ "schema": "benchmark/1",
+ "regio_labels": {
+  "regio-amersfoort": "Regio Amersfoort",
+  "u16": "U16",
+  "foodvalley": "Regio Foodvalley",
+  "holland-rijnland": "Holland Rijnland"
+ },
+ "gemeenten": [
+  {
+   "info": {
+    "slug": "woudenberg",
+    "naam": "Woudenberg",
+    "inwoners": 14760,
+    "kleur": "#0ea5e9",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 14760
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 477,
+      "2022": 3252,
+      "2023": 4167,
+      "2024": 3651,
+      "2025": 3627,
+      "2026": 275,
+      "2027": 111,
+      "2028": -58,
+      "2029": -113,
+      "2030": 153
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 22929,
+        "b": 7463
+       },
+       "p2": {
+        "l": 6015,
+        "b": 3875
+       },
+       "p3": {
+        "l": 1376,
+        "b": 26
+       },
+       "p4": {
+        "l": 8232,
+        "b": 7776
+       },
+       "p5": {
+        "l": 2315,
+        "b": 408
+       },
+       "ovh": {
+        "l": 7123,
+        "b": 599
+       },
+       "adm": {
+        "l": -2,
+        "b": 31079
+       },
+       "resultaat": 3627,
+       "resBegNW": 3277,
+       "resBegPrim": 318
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 0.56,
+       "2023": -16.13,
+       "2024": -19.54,
+       "2025": -12.99
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 37.62,
+       "2023": 47.08,
+       "2024": 56.64,
+       "2025": 61.74
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": 3.7,
+       "2023": 4.13,
+       "2024": 2.02,
+       "2025": 3.19
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 113.26,
+       "2023": 98.41,
+       "2024": 106.04,
+       "2025": 106.65
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "baarn",
+    "naam": "Baarn",
+    "inwoners": 24900,
+    "kleur": "#3b82f6",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 24900
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2022": 3330,
+      "2023": 3458,
+      "2024": 2717,
+      "2025": 1042,
+      "2026": 501,
+      "2027": 472,
+      "2028": 748,
+      "2029": -312
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 4357,
+        "b": 1138
+       },
+       "p2": {
+        "l": 15477,
+        "b": 4757
+       },
+       "p3": {
+        "l": 16536,
+        "b": 10127
+       },
+       "p4": {
+        "l": 3203,
+        "b": 76
+       },
+       "p5": {
+        "l": 18834,
+        "b": 279
+       },
+       "p6": {
+        "l": 13511,
+        "b": 7477
+       },
+       "p7": {
+        "l": 618,
+        "b": 88
+       },
+       "p8": {
+        "l": 5974,
+        "b": 5750
+       },
+       "p9": {
+        "l": 14123,
+        "b": 61098
+       },
+       "resultaat": 1042,
+       "resBegNW": 853,
+       "resBegPrim": 61
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "p6"
+     },
+     {
+      "id": "p7"
+     },
+     {
+      "id": "p8"
+     },
+     {
+      "id": "p9"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 27.52,
+       "2023": 31.5,
+       "2024": 27.39,
+       "2025": 48.7
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 25.42,
+       "2023": 26.51,
+       "2024": 28.95,
+       "2025": 24.93
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": 6.7,
+       "2023": 5.27,
+       "2024": 3.98,
+       "2025": 0.02
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 136,
+       "2023": 119.84,
+       "2024": 126.91,
+       "2025": 130.19
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "eemnes",
+    "naam": "Eemnes",
+    "inwoners": 9500,
+    "kleur": "#8b5cf6",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 9500
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2022": 1361,
+      "2023": -258,
+      "2024": -497,
+      "2025": 288,
+      "2026": -663,
+      "2027": -988,
+      "2028": -719,
+      "2029": -872
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 4547,
+        "b": 355
+       },
+       "p2": {
+        "l": 3819,
+        "b": 1189
+       },
+       "p3": {
+        "l": 12655,
+        "b": 15728
+       },
+       "p4": {
+        "l": 4816,
+        "b": 1401
+       },
+       "p5": {
+        "l": 11257,
+        "b": 4149
+       },
+       "au": {
+        "l": 0,
+        "b": 17586
+       },
+       "bel": {
+        "l": 606,
+        "b": 3864
+       },
+       "ovh": {
+        "l": 4864,
+        "b": 0
+       },
+       "tre": {
+        "l": 806,
+        "b": 806
+       },
+       "resultaat": 288,
+       "resBegNW": 245,
+       "resBegPrim": -1692
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "au"
+     },
+     {
+      "id": "bel"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "tre"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 137.1,
+       "2023": 104.21,
+       "2024": 128.7,
+       "2025": 58.8
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 16.8,
+       "2023": 19.2,
+       "2024": 17.48,
+       "2025": 18.7
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": -4.8,
+       "2023": 8.95,
+       "2024": -4.55,
+       "2025": 0.61
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 152.8,
+       "2023": 129.96,
+       "2024": 119.52,
+       "2025": 152.8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "amersfoort",
+    "naam": "Amersfoort",
+    "inwoners": 163000,
+    "kleur": "#d946ef",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 163000
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2022": 26695,
+      "2023": 30953,
+      "2024": 46299,
+      "2025": 32409,
+      "2026": -4500,
+      "2027": 4000,
+      "2028": 2800,
+      "2029": -500
+     },
+     "jaarrekening": {
+      "2025": {
+       "p11": {
+        "l": 8095,
+        "b": 1942
+       },
+       "p12": {
+        "l": 59250,
+        "b": 40059
+       },
+       "p13": {
+        "l": 5617,
+        "b": 404
+       },
+       "p14": {
+        "l": 15340,
+        "b": 4085
+       },
+       "p21": {
+        "l": 206872,
+        "b": 19837
+       },
+       "p22": {
+        "l": 125715,
+        "b": 68246
+       },
+       "p23": {
+        "l": 48734,
+        "b": 11877
+       },
+       "p31": {
+        "l": 6427,
+        "b": 603
+       },
+       "p32": {
+        "l": 28684,
+        "b": 755
+       },
+       "p33": {
+        "l": -205,
+        "b": 0
+       },
+       "p34": {
+        "l": 19256,
+        "b": 517
+       },
+       "p35": {
+        "l": 84467,
+        "b": 55549
+       },
+       "p41": {
+        "l": 19564,
+        "b": 10440
+       },
+       "p42": {
+        "l": 13827,
+        "b": 1216
+       },
+       "p43": {
+        "l": 76168,
+        "b": 22622
+       },
+       "p51": {
+        "l": 8042,
+        "b": 501431
+       },
+       "resultaat": 32409,
+       "resBegPrim": -15500
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p11"
+     },
+     {
+      "id": "p12"
+     },
+     {
+      "id": "p13"
+     },
+     {
+      "id": "p14"
+     },
+     {
+      "id": "p21"
+     },
+     {
+      "id": "p22"
+     },
+     {
+      "id": "p23"
+     },
+     {
+      "id": "p31"
+     },
+     {
+      "id": "p32"
+     },
+     {
+      "id": "p33"
+     },
+     {
+      "id": "p34"
+     },
+     {
+      "id": "p35"
+     },
+     {
+      "id": "p41"
+     },
+     {
+      "id": "p42"
+     },
+     {
+      "id": "p43"
+     },
+     {
+      "id": "p51"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 33.6,
+       "2023": 31.6,
+       "2024": 28.6,
+       "2025": 33.1
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 28.5,
+       "2023": 29,
+       "2024": 31.4,
+       "2025": 32
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": 4.3,
+       "2023": 3.8,
+       "2024": 8.3,
+       "2025": 7
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 95.9,
+       "2023": 96.7,
+       "2024": 98.5,
+       "2025": 94.7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "leusden",
+    "naam": "Leusden",
+    "inwoners": 31500,
+    "kleur": "#eab308",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 31500
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2022": 7843,
+      "2023": 4142,
+      "2024": 2959,
+      "2025": 2837,
+      "2026": 872,
+      "2027": -109,
+      "2028": -893,
+      "2029": -1022
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 8359,
+        "b": 839
+       },
+       "p2": {
+        "l": 23587,
+        "b": 18000
+       },
+       "p3": {
+        "l": 48404,
+        "b": 12828
+       },
+       "p4": {
+        "l": 12246,
+        "b": 11041
+       },
+       "ovh": {
+        "l": 12049,
+        "b": 655
+       },
+       "adm": {
+        "l": 678,
+        "b": 68230
+       },
+       "resultaat": 2837,
+       "resBegNW": 0,
+       "resBegPrim": 0
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 12,
+       "2023": 17,
+       "2024": 4,
+       "2025": 3
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 52,
+       "2023": 53,
+       "2024": 55,
+       "2025": 58
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": 1.3,
+       "2023": 3,
+       "2024": 1.8,
+       "2025": 2.7
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 88,
+       "2023": 86,
+       "2024": 95,
+       "2025": 93
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "soest",
+    "naam": "Soest",
+    "inwoners": 47800,
+    "kleur": "#06b6d4",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 47800
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 4235,
+      "2022": 10196,
+      "2023": 4645,
+      "2024": 11940,
+      "2025": 5647,
+      "2026": 687,
+      "2027": 741,
+      "2028": 408,
+      "2029": -906
+     },
+     "jaarrekening": {
+      "2025": {
+       "p11": {
+        "l": 7690,
+        "b": 5688
+       },
+       "p12": {
+        "l": 2795,
+        "b": 1052
+       },
+       "p13": {
+        "l": 5140,
+        "b": 197
+       },
+       "p14": {
+        "l": 1175,
+        "b": 685
+       },
+       "p21": {
+        "l": 9425,
+        "b": 5562
+       },
+       "p22": {
+        "l": 10589,
+        "b": 9220
+       },
+       "p23": {
+        "l": 648,
+        "b": 62
+       },
+       "p24": {
+        "l": 16929,
+        "b": 11929
+       },
+       "p25": {
+        "l": 5341,
+        "b": 1060
+       },
+       "p31": {
+        "l": 68414,
+        "b": 16909
+       },
+       "p32": {
+        "l": 6057,
+        "b": 1763
+       },
+       "p33": {
+        "l": 9399,
+        "b": 3753
+       },
+       "ovh": {
+        "l": 16870,
+        "b": 1772
+       },
+       "adm": {
+        "l": 2184,
+        "b": 106792
+       },
+       "resultaat": 5647,
+       "resBegNW": 0
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p11"
+     },
+     {
+      "id": "p12"
+     },
+     {
+      "id": "p13"
+     },
+     {
+      "id": "p14"
+     },
+     {
+      "id": "p21"
+     },
+     {
+      "id": "p22"
+     },
+     {
+      "id": "p23"
+     },
+     {
+      "id": "p24"
+     },
+     {
+      "id": "p25"
+     },
+     {
+      "id": "p31"
+     },
+     {
+      "id": "p32"
+     },
+     {
+      "id": "p33"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2024": 16,
+       "2025": 21
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2024": 47,
+       "2025": 34
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2024": 4.5,
+       "2025": 4.9
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2024": 95,
+       "2025": 96
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "bunnik",
+    "naam": "Bunnik",
+    "inwoners": 16402,
+    "kleur": "#ec4899",
+    "regios": [
+     "u16"
+    ]
+   },
+   "manifest": {
+    "inwoners": 16402
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 1402,
+      "2022": 1048,
+      "2023": 2623,
+      "2024": 296,
+      "2025": 433,
+      "2026": 170,
+      "2027": 379,
+      "2028": -185,
+      "2029": -271
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 10057,
+        "b": 2396
+       },
+       "p2": {
+        "l": 12010,
+        "b": 8454
+       },
+       "p3": {
+        "l": 18902,
+        "b": 4802
+       },
+       "ovh": {
+        "l": 8853,
+        "b": 350
+       },
+       "adm": {
+        "l": 475,
+        "b": 33868
+       }
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2024": 28
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteit",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2024": 45.9
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2024": -0.3
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2024": 138.7
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "de-bilt",
+    "naam": "De Bilt",
+    "inwoners": 43687,
+    "kleur": "#14b8a6",
+    "regios": [
+     "u16"
+    ]
+   },
+   "manifest": {
+    "inwoners": 43687
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 2064,
+      "2022": 4036,
+      "2023": 5212,
+      "2024": 2302,
+      "2025": -461,
+      "2026": 73,
+      "2027": 1125,
+      "2028": 593,
+      "2029": 1286
+     },
+     "jaarrekening": {
+      "2025": {
+       "p0": {
+        "l": 6342,
+        "b": 1261
+       },
+       "p1": {
+        "l": 5484,
+        "b": 117
+       },
+       "p2": {
+        "l": 5667,
+        "b": 943
+       },
+       "p3": {
+        "l": 545,
+        "b": 419
+       },
+       "p4": {
+        "l": 6113,
+        "b": 1023
+       },
+       "p5": {
+        "l": 11811,
+        "b": 2058
+       },
+       "p6": {
+        "l": 67167,
+        "b": 18931
+       },
+       "p7": {
+        "l": 16828,
+        "b": 14151
+       },
+       "p8": {
+        "l": 7723,
+        "b": 7227
+       },
+       "p9": {
+        "l": 20792,
+        "b": 100639
+       }
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "p6"
+     },
+     {
+      "id": "p7"
+     },
+     {
+      "id": "p8"
+     },
+     {
+      "id": "p9"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2024": 58
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteit",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2024": 20.3
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2024": 0.2
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2024": 111.9
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "woerden",
+    "naam": "Woerden",
+    "inwoners": 54199,
+    "kleur": "#6366f1",
+    "regios": [
+     "u16"
+    ]
+   },
+   "manifest": {
+    "inwoners": 54199
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 5055,
+      "2022": 5649,
+      "2023": 7420,
+      "2024": 963,
+      "2025": 5738,
+      "2026": 20,
+      "2027": 12,
+      "2028": -1002,
+      "2029": -220
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 12130,
+        "b": 1726
+       },
+       "p2": {
+        "l": 35465,
+        "b": 21171
+       },
+       "p3": {
+        "l": 83902,
+        "b": 22515
+       },
+       "p4": {
+        "l": 12294,
+        "b": 4514
+       },
+       "p5": {
+        "l": 15945,
+        "b": 4599
+       },
+       "p6": {
+        "l": 33001,
+        "b": 29093
+       },
+       "ovh": {
+        "l": 25664,
+        "b": 9089
+       },
+       "adm": {
+        "l": 517,
+        "b": 135502
+       }
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "p6"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2024": 90
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteit",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2024": 27
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2024": 2.6
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2024": 118
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "bunschoten",
+    "naam": "Bunschoten",
+    "inwoners": 22905,
+    "kleur": "#84cc16",
+    "regios": [
+     "regio-amersfoort"
+    ]
+   },
+   "manifest": {
+    "inwoners": 22905
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2024": 697,
+      "2025": 1406,
+      "2026": 45,
+      "2027": 24,
+      "2028": 38,
+      "2029": 43
+     },
+     "jaarrekening": {
+      "2024": {
+       "p0": {
+        "l": 15807,
+        "b": 49268
+       },
+       "p1": {
+        "l": 2120,
+        "b": 26
+       },
+       "p2": {
+        "l": 3788,
+        "b": 613
+       },
+       "p3": {
+        "l": 613,
+        "b": 138
+       },
+       "p4": {
+        "l": 3159,
+        "b": 859
+       },
+       "p5": {
+        "l": 6087,
+        "b": 1115
+       },
+       "p6": {
+        "l": 26968,
+        "b": 6472
+       },
+       "p7": {
+        "l": 8389,
+        "b": 6253
+       },
+       "p8": {
+        "l": 9752,
+        "b": 11940
+       }
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p0"
+     },
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "p4"
+     },
+     {
+      "id": "p5"
+     },
+     {
+      "id": "p6"
+     },
+     {
+      "id": "p7"
+     },
+     {
+      "id": "p8"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2024": 47.7
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteit",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2024": 34.4
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2024": 1.7
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2024": 89.3
+      }
+     }
+    ]
+   }
+  },
+  {
+   "info": {
+    "slug": "kaag-en-braassem",
+    "naam": "Kaag en Braassem",
+    "inwoners": 29467,
+    "kleur": "#64748b",
+    "regios": [
+     "holland-rijnland"
+    ]
+   },
+   "manifest": {
+    "inwoners": 29467
+   },
+   "fin": {
+    "BASE_FIN": {
+     "saldo": {
+      "2021": 6674,
+      "2022": 8963,
+      "2023": 7868,
+      "2024": 7011,
+      "2025": 6317,
+      "2026": 696,
+      "2027": 424,
+      "2028": -3146,
+      "2029": -3096,
+      "2030": -2357
+     },
+     "jaarrekening": {
+      "2025": {
+       "p1": {
+        "l": 5190,
+        "b": 1051
+       },
+       "p2": {
+        "l": 45719,
+        "b": 12574
+       },
+       "p3": {
+        "l": 30859,
+        "b": 20813
+       },
+       "ovh": {
+        "l": 12888,
+        "b": 57
+       },
+       "adm": {
+        "l": 2516,
+        "b": 65426
+       }
+      }
+     }
+    },
+    "PROGRAMMAS": [
+     {
+      "id": "p1"
+     },
+     {
+      "id": "p2"
+     },
+     {
+      "id": "p3"
+     },
+     {
+      "id": "ovh"
+     },
+     {
+      "id": "adm"
+     }
+    ],
+    "KENGETALLEN": [
+     {
+      "id": "schuldquote",
+      "naam": "Netto schuldquote",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       90,
+       130
+      ],
+      "realisatie": {
+       "2022": 49,
+       "2023": 40,
+       "2024": 41,
+       "2025": 58
+      }
+     },
+     {
+      "id": "solvabiliteit",
+      "naam": "Solvabiliteitsratio",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       50,
+       20
+      ],
+      "realisatie": {
+       "2022": 42,
+       "2023": 44,
+       "2024": 44,
+       "2025": 38
+      }
+     },
+     {
+      "id": "structureel",
+      "naam": "Structurele exploitatieruimte",
+      "eenheid": "%",
+      "richting": "hoog",
+      "grens": [
+       0,
+       0
+      ],
+      "realisatie": {
+       "2022": 10,
+       "2023": 10,
+       "2024": 8,
+       "2025": 4
+      }
+     },
+     {
+      "id": "belastingcap",
+      "naam": "Belastingcapaciteit",
+      "eenheid": "%",
+      "richting": "laag",
+      "grens": [
+       95,
+       105
+      ],
+      "realisatie": {
+       "2022": 114,
+       "2023": 114,
+       "2024": 115,
+       "2025": 113
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

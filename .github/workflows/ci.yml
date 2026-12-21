@@ -1,0 +1,50 @@
+# De toetsen, de bouw en de controle op bekende kwetsbaarheden. Elke maandag
+# ook zonder wijziging, want een nieuwe melding in een pakket komt niet via een
+# commit binnen.
+name: ci
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  toets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "22.23.5"
+      - name: Pakketten installeren
+        run: npm ci
+        working-directory: app
+      - name: Toetsen en somcontroles
+        run: bash scripts/test.sh
+      - name: Bouwen
+        run: npm run build
+        working-directory: app
+      - name: Bekende kwetsbaarheden
+        run: npm audit --audit-level=high
+        working-directory: app
+
+  container:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Container bouwen en starten
+        run: docker compose up -d --build --wait --wait-timeout 60
+      - name: De site geeft antwoord
+        run: |
+          curl -fsS --retry 10 --retry-delay 1 --retry-all-errors http://127.0.0.1:8080/ | grep -q '<div id="app"'
+          curl -fsS http://127.0.0.1:8080/data/gemeenten/index.json > /dev/null
+          curl -fsSI http://127.0.0.1:8080/ | grep -qi '^content-security-policy:'

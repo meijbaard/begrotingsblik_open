@@ -1,0 +1,19 @@
+{
+  "schema": "findata/1",
+  "slug": "leusden",
+  "naam": "Leusden",
+  "inwoners": 31500,
+  "bron": "Jaarstukken 2022-2025 · Programmabegroting 2026-2029 · Kadernota 2027-2030",
+  "dataVersie": "2026-08-11-v1",
+  "eigen": false,
+  "capabilities": [
+    "basefin",
+    "kengetallen",
+    "participatie",
+    "arbeidsmarkt",
+    "werk_iv3",
+    "landelijk_gebied",
+    "uplg",
+    "structureel"
+  ]
+}

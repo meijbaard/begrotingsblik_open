@@ -1,0 +1,121 @@
+{
+  "schema": "findata/1",
+  "gemeenten": [
+    {
+      "slug": "woudenberg",
+      "naam": "Woudenberg",
+      "inwoners": 14760,
+      "kleur": "#0ea5e9",
+      "huisstijl": "#ca8a04",
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "baarn",
+      "naam": "Baarn",
+      "inwoners": 24900,
+      "kleur": "#3b82f6",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "eemnes",
+      "naam": "Eemnes",
+      "inwoners": 9500,
+      "kleur": "#8b5cf6",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "amersfoort",
+      "naam": "Amersfoort",
+      "inwoners": 163000,
+      "kleur": "#d946ef",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "leusden",
+      "naam": "Leusden",
+      "inwoners": 31500,
+      "kleur": "#eab308",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "soest",
+      "naam": "Soest",
+      "inwoners": 47800,
+      "kleur": "#06b6d4",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "bunnik",
+      "naam": "Bunnik",
+      "inwoners": 16402,
+      "kleur": "#ec4899",
+      "eigen": false,
+      "regios": [
+        "u16"
+      ]
+    },
+    {
+      "slug": "de-bilt",
+      "naam": "De Bilt",
+      "inwoners": 43687,
+      "kleur": "#14b8a6",
+      "eigen": false,
+      "regios": [
+        "u16"
+      ]
+    },
+    {
+      "slug": "woerden",
+      "naam": "Woerden",
+      "inwoners": 54199,
+      "kleur": "#6366f1",
+      "eigen": false,
+      "regios": [
+        "u16"
+      ]
+    },
+    {
+      "slug": "bunschoten",
+      "naam": "Bunschoten",
+      "inwoners": 22905,
+      "kleur": "#84cc16",
+      "eigen": false,
+      "regios": [
+        "regio-amersfoort"
+      ]
+    },
+    {
+      "slug": "kaag-en-braassem",
+      "naam": "Kaag en Braassem",
+      "inwoners": 29467,
+      "kleur": "#64748b",
+      "eigen": false,
+      "regios": [
+        "holland-rijnland"
+      ]
+    }
+  ],
+  "regio_labels": {
+    "regio-amersfoort": "Regio Amersfoort",
+    "u16": "U16",
+    "foodvalley": "Regio Foodvalley",
+    "holland-rijnland": "Holland Rijnland"
+  }
+}

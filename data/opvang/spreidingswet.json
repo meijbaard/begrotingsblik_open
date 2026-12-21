@@ -1,0 +1,2186 @@
+{
+ "schema": "opvang-spreiding/1",
+ "landelijk": {
+  "opvangplaatsen": 88000,
+  "waarvan_amv": 5600,
+  "doeldatum": "2028-07-01"
+ },
+ "provincies": {
+  "drenthe": {
+   "naam": "Drenthe",
+   "opgave": 2460,
+   "al_beschikbaar": 1659,
+   "nog_benodigd": 801
+  },
+  "flevoland": {
+   "naam": "Flevoland",
+   "opgave": 2285,
+   "al_beschikbaar": 4573,
+   "nog_benodigd": 0
+  },
+  "fryslân": {
+   "naam": "Fryslân",
+   "opgave": 3094,
+   "al_beschikbaar": 2369,
+   "nog_benodigd": 725
+  },
+  "gelderland": {
+   "naam": "Gelderland",
+   "opgave": 10749,
+   "al_beschikbaar": 5810,
+   "nog_benodigd": 4939
+  },
+  "groningen": {
+   "naam": "Groningen",
+   "opgave": 2483,
+   "al_beschikbaar": 4933,
+   "nog_benodigd": 0
+  },
+  "limburg": {
+   "naam": "Limburg",
+   "opgave": 5120,
+   "al_beschikbaar": 3347,
+   "nog_benodigd": 1773
+  },
+  "noord-brabant": {
+   "naam": "Noord-Brabant",
+   "opgave": 13476,
+   "al_beschikbaar": 6287,
+   "nog_benodigd": 7189
+  },
+  "noord-holland": {
+   "naam": "Noord-Holland",
+   "opgave": 14905,
+   "al_beschikbaar": 7229,
+   "nog_benodigd": 7676
+  },
+  "overijssel": {
+   "naam": "Overijssel",
+   "opgave": 5801,
+   "al_beschikbaar": 1921,
+   "nog_benodigd": 3880
+  },
+  "utrecht": {
+   "naam": "Utrecht",
+   "opgave": 7542,
+   "al_beschikbaar": 4556,
+   "nog_benodigd": 2986
+  },
+  "zeeland": {
+   "naam": "Zeeland",
+   "opgave": 1910,
+   "al_beschikbaar": 889,
+   "nog_benodigd": 1021
+  },
+  "zuid-holland": {
+   "naam": "Zuid-Holland",
+   "opgave": 18175,
+   "al_beschikbaar": 6743,
+   "nog_benodigd": 11432
+  }
+ },
+ "gemeenten": {
+  "aa-en-hunze": {
+   "naam": "Aa en Hunze",
+   "plaatsen": 142,
+   "waarvan_amv": 9
+  },
+  "aalsmeer": {
+   "naam": "Aalsmeer",
+   "plaatsen": 189,
+   "waarvan_amv": 12
+  },
+  "aalten": {
+   "naam": "Aalten",
+   "plaatsen": 143,
+   "waarvan_amv": 9
+  },
+  "achtkarspelen": {
+   "naam": "Achtkarspelen",
+   "plaatsen": 127,
+   "waarvan_amv": 8
+  },
+  "alblasserdam": {
+   "naam": "Alblasserdam",
+   "plaatsen": 99,
+   "waarvan_amv": 6
+  },
+  "albrandswaard": {
+   "naam": "Albrandswaard",
+   "plaatsen": 155,
+   "waarvan_amv": 10
+  },
+  "alkmaar": {
+   "naam": "Alkmaar",
+   "plaatsen": 553,
+   "waarvan_amv": 35
+  },
+  "almelo": {
+   "naam": "Almelo",
+   "plaatsen": 299,
+   "waarvan_amv": 19
+  },
+  "almere": {
+   "naam": "Almere",
+   "plaatsen": 1164,
+   "waarvan_amv": 74
+  },
+  "alphen-aan-den-rijn": {
+   "naam": "Alphen aan den Rijn",
+   "plaatsen": 628,
+   "waarvan_amv": 40
+  },
+  "alphen-chaam": {
+   "naam": "Alphen-Chaam",
+   "plaatsen": 63,
+   "waarvan_amv": 4
+  },
+  "altena": {
+   "naam": "Altena",
+   "plaatsen": 314,
+   "waarvan_amv": 20
+  },
+  "ameland": {
+   "naam": "Ameland",
+   "plaatsen": 20,
+   "waarvan_amv": 1
+  },
+  "amersfoort": {
+   "naam": "Amersfoort",
+   "plaatsen": 883,
+   "waarvan_amv": 56
+  },
+  "amstelveen": {
+   "naam": "Amstelveen",
+   "plaatsen": 510,
+   "waarvan_amv": 32
+  },
+  "amsterdam": {
+   "naam": "Amsterdam",
+   "plaatsen": 4089,
+   "waarvan_amv": 260
+  },
+  "apeldoorn": {
+   "naam": "Apeldoorn",
+   "plaatsen": 828,
+   "waarvan_amv": 53
+  },
+  "arnhem": {
+   "naam": "Arnhem",
+   "plaatsen": 679,
+   "waarvan_amv": 43
+  },
+  "assen": {
+   "naam": "Assen",
+   "plaatsen": 331,
+   "waarvan_amv": 21
+  },
+  "asten": {
+   "naam": "Asten",
+   "plaatsen": 93,
+   "waarvan_amv": 6
+  },
+  "baarle-nassau": {
+   "naam": "Baarle-Nassau",
+   "plaatsen": 38,
+   "waarvan_amv": 2
+  },
+  "baarn": {
+   "naam": "Baarn",
+   "plaatsen": 140,
+   "waarvan_amv": 9
+  },
+  "barendrecht": {
+   "naam": "Barendrecht",
+   "plaatsen": 283,
+   "waarvan_amv": 18
+  },
+  "barneveld": {
+   "naam": "Barneveld",
+   "plaatsen": 355,
+   "waarvan_amv": 23
+  },
+  "beek": {
+   "naam": "Beek (L.)",
+   "plaatsen": 81,
+   "waarvan_amv": 5
+  },
+  "beekdaelen": {
+   "naam": "Beekdaelen",
+   "plaatsen": 184,
+   "waarvan_amv": 12
+  },
+  "beesel": {
+   "naam": "Beesel",
+   "plaatsen": 65,
+   "waarvan_amv": 4
+  },
+  "berg-en-dal": {
+   "naam": "Berg en Dal",
+   "plaatsen": 174,
+   "waarvan_amv": 11
+  },
+  "bergeijk": {
+   "naam": "Bergeijk",
+   "plaatsen": 112,
+   "waarvan_amv": 7
+  },
+  "bergen-l": {
+   "naam": "Bergen (L.)",
+   "plaatsen": 66,
+   "waarvan_amv": 4
+  },
+  "bergen-nh": {
+   "naam": "Bergen (NH.)",
+   "plaatsen": 164,
+   "waarvan_amv": 11
+  },
+  "bergen-op-zoom": {
+   "naam": "Bergen op Zoom",
+   "plaatsen": 324,
+   "waarvan_amv": 21
+  },
+  "berkelland": {
+   "naam": "Berkelland",
+   "plaatsen": 231,
+   "waarvan_amv": 15
+  },
+  "bernheze": {
+   "naam": "Bernheze",
+   "plaatsen": 184,
+   "waarvan_amv": 12
+  },
+  "best": {
+   "naam": "Best",
+   "plaatsen": 177,
+   "waarvan_amv": 11
+  },
+  "beuningen": {
+   "naam": "Beuningen",
+   "plaatsen": 147,
+   "waarvan_amv": 9
+  },
+  "beverwijk": {
+   "naam": "Beverwijk",
+   "plaatsen": 206,
+   "waarvan_amv": 13
+  },
+  "bladel": {
+   "naam": "Bladel",
+   "plaatsen": 121,
+   "waarvan_amv": 8
+  },
+  "blaricum": {
+   "naam": "Blaricum",
+   "plaatsen": 79,
+   "waarvan_amv": 5
+  },
+  "bloemendaal": {
+   "naam": "Bloemendaal",
+   "plaatsen": 151,
+   "waarvan_amv": 10
+  },
+  "bodegraven-reeuwijk": {
+   "naam": "Bodegraven-Reeuwijk",
+   "plaatsen": 213,
+   "waarvan_amv": 14
+  },
+  "boekel": {
+   "naam": "Boekel",
+   "plaatsen": 67,
+   "waarvan_amv": 4
+  },
+  "borger-odoorn": {
+   "naam": "Borger-Odoorn",
+   "plaatsen": 129,
+   "waarvan_amv": 8
+  },
+  "borne": {
+   "naam": "Borne",
+   "plaatsen": 136,
+   "waarvan_amv": 9
+  },
+  "borsele": {
+   "naam": "Borsele",
+   "plaatsen": 124,
+   "waarvan_amv": 8
+  },
+  "boxtel": {
+   "naam": "Boxtel",
+   "plaatsen": 176,
+   "waarvan_amv": 11
+  },
+  "breda": {
+   "naam": "Breda",
+   "plaatsen": 932,
+   "waarvan_amv": 59
+  },
+  "bronckhorst": {
+   "naam": "Bronckhorst",
+   "plaatsen": 199,
+   "waarvan_amv": 13
+  },
+  "brummen": {
+   "naam": "Brummen",
+   "plaatsen": 110,
+   "waarvan_amv": 7
+  },
+  "brunssum": {
+   "naam": "Brunssum",
+   "plaatsen": 110,
+   "waarvan_amv": 7
+  },
+  "bunnik": {
+   "naam": "Bunnik",
+   "plaatsen": 102,
+   "waarvan_amv": 7
+  },
+  "bunschoten": {
+   "naam": "Bunschoten",
+   "plaatsen": 129,
+   "waarvan_amv": 8
+  },
+  "buren": {
+   "naam": "Buren",
+   "plaatsen": 159,
+   "waarvan_amv": 10
+  },
+  "capelle-aan-den-ijssel": {
+   "naam": "Capelle aan den IJssel",
+   "plaatsen": 317,
+   "waarvan_amv": 20
+  },
+  "castricum": {
+   "naam": "Castricum",
+   "plaatsen": 217,
+   "waarvan_amv": 14
+  },
+  "coevorden": {
+   "naam": "Coevorden",
+   "plaatsen": 170,
+   "waarvan_amv": 11
+  },
+  "cranendonck": {
+   "naam": "Cranendonck",
+   "plaatsen": 117,
+   "waarvan_amv": 7
+  },
+  "culemborg": {
+   "naam": "Culemborg",
+   "plaatsen": 164,
+   "waarvan_amv": 10
+  },
+  "dalfsen": {
+   "naam": "Dalfsen",
+   "plaatsen": 173,
+   "waarvan_amv": 11
+  },
+  "dantumadiel": {
+   "naam": "Dantumadiel",
+   "plaatsen": 88,
+   "waarvan_amv": 6
+  },
+  "de-bilt": {
+   "naam": "De Bilt",
+   "plaatsen": 249,
+   "waarvan_amv": 16
+  },
+  "de-fryske-marren": {
+   "naam": "De Fryske Marren",
+   "plaatsen": 273,
+   "waarvan_amv": 17
+  },
+  "de-ronde-venen": {
+   "naam": "De Ronde Venen",
+   "plaatsen": 264,
+   "waarvan_amv": 17
+  },
+  "de-wolden": {
+   "naam": "De Wolden",
+   "plaatsen": 139,
+   "waarvan_amv": 9
+  },
+  "delft": {
+   "naam": "Delft",
+   "plaatsen": 406,
+   "waarvan_amv": 26
+  },
+  "den-helder": {
+   "naam": "Den Helder",
+   "plaatsen": 234,
+   "waarvan_amv": 15
+  },
+  "deurne": {
+   "naam": "Deurne",
+   "plaatsen": 175,
+   "waarvan_amv": 11
+  },
+  "deventer": {
+   "naam": "Deventer",
+   "plaatsen": 488,
+   "waarvan_amv": 31
+  },
+  "diemen": {
+   "naam": "Diemen",
+   "plaatsen": 164,
+   "waarvan_amv": 10
+  },
+  "dijk-en-waard": {
+   "naam": "Dijk en Waard",
+   "plaatsen": 487,
+   "waarvan_amv": 31
+  },
+  "dinkelland": {
+   "naam": "Dinkelland",
+   "plaatsen": 156,
+   "waarvan_amv": 10
+  },
+  "doesburg": {
+   "naam": "Doesburg",
+   "plaatsen": 47,
+   "waarvan_amv": 3
+  },
+  "doetinchem": {
+   "naam": "Doetinchem",
+   "plaatsen": 282,
+   "waarvan_amv": 18
+  },
+  "dongen": {
+   "naam": "Dongen",
+   "plaatsen": 148,
+   "waarvan_amv": 9
+  },
+  "dordrecht": {
+   "naam": "Dordrecht",
+   "plaatsen": 561,
+   "waarvan_amv": 36
+  },
+  "drechterland": {
+   "naam": "Drechterland",
+   "plaatsen": 112,
+   "waarvan_amv": 7
+  },
+  "drimmelen": {
+   "naam": "Drimmelen",
+   "plaatsen": 157,
+   "waarvan_amv": 10
+  },
+  "dronten": {
+   "naam": "Dronten",
+   "plaatsen": 230,
+   "waarvan_amv": 15
+  },
+  "druten": {
+   "naam": "Druten",
+   "plaatsen": 104,
+   "waarvan_amv": 7
+  },
+  "duiven": {
+   "naam": "Duiven",
+   "plaatsen": 131,
+   "waarvan_amv": 8
+  },
+  "echt-susteren": {
+   "naam": "Echt-Susteren",
+   "plaatsen": 160,
+   "waarvan_amv": 10
+  },
+  "edam-volendam": {
+   "naam": "Edam-Volendam",
+   "plaatsen": 216,
+   "waarvan_amv": 14
+  },
+  "ede": {
+   "naam": "Ede",
+   "plaatsen": 667,
+   "waarvan_amv": 42
+  },
+  "eemnes": {
+   "naam": "Eemnes",
+   "plaatsen": 59,
+   "waarvan_amv": 4
+  },
+  "eemsdelta": {
+   "naam": "Eemsdelta",
+   "plaatsen": 183,
+   "waarvan_amv": 12
+  },
+  "eersel": {
+   "naam": "Eersel",
+   "plaatsen": 121,
+   "waarvan_amv": 8
+  },
+  "eijsden-margraten": {
+   "naam": "Eijsden-Margraten",
+   "plaatsen": 152,
+   "waarvan_amv": 10
+  },
+  "eindhoven": {
+   "naam": "Eindhoven",
+   "plaatsen": 1106,
+   "waarvan_amv": 70
+  },
+  "elburg": {
+   "naam": "Elburg",
+   "plaatsen": 125,
+   "waarvan_amv": 8
+  },
+  "emmen": {
+   "naam": "Emmen",
+   "plaatsen": 452,
+   "waarvan_amv": 29
+  },
+  "enkhuizen": {
+   "naam": "Enkhuizen",
+   "plaatsen": 88,
+   "waarvan_amv": 6
+  },
+  "enschede": {
+   "naam": "Enschede",
+   "plaatsen": 583,
+   "waarvan_amv": 37
+  },
+  "epe": {
+   "naam": "Epe",
+   "plaatsen": 173,
+   "waarvan_amv": 11
+  },
+  "ermelo": {
+   "naam": "Ermelo",
+   "plaatsen": 147,
+   "waarvan_amv": 9
+  },
+  "etten-leur": {
+   "naam": "Etten-Leur",
+   "plaatsen": 236,
+   "waarvan_amv": 15
+  },
+  "geertruidenberg": {
+   "naam": "Geertruidenberg",
+   "plaatsen": 112,
+   "waarvan_amv": 7
+  },
+  "geldrop-mierlo": {
+   "naam": "Geldrop-Mierlo",
+   "plaatsen": 210,
+   "waarvan_amv": 13
+  },
+  "gemert-bakel": {
+   "naam": "Gemert-Bakel",
+   "plaatsen": 165,
+   "waarvan_amv": 11
+  },
+  "gennep": {
+   "naam": "Gennep",
+   "plaatsen": 90,
+   "waarvan_amv": 6
+  },
+  "gilze-en-rijen": {
+   "naam": "Gilze en Rijen",
+   "plaatsen": 148,
+   "waarvan_amv": 9
+  },
+  "goeree-overflakkee": {
+   "naam": "Goeree-Overflakkee",
+   "plaatsen": 272,
+   "waarvan_amv": 17
+  },
+  "goes": {
+   "naam": "Goes",
+   "plaatsen": 192,
+   "waarvan_amv": 12
+  },
+  "goirle": {
+   "naam": "Goirle",
+   "plaatsen": 137,
+   "waarvan_amv": 9
+  },
+  "gooise-meren": {
+   "naam": "Gooise Meren",
+   "plaatsen": 357,
+   "waarvan_amv": 23
+  },
+  "gorinchem": {
+   "naam": "Gorinchem",
+   "plaatsen": 182,
+   "waarvan_amv": 12
+  },
+  "gouda": {
+   "naam": "Gouda",
+   "plaatsen": 373,
+   "waarvan_amv": 24
+  },
+  "groningen": {
+   "naam": "Groningen",
+   "plaatsen": 898,
+   "waarvan_amv": 57
+  },
+  "gulpen-wittem": {
+   "naam": "Gulpen-Wittem",
+   "plaatsen": 72,
+   "waarvan_amv": 5
+  },
+  "haaksbergen": {
+   "naam": "Haaksbergen",
+   "plaatsen": 129,
+   "waarvan_amv": 8
+  },
+  "haarlem": {
+   "naam": "Haarlem",
+   "plaatsen": 891,
+   "waarvan_amv": 57
+  },
+  "haarlemmermeer": {
+   "naam": "Haarlemmermeer",
+   "plaatsen": 937,
+   "waarvan_amv": 60
+  },
+  "halderberge": {
+   "naam": "Halderberge",
+   "plaatsen": 157,
+   "waarvan_amv": 10
+  },
+  "hardenberg": {
+   "naam": "Hardenberg",
+   "plaatsen": 327,
+   "waarvan_amv": 21
+  },
+  "harderwijk": {
+   "naam": "Harderwijk",
+   "plaatsen": 253,
+   "waarvan_amv": 16
+  },
+  "hardinxveld-giessendam": {
+   "naam": "Hardinxveld-Giessendam",
+   "plaatsen": 101,
+   "waarvan_amv": 6
+  },
+  "harlingen": {
+   "naam": "Harlingen",
+   "plaatsen": 68,
+   "waarvan_amv": 4
+  },
+  "hattem": {
+   "naam": "Hattem",
+   "plaatsen": 71,
+   "waarvan_amv": 5
+  },
+  "heemskerk": {
+   "naam": "Heemskerk",
+   "plaatsen": 202,
+   "waarvan_amv": 13
+  },
+  "heemstede": {
+   "naam": "Heemstede",
+   "plaatsen": 172,
+   "waarvan_amv": 11
+  },
+  "heerde": {
+   "naam": "Heerde",
+   "plaatsen": 105,
+   "waarvan_amv": 7
+  },
+  "heerenveen": {
+   "naam": "Heerenveen",
+   "plaatsen": 251,
+   "waarvan_amv": 16
+  },
+  "heerlen": {
+   "naam": "Heerlen",
+   "plaatsen": 290,
+   "waarvan_amv": 19
+  },
+  "heeze-leende": {
+   "naam": "Heeze-Leende",
+   "plaatsen": 103,
+   "waarvan_amv": 7
+  },
+  "heiloo": {
+   "naam": "Heiloo",
+   "plaatsen": 141,
+   "waarvan_amv": 9
+  },
+  "hellendoorn": {
+   "naam": "Hellendoorn",
+   "plaatsen": 196,
+   "waarvan_amv": 13
+  },
+  "helmond": {
+   "naam": "Helmond",
+   "plaatsen": 430,
+   "waarvan_amv": 27
+  },
+  "hendrik-ido-ambacht": {
+   "naam": "Hendrik-Ido-Ambacht",
+   "plaatsen": 189,
+   "waarvan_amv": 12
+  },
+  "hengelo": {
+   "naam": "Hengelo (O.)",
+   "plaatsen": 382,
+   "waarvan_amv": 24
+  },
+  "het-hogeland": {
+   "naam": "Het Hogeland",
+   "plaatsen": 226,
+   "waarvan_amv": 14
+  },
+  "heumen": {
+   "naam": "Heumen",
+   "plaatsen": 95,
+   "waarvan_amv": 6
+  },
+  "heusden": {
+   "naam": "Heusden",
+   "plaatsen": 249,
+   "waarvan_amv": 16
+  },
+  "hillegom": {
+   "naam": "Hillegom",
+   "plaatsen": 124,
+   "waarvan_amv": 8
+  },
+  "hilvarenbeek": {
+   "naam": "Hilvarenbeek",
+   "plaatsen": 97,
+   "waarvan_amv": 6
+  },
+  "hilversum": {
+   "naam": "Hilversum",
+   "plaatsen": 493,
+   "waarvan_amv": 31
+  },
+  "hoeksche-waard": {
+   "naam": "Hoeksche Waard",
+   "plaatsen": 499,
+   "waarvan_amv": 32
+  },
+  "hof-van-twente": {
+   "naam": "Hof van Twente",
+   "plaatsen": 191,
+   "waarvan_amv": 12
+  },
+  "hollands-kroon": {
+   "naam": "Hollands Kroon",
+   "plaatsen": 257,
+   "waarvan_amv": 16
+  },
+  "hoogeveen": {
+   "naam": "Hoogeveen",
+   "plaatsen": 256,
+   "waarvan_amv": 16
+  },
+  "hoorn": {
+   "naam": "Hoorn",
+   "plaatsen": 367,
+   "waarvan_amv": 23
+  },
+  "horst-aan-de-maas": {
+   "naam": "Horst aan de Maas",
+   "plaatsen": 243,
+   "waarvan_amv": 15
+  },
+  "houten": {
+   "naam": "Houten",
+   "plaatsen": 312,
+   "waarvan_amv": 20
+  },
+  "huizen": {
+   "naam": "Huizen",
+   "plaatsen": 216,
+   "waarvan_amv": 14
+  },
+  "hulst": {
+   "naam": "Hulst",
+   "plaatsen": 138,
+   "waarvan_amv": 9
+  },
+  "ijsselstein": {
+   "naam": "IJsselstein",
+   "plaatsen": 185,
+   "waarvan_amv": 12
+  },
+  "kaag-en-braassem": {
+   "naam": "Kaag en Braassem",
+   "plaatsen": 166,
+   "waarvan_amv": 11
+  },
+  "kampen": {
+   "naam": "Kampen",
+   "plaatsen": 284,
+   "waarvan_amv": 18
+  },
+  "kapelle": {
+   "naam": "Kapelle",
+   "plaatsen": 73,
+   "waarvan_amv": 5
+  },
+  "katwijk": {
+   "naam": "Katwijk",
+   "plaatsen": 362,
+   "waarvan_amv": 23
+  },
+  "kerkrade": {
+   "naam": "Kerkrade",
+   "plaatsen": 159,
+   "waarvan_amv": 10
+  },
+  "koggenland": {
+   "naam": "Koggenland",
+   "plaatsen": 136,
+   "waarvan_amv": 9
+  },
+  "krimpen-aan-den-ijssel": {
+   "naam": "Krimpen aan den IJssel",
+   "plaatsen": 148,
+   "waarvan_amv": 9
+  },
+  "krimpenerwaard": {
+   "naam": "Krimpenerwaard",
+   "plaatsen": 308,
+   "waarvan_amv": 20
+  },
+  "laarbeek": {
+   "naam": "Laarbeek",
+   "plaatsen": 126,
+   "waarvan_amv": 8
+  },
+  "land-van-cuijk": {
+   "naam": "Land van Cuijk",
+   "plaatsen": 493,
+   "waarvan_amv": 31
+  },
+  "landgraaf": {
+   "naam": "Landgraaf",
+   "plaatsen": 154,
+   "waarvan_amv": 10
+  },
+  "landsmeer": {
+   "naam": "Landsmeer",
+   "plaatsen": 69,
+   "waarvan_amv": 4
+  },
+  "lansingerland": {
+   "naam": "Lansingerland",
+   "plaatsen": 411,
+   "waarvan_amv": 26
+  },
+  "laren": {
+   "naam": "Laren (NH.)",
+   "plaatsen": 70,
+   "waarvan_amv": 4
+  },
+  "leeuwarden": {
+   "naam": "Leeuwarden",
+   "plaatsen": 521,
+   "waarvan_amv": 33
+  },
+  "leiden": {
+   "naam": "Leiden",
+   "plaatsen": 573,
+   "waarvan_amv": 37
+  },
+  "leiderdorp": {
+   "naam": "Leiderdorp",
+   "plaatsen": 156,
+   "waarvan_amv": 10
+  },
+  "leidschendam-voorburg": {
+   "naam": "Leidschendam-Voorburg",
+   "plaatsen": 408,
+   "waarvan_amv": 26
+  },
+  "lelystad": {
+   "naam": "Lelystad",
+   "plaatsen": 377,
+   "waarvan_amv": 24
+  },
+  "leudal": {
+   "naam": "Leudal",
+   "plaatsen": 195,
+   "waarvan_amv": 12
+  },
+  "leusden": {
+   "naam": "Leusden",
+   "plaatsen": 190,
+   "waarvan_amv": 12
+  },
+  "lingewaard": {
+   "naam": "Lingewaard",
+   "plaatsen": 261,
+   "waarvan_amv": 17
+  },
+  "lisse": {
+   "naam": "Lisse",
+   "plaatsen": 128,
+   "waarvan_amv": 8
+  },
+  "lochem": {
+   "naam": "Lochem",
+   "plaatsen": 192,
+   "waarvan_amv": 12
+  },
+  "loon-op-zand": {
+   "naam": "Loon op Zand",
+   "plaatsen": 128,
+   "waarvan_amv": 8
+  },
+  "lopik": {
+   "naam": "Lopik",
+   "plaatsen": 85,
+   "waarvan_amv": 5
+  },
+  "losser": {
+   "naam": "Losser",
+   "plaatsen": 119,
+   "waarvan_amv": 8
+  },
+  "maasdriel": {
+   "naam": "Maasdriel",
+   "plaatsen": 141,
+   "waarvan_amv": 9
+  },
+  "maasgouw": {
+   "naam": "Maasgouw",
+   "plaatsen": 128,
+   "waarvan_amv": 8
+  },
+  "maashorst": {
+   "naam": "Maashorst",
+   "plaatsen": 312,
+   "waarvan_amv": 20
+  },
+  "maassluis": {
+   "naam": "Maassluis",
+   "plaatsen": 169,
+   "waarvan_amv": 11
+  },
+  "maastricht": {
+   "naam": "Maastricht",
+   "plaatsen": 446,
+   "waarvan_amv": 28
+  },
+  "medemblik": {
+   "naam": "Medemblik",
+   "plaatsen": 237,
+   "waarvan_amv": 15
+  },
+  "meerssen": {
+   "naam": "Meerssen",
+   "plaatsen": 99,
+   "waarvan_amv": 6
+  },
+  "meierijstad": {
+   "naam": "Meierijstad",
+   "plaatsen": 463,
+   "waarvan_amv": 29
+  },
+  "meppel": {
+   "naam": "Meppel",
+   "plaatsen": 178,
+   "waarvan_amv": 11
+  },
+  "middelburg": {
+   "naam": "Middelburg (Z.)",
+   "plaatsen": 237,
+   "waarvan_amv": 15
+  },
+  "midden-delfland": {
+   "naam": "Midden-Delfland",
+   "plaatsen": 119,
+   "waarvan_amv": 8
+  },
+  "midden-drenthe": {
+   "naam": "Midden-Drenthe",
+   "plaatsen": 179,
+   "waarvan_amv": 11
+  },
+  "midden-groningen": {
+   "naam": "Midden-Groningen",
+   "plaatsen": 261,
+   "waarvan_amv": 17
+  },
+  "moerdijk": {
+   "naam": "Moerdijk",
+   "plaatsen": 195,
+   "waarvan_amv": 12
+  },
+  "molenlanden": {
+   "naam": "Molenlanden",
+   "plaatsen": 254,
+   "waarvan_amv": 16
+  },
+  "montferland": {
+   "naam": "Montferland",
+   "plaatsen": 181,
+   "waarvan_amv": 12
+  },
+  "montfoort": {
+   "naam": "Montfoort",
+   "plaatsen": 82,
+   "waarvan_amv": 5
+  },
+  "mook-en-middelaar": {
+   "naam": "Mook en Middelaar",
+   "plaatsen": 47,
+   "waarvan_amv": 3
+  },
+  "neder-betuwe": {
+   "naam": "Neder-Betuwe",
+   "plaatsen": 132,
+   "waarvan_amv": 8
+  },
+  "nederweert": {
+   "naam": "Nederweert",
+   "plaatsen": 94,
+   "waarvan_amv": 6
+  },
+  "nieuwegein": {
+   "naam": "Nieuwegein",
+   "plaatsen": 335,
+   "waarvan_amv": 21
+  },
+  "nieuwkoop": {
+   "naam": "Nieuwkoop",
+   "plaatsen": 170,
+   "waarvan_amv": 11
+  },
+  "nijkerk": {
+   "naam": "Nijkerk",
+   "plaatsen": 255,
+   "waarvan_amv": 16
+  },
+  "nijmegen": {
+   "naam": "Nijmegen",
+   "plaatsen": 769,
+   "waarvan_amv": 49
+  },
+  "nissewaard": {
+   "naam": "Nissewaard",
+   "plaatsen": 409,
+   "waarvan_amv": 26
+  },
+  "noardeast-fryslân": {
+   "naam": "Noardeast-Fryslân",
+   "plaatsen": 214,
+   "waarvan_amv": 14
+  },
+  "noord-beveland": {
+   "naam": "Noord-Beveland",
+   "plaatsen": 41,
+   "waarvan_amv": 3
+  },
+  "noordenveld": {
+   "naam": "Noordenveld",
+   "plaatsen": 170,
+   "waarvan_amv": 11
+  },
+  "noordoostpolder": {
+   "naam": "Noordoostpolder",
+   "plaatsen": 255,
+   "waarvan_amv": 16
+  },
+  "noordwijk": {
+   "naam": "Noordwijk",
+   "plaatsen": 254,
+   "waarvan_amv": 16
+  },
+  "nuenen-c-a": {
+   "naam": "Nuenen c.a.",
+   "plaatsen": 146,
+   "waarvan_amv": 9
+  },
+  "nunspeet": {
+   "naam": "Nunspeet",
+   "plaatsen": 155,
+   "waarvan_amv": 10
+  },
+  "oegstgeest": {
+   "naam": "Oegstgeest",
+   "plaatsen": 165,
+   "waarvan_amv": 11
+  },
+  "oirschot": {
+   "naam": "Oirschot",
+   "plaatsen": 116,
+   "waarvan_amv": 7
+  },
+  "oisterwijk": {
+   "naam": "Oisterwijk",
+   "plaatsen": 188,
+   "waarvan_amv": 12
+  },
+  "oldambt": {
+   "naam": "Oldambt",
+   "plaatsen": 157,
+   "waarvan_amv": 10
+  },
+  "oldebroek": {
+   "naam": "Oldebroek",
+   "plaatsen": 129,
+   "waarvan_amv": 8
+  },
+  "oldenzaal": {
+   "naam": "Oldenzaal",
+   "plaatsen": 159,
+   "waarvan_amv": 10
+  },
+  "olst-wijhe": {
+   "naam": "Olst-Wijhe",
+   "plaatsen": 104,
+   "waarvan_amv": 7
+  },
+  "ommen": {
+   "naam": "Ommen",
+   "plaatsen": 104,
+   "waarvan_amv": 7
+  },
+  "oost-gelre": {
+   "naam": "Oost Gelre",
+   "plaatsen": 164,
+   "waarvan_amv": 10
+  },
+  "oosterhout": {
+   "naam": "Oosterhout",
+   "plaatsen": 293,
+   "waarvan_amv": 19
+  },
+  "ooststellingwerf": {
+   "naam": "Ooststellingwerf",
+   "plaatsen": 124,
+   "waarvan_amv": 8
+  },
+  "oostzaan": {
+   "naam": "Oostzaan",
+   "plaatsen": 56,
+   "waarvan_amv": 4
+  },
+  "opmeer": {
+   "naam": "Opmeer",
+   "plaatsen": 68,
+   "waarvan_amv": 4
+  },
+  "opsterland": {
+   "naam": "Opsterland",
+   "plaatsen": 157,
+   "waarvan_amv": 10
+  },
+  "oss": {
+   "naam": "Oss",
+   "plaatsen": 464,
+   "waarvan_amv": 30
+  },
+  "oude-ijsselstreek": {
+   "naam": "Oude IJsselstreek",
+   "plaatsen": 192,
+   "waarvan_amv": 12
+  },
+  "ouder-amstel": {
+   "naam": "Ouder-Amstel",
+   "plaatsen": 83,
+   "waarvan_amv": 5
+  },
+  "oudewater": {
+   "naam": "Oudewater",
+   "plaatsen": 59,
+   "waarvan_amv": 4
+  },
+  "overbetuwe": {
+   "naam": "Overbetuwe",
+   "plaatsen": 270,
+   "waarvan_amv": 17
+  },
+  "papendrecht": {
+   "naam": "Papendrecht",
+   "plaatsen": 165,
+   "waarvan_amv": 11
+  },
+  "peel-en-maas": {
+   "naam": "Peel en Maas",
+   "plaatsen": 246,
+   "waarvan_amv": 16
+  },
+  "pekela": {
+   "naam": "Pekela",
+   "plaatsen": 47,
+   "waarvan_amv": 3
+  },
+  "pijnacker-nootdorp": {
+   "naam": "Pijnacker-Nootdorp",
+   "plaatsen": 363,
+   "waarvan_amv": 23
+  },
+  "purmerend": {
+   "naam": "Purmerend",
+   "plaatsen": 479,
+   "waarvan_amv": 30
+  },
+  "putten": {
+   "naam": "Putten",
+   "plaatsen": 138,
+   "waarvan_amv": 9
+  },
+  "raalte": {
+   "naam": "Raalte",
+   "plaatsen": 211,
+   "waarvan_amv": 13
+  },
+  "reimerswaal": {
+   "naam": "Reimerswaal",
+   "plaatsen": 116,
+   "waarvan_amv": 7
+  },
+  "renkum": {
+   "naam": "Renkum",
+   "plaatsen": 167,
+   "waarvan_amv": 11
+  },
+  "renswoude": {
+   "naam": "Renswoude",
+   "plaatsen": 35,
+   "waarvan_amv": 2
+  },
+  "reusel-de-mierden": {
+   "naam": "Reusel-De Mierden",
+   "plaatsen": 80,
+   "waarvan_amv": 5
+  },
+  "rheden": {
+   "naam": "Rheden",
+   "plaatsen": 196,
+   "waarvan_amv": 12
+  },
+  "rhenen": {
+   "naam": "Rhenen",
+   "plaatsen": 110,
+   "waarvan_amv": 7
+  },
+  "ridderkerk": {
+   "naam": "Ridderkerk",
+   "plaatsen": 228,
+   "waarvan_amv": 15
+  },
+  "rijssen-holten": {
+   "naam": "Rijssen-Holten",
+   "plaatsen": 211,
+   "waarvan_amv": 13
+  },
+  "rijswijk": {
+   "naam": "Rijswijk (ZH.)",
+   "plaatsen": 291,
+   "waarvan_amv": 19
+  },
+  "roerdalen": {
+   "naam": "Roerdalen",
+   "plaatsen": 105,
+   "waarvan_amv": 7
+  },
+  "roermond": {
+   "naam": "Roermond",
+   "plaatsen": 266,
+   "waarvan_amv": 17
+  },
+  "roosendaal": {
+   "naam": "Roosendaal",
+   "plaatsen": 364,
+   "waarvan_amv": 23
+  },
+  "rotterdam": {
+   "naam": "Rotterdam",
+   "plaatsen": 2465,
+   "waarvan_amv": 157
+  },
+  "rozendaal": {
+   "naam": "Rozendaal",
+   "plaatsen": 13,
+   "waarvan_amv": 1
+  },
+  "rucphen": {
+   "naam": "Rucphen",
+   "plaatsen": 116,
+   "waarvan_amv": 7
+  },
+  "schagen": {
+   "naam": "Schagen",
+   "plaatsen": 254,
+   "waarvan_amv": 16
+  },
+  "scherpenzeel": {
+   "naam": "Scherpenzeel",
+   "plaatsen": 59,
+   "waarvan_amv": 4
+  },
+  "schiedam": {
+   "naam": "Schiedam",
+   "plaatsen": 354,
+   "waarvan_amv": 23
+  },
+  "schiermonnikoog": {
+   "naam": "Schiermonnikoog",
+   "plaatsen": 5,
+   "waarvan_amv": 0
+  },
+  "schouwen-duiveland": {
+   "naam": "Schouwen-Duiveland",
+   "plaatsen": 176,
+   "waarvan_amv": 11
+  },
+  "s-gravenhage": {
+   "naam": "‘s-Gravenhage",
+   "plaatsen": 2306,
+   "waarvan_amv": 147
+  },
+  "s-hertogenbosch": {
+   "naam": "‘s-Hertogenbosch",
+   "plaatsen": 809,
+   "waarvan_amv": 52
+  },
+  "simpelveld": {
+   "naam": "Simpelveld",
+   "plaatsen": 49,
+   "waarvan_amv": 3
+  },
+  "sint-michielsgestel": {
+   "naam": "Sint-Michielsgestel",
+   "plaatsen": 177,
+   "waarvan_amv": 11
+  },
+  "sittard-geleen": {
+   "naam": "Sittard-Geleen",
+   "plaatsen": 392,
+   "waarvan_amv": 25
+  },
+  "sliedrecht": {
+   "naam": "Sliedrecht",
+   "plaatsen": 127,
+   "waarvan_amv": 8
+  },
+  "sluis": {
+   "naam": "Sluis",
+   "plaatsen": 114,
+   "waarvan_amv": 7
+  },
+  "smallingerland": {
+   "naam": "Smallingerland",
+   "plaatsen": 257,
+   "waarvan_amv": 16
+  },
+  "soest": {
+   "naam": "Soest",
+   "plaatsen": 263,
+   "waarvan_amv": 17
+  },
+  "someren": {
+   "naam": "Someren",
+   "plaatsen": 110,
+   "waarvan_amv": 7
+  },
+  "son-en-breugel": {
+   "naam": "Son en Breugel",
+   "plaatsen": 109,
+   "waarvan_amv": 7
+  },
+  "stadskanaal": {
+   "naam": "Stadskanaal",
+   "plaatsen": 127,
+   "waarvan_amv": 8
+  },
+  "staphorst": {
+   "naam": "Staphorst",
+   "plaatsen": 104,
+   "waarvan_amv": 7
+  },
+  "stede-broec": {
+   "naam": "Stede Broec",
+   "plaatsen": 111,
+   "waarvan_amv": 7
+  },
+  "steenbergen": {
+   "naam": "Steenbergen",
+   "plaatsen": 122,
+   "waarvan_amv": 8
+  },
+  "steenwijkerland": {
+   "naam": "Steenwijkerland",
+   "plaatsen": 225,
+   "waarvan_amv": 14
+  },
+  "stein": {
+   "naam": "Stein (L.)",
+   "plaatsen": 121,
+   "waarvan_amv": 8
+  },
+  "stichtse-vecht": {
+   "naam": "Stichtse Vecht",
+   "plaatsen": 372,
+   "waarvan_amv": 24
+  },
+  "súdwest-fryslân": {
+   "naam": "Súdwest-Fryslân",
+   "plaatsen": 440,
+   "waarvan_amv": 28
+  },
+  "terneuzen": {
+   "naam": "Terneuzen",
+   "plaatsen": 254,
+   "waarvan_amv": 16
+  },
+  "terschelling": {
+   "naam": "Terschelling",
+   "plaatsen": 24,
+   "waarvan_amv": 2
+  },
+  "texel": {
+   "naam": "Texel",
+   "plaatsen": 73,
+   "waarvan_amv": 5
+  },
+  "teylingen": {
+   "naam": "Teylingen",
+   "plaatsen": 227,
+   "waarvan_amv": 14
+  },
+  "tholen": {
+   "naam": "Tholen",
+   "plaatsen": 133,
+   "waarvan_amv": 9
+  },
+  "tiel": {
+   "naam": "Tiel",
+   "plaatsen": 191,
+   "waarvan_amv": 12
+  },
+  "tilburg": {
+   "naam": "Tilburg",
+   "plaatsen": 981,
+   "waarvan_amv": 62
+  },
+  "tubbergen": {
+   "naam": "Tubbergen",
+   "plaatsen": 125,
+   "waarvan_amv": 8
+  },
+  "twenterand": {
+   "naam": "Twenterand",
+   "plaatsen": 168,
+   "waarvan_amv": 11
+  },
+  "tynaarlo": {
+   "naam": "Tynaarlo",
+   "plaatsen": 206,
+   "waarvan_amv": 13
+  },
+  "tytsjerksteradiel": {
+   "naam": "Tytsjerksteradiel",
+   "plaatsen": 168,
+   "waarvan_amv": 11
+  },
+  "uitgeest": {
+   "naam": "Uitgeest",
+   "plaatsen": 79,
+   "waarvan_amv": 5
+  },
+  "uithoorn": {
+   "naam": "Uithoorn",
+   "plaatsen": 175,
+   "waarvan_amv": 11
+  },
+  "urk": {
+   "naam": "Urk",
+   "plaatsen": 126,
+   "waarvan_amv": 8
+  },
+  "utrecht": {
+   "naam": "Utrecht",
+   "plaatsen": 1843,
+   "waarvan_amv": 117
+  },
+  "utrechtse-heuvelrug": {
+   "naam": "Utrechtse Heuvelrug",
+   "plaatsen": 287,
+   "waarvan_amv": 18
+  },
+  "vaals": {
+   "naam": "Vaals",
+   "plaatsen": 38,
+   "waarvan_amv": 2
+  },
+  "valkenburg-aan-de-geul": {
+   "naam": "Valkenburg aan de Geul",
+   "plaatsen": 81,
+   "waarvan_amv": 5
+  },
+  "valkenswaard": {
+   "naam": "Valkenswaard",
+   "plaatsen": 163,
+   "waarvan_amv": 10
+  },
+  "veendam": {
+   "naam": "Veendam",
+   "plaatsen": 115,
+   "waarvan_amv": 7
+  },
+  "veenendaal": {
+   "naam": "Veenendaal",
+   "plaatsen": 356,
+   "waarvan_amv": 23
+  },
+  "veere": {
+   "naam": "Veere",
+   "plaatsen": 125,
+   "waarvan_amv": 8
+  },
+  "veldhoven": {
+   "naam": "Veldhoven",
+   "plaatsen": 267,
+   "waarvan_amv": 17
+  },
+  "velsen": {
+   "naam": "Velsen",
+   "plaatsen": 347,
+   "waarvan_amv": 22
+  },
+  "venlo": {
+   "naam": "Venlo",
+   "plaatsen": 447,
+   "waarvan_amv": 28
+  },
+  "venray": {
+   "naam": "Venray",
+   "plaatsen": 222,
+   "waarvan_amv": 14
+  },
+  "vijfheerenlanden": {
+   "naam": "Vijfheerenlanden",
+   "plaatsen": 327,
+   "waarvan_amv": 21
+  },
+  "vlaardingen": {
+   "naam": "Vlaardingen",
+   "plaatsen": 326,
+   "waarvan_amv": 21
+  },
+  "vlieland": {
+   "naam": "Vlieland",
+   "plaatsen": 5,
+   "waarvan_amv": 0
+  },
+  "vlissingen": {
+   "naam": "Vlissingen",
+   "plaatsen": 187,
+   "waarvan_amv": 12
+  },
+  "voerendaal": {
+   "naam": "Voerendaal",
+   "plaatsen": 67,
+   "waarvan_amv": 4
+  },
+  "voorne-aan-zee": {
+   "naam": "Voorne aan Zee",
+   "plaatsen": 392,
+   "waarvan_amv": 25
+  },
+  "voorschoten": {
+   "naam": "Voorschoten",
+   "plaatsen": 153,
+   "waarvan_amv": 10
+  },
+  "voorst": {
+   "naam": "Voorst",
+   "plaatsen": 142,
+   "waarvan_amv": 9
+  },
+  "vught": {
+   "naam": "Vught",
+   "plaatsen": 192,
+   "waarvan_amv": 12
+  },
+  "waadhoeke": {
+   "naam": "Waadhoeke",
+   "plaatsen": 223,
+   "waarvan_amv": 14
+  },
+  "waalre": {
+   "naam": "Waalre",
+   "plaatsen": 107,
+   "waarvan_amv": 7
+  },
+  "waalwijk": {
+   "naam": "Waalwijk",
+   "plaatsen": 248,
+   "waarvan_amv": 16
+  },
+  "waddinxveen": {
+   "naam": "Waddinxveen",
+   "plaatsen": 190,
+   "waarvan_amv": 12
+  },
+  "wageningen": {
+   "naam": "Wageningen",
+   "plaatsen": 158,
+   "waarvan_amv": 10
+  },
+  "wassenaar": {
+   "naam": "Wassenaar",
+   "plaatsen": 150,
+   "waarvan_amv": 10
+  },
+  "waterland": {
+   "naam": "Waterland",
+   "plaatsen": 101,
+   "waarvan_amv": 6
+  },
+  "weert": {
+   "naam": "Weert",
+   "plaatsen": 251,
+   "waarvan_amv": 16
+  },
+  "west-betuwe": {
+   "naam": "West Betuwe",
+   "plaatsen": 302,
+   "waarvan_amv": 19
+  },
+  "west-maas-en-waal": {
+   "naam": "West Maas en Waal",
+   "plaatsen": 112,
+   "waarvan_amv": 7
+  },
+  "westerkwartier": {
+   "naam": "Westerkwartier",
+   "plaatsen": 345,
+   "waarvan_amv": 22
+  },
+  "westerveld": {
+   "naam": "Westerveld",
+   "plaatsen": 108,
+   "waarvan_amv": 7
+  },
+  "westervoort": {
+   "naam": "Westervoort",
+   "plaatsen": 72,
+   "waarvan_amv": 5
+  },
+  "westerwolde": {
+   "naam": "Westerwolde",
+   "plaatsen": 124,
+   "waarvan_amv": 8
+  },
+  "westland": {
+   "naam": "Westland",
+   "plaatsen": 643,
+   "waarvan_amv": 41
+  },
+  "weststellingwerf": {
+   "naam": "Weststellingwerf",
+   "plaatsen": 129,
+   "waarvan_amv": 8
+  },
+  "wierden": {
+   "naam": "Wierden",
+   "plaatsen": 145,
+   "waarvan_amv": 9
+  },
+  "wijchen": {
+   "naam": "Wijchen",
+   "plaatsen": 222,
+   "waarvan_amv": 14
+  },
+  "wijdemeren": {
+   "naam": "Wijdemeren",
+   "plaatsen": 143,
+   "waarvan_amv": 9
+  },
+  "wijk-bij-duurstede": {
+   "naam": "Wijk bij Duurstede",
+   "plaatsen": 136,
+   "waarvan_amv": 9
+  },
+  "winterswijk": {
+   "naam": "Winterswijk",
+   "plaatsen": 142,
+   "waarvan_amv": 9
+  },
+  "woensdrecht": {
+   "naam": "Woensdrecht",
+   "plaatsen": 112,
+   "waarvan_amv": 7
+  },
+  "woerden": {
+   "naam": "Woerden",
+   "plaatsen": 307,
+   "waarvan_amv": 20
+  },
+  "wormerland": {
+   "naam": "Wormerland",
+   "plaatsen": 87,
+   "waarvan_amv": 6
+  },
+  "woudenberg": {
+   "naam": "Woudenberg",
+   "plaatsen": 88,
+   "waarvan_amv": 6
+  },
+  "zaanstad": {
+   "naam": "Zaanstad",
+   "plaatsen": 760,
+   "waarvan_amv": 48
+  },
+  "zaltbommel": {
+   "naam": "Zaltbommel",
+   "plaatsen": 162,
+   "waarvan_amv": 10
+  },
+  "zandvoort": {
+   "naam": "Zandvoort",
+   "plaatsen": 85,
+   "waarvan_amv": 5
+  },
+  "zeewolde": {
+   "naam": "Zeewolde",
+   "plaatsen": 133,
+   "waarvan_amv": 8
+  },
+  "zeist": {
+   "naam": "Zeist",
+   "plaatsen": 344,
+   "waarvan_amv": 22
+  },
+  "zevenaar": {
+   "naam": "Zevenaar",
+   "plaatsen": 217,
+   "waarvan_amv": 14
+  },
+  "zoetermeer": {
+   "naam": "Zoetermeer",
+   "plaatsen": 649,
+   "waarvan_amv": 41
+  },
+  "zoeterwoude": {
+   "naam": "Zoeterwoude",
+   "plaatsen": 62,
+   "waarvan_amv": 4
+  },
+  "zuidplas": {
+   "naam": "Zuidplas",
+   "plaatsen": 278,
+   "waarvan_amv": 18
+  },
+  "zundert": {
+   "naam": "Zundert",
+   "plaatsen": 126,
+   "waarvan_amv": 8
+  },
+  "zutphen": {
+   "naam": "Zutphen",
+   "plaatsen": 226,
+   "waarvan_amv": 14
+  },
+  "zwartewaterland": {
+   "naam": "Zwartewaterland",
+   "plaatsen": 126,
+   "waarvan_amv": 8
+  },
+  "zwijndrecht": {
+   "naam": "Zwijndrecht",
+   "plaatsen": 204,
+   "waarvan_amv": 13
+  },
+  "zwolle": {
+   "naam": "Zwolle",
+   "plaatsen": 656,
+   "waarvan_amv": 42
+  }
+ },
+ "besluit": {
+  "titel": "Staatscourant 2026-9053",
+  "datum": "2026-02-27",
+  "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-9053.pdf",
+  "status": "indicatief"
+ },
+ "metadata": {
+  "gegenereerd_op": "2026-09-03",
+  "bron": "Capaciteitsraming, provinciale opvangopgave en indicatieve verdeling per gemeente (ministerie van Asiel en Migratie)",
+  "herkomst": "https://zoek.officielebekendmakingen.nl/stcrt-2026-9053.pdf",
+  "toelichting": "De opgave uit de Spreidingswet: hoeveel asielopvangplaatsen er per provincie moeten komen en hoe die indicatief over gemeenten zijn verdeeld.",
+  "let_op": "Opvangplaatsen voor asielzoekers. Niet optellen bij de taakstelling huisvesting vergunninghouders of bij de Oekraïense ontheemden: dat zijn andere mensen onder andere regels, en verrekenen levert een getal op dat niet bestaat.",
+  "velden": {
+   "plaatsen": {
+    "label": "Indicatief aantal opvangplaatsen",
+    "duiding": {
+     "wat": "Het aantal asielopvangplaatsen dat volgens de indicatieve verdeling in deze gemeente zou moeten komen.",
+     "hoe": "Berekend door het ministerie op basis van inwonertal en sociaaleconomische kenmerken, en verminderd met wat er al is.",
+     "peildatum": "2026-02-27",
+     "bron": "stcrt_spreidingswet_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Indicatief. De werkelijke verdeling maken gemeenten aan de provinciale regietafel; pas als dat niet lukt, stelt de minister haar vast."
+    }
+   },
+   "waarvan_amv": {
+    "label": "Waarvan voor alleenstaande minderjarigen",
+    "duiding": {
+     "wat": "Het deel van de plaatsen dat geschikt moet zijn voor alleenstaande minderjarige vreemdelingen.",
+     "hoe": "Vast aandeel van de opgave, berekend door het ministerie.",
+     "peildatum": "2026-02-27",
+     "bron": "stcrt_spreidingswet_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Deelverzameling van de plaatsen, niet iets wat erbij komt."
+    }
+   },
+   "opgave": {
+    "label": "Provinciale opgave",
+    "duiding": {
+     "wat": "Het aantal opvangplaatsen dat in deze provincie moet komen.",
+     "hoe": "Vastgesteld door de minister van Asiel en Migratie.",
+     "peildatum": "2026-02-27",
+     "bron": "stcrt_spreidingswet_2026",
+     "eenheid": "opvangplaatsen"
+    }
+   },
+   "al_beschikbaar": {
+    "label": "Al beschikbaar",
+    "duiding": {
+     "wat": "Plaatsen die op grond van een bestuursovereenkomst op 31 december 2028 beschikbaar zijn.",
+     "hoe": "Telling door het COA, inclusief openingen in de realisatie- of planvormingsfase met een onzekerheidsmarge.",
+     "peildatum": "2026-02-01",
+     "bron": "stcrt_spreidingswet_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Andere peildatum dan de opgave, en deels een verwachting."
+    }
+   },
+   "nog_benodigd": {
+    "label": "Nog benodigd",
+    "duiding": {
+     "wat": "Het verschil tussen de provinciale opgave en wat er al is.",
+     "hoe": "Opgave min al beschikbaar; nul als de provincie genoeg heeft.",
+     "peildatum": "2026-02-27",
+     "bron": "stcrt_spreidingswet_2026",
+     "eenheid": "opvangplaatsen"
+    }
+   },
+   "regulier": {
+    "label": "Reguliere opvangplaatsen (verdeelbesluit)",
+    "duiding": {
+     "wat": "Het aantal reguliere asielopvangplaatsen dat de gemeente volgens het verdeelbesluit mogelijk moet maken.",
+     "hoe": "Overgenomen uit het provinciaal verslag van de regietafel; waar dat niet sluitend was, aangevuld door de minister met een deel van de restopgave.",
+     "peildatum": "2026-12-16",
+     "bron": "verdeelbesluiten_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Vastgesteld: een wettelijke taak, geen gespreksinzet."
+    }
+   },
+   "amv": {
+    "label": "Amv-opvangplaatsen (verdeelbesluit)",
+    "duiding": {
+     "wat": "Het aantal opvangplaatsen voor alleenstaande minderjarige vreemdelingen dat de gemeente volgens het verdeelbesluit mogelijk moet maken.",
+     "hoe": "Als de reguliere plaatsen: uit het verslag, aangevuld met de restopgave.",
+     "peildatum": "2026-12-16",
+     "bron": "verdeelbesluiten_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Komt bovenop de reguliere plaatsen. In de capaciteitsraming was het amv-aantal juist een deel van het totaal."
+    }
+   },
+   "totaal": {
+    "label": "Totaal opvangplaatsen (verdeelbesluit)",
+    "duiding": {
+     "wat": "Reguliere plaatsen plus amv-plaatsen uit het verdeelbesluit.",
+     "hoe": "De som van de twee kolommen, zoals het besluit hem zelf geeft.",
+     "peildatum": "2026-12-16",
+     "bron": "verdeelbesluiten_2026",
+     "eenheid": "opvangplaatsen",
+     "let_op": "Uiterlijk 1 juli 2027 mogelijk maken, volgens de aanbiedingsbrief."
+    }
+   }
+  },
+  "verdeelbesluiten_bijgewerkt": "2026-12-17"
+ },
+ "verdeelbesluiten": {
+  "utrecht": {
+   "titel": "Verdeelbesluit Provincie Utrecht 2026",
+   "nummer": "8305083",
+   "datum": "2026-12-16",
+   "status": "vastgesteld",
+   "provincie": "Utrecht",
+   "uiterlijk": "2027-07-01",
+   "opgave": {
+    "regulier": 7060,
+    "amv": 482,
+    "totaal": 7542
+   },
+   "uit_verslag": {
+    "regulier": 4791,
+    "amv": 376
+   },
+   "restopgave": {
+    "regulier": 2269,
+    "amv": 106
+   },
+   "uitgesloten": {
+    "indicatieve_verdeling": [
+     "baarn",
+     "de-bilt",
+     "leusden",
+     "utrechtse-heuvelrug",
+     "vijfheerenlanden",
+     "woerden",
+     "zeist"
+    ],
+    "historisch_asiel": [
+     "utrechtse-heuvelrug",
+     "zeist"
+    ],
+    "historisch_oekraine": [
+     "renswoude",
+     "woudenberg"
+    ]
+   },
+   "gemeenten": {
+    "amersfoort": {
+     "naam": "Amersfoort",
+     "regulier": 769,
+     "amv": 80,
+     "totaal": 849,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "baarn": {
+     "naam": "Baarn",
+     "regulier": 62,
+     "amv": 90,
+     "totaal": 152,
+     "uitgesloten": [
+      "indicatieve_verdeling"
+     ]
+    },
+    "bunnik": {
+     "naam": "Bunnik",
+     "regulier": 78,
+     "amv": 20,
+     "totaal": 98,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "bunschoten": {
+     "naam": "Bunschoten",
+     "regulier": 124,
+     "amv": 0,
+     "totaal": 124,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "de-bilt": {
+     "naam": "De Bilt",
+     "regulier": 233,
+     "amv": 16,
+     "totaal": 249,
+     "uitgesloten": [
+      "indicatieve_verdeling"
+     ]
+    },
+    "de-ronde-venen": {
+     "naam": "De Ronde Venen",
+     "regulier": 238,
+     "amv": 15,
+     "totaal": 253,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "eemnes": {
+     "naam": "Eemnes",
+     "regulier": 56,
+     "amv": 0,
+     "totaal": 56,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "houten": {
+     "naam": "Houten",
+     "regulier": 281,
+     "amv": 19,
+     "totaal": 300,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "ijsselstein": {
+     "naam": "Ijsselstein",
+     "regulier": 166,
+     "amv": 11,
+     "totaal": 177,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "leusden": {
+     "naam": "Leusden",
+     "regulier": 158,
+     "amv": 60,
+     "totaal": 218,
+     "uitgesloten": [
+      "indicatieve_verdeling"
+     ]
+    },
+    "lopik": {
+     "naam": "Lopik",
+     "regulier": 81,
+     "amv": 0,
+     "totaal": 81,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "montfoort": {
+     "naam": "Montfoort",
+     "regulier": 78,
+     "amv": 0,
+     "totaal": 78,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "nieuwegein": {
+     "naam": "Nieuwegein",
+     "regulier": 272,
+     "amv": 50,
+     "totaal": 322,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "oudewater": {
+     "naam": "Oudewater",
+     "regulier": 0,
+     "amv": 0,
+     "totaal": 0
+    },
+    "renswoude": {
+     "naam": "Renswoude",
+     "regulier": 0,
+     "amv": 0,
+     "totaal": 0,
+     "uitgesloten": [
+      "historisch_oekraine"
+     ]
+    },
+    "rhenen": {
+     "naam": "Rhenen",
+     "regulier": 105,
+     "amv": 0,
+     "totaal": 105,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "soest": {
+     "naam": "Soest",
+     "regulier": 237,
+     "amv": 16,
+     "totaal": 253,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "stichtse-vecht": {
+     "naam": "Stichtse Vecht",
+     "regulier": 335,
+     "amv": 22,
+     "totaal": 357,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "utrecht": {
+     "naam": "Utrecht",
+     "regulier": 1673,
+     "amv": 62,
+     "totaal": 1735,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "utrechtse-heuvelrug": {
+     "naam": "Utrechtse Heuvelrug",
+     "regulier": 525,
+     "amv": 0,
+     "totaal": 525,
+     "uitgesloten": [
+      "indicatieve_verdeling",
+      "historisch_asiel"
+     ]
+    },
+    "veenendaal": {
+     "naam": "Veenendaal",
+     "regulier": 321,
+     "amv": 21,
+     "totaal": 342,
+     "restopgave": [
+      "regulier",
+      "amv"
+     ]
+    },
+    "vijfheerenlanden": {
+     "naam": "Vijfheerenlanden",
+     "regulier": 338,
+     "amv": 0,
+     "totaal": 338,
+     "uitgesloten": [
+      "indicatieve_verdeling"
+     ]
+    },
+    "wijk-bij-duurstede": {
+     "naam": "Wijk bij Duurstede",
+     "regulier": 130,
+     "amv": 0,
+     "totaal": 130,
+     "restopgave": [
+      "regulier"
+     ]
+    },
+    "woerden": {
+     "naam": "Woerden",
+     "regulier": 400,
+     "amv": 0,
+     "totaal": 400,
+     "uitgesloten": [
+      "indicatieve_verdeling"
+     ]
+    },
+    "woudenberg": {
+     "naam": "Woudenberg",
+     "regulier": 0,
+     "amv": 0,
+     "totaal": 0,
+     "uitgesloten": [
+      "historisch_oekraine"
+     ]
+    },
+    "zeist": {
+     "naam": "Zeist",
+     "regulier": 400,
+     "amv": 0,
+     "totaal": 400,
+     "uitgesloten": [
+      "indicatieve_verdeling",
+      "historisch_asiel"
+     ]
+    }
+   },
+   "vervangt": {
+    "datum": "2024-12-20",
+    "nummer": "6015734"
+   },
+   "url": "https://www.rijksoverheid.nl/themas/migratie-en-reizen/asielbeleid/spreidingswet",
+   "herkomst": "PDF Verdeelbesluit_Utrecht_2026.PDF"
+  }
+ }
+}

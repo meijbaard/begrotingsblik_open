@@ -1,0 +1,129 @@
+{
+ "schema": "jeugd-streefwaarden/1",
+ "metadata": {
+  "gegenereerd_op": "2026-11-27",
+  "bron": "Handmatig bijgehouden voorstel; de waarden zelf rekent de pagina uit de openbare cijfers",
+  "toelichting": "Een voorstel voor streefwaarden bij de strategie 'lokaal opvangen', volgens één vaste regel voor elke gemeente. Staat de gemeente al gunstiger dan de vergelijking, of scheelt het minder dan de marge, dan is het voorstel dat niveau vasthouden. Staat ze duidelijk ongunstiger, dan is het voorstel de helft van de afstand te overbruggen.",
+  "let_op": "Een voorstel, geen vastgesteld beleid: een streefwaarde is een bestuurlijke keuze. Het college of de raad kan per gemeente een eigen waarde vastleggen (veld 'vast'); die vervangt het voorstel. De basis staat vast op de cijfers tot en met basis_tot, zodat het doel niet meeschuift met de resultaten. Een stoplicht zegt of het cijfer de streefwaarde haalt, niet waarom.",
+  "basis_tot": 2025,
+  "regel": "Basis: het gemiddelde van de laatste twee jaren tot en met basis_tot (bij één meting die meting). Gunstiger dan, gelijk aan of binnen de marge van de vergelijking: streefwaarde is de basis (vasthouden). Ongunstiger met meer dan de marge: streefwaarde ligt halverwege tussen de basis en de vergelijking. Stoplicht op het nieuwste cijfer: groen als de streefwaarde gehaald is, oranje als het verschil binnen de marge valt (afronding of steekproefonzekerheid), rood daarbuiten, grijs als er geen cijfer is.",
+  "geen_streefwaarde": [
+   {
+    "wat": "Het totale aandeel jongeren met jeugdzorg",
+    "waarom": "Hulp van het lokale team telt mee zodra de gemeente die registreert. Sturen op een lager totaal zou de strategie van lokaal opvangen tegenwerken."
+   },
+   {
+    "wat": "Het aandeel jongeren met hulp van het wijkteam",
+    "waarom": "Om dezelfde reden: het hangt sterk af van wat een gemeente als traject registreert."
+   },
+   {
+    "wat": "Schoolverzuim (DUO)",
+    "waarom": "Meer meldingen kan betekenen dat scholen en leerplicht scherper melden en eerder ingrijpen. Een lager cijfer is dus niet vanzelf beter."
+   }
+  ]
+ },
+ "indicatoren": [
+  {
+   "id": "geen_verwijzer",
+   "label": "Trajecten zonder verwijzer (lokaal team)",
+   "richting": "hoger",
+   "referentie": "jeugdregio",
+   "eenheid": "pct",
+   "marge": 3,
+   "waarom": "De kern van de strategie: hulp die het lokale team zelf biedt of inzet, zonder verwijzing van buiten.",
+   "bron": "cbs_85097"
+  },
+  {
+   "id": "huisarts",
+   "label": "Trajecten via de huisarts",
+   "richting": "lager",
+   "referentie": "nederland",
+   "eenheid": "pct",
+   "marge": 3,
+   "waarom": "Een laag aandeel betekent dat de route via het lokale team werkt. De gemeente beslist niet over deze verwijzingen; samenwerking met huisartsen (praktijkondersteuner jeugd) is de hefboom.",
+   "bron": "cbs_85097"
+  },
+  {
+   "id": "verblijf",
+   "label": "Jeugdhulp met verblijf",
+   "richting": "lager",
+   "referentie": "jeugdregio",
+   "eenheid": "pct",
+   "marge": 1,
+   "waarom": "Verblijf is de zwaarste en duurste vorm; het aandeel is een maat voor de doorstroom naar zware zorg.",
+   "bron": "cbs_85098"
+  },
+  {
+   "id": "maatwerk",
+   "label": "Lasten jeugdhulp per inwoner",
+   "richting": "lager",
+   "referentie": "jeugdregio_mediaan",
+   "eenheid": "euro",
+   "marge": 25,
+   "waarom": "Wat de gemeente per inwoner aan jeugdhulp zelf uitgeeft (6.72 en 6.82, jaarrekening), tegen de mediaan van de andere gemeenten in de jeugdzorgregio.",
+   "bron": "iv3"
+  },
+  {
+   "id": "realisatie",
+   "label": "Realisatie jeugdhulp tegenover de begroting",
+   "richting": "doel",
+   "doel": 100,
+   "referentie": "doel",
+   "eenheid": "pct",
+   "marge": 5,
+   "waarom": "Een begroting die de werkelijkheid volgt: de jaarrekening jeugdhulp tegenover de primitieve begroting van hetzelfde jaar. Hier geldt geen regel maar een vaste waarde: 100%, met 5 procentpunt ruimte.",
+   "bron": "iv3"
+  },
+  {
+   "id": "armoede",
+   "label": "Kinderen in armoede",
+   "richting": "lager",
+   "referentie": "jeugdregio_mediaan",
+   "eenheid": "pct",
+   "marge": 0.3,
+   "waarom": "Armoede is een van de sterkste voorspellers van jeugdhulp later; de gemeente heeft er met inkomensbeleid en schuldhulp direct invloed op.",
+   "bron": "cbs_86454"
+  },
+  {
+   "id": "vsv",
+   "label": "Voortijdig schoolverlaters",
+   "richting": "lager",
+   "referentie": "nederland",
+   "eenheid": "pct",
+   "marge": 1,
+   "waarom": "Uitval uit school is een vroeg signaal; het CBS rondt af op hele procenten, vandaar de marge van 1.",
+   "bron": "cbs_84780"
+  },
+  {
+   "id": "verdachten_12_18",
+   "label": "Verdachten 12 tot 18 jaar per 10.000",
+   "richting": "lager",
+   "referentie": "jeugdregio_mediaan",
+   "eenheid": "per10k",
+   "marge": 15,
+   "waarom": "Een signaal van problemen buiten huis en school. Bij een kleine gemeente verschuiven enkele jongeren het cijfer al met tientallen, vandaar de ruime marge.",
+   "bron": "cbs_85655"
+  },
+  {
+   "id": "ggd_mentaal",
+   "label": "Jongvolwassenen met goed ervaren mentale gezondheid",
+   "richting": "hoger",
+   "referentie": "ggdregio",
+   "eenheid": "pct",
+   "marge": "interval",
+   "waarom": "Het welzijn van jongeren zelf, los van de zorg. Eén meting per editie van de GGD-monitor; de marge is het 95%-interval van de gemeente.",
+   "bron": "ggd_jongvolwassenen"
+  },
+  {
+   "id": "ggd_gepest",
+   "label": "Scholieren die op school gepest zijn",
+   "richting": "lager",
+   "referentie": "ggdregio",
+   "eenheid": "pct",
+   "marge": "interval",
+   "waarom": "Pesten hangt samen met psychische klachten; scholen en jeugdgezondheidszorg kunnen er samen op sturen. De marge is het 95%-interval van de gemeente.",
+   "bron": "ggd_jeugd"
+  }
+ ],
+ "vast": {}
+}

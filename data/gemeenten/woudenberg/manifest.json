@@ -1,0 +1,28 @@
+{
+ "schema": "findata/1",
+ "slug": "woudenberg",
+ "naam": "Woudenberg",
+ "inwoners": 14760,
+ "bron": "Jaarstukken 2022-2025 · Begrotingen 2022-2030 (BBV-overzichten)",
+ "dataVersie": "2026-11-04-b27",
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "tv_data",
+  "spuk",
+  "gf",
+  "duiding",
+  "meerjaren",
+  "bestuur",
+  "reserves",
+  "keten",
+  "rapportages",
+  "buurten",
+  "participatie",
+  "arbeidsmarkt",
+  "landelijk_gebied",
+  "uplg",
+  "weerstand",
+  "structureel"
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-09-03",
+  "bron": "Handmatig bijgehouden bronregister",
+  "toelichting": "De vindplaatsen achter alle cijfers in de sectie Opvang & nieuwkomers. Elke bronregel op elke pagina verwijst naar een sleutel hier, zodat een gewijzigde URL op één plek verandert.",
+  "let_op": "Dit bestand beschrijft wáár de data vandaan komt, niet welke data er al binnen is. Een bron kan hier staan terwijl de bijbehorende pijplijn nog niet gedraaid heeft — of, zoals bij de COA-bezetting, nog niet bestaat."
+ },
+ "bronnen": [
+  {
+   "sleutel": "bzk_huisvesting",
+   "naam": "Overzicht huisvesting vergunninghouders",
+   "instantie": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+   "url": "https://www.rijksoverheid.nl/onderwerpen/asielbeleid/huisvesting-asielzoekers-met-verblijfsvergunning",
+   "wijze": "download",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "bijgewerkt": "2026-07-01",
+   "toelichting": "Maandelijks overzicht per gemeente van de taakstelling en wat er tot de peildatum is gehuisvest, met de achterstand of voorsprong. Gefixeerde stand op de eerste dag van de maand, geteld door het COA. Het is geen open data en er is geen API: de publicatie bestaat als opgemaakte PDF met één pagina per provincie, en dit dashboard leest die met pdftotext. Elke maand staat op een eigen publicatiepagina met de datum in de URL."
+  },
+  {
+   "sleutel": "stcrt_taakstelling",
+   "naam": "Prognose aantal te huisvesten vergunninghouders",
+   "instantie": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (Staatscourant)",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-12718.html",
+   "wijze": "handmatig",
+   "licentie": "Staatscourant, vrij te gebruiken",
+   "bijgewerkt": "2026-04-01",
+   "toelichting": "De landelijke taakstelling per halfjaar, waaruit de opgave per gemeente naar inwonertal volgt. Voor de eerste helft van 2026: 15.000 personen (Stcrt 2025-33523 van 1 oktober 2025). Voor de tweede helft: 16.300 personen (Stcrt 2026-12718 van 1 april 2026). Beide bekendmakingen noemen daarnaast de capaciteitsbehoefte van Nidos voor alleenstaande minderjarigen, circa 2.640 respectievelijk 2.620 plekken in de kleinschalige opvang; dat is een apart getal en geen deel van de taakstelling."
+  },
+  {
+   "sleutel": "stcrt_spreidingswet_2026",
+   "naam": "Capaciteitsraming, provinciale opvangopgave en indicatieve verdeling per gemeente 2026",
+   "instantie": "Ministerie van Asiel en Migratie (Staatscourant)",
+   "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-9053.pdf",
+   "wijze": "download",
+   "licentie": "Staatscourant, vrij te gebruiken",
+   "bijgewerkt": "2026-02-27",
+   "toelichting": "Tabel 1 geeft per provincie de opgave, wat er op grond van bestuursovereenkomsten al beschikbaar is en wat er nog nodig is. Tabel 2 geeft per gemeente een indicatief aantal opvangplaatsen en het deel daarvan dat geschikt moet zijn voor alleenstaande minderjarigen. Indicatief is hier het sleutelwoord: de werkelijke verdeling maken gemeenten aan de provinciale regietafel, en pas als dat niet lukt stelt de minister haar vast."
+  },
+  {
+   "sleutel": "verdeelbesluiten_2026",
+   "naam": "Verdeelbesluiten Spreidingswet 2026 (tweede cyclus), met aanbiedingsbrief",
+   "instantie": "Ministerie van Asiel en Migratie",
+   "url": "https://www.rijksoverheid.nl/themas/migratie-en-reizen/asielbeleid/spreidingswet",
+   "wijze": "handmatig",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "bijgewerkt": "2026-12-16",
+   "toelichting": "Twaalf besluiten van 16 december 2026, één per provincie, die de provinciale opvangopgave uit de capaciteitsraming vaststellen per gemeente: reguliere plaatsen en amv-plaatsen naast elkaar, met het totaal als hun som. De toelichting per besluit noemt de restopgave en welke gemeenten daarvan zijn uitgesloten en waarom. Ingelezen met scripts/lees_verdeelbesluit.py; nu alleen het besluit voor de provincie Utrecht (nr. 8305083), aangeleverd als PDF met de aanbiedingsbrief aan de commissaris van de Koning en de colleges. De URL is de themapagina over de Spreidingswet: de vaste vindplaats van het besluit zelf was bij het inlezen nog niet gepubliceerd."
+  },
+  {
+   "sleutel": "rijksoverheid_spreidingswet",
+   "naam": "Spreidingswet, stand van zaken en uitvoering",
+   "instantie": "Rijksoverheid",
+   "url": "https://www.rijksoverheid.nl/themas/migratie-en-reizen/asielbeleid/spreidingswet",
+   "wijze": "handmatig",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "toelichting": "De uitleg van de wet en de stand van de uitvoering: hoe de provinciale regietafels tot een verdeling komen, wanneer die moet zijn opgeleverd en wat er gebeurt als dat niet lukt. Gebruikt voor de beleidstijdlijn, niet voor cijfers."
+  },
+  {
+   "sleutel": "cbs_oekraine_maatwerk",
+   "naam": "Oekraïense vluchtelingen naar woongemeente (maatwerktabellen)",
+   "instantie": "Centraal Bureau voor de Statistiek",
+   "url": "https://www.cbs.nl/nl-nl/maatwerk/2026/06/oekraiense-vluchtelingen-1-november-2025",
+   "wijze": "download",
+   "licentie": "CBS open data, bronvermelding verplicht",
+   "bijgewerkt": "2025-11-01",
+   "toelichting": "Halfjaarlijkse tabellenset (peildata 1 mei en 1 november) met het aantal ingeschreven personen met de Oekraïense nationaliteit per woongemeente, naar leeftijd, plaats in het huishouden, type adresbewoning en huisvesting. Geteld in de Basisregistratie Personen, samengesteld in opdracht van het ministerie van SZW. Het gaat om inschrijvingen, niet om opvangbezetting: wie zelfstandig huurt staat er ook in. Er is geen StatLine-tabel met deze uitsplitsing; het is maatwerk in Excel."
+  },
+  {
+   "sleutel": "rijksoverheid_oekraine_csv",
+   "naam": "Cijfers opvang vluchtelingen uit Oekraïne",
+   "instantie": "Ministerie van Justitie en Veiligheid",
+   "url": "https://www.rijksoverheid.nl/onderwerpen/opvang-vluchtelingen-uit-oekraine/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland",
+   "wijze": "download",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "bijgewerkt": "2026-06-30",
+   "toelichting": "Reeks vanaf maart 2022 met het aantal bij gemeenten ingeschreven ontheemden, het aantal bedden in gebruik en het aantal beschikbare bedden. Alleen landelijk: er bestaat geen openbare beddenreeks per gemeente of per veiligheidsregio. De datumkolom is met de hand bijgehouden en draagt tikfouten; de pijplijn leest die en meldt ze."
+  },
+  {
+   "sleutel": "coa_bezetting_open",
+   "naam": "Migratieketen: opvang en onderdak, COA-bezetting",
+   "instantie": "Centraal Orgaan opvang asielzoekers (via data.overheid.nl)",
+   "url": "https://data.overheid.nl/dataset/immigratie-coa-opvang-en-onderdak-bezetting",
+   "wijze": "download",
+   "licentie": "CC0 1.0 (publiek domein)",
+   "toelichting": "Maandelijkse bezetting van de COA-opvang, als CSV per jaar vanaf 2016. Landelijk, uitgesplitst naar nationaliteit en opvangtype; er is géén uitsplitsing per gemeente of per locatie. Aantallen zijn afgerond op tientallen en aantallen onder vijf worden niet getoond. Staat hier omdat de pagina naar deze bron verwijst; er is nog geen pijplijn die hem inleest."
+  },
+  {
+   "sleutel": "dfr_regeling",
+   "naam": "Regeling tijdelijke financiering opvang en huisvesting door gemeenten (doelgroepflexibele regeling)",
+   "instantie": "Ministerie van Justitie en Veiligheid",
+   "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/08/kabinet-versimpelt-geldstroom-voor-gemeentelijke-opvang",
+   "wijze": "handmatig",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "bijgewerkt": "2026-07-01",
+   "toelichting": "Vanaf 1 juli 2026 vervangt één regeling de losse regelingen voor Oekraïense ontheemden, asielzoekers en statushouders. Het rijk vergoedt op aanvraag de werkelijke kosten van investering en beheer van een locatie, meerjarig, plus een vergoeding voor indirecte kosten. De gemeente bepaalt zelf welke doelgroep op welke locatie komt. De bestaande bekostigingsregeling voor Oekraïense ontheemden loopt door tot en met 31 december 2026; vanaf 1 januari 2027 is de nieuwe regeling verplicht."
+  },
+  {
+   "sleutel": "meicirculaire_du_opvang",
+   "naam": "Decentralisatie-uitkering opvang asielzoekers in het gemeentefonds",
+   "instantie": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+   "url": "https://www.rijksoverheid.nl/onderwerpen/gemeenten/financiering-gemeenten",
+   "wijze": "handmatig",
+   "licentie": "Openbare publicatie, bronvermelding verplicht",
+   "toelichting": "Het Faciliteitenbesluit opvangcentra is per 1 juli 2025 vervallen. Gemeenten met een opvanglocatie krijgen sindsdien een decentralisatie-uitkering uit het gemeentefonds, met dezelfde rekenwijze als het vervallen besluit. De bedragen per gemeente staan in de bijlagen bij de circulaires van het gemeentefonds."
+  }
+ ]
+}

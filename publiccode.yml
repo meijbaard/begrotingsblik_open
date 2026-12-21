@@ -1,0 +1,72 @@
+# publiccode.yml volgens de Standaard voor Publieke Code, formaat 0.4
+# (https://yml.publiccode.tools).
+publiccodeYmlVersion: "0.4"
+
+name: Begrotingsblik
+url: "https://github.com/meijbaard/begrotingsblik_open"
+
+softwareVersion: "1.0.0"
+releaseDate: "2026-12-21"
+
+platforms:
+  - web
+
+categories:
+  - budgeting
+  - data-analytics
+  - data-visualization
+
+developmentStatus: beta
+softwareType: "standalone/web"
+
+intendedAudience:
+  countries:
+    - nl
+  scope:
+    - government
+
+description:
+  nl:
+    shortDescription: >-
+      Gemeentefinanciën in één blik: openbare cijfers over begroting,
+      jaarrekening en beleidsterreinen.
+    longDescription: >-
+      Begrotingsblik laat zien waar het geld van een gemeente vandaan komt, waar
+      het naartoe gaat en hoe de gemeente ervoor staat. Het zet de cijfers uit
+      begrotingen, jaarstukken en rapportages naast die van andere gemeenten en
+      naast open data van onder meer CBS, PDOK, RIVM en UWV. Bij de cijfers staat
+      de bron. Dit is de openbare variant: een statische site zonder server-kant,
+      database, login of AI. Een webserver die bestanden uitlevert is genoeg. De
+      cijfers staan als bestanden in de repo, met somcontroles die bij elke
+      wijziging meedraaien.
+    features:
+      - Begroting, jaarrekening, reserves en weerstandsvermogen per gemeente
+      - Vergelijking tussen gemeenten op basis van openbare cijfers
+      - Beleidsterreinen met open data, zoals jeugd, Wmo, afval en opvang
+      - Kaarten over landelijk gebied en stikstof
+      - Somcontroles en bronvermelding bij de cijfers
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Begrotingsblik
+  repoOwner: Begrotingsblik
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Beheer Begrotingsblik
+      email: beheer@begrotingsblik.nl
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - nl
+
+dependsOn:
+  open:
+    - name: Node.js
+      versionMin: "22.18"
+    - name: nginx
+      optional: true
+    - name: Docker Compose
+      optional: true

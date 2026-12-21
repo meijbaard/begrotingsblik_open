@@ -1,0 +1,44 @@
+{
+  "schema": "provincies/1",
+  "toelichting": "Per provincie het programma landelijk gebied en welke provinciale bestanden en bronnen erbij horen. De pagina's van Landelijk gebied lezen het programma (naam, afkorting, begrip) en het provinciale verhaal hieruit, via de provincie van de gemeente in data/regios.json, in plaats van overal 'UPLG' te zeggen. Een bestand dat null is, bestaat voor die provincie nog niet: de pagina laat dat deel dan weg en zegt waarom, en toont nooit het verhaal van een andere provincie.",
+  "provincies": {
+    "Utrecht": {
+      "programma": {
+        "afk": "UPLG",
+        "naam": "Utrechts Programma Landelijk Gebied",
+        "begrip": "uplg"
+      },
+      "bestanden": {
+        "gebiedsproces": "gebiedsproces.json",
+        "beleid": "beleid.json",
+        "doelen": "doelen.json"
+      },
+      "bronnen": {
+        "programma": "uplg",
+        "kaarten": "uplg_kaarten",
+        "natuur": "natuurbeheerplan",
+        "dooradering": "gbda_provincie",
+        "kansgebieden": "kansgebieden_analyse"
+      }
+    },
+    "Zuid-Holland": {
+      "programma": {
+        "afk": "ZH-PLG",
+        "naam": "Zuid-Hollands Programma Landelijk Gebied",
+        "begrip": "zhplg"
+      },
+      "bestanden": {
+        "gebiedsproces": "gebiedsproces-zuid-holland.json",
+        "beleid": "beleid-zuid-holland.json",
+        "doelen": "doelen-zuid-holland.json"
+      },
+      "bronnen": {
+        "programma": "zhplg_vervolgaanpak_2026",
+        "kaarten": "zhplg_kaarten",
+        "natuur": "natuurbeheerplan_zh",
+        "dooradering": null,
+        "kansgebieden": "kansgebieden_analyse_zh"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "schema": "findata/1",
+ "slug": "woerden",
+ "naam": "Woerden",
+ "inwoners": 54199,
+ "bron": "Programmabegroting 2026-2029 (incl. werkelijk 2024 en begroting 2025 na wijziging) · SiSa-verantwoording verslagjaar 2024 (de bijlage in de jaarstukken 2025 is een ongewijzigde kopie van die van 2024)",
+ "dataVersie": "2026-08-16-v1",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "weerstand",
+  "duiding",
+  "tv_data",
+  "reserves",
+  "spuk",
+  "gf",
+  "bestuur",
+  "keten",
+  "rapportages",
+  "arbeidsmarkt",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

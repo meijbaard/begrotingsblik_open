@@ -1,0 +1,392 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-27",
+    "bron": "Handmatig bijgehouden bronregister",
+    "toelichting": "De vindplaatsen achter alle cijfers in de sectie Landelijk gebied. Elke bronregel op elke pagina verwijst naar een sleutel hier, zodat een gewijzigde URL op één plek verandert.",
+    "let_op": "Dit bestand beschrijft wáár de data vandaan komt, niet welke data er al binnen is. Een bron kan hier staan terwijl de bijbehorende pijplijn nog niet gedraaid heeft."
+  },
+  "bronnen": [
+    {
+      "sleutel": "aerius_depositie",
+      "naam": "AERIUS totale stikstofdepositie",
+      "instantie": "RIVM / AERIUS",
+      "url": "https://connect.aerius.nl/opendata/wfs?request=getCapabilities",
+      "wijze": "wfs",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Totale stikstofdepositie per hexagoon. Op stikstofgevoelige natuur 1 ha, landsdekkend 64 ha. Gemodelleerd, geen meting."
+    },
+    {
+      "sleutel": "aerius_hexagonen",
+      "naam": "AERIUS hexagonenraster met KDW",
+      "instantie": "RIVM / AERIUS",
+      "url": "https://connect.aerius.nl/opendata/wfs?request=getCapabilities",
+      "wijze": "wfs",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Het rekenraster: alle hexagonen binnen Natura 2000 met stikstofrelevantie en de kritische depositiewaarde van het meest gevoelige habitattype."
+    },
+    {
+      "sleutel": "aerius_ruimte",
+      "naam": "AERIUS Register open data — gereserveerde en beschikbare stikstofruimte",
+      "instantie": "RIVM / AERIUS Register",
+      "url": "https://register-opendata.aerius.nl/geoserver/register_opendata/wfs?service=WFS&request=GetCapabilities",
+      "wijze": "wfs",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "De stand van de landelijke en provinciale stikstofbanken, per hexagoon van circa één hectare, dagelijks ververst. Let op de dienst: dit is een aparte GeoServer. De url wees tot 03-09-2026 naar connect.aerius.nl/opendata, die de saldi níét levert (wel het hexagonenraster en de habitats), en connect.aerius.nl/register is de afgeschermde toepassing voor bevoegd gezag. Waarden staan in mol per hectare per jaar en zijn niet optelbaar."
+    },
+    {
+      "sleutel": "aerius_monitor",
+      "naam": "AERIUS Monitor",
+      "instantie": "RIVM / AERIUS",
+      "url": "https://monitor.aerius.nl/",
+      "wijze": "download",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Monitor 2025 (M25) bevat historie tot en met 2023 en de zichtjaren 2025, 2030, 2035 en 2040. De zichtjaren zijn op 16 ha gerekend. Export als GeoPackage via 'Over Monitor'."
+    },
+    {
+      "sleutel": "rivm_open",
+      "naam": "RIVM open data stikstof",
+      "instantie": "RIVM",
+      "url": "https://data.rivm.nl/data/stikstof/",
+      "wijze": "download",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Onder meer de historische depositiereeks per vierkante kilometer vanaf 2005 en de totale zuurdepositie."
+    },
+    {
+      "sleutel": "clo_depositie",
+      "naam": "Compendium voor de Leefomgeving — stikstofdepositie en herkomst",
+      "instantie": "CBS, PBL, RIVM en WUR",
+      "url": "https://www.clo.nl/indicatoren/nl018922-stikstofdepositie-1990-2024",
+      "wijze": "handmatig",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "De landelijke reeks vanaf 1990 en de herkomstverdeling per sector. Handig als onafhankelijke controle op de eigen aggregatie."
+    },
+    {
+      "sleutel": "pdok_n2000",
+      "naam": "Natura 2000-begrenzing",
+      "instantie": "RVO via PDOK",
+      "url": "https://service.pdok.nl/rvo/beschermde-gebieden/natura2000/wfs/v2_0?request=GetCapabilities&service=WFS",
+      "wijze": "wfs",
+      "licentie": "Open data (INSPIRE geharmoniseerd)",
+      "toelichting": "De officiële gebiedsgrenzen. De oude service op /rvo/beschermdegebieden/ is uitgefaseerd."
+    },
+    {
+      "sleutel": "rws_habitat",
+      "naam": "Natura 2000 habitattypekaarten",
+      "instantie": "Rijkswaterstaat",
+      "url": "https://geo.rijkswaterstaat.nl/services/ogc/gdr/n2000_habitatkaarten/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabilities",
+      "wijze": "wfs",
+      "licentie": "Open data",
+      "toelichting": "Welk habitattype waar ligt — nodig om een KDW aan een plek te kunnen koppelen."
+    },
+    {
+      "sleutel": "cbs_landbouw",
+      "naam": "CBS StatLine 80781ned — landbouw; gewassen, dieren en grondgebruik naar gemeente",
+      "instantie": "CBS",
+      "url": "https://www.cbs.nl/nl-nl/cijfers/detail/80781ned",
+      "wijze": "odata",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "De landbouwtelling per gemeente. Peildatum dieraantallen 1 april, gewassen 15 mei."
+    },
+    {
+      "sleutel": "cbs_mest",
+      "naam": "CBS StatLine 83982NED — dierlijke mest; productie en mineralenuitscheiding, diercategorie, regio",
+      "instantie": "CBS",
+      "url": "https://www.cbs.nl/nl-nl/cijfers/detail/83982NED",
+      "wijze": "odata",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Stikstof- en fosfaatuitscheiding van de veestapel per diercategorie. De fijnste regio-indeling is de PROVINCIE: deze cijfers bestaan niet per gemeente. De eerdere omschrijving beloofde dat wel en is op 02-09-2026 gecorrigeerd — juist die belofte nodigt uit tot het omrekenen naar gemeenteniveau, wat is onderzocht en afgewezen. Zie de kop van scripts/fetch_stikstof_excretie.py."
+    },
+    {
+      "sleutel": "bij12_nda",
+      "naam": "BIJ12 — natuurdoelanalyses en legalisatie PAS-melders",
+      "instantie": "BIJ12 (uitvoeringsorganisatie van de provincies)",
+      "url": "https://www.bij12.nl/onderwerp/stikstof/gebiedsgerichte-aanpak/natuurdoelanalyses/",
+      "wijze": "handmatig",
+      "licentie": "Openbaar, bronvermelding verplicht",
+      "toelichting": "Per Natura 2000-gebied de staat van de natuur en of aanvullende maatregelen nodig zijn."
+    },
+    {
+      "sleutel": "uplg",
+      "naam": "Utrechts Programma Landelijk Gebied 2026–2035",
+      "instantie": "Provincie Utrecht",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-07-14",
+      "toelichting": "Vastgesteld door Gedeputeerde Staten op 14 juli 2026. Maatregelpakketten staan op een eigen pagina; het ontwerp van 31 oktober 2025 staat in het stateninformatiesysteem."
+    },
+    {
+      "sleutel": "kamerbrief_ve",
+      "naam": "Kamerbrief samenhangende aanpak landbouw, natuur en stikstof",
+      "instantie": "Ministerie van LVVN",
+      "url": "https://www.rijksoverheid.nl/documenten/2026/03/27/samenhangende-aanpak-landbouw-natuur-en-stikstof",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-06-26",
+      "toelichting": "De lijn van het kabinet: brieven van 27 maart, 23 april en het pakket van 26 juni 2026."
+    },
+    {
+      "sleutel": "brp_gewaspercelen",
+      "naam": "BRP Gewaspercelen",
+      "instantie": "RVO, via PDOK",
+      "url": "https://api.pdok.nl/rvo/gewaspercelen/ogc/v1/collections/brpgewas",
+      "wijze": "ogcapi",
+      "licentie": "Public Domain Mark 1.0",
+      "toelichting": "Per landbouwperceel de omtrek en het geteelde gewas, peildatum 15 mei. Zonder gebruiker, bedrijf of adres."
+    },
+    {
+      "sleutel": "cbs_kwb",
+      "naam": "CBS Kerncijfers wijken en buurten 2024",
+      "instantie": "CBS, via PDOK",
+      "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2024/ogc/v1/collections/buurten",
+      "wijze": "ogcapi",
+      "licentie": "CC BY 4.0",
+      "toelichting": "Buurtgrenzen met het aantal bedrijfsvestigingen in landbouw, bosbouw en visserij (SBI A), afgerond op vijftallen."
+    },
+    {
+      "sleutel": "ruimtelijke_plannen",
+      "naam": "Ruimtelijke plannen — bestemmingen en bouwvlakken",
+      "instantie": "Kadaster, via PDOK",
+      "url": "https://service.pdok.nl/kadaster/ruimtelijke-plannen/wms/v1_0?service=WMS&request=GetCapabilities",
+      "wijze": "wms",
+      "licentie": "CC0 / publiek domein",
+      "toelichting": "De planologische kaart: enkelbestemmingen (waaronder Agrarisch) en bouwvlakken. Live als kaartbeeld opgehaald, niet gekopieerd."
+    },
+    {
+      "sleutel": "rijk_stikstofplannen",
+      "naam": "Rijksoverheid — stikstofplannen kabinet voor landbouw en tuinbouw",
+      "instantie": "Rijksoverheid (LVVN)",
+      "url": "https://www.rijksoverheid.nl/themas/klimaat-milieu-en-natuur/landbouw-en-tuinbouw/stikstofplannen-kabinet-voor-landbouw-en-tuinbouw",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Themapagina met de kabinetsplannen in gewone taal. Gelezen op 27-11-2026; formuleert nog in 'wil', dus voornemens."
+    },
+    {
+      "sleutel": "uplg_kaarten",
+      "naam": "Kaarten Utrechts Programma Landelijk Gebied",
+      "instantie": "Provincie Utrecht",
+      "url": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Utrechts_Programma_Landelijk_Gebied/MapServer",
+      "wijze": "arcgis",
+      "licentie": "Open data provincie Utrecht",
+      "toelichting": "De 41 kaarten van het UPLG (landschappen, NNN, groene contour, essentiële percelen natuur, stikstofzones, beken, waterberging). Dezelfde kaarten als in de UPLG-viewer."
+    },
+    {
+      "sleutel": "gs_duiding_2026",
+      "naam": "Duiding Omgevingsprogramma UPLG – Kamerbrief 'Weer ruimte voor boer, natuur en bouw' (memo GS aan PS, 14-07-2026)",
+      "instantie": "Gedeputeerde Staten Utrecht",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied-uplg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Vergelijking UPLG en rijksplannen."
+    },
+    {
+      "sleutel": "wur_quickscan",
+      "naam": "WUR — UPLG Verkenning economische impact melkveehouderij (quickscan, 12-11-2025)",
+      "instantie": "Wageningen Social & Economic Research",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied-uplg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Inkomenseffecten per landschap voor een gemiddeld melkveebedrijf, zonder compensatie, op basis van het ontwerp-UPLG."
+    },
+    {
+      "sleutel": "wur_oplegmemo",
+      "naam": "Oplegmemo GS bij het WUR-rapport (25-11-2025)",
+      "instantie": "Gedeputeerde Staten Utrecht",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied-uplg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Duiding van de WUR-cijfers en overzicht van compensatie en regelingen."
+    },
+    {
+      "sleutel": "pon_seia",
+      "naam": "PON & Telos — Sociaaleconomische impactanalyse melkveehouderij provincie Utrecht (juli 2024)",
+      "instantie": "Het PON & Telos",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied-uplg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Brede-welvaartsanalyse op basis van concept-UPLG 1.0, provincie als geheel."
+    },
+    {
+      "sleutel": "pels_rijcken",
+      "naam": "Pels Rijcken — juridisch advies UPLG (8-3-2026)",
+      "instantie": "Pels Rijcken, voor provincie Utrecht",
+      "url": "https://www.provincie-utrecht.nl/onderwerpen/toekomst-landelijk-gebied/utrechts-programma-landelijk-gebied-uplg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Houdbaarheid van de verordeningsregels, nadeelcompensatie, overgangstermijnen."
+    },
+    {
+      "sleutel": "natuurbeheerplan",
+      "naam": "Natuurbeheerplan 2027 provincie Utrecht (beheertypen, ambitiekaart, leefgebieden)",
+      "instantie": "Provincie Utrecht",
+      "url": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Natuurbeheerplan_2027/MapServer",
+      "wijze": "arcgis",
+      "licentie": "Open data provincie Utrecht",
+      "toelichting": "Wat er nu aan natuur ligt (beheertypen), wat het moet worden (ambitie, met prioriteiten per deelgebied) en waar agrarisch natuurbeheer kan. Grondslag voor subsidie (SNL/ANLb)."
+    },
+    {
+      "sleutel": "gbda_provincie",
+      "naam": "Groenblauwe dooradering per gemeente en ULG-deelgebied",
+      "instantie": "Provincie Utrecht",
+      "url": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/n01_2_natuur_landschap/MapServer",
+      "wijze": "arcgis",
+      "licentie": "Open data provincie Utrecht",
+      "toelichting": "Aandeel groene en blauwe landschapselementen in het landelijk gebied."
+    },
+    {
+      "sleutel": "kansgebieden_analyse",
+      "naam": "Eigen analyse: samenloop van UPLG-opgaven op landbouwgrond",
+      "instantie": "Begrotingsblik, op UPLG-kaarten (provincie Utrecht) en BRP (RVO)",
+      "url": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Utrechts_Programma_Landelijk_Gebied/MapServer",
+      "wijze": "analyse",
+      "licentie": "Afgeleid van open data",
+      "toelichting": "Raster van 500 m; per cel het aantal opgaven op of tegen landbouwgrond. Een rekenregel om het gesprek te richten, geen beleid. Zie scripts/analyseer_kansgebieden.py."
+    },
+    {
+      "sleutel": "kansgebieden_analyse_zh",
+      "naam": "Eigen analyse: samenloop van ZH-PLG-opgaven op landbouwgrond",
+      "instantie": "Begrotingsblik, op ZH-PLG-kaarten (provincie Zuid-Holland) en BRP (RVO)",
+      "url": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
+      "wijze": "analyse",
+      "licentie": "Afgeleid van open data",
+      "toelichting": "Raster van 500 m; per cel het aantal opgaven op of tegen landbouwgrond. De Zuid-Hollandse opgavenset is voorlopig. Een rekenregel om het gesprek te richten, geen beleid."
+    },
+    {
+      "sleutel": "wkp_krw",
+      "naam": "KRW-toestandsoordelen (download)",
+      "instantie": "Waterkwaliteitsportaal / Informatiehuis Water",
+      "url": "https://www.waterkwaliteitsportaal.nl/download-data",
+      "wijze": "download",
+      "licentie": "Voorwaarden: zie de bron",
+      "toelichting": "De KRW-toestand per waterlichaam en per kwaliteitselement; de pagina Water & bodem leest de export voor provincie Utrecht (scripts/importeer_krw.py)."
+    },
+    {
+      "sleutel": "zhplg_kaarten",
+      "naam": "Kaarten Zuid-Hollands Programma Landelijk Gebied en provinciaal natuur- en omgevingsbeleid",
+      "instantie": "Provincie Zuid-Holland",
+      "url": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
+      "wijze": "ogcapi",
+      "licentie": "Open data provincie Zuid-Holland (geen gebruiksbeperkingen volgens de metadata)",
+      "toelichting": "Deel- en kerngebieden van de gebiedsgerichte aanpak (ZH-PLG), Natuurnetwerk Nederland, Natuurbeheerplan 2027 (agrarisch zoekgebied), Natura 2000 stikstofgevoelig en werkingsgebieden uit het omgevingsbeleid (weidevogelgebied, grondwaterbescherming). Gevonden via de catalogus opendata.zuid-holland.nl."
+    },
+    {
+      "sleutel": "natuurbeheerplan_zh",
+      "naam": "Natuurbeheerplan 2027 provincie Zuid-Holland (beheergebied, ambitie, agrarisch zoekgebied)",
+      "instantie": "Provincie Zuid-Holland",
+      "url": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
+      "wijze": "ogcapi",
+      "licentie": "Open data provincie Zuid-Holland (geen gebruiksbeperkingen volgens de metadata)",
+      "toelichting": "Wat er nu aan natuur ligt (beheertypen), wat het moet worden (ambitie) en waar agrarisch natuurbeheer kan. Namen van beheertypen uit het omschrijvingsveld van de bron."
+    },
+    {
+      "sleutel": "zhplg_vervolg_2024",
+      "naam": "Vervolg Zuid-Hollands Programma Landelijk Gebied (brief GS aan PS, 12 november 2024)",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/vervolg-zuid-hollands-programma-landelijk-gebied-zh-plg/gs-brief-aan-ps-vervolg-zuid-hollands-programma-landelijk-gebied-zh-plg-dos-2023.pdf",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2024-11-12",
+      "toelichting": "Kenmerk PZH-2024-863188146. Het Transitiefonds is ingetrokken en het NPLG gestopt; 2025 wordt een overgangsjaar met een gebiedsplan per deelgebied."
+    },
+    {
+      "sleutel": "zhplg_peilmoment_2025",
+      "naam": "Peilmoment vervolgaanpak ZH-PLG medio 2025 (GS, 3 juli 2025)",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/peilmoment-vervolgaanpak-zh-plg-zuid-holland-programma-landelijk-gebied/peilmoment-voortgang-zh-plg-medio-2025-docx.pdf",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2025-07-03",
+      "toelichting": "Kenmerk PZH-2025-875320159. Voortgang in de 16 deelgebieden, de indicatieve doelen per deelgebied (bijlage 1, alleen als afbeelding) en de projecten uit het Maatregelenpakket ZH-PLG."
+    },
+    {
+      "sleutel": "zhplg_tweede_peilmoment",
+      "naam": "Tweede Peilmoment ZH-PLG: brief GS aan PS en bijlage I Verdieping (24 maart 2026)",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/politiek-bestuur/gedeputeerde-staten/besluiten/besluit/tweede-peilmoment-zh-plg",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-03-24",
+      "toelichting": "Kenmerk PZH-2026-888748441. Analyse van de gebiedsplannen van december 2025: 182 projectvoorstellen, randvoorwaarden, financiering. Brief: https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/gs-brief-aan-ps-tweede-peilmoment-zh-plg-dos-2023-0000337.pdf"
+    },
+    {
+      "sleutel": "zhplg_terugkoppeling_ghn",
+      "naam": "Gebiedsgerichte terugkoppeling Groene Hart Noord (bijlage II.6 bij het Tweede Peilmoment ZH-PLG)",
+      "instantie": "Provincie Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/2-6-groene-hart-noord-gebiedsgerichte-terugkoppeling-pdf.pdf",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-03-24",
+      "toelichting": "Opbrengst, sterke punten en verbetersuggesties bij het gebiedsplan Groene Hart Noord. Let op: de terugkoppeling noemt een financieringsvraag van € 72,2 mln, tabel 3 in bijlage I van het Tweede Peilmoment € 72.650.000. Het Statenvoorstel Vervolgaanpak (juli 2026) noemt geen bedrag per deelgebied; welk van de twee bedragen geldt, is niet uit een besluit op te lossen."
+    },
+    {
+      "sleutel": "zhplg_vervolgaanpak_2026",
+      "naam": "Vervolgaanpak gebiedsprocessen ZH-PLG: Statenvoorstel en bijlage (GS, 14 juli 2026)",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/politiek-bestuur/gedeputeerde-staten/besluiten/besluit/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-07-14",
+      "toelichting": "Kenmerk PZH-2026-893124089. Twee jaar commitment aan de gebiedsprocessen, focus per kerngebied, kaders en instrumenten (bijlage 3), financieringsvraag 2027–2030. Bijlage: https://www.zuid-holland.nl/publish/besluitenattachments/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied.pdf"
+    },
+    {
+      "sleutel": "zh_statenbesluit_vervolgaanpak_2026",
+      "naam": "Nieuwsbericht provincie: Provinciale Staten stellen de Vervolgaanpak gebiedsprocessen ZH-PLG vast (1 oktober 2026)",
+      "instantie": "Provincie Zuid-Holland",
+      "url": "https://www.zuid-holland.nl/actueel/nieuws/oktober-2026/zuid-holland-vervolgt-samenwerking-gebiedspartners/",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-10-01",
+      "toelichting": "Het Statenvoorstel (7847) stond op de agenda van de Statenvergadering van 23 september 2026 (Provinciaal blad 2026, 15749: https://zoek.officielebekendmakingen.nl/prb-2026-15749.html). Het Statenbesluit zelf staat op pzh.notubiz.nl. Die site weigerde op 3 december 2026 geautomatiseerde verzoeken (Cloudflare, HTTP 403); de vaststelling komt daarom uit dit nieuwsbericht en de looptijd uit het Statenvoorstel (zhplg_vervolgaanpak_2026). Of PS het ontwerpbesluit bij amendement hebben gewijzigd, is niet nagegaan."
+    },
+    {
+      "sleutel": "omgevingsvisie_zh_2025",
+      "naam": "Wijziging Omgevingsvisie Zuid-Holland, Herziening Omgevingsbeleid 2025 (PS 3 juni 2026, nr. 7822)",
+      "instantie": "Provinciale Staten Zuid-Holland",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-14710.html",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-08-31",
+      "toelichting": "Provinciaal blad 2026, 14710. Gelezen in de vernieuwde tekst ('wordt'): het eerdere emissieplafond van 2,9 kiloton ammoniak in 2035 is geschrapt en vervangen door een bijdrage aan het landelijke doel van 42–46%."
+    },
+    {
+      "sleutel": "zh_fieldlab_groene_hart",
+      "naam": "Openstellingsbesluiten subsidie Fieldlab Groene Hart Zuid-Holland 2026 (GS, 17 november 2026)",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-20373.html",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-11-30",
+      "toelichting": "Drie paragrafen van de Subsidieregeling landbouw Zuid-Holland, voor melkveehouderijen met stallen in kerngebied Veenweiden: bedrijfs- en investeringsplannen (Provinciaal blad 2026, 20373), investerings- en monitoringsprojecten (20370) en meetprojecten (20374)."
+    },
+    {
+      "sleutel": "zh_beeindiging_veehouderij",
+      "naam": "Openstellingsbesluit Subsidieregeling gebiedsgerichte beëindiging veehouderijlocaties Zuid-Holland 2026, gewijzigd 19 mei 2026",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-9011.html",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2026-05-29",
+      "toelichting": "Provinciaal blad 2026, 9011: aanvraagperioden en (deel)plafonds."
+    },
+    {
+      "sleutel": "zh_deelplafonds_groen_2026",
+      "naam": "Besluit deelplafonds 2026 Subsidieregeling groen Zuid-Holland 2016",
+      "instantie": "Gedeputeerde Staten Zuid-Holland",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2025-19510.html",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2025-11-25",
+      "toelichting": "Provinciaal blad 2025, 19510; paragraaf 2.18 Waterinfiltratiesystemen en verduurzamingsmaatregelen in veenweidegebieden."
+    },
+    {
+      "sleutel": "kb_bijlage_groene_hart_noord_2024",
+      "naam": "Bijlage Groene Hart Noord bij de raadsinformatiebrief Keukentafelgesprekken Groene Hart Noord (gemeente Kaag en Braassem, oktober 2024)",
+      "instantie": "Gemeente Kaag en Braassem",
+      "url": "https://api0600.ibabs.eu/publicdownload.aspx?site=KaagenBraassem&id=bfa5391c-20a0-4138-9745-3dbc7155a294",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "bijgewerkt": "2024-10-17",
+      "toelichting": "Gevonden via https://kaagenbraassem.bestuurlijkeinformatie.nl (B&W 15 oktober 2024, agendapunt 4.c; aan de raad 17 oktober 2024); het document zelf staat op de downloadhost api0600.ibabs.eu. Noemt de acht gemeenten van deelgebied Groene Hart Noord. Stand oktober 2024."
+    }
+  ]
+}

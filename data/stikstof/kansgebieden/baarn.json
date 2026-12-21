@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-29",
+    "gemeente": "Baarn",
+    "bron": "Eigen analyse op de UPLG-kaarten van de provincie Utrecht en de BRP-gewaspercelen (RVO, via PDOK)",
+    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Baarn, Amersfoort, Bunschoten, De Bilt, Eemnes, Hilversum, Laren, Soest, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+    "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Utrecht (Hilversum (Noord-Holland), Laren (Noord-Holland)) bestaan de UPLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
+  },
+  "methode": {
+    "cel_m": 500,
+    "raster": {
+      "crs": "EPSG:28992",
+      "oorsprong_rd": [
+        0,
+        0
+      ],
+      "cel_m": 500,
+      "uitleg": "Cel (i, j) beslaat RD x 500·i tot 500·(i+1) en y 500·j tot 500·(j+1), onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
+      "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
+    },
+    "min_landbouw_ha": 2.0,
+    "min_opgaven": 3,
+    "min_eigen_ha": 5.0,
+    "min_deelbaar_ha": 40.0,
+    "opgaven": {
+      "beekdal": "Beekdal en waterberging",
+      "nnn": "Natuurnetwerk (NNN)",
+      "groene_contour": "Groene contour",
+      "essentieel": "Essentiële percelen natuur",
+      "verdroging": "Verdrogingsgevoelige natuur",
+      "drinkwater": "Drinkwaterbescherming"
+    },
+    "niet_meegeteld": [
+      "Toestroomgebied beken (beslaat vrijwel alles)",
+      "Kansenkaart VHR (te grofmazig)"
+    ]
+  },
+  "regio": [
+    {
+      "slug": "baarn",
+      "naam": "Baarn",
+      "uplg": true
+    },
+    {
+      "slug": "amersfoort",
+      "naam": "Amersfoort",
+      "uplg": true
+    },
+    {
+      "slug": "bunschoten",
+      "naam": "Bunschoten",
+      "uplg": true
+    },
+    {
+      "slug": "de-bilt",
+      "naam": "De Bilt",
+      "uplg": true
+    },
+    {
+      "slug": "eemnes",
+      "naam": "Eemnes",
+      "uplg": true
+    },
+    {
+      "slug": "hilversum",
+      "naam": "Hilversum",
+      "uplg": false
+    },
+    {
+      "slug": "laren",
+      "naam": "Laren",
+      "uplg": false
+    },
+    {
+      "slug": "soest",
+      "naam": "Soest",
+      "uplg": true
+    },
+    {
+      "slug": "zeist",
+      "naam": "Zeist",
+      "uplg": true
+    }
+  ],
+  "gebieden": []
+}

@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-09-03",
+    "bron": "Handmatig bijgehouden bronregister",
+    "toelichting": "De vindplaatsen achter de Iv3-cijfers per gemeente. Elke duiding in data/iv3/ verwijst naar een sleutel hier.",
+    "let_op": "Dit bestand beschrijft wáár de data vandaan komt, niet welke data er al binnen is. De pijplijn is scripts/fetch_iv3_gemeenten.py."
+  },
+  "bronnen": [
+    {
+      "sleutel": "cbs_iv3_gemeenten",
+      "naam": "CBS dataderden — Gemeenten <jaar> onbewerkte Iv3-data",
+      "instantie": "CBS",
+      "url": "https://dataderden.cbs.nl/ODataCatalog/Tables?$filter=substringof('Gemeenten%20',Title)",
+      "wijze": "odata",
+      "licentie": "CC BY 4.0",
+      "toelichting": "Eén tabel per verslagjaar (2024: 45067NED) met de onbewerkte Iv3-leveringen van alle gemeenten: begroting, vier kwartalen en jaarrekening, per taakveld en categorie, in duizenden euro's. Elke levering wordt twee keer geplaatst: de 1e plaatsing 10 dagen na de inzendtermijn, de 2e plaatsing 70 dagen later met correcties. De pijplijn neemt per verslagsoort de 2e plaatsing als die er is. Het CBS bewerkt niets en staat niet in voor de kwaliteit; het zijn de eigen leveringen van de gemeenten."
+    },
+    {
+      "sleutel": "cbs_bevolking",
+      "naam": "CBS StatLine 70072ned — Regionale kerncijfers Nederland",
+      "instantie": "CBS",
+      "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70072ned/table",
+      "wijze": "odata",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "Inwoners per gemeente op 1 januari van elk jaar, gebruikt voor de omrekening naar euro per inwoner. Eén reeks voor alle gemeenten, ook de eigen, zodat er niet twee inwonertallen voor één gemeente naast elkaar staan."
+    },
+    {
+      "sleutel": "cbs_gebieden",
+      "naam": "CBS StatLine — Gebieden in Nederland <jaar>",
+      "instantie": "CBS",
+      "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85755NED/table",
+      "wijze": "odata",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "De gemeentelijke indeling per jaar: welke gemeenten bestaan, hoe ze heten en in welke provincie ze liggen. Wordt per verslagjaar opgezocht, zodat herindelingen (Vianen → Vijfheerenlanden in 2019) uit de bron volgen en niet uit een lijst."
+    },
+    {
+      "sleutel": "findo",
+      "naam": "Findo — Data Financiën Decentrale Overheden",
+      "instantie": "Ministerie van BZK",
+      "url": "https://findo.nl/",
+      "wijze": "handmatig",
+      "licentie": "Openbaar, bronvermelding verplicht",
+      "toelichting": "Toont dezelfde Iv3-cijfers in een Swing-viewer, maar zonder open API. Een handmatige export (CSV plus de werkruimte-XML die de kolomvolgorde vastlegt) dient alleen als controle achteraf: scripts/fetch_iv3_gemeenten.py --vergelijk-swing legt hem naast de CBS-uitkomst."
+    },
+    {
+      "sleutel": "cbs_kwb",
+      "naam": "CBS StatLine 85984NED — Kerncijfers wijken en buurten 2024",
+      "instantie": "CBS",
+      "url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/85984NED/table",
+      "wijze": "odata",
+      "licentie": "Open data, bronvermelding verplicht",
+      "toelichting": "De mate van stedelijkheid per gemeente (klasse 1 tot 5, op de omgevingsadressendichtheid), gebruikt om op Benchmark ook te kunnen vergelijken met gemeenten die net zo stedelijk zijn. Eén peiljaar."
+    }
+  ]
+}

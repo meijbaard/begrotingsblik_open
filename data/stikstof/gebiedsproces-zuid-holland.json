@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-12-02",
+    "bron": "Provinciale stukken bij het ZH-PLG (brief GS november 2024, peilmomenten juli 2025 en maart 2026, vervolgaanpak juli 2026), de Omgevingsvisie Zuid-Holland (herziening 2025) en het provinciaal blad; zie bronnen.json",
+    "toelichting": "Het provinciale deel van het startpunt voor een gebiedsproces in Zuid-Holland: waarom en wat, de regelingen, de stappen en wat een gebiedsproces wel en niet losmaakt, voor elke gemeente in de provincie Zuid-Holland. Wat alleen voor één gemeente geldt (het deelgebied, het gebiedsplan daar) staat in data/stikstof/gebiedsproces/<gemeente>.json en wordt alleen bij die gemeente getoond. Cijfers per kaartlaag komen uit data/stikstof/uplg/<gemeente>.json.",
+    "let_op": "Zuid-Holland heeft geen vastgesteld programmadocument: het voorontwerp ZH-PLG uit 2023 is na het vervallen van het NPLG en het Transitiefonds niet verder uitgewerkt. Het ZH-PLG is nu een gebiedsgerichte aanpak; de doelen per deelgebied zijn indicatief. De stappen voor de gemeente zijn een voorstel om het gesprek te beginnen, geen besluit."
+  },
+  "waarom": "Het landelijk gebied staat voor opgaven op natuur, water, stikstof en klimaat, en de landbouw moet daarin toekomst houden. De provincie wil die opgaven in samenhang aanpakken, gebied voor gebied, samen met de partijen die er wonen en werken.",
+  "wat": "Het ZH-PLG werkt met drie kerngebieden (Kust en Duinen, Veenweiden en de Zuid-Hollandse Delta) en zestien deelgebieden. Elk deelgebied leverde eind 2025 een gebiedsplan op. Provinciale Staten stelden in september 2026 de vervolgaanpak vast: een uitvoeringsagenda per deelgebied en een eerste voortgangsrapportage, voorzien in het tweede kwartaal van 2027. De provincie is daarin gebiedsautoriteit (doelen en kaders) en gebiedspartner (regie op de processen); gemeenten, waterschappen, agrariërs en natuurorganisaties zitten mee aan tafel.",
+  "kansen": [
+    {
+      "laag": "weidevogel",
+      "titel": "Weidevogelgebied",
+      "wat": "Belangrijk en kansrijk weidevogelgebied uit het omgevingsbeleid. De provincie wil het aantal broedparen grutto met circa 3.500 laten stijgen ten opzichte van 2019; in de veenweiden gaan de meeste gebiedsplannen al over weidevogels en groenblauwe dooradering.",
+      "wie": "Agrariërs, agrarisch collectief, natuurorganisaties",
+      "bron": "omgevingsvisie_zh_2025",
+      "vindplaats": "doel boerenlandvogels; Tweede Peilmoment bijlage I, par. 3.3"
+    },
+    {
+      "laag": "agrarisch_zoekgebied",
+      "titel": "Zoekgebied agrarisch natuurbeheer",
+      "wat": "Waar agrarisch natuur- en landschapsbeheer (ANLb) volgens het Natuurbeheerplan kan: vrijwillig, via het agrarisch collectief. Een natuurlijke plek om weidevogels, groenblauwe dooradering en waterkwaliteit te combineren.",
+      "wie": "Agrariërs via het agrarisch collectief",
+      "bron": "natuurbeheerplan_zh"
+    },
+    {
+      "laag": "nnn_te_verwerven",
+      "titel": "Natuurnetwerk nog te verwerven of in te richten",
+      "wat": "Delen van het Natuurnetwerk Nederland die de provincie nog moet verwerven of inrichten. Volgens de Omgevingsvisie is het NNN in Zuid-Holland in 2027 afgerond; hier komen natuurontwikkeling en grondruil samen.",
+      "wie": "Provincie, terreinbeherende organisaties, grondeigenaren",
+      "bron": "omgevingsvisie_zh_2025"
+    }
+  ],
+  "regelingen": [
+    {
+      "naam": "Fieldlab Groene Hart: duurzaam bedrijfs- en investeringsplan",
+      "voor": "Melkveehouders met stallen in kerngebied Veenweiden",
+      "wat": "Subsidie om door een bedrijfsadviseur een duurzaam bedrijfs- en investeringsplan te laten opstellen. Aanvragen van 1 december 2026 tot en met 31 maart 2027.",
+      "bedrag": "deelplafond € 210.000",
+      "bron": "zh_fieldlab_groene_hart",
+      "vindplaats": "Provinciaal blad 2026, 20373"
+    },
+    {
+      "naam": "Fieldlab Groene Hart: investerings- en monitoringsprojecten",
+      "voor": "Melkveehouders met stallen in kerngebied Veenweiden",
+      "wat": "Subsidie voor de maatregelen en investeringen uit het bedrijfs- en investeringsplan, en voor het volgen van het effect. Voor stallen in een Natura 2000-gebied of een overgangszone geldt een maximum van 65% van de subsidiabele kosten. Aanvragen van 1 december 2026 tot en met 31 maart 2027.",
+      "bedrag": "deelplafond € 2.325.000",
+      "bron": "zh_fieldlab_groene_hart",
+      "vindplaats": "Provinciaal blad 2026, 20370"
+    },
+    {
+      "naam": "Fieldlab Groene Hart: meetprojecten",
+      "voor": "Melkveehouders met stallen in kerngebied Veenweiden",
+      "wat": "Subsidie voor het meten van het effect van maatregelen om emissies te verlagen. Aanvragen van 1 december 2026 tot en met 31 maart 2027.",
+      "bedrag": "deelplafond € 680.000",
+      "bron": "zh_fieldlab_groene_hart",
+      "vindplaats": "Provinciaal blad 2026, 20374"
+    },
+    {
+      "naam": "Gebiedsgerichte beëindiging veehouderijlocaties Zuid-Holland 2026",
+      "voor": "Veehouders die stoppen, met en zonder PAS-melding",
+      "wat": "Subsidie bij het beëindigen van een veehouderijlocatie. Drie aanvraagperioden in 2026, de laatste tot en met 31 augustus 2026; de aanvragen worden gerangschikt.",
+      "bedrag": "plafond € 19,98 mln, waarvan € 11,0 mln voor PAS-melders",
+      "bron": "zh_beeindiging_veehouderij",
+      "vindplaats": "Provinciaal blad 2026, 9011"
+    },
+    {
+      "naam": "Waterinfiltratiesystemen en verduurzamingsmaatregelen in veenweidegebieden",
+      "voor": "Veenweidegebieden",
+      "wat": "Paragraaf 2.18 van de Subsidieregeling groen Zuid-Holland: subsidie voor onder meer waterinfiltratiesystemen (WIS) tegen bodemdaling. Op volgorde van binnenkomst.",
+      "bedrag": "deelplafond 2026 € 16,8 mln",
+      "bron": "zh_deelplafonds_groen_2026",
+      "vindplaats": "Provinciaal blad 2025, 19510"
+    },
+    {
+      "naam": "Herwaardering (afwaardering) van grond binnen de agrarische functie",
+      "voor": "Grondeigenaren in projecten van het Maatregelenpakket ZH-PLG",
+      "wat": "Een landelijke regeling, die een staatssteunprocedure doorloopt en vertraagd is. Projecten die ervan afhangen, wachten erop.",
+      "bedrag": null,
+      "bron": "zhplg_tweede_peilmoment",
+      "vindplaats": "bijlage I, p. 13–14"
+    }
+  ],
+  "regelingen_let_op": "Stand van 2 december 2026, uit het provinciaal blad. Openstelling en plafonds veranderen; check het subsidieloket van de provincie Zuid-Holland. Regelingen van het Rijk staan hier niet.",
+  "sociaal": [],
+  "sociaal_bron": "",
+  "sociaal_let_op": "Voor Zuid-Holland is geen sociaaleconomische impactanalyse van het ZH-PLG gevonden; daarom staat hier niets.",
+  "juridisch": [],
+  "juridisch_bron": "",
+  "stappen": [
+    {
+      "stap": "Aansluiten bij het deelgebied",
+      "wat": "De gebiedsprocessen lopen per deelgebied, met een bestuurlijk overleg (vaak een regiegroep) waarin gemeenten, waterschap, agrarische vertegenwoordiging en natuurorganisaties zitten. Vraag de deelgebiedsmanager van de provincie welke rol de gemeente daarin heeft.",
+      "wie": "Gemeente, provincie"
+    },
+    {
+      "stap": "Meewerken aan de uitvoeringsagenda",
+      "wat": "Na het Statenbesluit van september 2026 komt er per deelgebied een gebiedsuitvoeringsagenda; de eerste voortgangsrapportage is voorzien in het tweede kwartaal van 2027. Breng in wat de gemeente zelf kan bijdragen, bijvoorbeeld met eigen procedures en grond.",
+      "wie": "Gemeente, gebiedspartners, provincie"
+    },
+    {
+      "stap": "Boeren wijzen op open regelingen",
+      "wat": "De Fieldlab-regelingen voor melkveehouders in de veenweiden staan open van 1 december 2026 tot en met 31 maart 2027. Via de agrarische collectieven en LTO, niet via een lijst uit dit dashboard.",
+      "wie": "Gemeente, collectief, LTO"
+    }
+  ],
+  "stappen_let_op": "Voorstel om het gesprek te beginnen, gebaseerd op de provinciale stukken; geen besluit en geen taakverdeling.",
+  "hefboom": {
+    "kop": "Wat een gebiedsproces hier wel en niet losmaakt",
+    "inleiding": "Het gebiedsproces in Zuid-Holland is een samenwerking van onderop, zonder groot fonds; een geborgde norm voor de ammoniakuitstoot van melkveebedrijven is nog in voorbereiding (SANE). Wie dat uit het oog verliest, belooft in het gebied iets wat het gebied niet kan leveren.",
+    "sporen": [
+      {
+        "titel": "Geen Transitiefonds meer",
+        "tekst": "Met het vervallen van het NPLG en het Transitiefonds is er geen perspectief meer op omvangrijke middelen. De slagkracht om op korte termijn doelen te halen is daardoor kleiner, en de programmasturing uit het voorontwerp is niet verder uitgewerkt. De gebiedsprocessen werken sindsdien van onderop.",
+        "bron": "zhplg_peilmoment_2025",
+        "vindplaats": "par. 1.2"
+      },
+      {
+        "titel": "Gebiedsplannen alleen halen de doelen niet",
+        "tekst": "Gedeputeerde Staten verwachten niet dat de huidige inzet leidt tot volledig doelbereik op één van de opgaven. Gebiedsprocessen zijn één van de sporen, naast het omgevingsbeleid, SANE en het rijksbeleid.",
+        "bron": "zhplg_tweede_peilmoment",
+        "vindplaats": "brief aan PS, par. 2"
+      },
+      {
+        "titel": "De vergunning ligt bij het Rijk",
+        "tekst": "Volgens GS is het Rijk verantwoordelijk voor de juridische randvoorwaarden, zoals het legaliseren van PAS-melders en interimmers en ruimte in wet- en regelgeving. In de veenweiden blijft het legaliseren van PAS-melders en interimmers het belangrijkste thema voor de gebiedspartners.",
+        "bron": "zhplg_tweede_peilmoment",
+        "vindplaats": "brief aan PS, par. 3; GS-voorstel"
+      }
+    ],
+    "conclusie": "Voor de gemeente betekent dat twee gesprekken. In het gebied: water, bodem, natuur en landschap, met boeren en natuurorganisaties, waar de gemeente kan faciliteren. Met provincie en Rijk: de vergunningverlening en de PAS-melders, want daar hangen innovatie op het bedrijf en, via de depositie, de woningbouw van af. Hoeveel ruimte er op de nabije Natura 2000-gebieden is, staat op Ontwikkelruimte.",
+    "woningbouw_link": "/ontwikkelruimte"
+  },
+  "meetlat_let_op": "Een nulmeting uit openbare bronnen, geen monitoring van het gebiedsproces zelf: de provincie werkt nog aan een monitoringssystematiek. Elke nieuwe jaargang van de bron verschuift de stand; meet over een jaar opnieuw."
+}

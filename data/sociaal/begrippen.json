@@ -1,0 +1,95 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-11-30",
+  "bron": "Handmatig bijgehouden begrippenlijst",
+  "toelichting": "De vaktermen van Wmo, Afval, Inclusie en Gezondheid in gewone taal. De pagina's verwijzen ernaar met <Begrip sleutel=\"...\" map=\"sociaal\">."
+ },
+ "begrippen": {
+  "maatwerkvoorziening": {
+   "term": "Maatwerkvoorziening",
+   "uitleg": "Ondersteuning uit de Wmo die de gemeente na een onderzoek (het 'keukentafelgesprek') voor één inwoner toekent: hulp bij het huishouden, begeleiding, dagbesteding, een rolstoel, een woningaanpassing, beschermd wonen.",
+   "let_op": "Een algemene voorziening (een inloop, een buurtcentrum) is vrij toegankelijk en telt hier niet mee. Wie meer op algemene voorzieningen inzet, heeft minder maatwerkcliënten.",
+   "bron": "cbs_wmo"
+  },
+  "wmo": {
+   "term": "Wmo",
+   "uitleg": "Wet maatschappelijke ondersteuning 2015. De gemeente zorgt dat inwoners die dat zelf niet redden, zo lang mogelijk thuis kunnen blijven wonen en mee kunnen doen.",
+   "bron": "cbs_wmo"
+  },
+  "gmsd": {
+   "term": "Monitor Sociaal Domein",
+   "uitleg": "De Gemeentelijke Monitor Sociaal Domein: gemeenten leveren hun registraties over Wmo, Jeugdwet en Participatiewet aan het CBS, dat ze per gemeente publiceert.",
+   "bron": "cbs_wmo"
+  },
+  "abonnementstarief": {
+   "term": "Abonnementstarief",
+   "uitleg": "Sinds 2019 betaalt een Wmo-cliënt een vaste eigen bijdrage per maand, ongeacht inkomen of hoeveel ondersteuning. Landelijk is het gebruik daarna gestegen, vooral bij hulp bij het huishouden.",
+   "bron": "cbs_wmo"
+  },
+  "restafval": {
+   "term": "Restafval",
+   "uitleg": "Wat overblijft na het scheiden: de grijze container (fijn restafval) plus het grof restafval dat naar de milieustraat gaat.",
+   "bron": "cbs_afval"
+  },
+  "vang": {
+   "term": "VANG-doel",
+   "uitleg": "Het landelijke programma Van Afval Naar Grondstof (2014) zette als streefdoel 100 kg restafval per inwoner in 2020 en 30 kg in 2025. Een ambitie, geen wettelijke norm.",
+   "bron": "cbs_afval"
+  },
+  "nascheiding": {
+   "term": "Nascheiding",
+   "uitleg": "Plastic, metaal en drankenkartons worden niet bij de inwoner gescheiden maar achteraf uit het restafval gehaald. In deze cijfers telt dat als restafval, waardoor een gemeente met nascheiding hier ongunstiger uitkomt dan in de cijfers van Rijkswaterstaat.",
+   "bron": "cbs_afval"
+  },
+  "pmd": {
+   "term": "PMD",
+   "uitleg": "Plastic verpakkingen, metalen verpakkingen en drankenkartons. Sommige gemeenten zamelen ze samen in, andere apart; hier opgeteld.",
+   "bron": "cbs_afval"
+  },
+  "eenzaamheid": {
+   "term": "Eenzaamheid",
+   "uitleg": "Gemeten met de schaal van De Jong Gierveld: elf vragen over het missen van mensen om je heen (sociaal) en van een hechte band (emotioneel). Matig of sterk eenzaam telt als eenzaam.",
+   "bron": "rivm_ggd_2024"
+  },
+  "regie": {
+   "term": "Regie over het eigen leven",
+   "uitleg": "Gemeten met vijf vragen over het gevoel greep te hebben op wat er in je leven gebeurt (de Pearlin-Mastery-schaal).",
+   "bron": "rivm_ggd_2024"
+  },
+  "mantelzorg": {
+   "term": "Mantelzorg",
+   "uitleg": "Langdurige, onbetaalde zorg voor een naaste uit de eigen kring, minstens drie maanden of acht uur per week. Zwaar belast: de mantelzorger voelt zich tamelijk zwaar, zeer zwaar of overbelast.",
+   "bron": "rivm_ggd_2024"
+  },
+  "langdurig_beperkt": {
+   "term": "Langdurig beperkt",
+   "uitleg": "Minstens zes maanden beperkt in activiteiten die mensen gewoonlijk doen, door gezondheidsproblemen (de GALI-vraag). De Europese standaard voor 'mensen met een beperking'.",
+   "bron": "rivm_ggd_2024"
+  },
+  "lage_inkomensgrens": {
+   "term": "Lage-inkomensgrens",
+   "uitleg": "Een vast koopkrachtbedrag van het CBS, elk jaar alleen gecorrigeerd voor prijzen. Anders dan het sociaal minimum, dat met de bijstand meebeweegt.",
+   "bron": "cbs_laag_inkomen"
+  },
+  "sociaal_minimum": {
+   "term": "Sociaal minimum",
+   "uitleg": "Het bijstandsniveau voor het type huishouden. Gemeenten leggen de grens voor minimaregelingen vaak op 110, 120 of 130% daarvan.",
+   "bron": "cbs_laag_inkomen"
+  },
+  "modelschatting": {
+   "term": "Modelschatting",
+   "uitleg": "Het RIVM schat per buurt hoe vaak iets voorkomt, uit de antwoorden in de Gezondheidsmonitor en registergegevens over leeftijd, inkomen en huishoudens van de bewoners. Goed om buurten te vergelijken, niet om een buurt precies te meten.",
+   "bron": "rivm_buurt"
+  },
+  "betrouwbaarheidsinterval": {
+   "term": "95%-interval",
+   "uitleg": "De bandbreedte waarbinnen de werkelijke waarde met 95% zekerheid ligt. Ligt het cijfer van de regio daarbinnen, dan is er geen aantoonbaar verschil.",
+   "bron": "rivm_ggd_2024"
+  },
+  "beweegrichtlijn": {
+   "term": "Beweegrichtlijn",
+   "uitleg": "Minstens 150 minuten per week matig intensief bewegen, plus twee keer per week spier- en botversterkende activiteiten (Gezondheidsraad 2017).",
+   "bron": "rivm_ggd_2024"
+  }
+ }
+}

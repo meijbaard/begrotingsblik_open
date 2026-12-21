@@ -1,0 +1,1636 @@
+{
+ "schema": "iv3-index/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-01",
+  "bron": "cbs_gebieden",
+  "toelichting": "Welke gemeenten zijn opgehaald, met naam en provincie volgens de CBS-gebiedsindeling van elk jaar en inwoners per jaar voor de omrekening naar euro per inwoner.",
+  "let_op": "Vergelijkingsgemeenten staan hier en bewust niet in data/gemeenten/index.json: zonder manifest en financiën levert dat een keuzemenu op met louter terugvalkaarten. Herindelingen worden niet teruggerekend; een reeks stopt of begint en 'voorgangers'/'opgevolgd_door' zeggen welke."
+ },
+ "selectie": {
+  "provincies": [
+   "Utrecht"
+  ],
+  "extra": [
+   "Ede",
+   "Wageningen",
+   "Barneveld",
+   "Nijkerk",
+   "Scherpenzeel",
+   "Alphen aan den Rijn",
+   "Hillegom",
+   "Kaag en Braassem",
+   "Katwijk",
+   "Leiden",
+   "Leiderdorp",
+   "Lisse",
+   "Nieuwkoop",
+   "Noordwijk",
+   "Oegstgeest",
+   "Teylingen",
+   "Voorschoten",
+   "Zoeterwoude"
+  ],
+  "jaren": [
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025,
+   2026
+  ]
+ },
+ "inwoners_duiding": {
+  "wat": "Inwoners van de gemeente op 1 januari van het jaar.",
+  "hoe": "Geteld: CBS StatLine 70072ned, regionale kerncijfers Nederland.",
+  "peildatum": "1 januari per jaar",
+  "bron": "cbs_bevolking",
+  "eenheid": "personen",
+  "let_op": "Voor een jaar waarvoor CBS nog geen inwonertal heeft, geldt het laatst bekende jaar; die jaren staan per gemeente in 'inwoners_geschat'."
+ },
+ "gemeenten": [
+  {
+   "code": "GM0484",
+   "naam": "Alphen aan den Rijn",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 108915,
+    "2018": 109682,
+    "2019": 110986,
+    "2020": 111897,
+    "2021": 112587,
+    "2022": 112926,
+    "2023": 114182,
+    "2024": 114966,
+    "2025": 115773,
+    "2026": 117284
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0484.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1918
+   }
+  },
+  {
+   "code": "GM0307",
+   "naam": "Amersfoort",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 154337,
+    "2018": 155226,
+    "2019": 156286,
+    "2020": 157276,
+    "2021": 157462,
+    "2022": 158590,
+    "2023": 160759,
+    "2024": 161852,
+    "2025": 163298,
+    "2026": 163764
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0307.json",
+   "slug": "amersfoort",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 2413
+   }
+  },
+  {
+   "code": "GM0308",
+   "naam": "Baarn",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 24529,
+    "2018": 24630,
+    "2019": 24767,
+    "2020": 24868,
+    "2021": 24792,
+    "2022": 24876,
+    "2023": 25008,
+    "2024": 25065,
+    "2025": 25184,
+    "2026": 25435
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0308.json",
+   "slug": "baarn",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1641
+   }
+  },
+  {
+   "code": "GM0203",
+   "naam": "Barneveld",
+   "provincie": "Gelderland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 56376,
+    "2018": 57339,
+    "2019": 57971,
+    "2020": 59082,
+    "2021": 59992,
+    "2022": 60584,
+    "2023": 61655,
+    "2024": 62592,
+    "2025": 63152,
+    "2026": 63926
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0203.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 903
+   }
+  },
+  {
+   "code": "GM0312",
+   "naam": "Bunnik",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 15156,
+    "2018": 15214,
+    "2019": 15192,
+    "2020": 15191,
+    "2021": 15341,
+    "2022": 15590,
+    "2023": 16026,
+    "2024": 16108,
+    "2025": 16279,
+    "2026": 16402
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0312.json",
+   "slug": "bunnik",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 700
+   }
+  },
+  {
+   "code": "GM0313",
+   "naam": "Bunschoten",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 21020,
+    "2018": 21266,
+    "2019": 21576,
+    "2020": 21866,
+    "2021": 22019,
+    "2022": 22325,
+    "2023": 22500,
+    "2024": 22619,
+    "2025": 22684,
+    "2026": 22905
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0313.json",
+   "slug": "bunschoten",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1226
+   }
+  },
+  {
+   "code": "GM0310",
+   "naam": "De Bilt",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 42754,
+    "2018": 42846,
+    "2019": 42824,
+    "2020": 43137,
+    "2021": 43384,
+    "2022": 43508,
+    "2023": 43884,
+    "2024": 43718,
+    "2025": 43792,
+    "2026": 43687
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0310.json",
+   "slug": "de-bilt",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1285
+   }
+  },
+  {
+   "code": "GM0736",
+   "naam": "De Ronde Venen",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 42763,
+    "2018": 43620,
+    "2019": 44059,
+    "2020": 44456,
+    "2021": 44720,
+    "2022": 44955,
+    "2023": 45572,
+    "2024": 45813,
+    "2025": 45921,
+    "2026": 45749
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0736.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 910
+   }
+  },
+  {
+   "code": "GM0228",
+   "naam": "Ede",
+   "provincie": "Gelderland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 113421,
+    "2018": 114682,
+    "2019": 115710,
+    "2020": 117165,
+    "2021": 118530,
+    "2022": 119986,
+    "2023": 122012,
+    "2024": 123532,
+    "2025": 124214,
+    "2026": 125331
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0228.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1632
+   }
+  },
+  {
+   "code": "GM0317",
+   "naam": "Eemnes",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 8999,
+    "2018": 9112,
+    "2019": 9113,
+    "2020": 9247,
+    "2021": 9362,
+    "2022": 9450,
+    "2023": 9598,
+    "2024": 9755,
+    "2025": 9927,
+    "2026": 10065
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0317.json",
+   "slug": "eemnes",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 993
+   }
+  },
+  {
+   "code": "GM0534",
+   "naam": "Hillegom",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 21316,
+    "2018": 21812,
+    "2019": 21966,
+    "2020": 22209,
+    "2021": 22197,
+    "2022": 22312,
+    "2023": 22453,
+    "2024": 22822,
+    "2025": 22786,
+    "2026": 23078
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0534.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1611
+   }
+  },
+  {
+   "code": "GM0321",
+   "naam": "Houten",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 49300,
+    "2018": 49579,
+    "2019": 49911,
+    "2020": 50146,
+    "2021": 50223,
+    "2022": 50323,
+    "2023": 50581,
+    "2024": 50847,
+    "2025": 50945,
+    "2026": 50952
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0321.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1595
+   }
+  },
+  {
+   "code": "GM0353",
+   "naam": "IJsselstein",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 34208,
+    "2018": 34302,
+    "2019": 34160,
+    "2020": 34109,
+    "2021": 33819,
+    "2022": 33429,
+    "2023": 33492,
+    "2024": 33421,
+    "2025": 33339,
+    "2026": 33171
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0353.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1882
+   }
+  },
+  {
+   "code": "GM1884",
+   "naam": "Kaag en Braassem",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 26374,
+    "2018": 26625,
+    "2019": 26866,
+    "2020": 27297,
+    "2021": 27541,
+    "2022": 27895,
+    "2023": 28573,
+    "2024": 29168,
+    "2025": 29316,
+    "2026": 29467
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM1884.json",
+   "slug": "kaag-en-braassem",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 694
+   }
+  },
+  {
+   "code": "GM0537",
+   "naam": "Katwijk",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 64532,
+    "2018": 64956,
+    "2019": 65302,
+    "2020": 65753,
+    "2021": 65995,
+    "2022": 66032,
+    "2023": 66607,
+    "2024": 66966,
+    "2025": 67089,
+    "2026": 67149
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0537.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 2186
+   }
+  },
+  {
+   "code": "GM0546",
+   "naam": "Leiden",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 123661,
+    "2018": 124306,
+    "2019": 124899,
+    "2020": 125099,
+    "2021": 124093,
+    "2022": 125074,
+    "2023": 127089,
+    "2024": 130108,
+    "2025": 130638,
+    "2026": 130328
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0546.json",
+   "stedelijkheid": {
+    "klasse": 1,
+    "oad": 3914
+   }
+  },
+  {
+   "code": "GM0547",
+   "naam": "Leiderdorp",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 27128,
+    "2018": 27197,
+    "2019": 27109,
+    "2020": 27056,
+    "2021": 27377,
+    "2022": 27464,
+    "2023": 27657,
+    "2024": 27736,
+    "2025": 27751,
+    "2026": 27973
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0547.json",
+   "stedelijkheid": {
+    "klasse": 1,
+    "oad": 2571
+   }
+  },
+  {
+   "code": "GM0327",
+   "naam": "Leusden",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 29677,
+    "2018": 29755,
+    "2019": 30030,
+    "2020": 30401,
+    "2021": 30544,
+    "2022": 30713,
+    "2023": 31467,
+    "2024": 31681,
+    "2025": 31911,
+    "2026": 32287
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0327.json",
+   "slug": "leusden",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1298
+   }
+  },
+  {
+   "code": "GM0553",
+   "naam": "Lisse",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 22717,
+    "2018": 22746,
+    "2019": 22800,
+    "2020": 22955,
+    "2021": 22982,
+    "2022": 23015,
+    "2023": 23390,
+    "2024": 23447,
+    "2025": 23582,
+    "2026": 23842
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0553.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1669
+   }
+  },
+  {
+   "code": "GM0331",
+   "naam": "Lopik",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 14208,
+    "2018": 14395,
+    "2019": 14473,
+    "2020": 14467,
+    "2021": 14456,
+    "2022": 14512,
+    "2023": 14704,
+    "2024": 14724,
+    "2025": 14800,
+    "2026": 14802
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0331.json",
+   "stedelijkheid": {
+    "klasse": 5,
+    "oad": 368
+   }
+  },
+  {
+   "code": "GM0335",
+   "naam": "Montfoort",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 13866,
+    "2018": 13879,
+    "2019": 13996,
+    "2020": 13917,
+    "2021": 13896,
+    "2022": 13818,
+    "2023": 13929,
+    "2024": 13868,
+    "2025": 13772,
+    "2026": 13795
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0335.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 756
+   }
+  },
+  {
+   "code": "GM0356",
+   "naam": "Nieuwegein",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 61868,
+    "2018": 62426,
+    "2019": 63036,
+    "2020": 63462,
+    "2021": 63866,
+    "2022": 64554,
+    "2023": 65426,
+    "2024": 65971,
+    "2025": 66788,
+    "2026": 68257
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0356.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1983
+   }
+  },
+  {
+   "code": "GM0569",
+   "naam": "Nieuwkoop",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 27914,
+    "2018": 28269,
+    "2019": 28628,
+    "2020": 28811,
+    "2021": 29151,
+    "2022": 29304,
+    "2023": 29463,
+    "2024": 29501,
+    "2025": 29521,
+    "2026": 29728
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0569.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 510
+   }
+  },
+  {
+   "code": "GM0267",
+   "naam": "Nijkerk",
+   "provincie": "Gelderland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 41775,
+    "2018": 42307,
+    "2019": 42943,
+    "2020": 43171,
+    "2021": 43600,
+    "2022": 44311,
+    "2023": 44975,
+    "2024": 45361,
+    "2025": 45720,
+    "2026": 46283
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0267.json",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1152
+   }
+  },
+  {
+   "code": "GM0575",
+   "naam": "Noordwijk",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 25867,
+    "2018": 26056,
+    "2019": 42859,
+    "2020": 43508,
+    "2021": 44062,
+    "2022": 44365,
+    "2023": 45179,
+    "2024": 45734,
+    "2025": 45929,
+    "2026": 46453
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0575.json",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1443
+   }
+  },
+  {
+   "code": "GM0579",
+   "naam": "Oegstgeest",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 23608,
+    "2018": 23887,
+    "2019": 24426,
+    "2020": 24840,
+    "2021": 25064,
+    "2022": 25499,
+    "2023": 25746,
+    "2024": 25948,
+    "2025": 26058,
+    "2026": 26095
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0579.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1790
+   }
+  },
+  {
+   "code": "GM0589",
+   "naam": "Oudewater",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 10187,
+    "2018": 10180,
+    "2019": 10201,
+    "2020": 10230,
+    "2021": 10138,
+    "2022": 10159,
+    "2023": 10232,
+    "2024": 10223,
+    "2025": 10355,
+    "2026": 10513
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0589.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 872
+   }
+  },
+  {
+   "code": "GM0339",
+   "naam": "Renswoude",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 5101,
+    "2018": 5175,
+    "2019": 5259,
+    "2020": 5444,
+    "2021": 5556,
+    "2022": 5651,
+    "2023": 5747,
+    "2024": 5753,
+    "2025": 5782,
+    "2026": 5908
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0339.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 528
+   }
+  },
+  {
+   "code": "GM0340",
+   "naam": "Rhenen",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 19597,
+    "2018": 19816,
+    "2019": 20004,
+    "2020": 20119,
+    "2021": 20203,
+    "2022": 20265,
+    "2023": 20329,
+    "2024": 20235,
+    "2025": 20392,
+    "2026": 20457
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0340.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 937
+   }
+  },
+  {
+   "code": "GM0279",
+   "naam": "Scherpenzeel",
+   "provincie": "Gelderland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 9704,
+    "2018": 9751,
+    "2019": 9873,
+    "2020": 9880,
+    "2021": 10128,
+    "2022": 10317,
+    "2023": 10386,
+    "2024": 10343,
+    "2025": 10539,
+    "2026": 10674
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0279.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 940
+   }
+  },
+  {
+   "code": "GM0342",
+   "naam": "Soest",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 45874,
+    "2018": 46089,
+    "2019": 46194,
+    "2020": 46606,
+    "2021": 46906,
+    "2022": 47113,
+    "2023": 47439,
+    "2024": 47682,
+    "2025": 47999,
+    "2026": 47853
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0342.json",
+   "slug": "soest",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1478
+   }
+  },
+  {
+   "code": "GM1904",
+   "naam": "Stichtse Vecht",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 64450,
+    "2018": 64513,
+    "2019": 64336,
+    "2020": 64931,
+    "2021": 65108,
+    "2022": 65240,
+    "2023": 65771,
+    "2024": 65878,
+    "2025": 66130,
+    "2026": 66196
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM1904.json",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1202
+   }
+  },
+  {
+   "code": "GM1525",
+   "naam": "Teylingen",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 36093,
+    "2018": 36584,
+    "2019": 37061,
+    "2020": 37440,
+    "2021": 37791,
+    "2022": 37942,
+    "2023": 38510,
+    "2024": 38470,
+    "2025": 38411,
+    "2026": 38739
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM1525.json",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1426
+   }
+  },
+  {
+   "code": "GM0344",
+   "naam": "Utrecht (gemeente)",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 343038,
+    "2018": 347483,
+    "2019": 352866,
+    "2020": 357597,
+    "2021": 359370,
+    "2022": 361699,
+    "2023": 367947,
+    "2024": 374238,
+    "2025": 376757,
+    "2026": 378121
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0344.json",
+   "stedelijkheid": {
+    "klasse": 1,
+    "oad": 3614
+   }
+  },
+  {
+   "code": "GM1581",
+   "naam": "Utrechtse Heuvelrug",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 49035,
+    "2018": 49314,
+    "2019": 49515,
+    "2020": 49580,
+    "2021": 49946,
+    "2022": 49981,
+    "2023": 50429,
+    "2024": 50550,
+    "2025": 50945,
+    "2026": 51107
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM1581.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 805
+   }
+  },
+  {
+   "code": "GM0345",
+   "naam": "Veenendaal",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 64277,
+    "2018": 64918,
+    "2019": 65589,
+    "2020": 66493,
+    "2021": 66912,
+    "2022": 67671,
+    "2023": 68525,
+    "2024": 69440,
+    "2025": 70352,
+    "2026": 70779
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0345.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 2260
+   }
+  },
+  {
+   "code": "GM0620",
+   "naam": "Vianen",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018
+   ],
+   "inwoners": {
+    "2017": 19714,
+    "2018": 19967
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0620.json",
+   "opgevolgd_door": "GM1961"
+  },
+  {
+   "code": "GM1961",
+   "naam": "Vijfheerenlanden",
+   "provincie": "Utrecht",
+   "jaren": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2019": 55712,
+    "2020": 56811,
+    "2021": 57829,
+    "2022": 58788,
+    "2023": 60052,
+    "2024": 61669,
+    "2025": 62554,
+    "2026": 63246
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM1961.json",
+   "voorgangers": [
+    "GM0620"
+   ],
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 950
+   }
+  },
+  {
+   "code": "GM0626",
+   "naam": "Voorschoten",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 25315,
+    "2018": 25453,
+    "2019": 25479,
+    "2020": 25596,
+    "2021": 25650,
+    "2022": 25627,
+    "2023": 25665,
+    "2024": 25625,
+    "2025": 25900,
+    "2026": 25975
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0626.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1858
+   }
+  },
+  {
+   "code": "GM0289",
+   "naam": "Wageningen",
+   "provincie": "Gelderland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 38458,
+    "2018": 38412,
+    "2019": 38774,
+    "2020": 39664,
+    "2021": 39635,
+    "2022": 39939,
+    "2023": 40960,
+    "2024": 42579,
+    "2025": 42790,
+    "2026": 42779
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0289.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 2150
+   }
+  },
+  {
+   "code": "GM0352",
+   "naam": "Wijk bij Duurstede",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 23502,
+    "2018": 23678,
+    "2019": 23762,
+    "2020": 23914,
+    "2021": 23925,
+    "2022": 23921,
+    "2023": 23995,
+    "2024": 23945,
+    "2025": 23831,
+    "2026": 23707
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0352.json",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1151
+   }
+  },
+  {
+   "code": "GM0632",
+   "naam": "Woerden",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 51513,
+    "2018": 51758,
+    "2019": 52197,
+    "2020": 52299,
+    "2021": 52694,
+    "2022": 52882,
+    "2023": 53244,
+    "2024": 53724,
+    "2025": 53976,
+    "2026": 54199
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0632.json",
+   "slug": "woerden",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1428
+   }
+  },
+  {
+   "code": "GM0351",
+   "naam": "Woudenberg",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 12701,
+    "2018": 13021,
+    "2019": 13166,
+    "2020": 13362,
+    "2021": 13639,
+    "2022": 13873,
+    "2023": 14358,
+    "2024": 14637,
+    "2025": 14760,
+    "2026": 15099
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0351.json",
+   "slug": "woudenberg",
+   "stedelijkheid": {
+    "klasse": 3,
+    "oad": 1008
+   }
+  },
+  {
+   "code": "GM0355",
+   "naam": "Zeist",
+   "provincie": "Utrecht",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 62830,
+    "2018": 63322,
+    "2019": 63934,
+    "2020": 64905,
+    "2021": 65043,
+    "2022": 65987,
+    "2023": 66629,
+    "2024": 66641,
+    "2025": 66671,
+    "2026": 66648
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0355.json",
+   "stedelijkheid": {
+    "klasse": 2,
+    "oad": 1634
+   }
+  },
+  {
+   "code": "GM0638",
+   "naam": "Zoeterwoude",
+   "provincie": "Zuid-Holland",
+   "jaren": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "inwoners": {
+    "2017": 8367,
+    "2018": 8430,
+    "2019": 8450,
+    "2020": 8605,
+    "2021": 8843,
+    "2022": 9302,
+    "2023": 9443,
+    "2024": 9732,
+    "2025": 10141,
+    "2026": 10355
+   },
+   "inwoners_geschat": [],
+   "bestand": "gemeente/GM0638.json",
+   "stedelijkheid": {
+    "klasse": 4,
+    "oad": 891
+   }
+  }
+ ],
+ "stedelijkheid_duiding": {
+  "wat": "Mate van stedelijkheid van de gemeente, van 1 (zeer sterk stedelijk) tot 5 (niet stedelijk).",
+  "hoe": "Ingedeeld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED) op de omgevingsadressendichtheid: het gemiddelde aantal adressen per km² binnen een cirkel van een kilometer. 1 is 2.500 of meer, 2 is 1.500 tot 2.500, 3 is 1.000 tot 1.500, 4 is 500 tot 1.000, 5 is minder dan 500.",
+  "peildatum": "2024",
+  "bron": "cbs_kwb",
+  "labels": {
+   "1": "zeer sterk stedelijk",
+   "2": "sterk stedelijk",
+   "3": "matig stedelijk",
+   "4": "weinig stedelijk",
+   "5": "niet stedelijk"
+  },
+  "let_op": "Eén peiljaar voor alle jaren: de klasse van een gemeente verandert zelden, maar een herindeelde gemeente krijgt de klasse van de nieuwe gemeente. Opgeheven gemeenten hebben geen klasse."
+ }
+}

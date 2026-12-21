@@ -1,0 +1,2632 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-28",
+    "gemeente": "Baarn",
+    "gemeentecode": "GM0308",
+    "provincie": "Utrecht",
+    "bron": "RVO Basisregistratie Percelen (BRP Gewaspercelen) en CBS Kerncijfers wijken en buurten 2024, via PDOK",
+    "peiljaar_brp": 2025,
+    "status_brp": [
+      "Definitief"
+    ],
+    "peiljaar_buurten": 2024,
+    "toelichting": "Percelen horen bij de gemeente waarin hun zwaartepunt ligt. Oppervlakten zijn berekend uit de omtrek; ze tellen niet op tot de CBS-cultuurgrond, die per bedrijf naar vestigingsgemeente telt. Het aantal bedrijven per buurt is door CBS afgerond op vijftallen.",
+    "let_op": "Geen gebruiker, bedrijf of adres per perceel: die gegevens staan niet in de open BRP en worden hier ook niet afgeleid."
+  },
+  "totaal_ha": 653.1,
+  "percelen": 1381,
+  "percelen_op_kaart": 738,
+  "categorieen": [
+    {
+      "categorie": "Grasland",
+      "ha": 526.2,
+      "aandeel": 0.8057
+    },
+    {
+      "categorie": "Bouwland",
+      "ha": 37.2,
+      "aandeel": 0.0569
+    },
+    {
+      "categorie": "Natuurterrein",
+      "ha": 58.7,
+      "aandeel": 0.0899
+    },
+    {
+      "categorie": "Landschapselement",
+      "ha": 30.6,
+      "aandeel": 0.0469
+    },
+    {
+      "categorie": "Overige",
+      "ha": 0.4,
+      "aandeel": 0.0007
+    }
+  ],
+  "gewassen": [
+    {
+      "gewas": "Grasland, blijvend",
+      "gewascode": 265,
+      "categorie": "Grasland",
+      "percelen": 521,
+      "ha": 470.8
+    },
+    {
+      "gewas": "Natuurterreinen (incl. heide)",
+      "gewascode": 335,
+      "categorie": "Natuurterrein",
+      "percelen": 102,
+      "ha": 58.7
+    },
+    {
+      "gewas": "Grasland, tijdelijk",
+      "gewascode": 266,
+      "categorie": "Grasland",
+      "percelen": 46,
+      "ha": 36.6
+    },
+    {
+      "gewas": "Sloot",
+      "gewascode": 343,
+      "categorie": "Landschapselement",
+      "percelen": 575,
+      "ha": 27.5
+    },
+    {
+      "gewas": "Mais, snij-",
+      "gewascode": 259,
+      "categorie": "Bouwland",
+      "percelen": 26,
+      "ha": 25.7
+    },
+    {
+      "gewas": "Grasland, natuurlijk. Met landbouwactiviteiten.",
+      "gewascode": 331,
+      "categorie": "Grasland",
+      "percelen": 17,
+      "ha": 18.5
+    },
+    {
+      "gewas": "Overige niet genoemde groenten, productie",
+      "gewascode": 2793,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 3.6
+    },
+    {
+      "gewas": "Luzerne",
+      "gewascode": 258,
+      "categorie": "Bouwland",
+      "percelen": 4,
+      "ha": 3.3
+    },
+    {
+      "gewas": "Appels. Aangeplant voorafgaande aan lopende seizoen.",
+      "gewascode": 1096,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 1.7
+    },
+    {
+      "gewas": "Houtwal en houtsingel",
+      "gewascode": 2621,
+      "categorie": "Landschapselement",
+      "percelen": 30,
+      "ha": 1.2
+    },
+    {
+      "gewas": "Gerst, zomer-",
+      "gewascode": 236,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 1.1
+    },
+    {
+      "gewas": "Boomgroep",
+      "gewascode": 2617,
+      "categorie": "Landschapselement",
+      "percelen": 8,
+      "ha": 1.0
+    },
+    {
+      "gewas": "Rogge, korrelgewas",
+      "gewascode": 7130,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 0.8
+    },
+    {
+      "gewas": "Groene braak, spontane opkomst",
+      "gewascode": 6794,
+      "categorie": "Bouwland",
+      "percelen": 2,
+      "ha": 0.4
+    },
+    {
+      "gewas": "Riet",
+      "gewascode": 6522,
+      "categorie": "Overige",
+      "percelen": 3,
+      "ha": 0.4
+    },
+    {
+      "gewas": "Poel en klein historisch water",
+      "gewascode": 2620,
+      "categorie": "Landschapselement",
+      "percelen": 4,
+      "ha": 0.3
+    },
+    {
+      "gewas": "Stroken wild gras",
+      "gewascode": 6807,
+      "categorie": "Landschapselement",
+      "percelen": 9,
+      "ha": 0.3
+    },
+    {
+      "gewas": "Granen, overig",
+      "gewascode": 2652,
+      "categorie": "Bouwland",
+      "percelen": 6,
+      "ha": 0.3
+    },
+    {
+      "gewas": "Rabarber, productie",
+      "gewascode": 2755,
+      "categorie": "Bouwland",
+      "percelen": 3,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Agrarisch natuurmengsel",
+      "gewascode": 1926,
+      "categorie": "Grasland",
+      "percelen": 2,
+      "ha": 0.2
+    },
+    {
+      "gewas": "Hakhoutbosje",
+      "gewascode": 2630,
+      "categorie": "Landschapselement",
+      "percelen": 3,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Bonen, tuin- (groen te oogsten)",
+      "gewascode": 854,
+      "categorie": "Bouwland",
+      "percelen": 1,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Struweelhaag",
+      "gewascode": 2625,
+      "categorie": "Landschapselement",
+      "percelen": 4,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Water, overig",
+      "gewascode": 2639,
+      "categorie": "Landschapselement",
+      "percelen": 5,
+      "ha": 0.1
+    },
+    {
+      "gewas": "Knip- of scheerheg",
+      "gewascode": 2624,
+      "categorie": "Landschapselement",
+      "percelen": 3,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Bosje",
+      "gewascode": 2642,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Wilgenhakhout",
+      "gewascode": 795,
+      "categorie": "Overige",
+      "percelen": 1,
+      "ha": 0.0
+    },
+    {
+      "gewas": "Ruigtes op landbouwpercelen",
+      "gewascode": 6800,
+      "categorie": "Landschapselement",
+      "percelen": 1,
+      "ha": 0.0
+    }
+  ],
+  "buurten": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080000",
+          "buurtnaam": "Centrum",
+          "bedrijven_landbouw": 0,
+          "land_ha": 33,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.28315,
+                  52.21443
+                ],
+                [
+                  5.2863,
+                  52.21365
+                ],
+                [
+                  5.28718,
+                  52.21393
+                ],
+                [
+                  5.28869,
+                  52.21407
+                ],
+                [
+                  5.29587,
+                  52.21359
+                ],
+                [
+                  5.29711,
+                  52.21311
+                ],
+                [
+                  5.29762,
+                  52.21227
+                ],
+                [
+                  5.29771,
+                  52.21164
+                ],
+                [
+                  5.29372,
+                  52.21064
+                ],
+                [
+                  5.29305,
+                  52.21059
+                ],
+                [
+                  5.29303,
+                  52.21076
+                ],
+                [
+                  5.29228,
+                  52.21055
+                ],
+                [
+                  5.2918,
+                  52.21077
+                ],
+                [
+                  5.29139,
+                  52.21054
+                ],
+                [
+                  5.2903,
+                  52.21036
+                ],
+                [
+                  5.28725,
+                  52.21056
+                ],
+                [
+                  5.28605,
+                  52.2111
+                ],
+                [
+                  5.28391,
+                  52.21174
+                ],
+                [
+                  5.28259,
+                  52.21323
+                ],
+                [
+                  5.28247,
+                  52.21355
+                ],
+                [
+                  5.28241,
+                  52.21461
+                ],
+                [
+                  5.28315,
+                  52.21443
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080001",
+          "buurtnaam": "Schoonoordpark",
+          "bedrijven_landbouw": 0,
+          "land_ha": 24,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.30009,
+                  52.21329
+                ],
+                [
+                  5.30046,
+                  52.213
+                ],
+                [
+                  5.30121,
+                  52.21189
+                ],
+                [
+                  5.30159,
+                  52.21199
+                ],
+                [
+                  5.30235,
+                  52.21107
+                ],
+                [
+                  5.3024,
+                  52.21079
+                ],
+                [
+                  5.30194,
+                  52.21063
+                ],
+                [
+                  5.30205,
+                  52.21034
+                ],
+                [
+                  5.30178,
+                  52.21001
+                ],
+                [
+                  5.30116,
+                  52.21007
+                ],
+                [
+                  5.29734,
+                  52.20897
+                ],
+                [
+                  5.29709,
+                  52.2085
+                ],
+                [
+                  5.28984,
+                  52.20917
+                ],
+                [
+                  5.28948,
+                  52.20965
+                ],
+                [
+                  5.2903,
+                  52.21036
+                ],
+                [
+                  5.29139,
+                  52.21054
+                ],
+                [
+                  5.2918,
+                  52.21077
+                ],
+                [
+                  5.29228,
+                  52.21055
+                ],
+                [
+                  5.29303,
+                  52.21076
+                ],
+                [
+                  5.29305,
+                  52.21059
+                ],
+                [
+                  5.29372,
+                  52.21064
+                ],
+                [
+                  5.29771,
+                  52.21164
+                ],
+                [
+                  5.29762,
+                  52.21227
+                ],
+                [
+                  5.29711,
+                  52.21311
+                ],
+                [
+                  5.29977,
+                  52.21382
+                ],
+                [
+                  5.30009,
+                  52.21329
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080002",
+          "buurtnaam": "Transvaal",
+          "bedrijven_landbouw": 0,
+          "land_ha": 20,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.28241,
+                  52.21461
+                ],
+                [
+                  5.28259,
+                  52.21323
+                ],
+                [
+                  5.28391,
+                  52.21174
+                ],
+                [
+                  5.27963,
+                  52.2098
+                ],
+                [
+                  5.27915,
+                  52.20942
+                ],
+                [
+                  5.27912,
+                  52.20891
+                ],
+                [
+                  5.27807,
+                  52.20909
+                ],
+                [
+                  5.27806,
+                  52.20952
+                ],
+                [
+                  5.27777,
+                  52.20995
+                ],
+                [
+                  5.27564,
+                  52.21246
+                ],
+                [
+                  5.27601,
+                  52.21298
+                ],
+                [
+                  5.27654,
+                  52.21329
+                ],
+                [
+                  5.28108,
+                  52.21474
+                ],
+                [
+                  5.28153,
+                  52.21482
+                ],
+                [
+                  5.28241,
+                  52.21461
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080003",
+          "buurtnaam": "Zandvoort",
+          "bedrijven_landbouw": 0,
+          "land_ha": 36,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.27584,
+                  52.21887
+                ],
+                [
+                  5.27731,
+                  52.21846
+                ],
+                [
+                  5.28315,
+                  52.21861
+                ],
+                [
+                  5.2843,
+                  52.21844
+                ],
+                [
+                  5.28633,
+                  52.21753
+                ],
+                [
+                  5.28863,
+                  52.21581
+                ],
+                [
+                  5.28982,
+                  52.21506
+                ],
+                [
+                  5.29123,
+                  52.21448
+                ],
+                [
+                  5.29181,
+                  52.21392
+                ],
+                [
+                  5.28808,
+                  52.21407
+                ],
+                [
+                  5.2863,
+                  52.21365
+                ],
+                [
+                  5.27804,
+                  52.2157
+                ],
+                [
+                  5.27507,
+                  52.21748
+                ],
+                [
+                  5.27518,
+                  52.21759
+                ],
+                [
+                  5.27464,
+                  52.21882
+                ],
+                [
+                  5.27532,
+                  52.2191
+                ],
+                [
+                  5.27584,
+                  52.21887
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080004",
+          "buurtnaam": "Oude-Oosterhei",
+          "bedrijven_landbouw": 0,
+          "land_ha": 34,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.30096,
+                  52.2096
+                ],
+                [
+                  5.30028,
+                  52.20807
+                ],
+                [
+                  5.30269,
+                  52.20878
+                ],
+                [
+                  5.30218,
+                  52.2066
+                ],
+                [
+                  5.30171,
+                  52.20668
+                ],
+                [
+                  5.30048,
+                  52.2064
+                ],
+                [
+                  5.29552,
+                  52.20494
+                ],
+                [
+                  5.29141,
+                  52.20325
+                ],
+                [
+                  5.28995,
+                  52.203
+                ],
+                [
+                  5.28972,
+                  52.20317
+                ],
+                [
+                  5.28997,
+                  52.20349
+                ],
+                [
+                  5.29134,
+                  52.20895
+                ],
+                [
+                  5.29709,
+                  52.2085
+                ],
+                [
+                  5.29734,
+                  52.20897
+                ],
+                [
+                  5.30116,
+                  52.21007
+                ],
+                [
+                  5.30096,
+                  52.2096
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080005",
+          "buurtnaam": "Nieuwe-Oosterhei",
+          "bedrijven_landbouw": 0,
+          "land_ha": 38,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.30218,
+                  52.2066
+                ],
+                [
+                  5.30158,
+                  52.20391
+                ],
+                [
+                  5.30116,
+                  52.20375
+                ],
+                [
+                  5.29827,
+                  52.19929
+                ],
+                [
+                  5.2983,
+                  52.19889
+                ],
+                [
+                  5.29646,
+                  52.19818
+                ],
+                [
+                  5.28995,
+                  52.203
+                ],
+                [
+                  5.29141,
+                  52.20325
+                ],
+                [
+                  5.29552,
+                  52.20494
+                ],
+                [
+                  5.29931,
+                  52.2061
+                ],
+                [
+                  5.30171,
+                  52.20668
+                ],
+                [
+                  5.30218,
+                  52.2066
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080006",
+          "buurtnaam": "Pekingpark",
+          "bedrijven_landbouw": 0,
+          "land_ha": 19,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.29048,
+                  52.20909
+                ],
+                [
+                  5.29134,
+                  52.20895
+                ],
+                [
+                  5.28997,
+                  52.20349
+                ],
+                [
+                  5.28972,
+                  52.20317
+                ],
+                [
+                  5.28522,
+                  52.20637
+                ],
+                [
+                  5.28338,
+                  52.20739
+                ],
+                [
+                  5.28555,
+                  52.20844
+                ],
+                [
+                  5.28984,
+                  52.20917
+                ],
+                [
+                  5.29048,
+                  52.20909
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080007",
+          "buurtnaam": "Amaliapark",
+          "bedrijven_landbouw": 0,
+          "land_ha": 20,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.28406,
+                  52.21165
+                ],
+                [
+                  5.28605,
+                  52.2111
+                ],
+                [
+                  5.28725,
+                  52.21056
+                ],
+                [
+                  5.29029,
+                  52.21026
+                ],
+                [
+                  5.28948,
+                  52.20965
+                ],
+                [
+                  5.28984,
+                  52.20917
+                ],
+                [
+                  5.28555,
+                  52.20844
+                ],
+                [
+                  5.28338,
+                  52.20739
+                ],
+                [
+                  5.28214,
+                  52.20802
+                ],
+                [
+                  5.27912,
+                  52.20891
+                ],
+                [
+                  5.27915,
+                  52.20942
+                ],
+                [
+                  5.27963,
+                  52.2098
+                ],
+                [
+                  5.28391,
+                  52.21174
+                ],
+                [
+                  5.28406,
+                  52.21165
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080100",
+          "buurtnaam": "Componistenwijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 66,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.25571,
+                  52.22441
+                ],
+                [
+                  5.27057,
+                  52.22401
+                ],
+                [
+                  5.27066,
+                  52.22377
+                ],
+                [
+                  5.2747,
+                  52.22015
+                ],
+                [
+                  5.27521,
+                  52.2195
+                ],
+                [
+                  5.27532,
+                  52.2191
+                ],
+                [
+                  5.274,
+                  52.21872
+                ],
+                [
+                  5.27005,
+                  52.21865
+                ],
+                [
+                  5.26308,
+                  52.21805
+                ],
+                [
+                  5.25837,
+                  52.22101
+                ],
+                [
+                  5.2568,
+                  52.22162
+                ],
+                [
+                  5.25499,
+                  52.22208
+                ],
+                [
+                  5.25559,
+                  52.22441
+                ],
+                [
+                  5.25571,
+                  52.22441
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080101",
+          "buurtnaam": "Professorenwijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 50,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.27058,
+                  52.22401
+                ],
+                [
+                  5.28306,
+                  52.22354
+                ],
+                [
+                  5.2837,
+                  52.2235
+                ],
+                [
+                  5.28468,
+                  52.22315
+                ],
+                [
+                  5.28757,
+                  52.22288
+                ],
+                [
+                  5.28528,
+                  52.21808
+                ],
+                [
+                  5.28342,
+                  52.2186
+                ],
+                [
+                  5.27731,
+                  52.21846
+                ],
+                [
+                  5.27648,
+                  52.21861
+                ],
+                [
+                  5.27532,
+                  52.2191
+                ],
+                [
+                  5.27521,
+                  52.2195
+                ],
+                [
+                  5.2747,
+                  52.22015
+                ],
+                [
+                  5.27066,
+                  52.22377
+                ],
+                [
+                  5.27058,
+                  52.22401
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080102",
+          "buurtnaam": "Staatsliedenwijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 26,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.2893,
+                  52.22244
+                ],
+                [
+                  5.29069,
+                  52.2221
+                ],
+                [
+                  5.29236,
+                  52.22004
+                ],
+                [
+                  5.29196,
+                  52.21855
+                ],
+                [
+                  5.29039,
+                  52.21483
+                ],
+                [
+                  5.28929,
+                  52.21538
+                ],
+                [
+                  5.28675,
+                  52.21727
+                ],
+                [
+                  5.28528,
+                  52.21808
+                ],
+                [
+                  5.28757,
+                  52.22288
+                ],
+                [
+                  5.2888,
+                  52.22299
+                ],
+                [
+                  5.2893,
+                  52.22244
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080103",
+          "buurtnaam": "Schilderswijk",
+          "bedrijven_landbouw": 0,
+          "land_ha": 97,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.29518,
+                  52.22355
+                ],
+                [
+                  5.30097,
+                  52.22352
+                ],
+                [
+                  5.30272,
+                  52.22237
+                ],
+                [
+                  5.30231,
+                  52.22169
+                ],
+                [
+                  5.30545,
+                  52.21982
+                ],
+                [
+                  5.30644,
+                  52.21946
+                ],
+                [
+                  5.30645,
+                  52.2189
+                ],
+                [
+                  5.30664,
+                  52.21842
+                ],
+                [
+                  5.30656,
+                  52.21794
+                ],
+                [
+                  5.30591,
+                  52.21686
+                ],
+                [
+                  5.30579,
+                  52.21638
+                ],
+                [
+                  5.30593,
+                  52.21602
+                ],
+                [
+                  5.30653,
+                  52.21571
+                ],
+                [
+                  5.3063,
+                  52.21551
+                ],
+                [
+                  5.30451,
+                  52.21503
+                ],
+                [
+                  5.30374,
+                  52.21511
+                ],
+                [
+                  5.29711,
+                  52.21311
+                ],
+                [
+                  5.29587,
+                  52.21359
+                ],
+                [
+                  5.29181,
+                  52.21392
+                ],
+                [
+                  5.29123,
+                  52.21448
+                ],
+                [
+                  5.29039,
+                  52.21483
+                ],
+                [
+                  5.29196,
+                  52.21855
+                ],
+                [
+                  5.29236,
+                  52.22004
+                ],
+                [
+                  5.29069,
+                  52.2221
+                ],
+                [
+                  5.2893,
+                  52.22244
+                ],
+                [
+                  5.2888,
+                  52.22299
+                ],
+                [
+                  5.29518,
+                  52.22355
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080104",
+          "buurtnaam": "Eemdal-Noord",
+          "bedrijven_landbouw": 0,
+          "land_ha": 32,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.3071,
+                  52.21551
+                ],
+                [
+                  5.3102,
+                  52.21429
+                ],
+                [
+                  5.31019,
+                  52.21343
+                ],
+                [
+                  5.30892,
+                  52.21123
+                ],
+                [
+                  5.30698,
+                  52.21023
+                ],
+                [
+                  5.30668,
+                  52.20983
+                ],
+                [
+                  5.30667,
+                  52.20958
+                ],
+                [
+                  5.30571,
+                  52.20951
+                ],
+                [
+                  5.30557,
+                  52.20975
+                ],
+                [
+                  5.30028,
+                  52.20807
+                ],
+                [
+                  5.30116,
+                  52.21007
+                ],
+                [
+                  5.30178,
+                  52.21001
+                ],
+                [
+                  5.30205,
+                  52.21034
+                ],
+                [
+                  5.30194,
+                  52.21063
+                ],
+                [
+                  5.3024,
+                  52.21079
+                ],
+                [
+                  5.3024,
+                  52.21093
+                ],
+                [
+                  5.30159,
+                  52.21199
+                ],
+                [
+                  5.30121,
+                  52.21189
+                ],
+                [
+                  5.29977,
+                  52.21382
+                ],
+                [
+                  5.30374,
+                  52.21511
+                ],
+                [
+                  5.30451,
+                  52.21503
+                ],
+                [
+                  5.3063,
+                  52.21551
+                ],
+                [
+                  5.30653,
+                  52.21571
+                ],
+                [
+                  5.3071,
+                  52.21551
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080105",
+          "buurtnaam": "Eemdal-Zuid",
+          "bedrijven_landbouw": 0,
+          "land_ha": 50,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.30563,
+                  52.2097
+                ],
+                [
+                  5.30571,
+                  52.20951
+                ],
+                [
+                  5.30667,
+                  52.20958
+                ],
+                [
+                  5.3067,
+                  52.20872
+                ],
+                [
+                  5.30695,
+                  52.20808
+                ],
+                [
+                  5.30774,
+                  52.20722
+                ],
+                [
+                  5.30959,
+                  52.20662
+                ],
+                [
+                  5.31016,
+                  52.20577
+                ],
+                [
+                  5.31218,
+                  52.20424
+                ],
+                [
+                  5.31061,
+                  52.20345
+                ],
+                [
+                  5.30902,
+                  52.20454
+                ],
+                [
+                  5.30852,
+                  52.20447
+                ],
+                [
+                  5.30776,
+                  52.20341
+                ],
+                [
+                  5.30789,
+                  52.20306
+                ],
+                [
+                  5.30704,
+                  52.20219
+                ],
+                [
+                  5.30681,
+                  52.20197
+                ],
+                [
+                  5.30662,
+                  52.20218
+                ],
+                [
+                  5.30402,
+                  52.20001
+                ],
+                [
+                  5.29712,
+                  52.1975
+                ],
+                [
+                  5.29646,
+                  52.19818
+                ],
+                [
+                  5.2983,
+                  52.19889
+                ],
+                [
+                  5.29827,
+                  52.19929
+                ],
+                [
+                  5.30116,
+                  52.20375
+                ],
+                [
+                  5.30158,
+                  52.20391
+                ],
+                [
+                  5.30269,
+                  52.20878
+                ],
+                [
+                  5.30563,
+                  52.2097
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080109",
+          "buurtnaam": "Eemland waaronder Eembrugge",
+          "bedrijven_landbouw": 10,
+          "land_ha": 451,
+          "per_100ha": 2.2
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.31241,
+                  52.2328
+                ],
+                [
+                  5.3172,
+                  52.23151
+                ],
+                [
+                  5.32226,
+                  52.23046
+                ],
+                [
+                  5.33267,
+                  52.229
+                ],
+                [
+                  5.33271,
+                  52.22881
+                ],
+                [
+                  5.33554,
+                  52.22845
+                ],
+                [
+                  5.33581,
+                  52.22854
+                ],
+                [
+                  5.33552,
+                  52.22788
+                ],
+                [
+                  5.33522,
+                  52.22623
+                ],
+                [
+                  5.33432,
+                  52.22012
+                ],
+                [
+                  5.33181,
+                  52.21639
+                ],
+                [
+                  5.32905,
+                  52.21277
+                ],
+                [
+                  5.32791,
+                  52.20962
+                ],
+                [
+                  5.32797,
+                  52.20889
+                ],
+                [
+                  5.33069,
+                  52.20338
+                ],
+                [
+                  5.33007,
+                  52.20325
+                ],
+                [
+                  5.31994,
+                  52.20311
+                ],
+                [
+                  5.31926,
+                  52.20294
+                ],
+                [
+                  5.31428,
+                  52.20302
+                ],
+                [
+                  5.31446,
+                  52.20357
+                ],
+                [
+                  5.31411,
+                  52.20404
+                ],
+                [
+                  5.31371,
+                  52.20422
+                ],
+                [
+                  5.31218,
+                  52.20424
+                ],
+                [
+                  5.31016,
+                  52.20577
+                ],
+                [
+                  5.30959,
+                  52.20662
+                ],
+                [
+                  5.30774,
+                  52.20722
+                ],
+                [
+                  5.30695,
+                  52.20808
+                ],
+                [
+                  5.3067,
+                  52.20872
+                ],
+                [
+                  5.30668,
+                  52.20983
+                ],
+                [
+                  5.30698,
+                  52.21023
+                ],
+                [
+                  5.30892,
+                  52.21123
+                ],
+                [
+                  5.31019,
+                  52.21343
+                ],
+                [
+                  5.31029,
+                  52.21388
+                ],
+                [
+                  5.3102,
+                  52.21429
+                ],
+                [
+                  5.30593,
+                  52.21602
+                ],
+                [
+                  5.30579,
+                  52.21638
+                ],
+                [
+                  5.30591,
+                  52.21686
+                ],
+                [
+                  5.30656,
+                  52.21794
+                ],
+                [
+                  5.30664,
+                  52.21842
+                ],
+                [
+                  5.30645,
+                  52.2189
+                ],
+                [
+                  5.30644,
+                  52.21946
+                ],
+                [
+                  5.30688,
+                  52.21927
+                ],
+                [
+                  5.30742,
+                  52.22007
+                ],
+                [
+                  5.30867,
+                  52.22065
+                ],
+                [
+                  5.3119,
+                  52.22114
+                ],
+                [
+                  5.31246,
+                  52.22139
+                ],
+                [
+                  5.31312,
+                  52.2219
+                ],
+                [
+                  5.31357,
+                  52.22276
+                ],
+                [
+                  5.31461,
+                  52.22379
+                ],
+                [
+                  5.31476,
+                  52.22419
+                ],
+                [
+                  5.31419,
+                  52.22502
+                ],
+                [
+                  5.31313,
+                  52.22565
+                ],
+                [
+                  5.31258,
+                  52.22526
+                ],
+                [
+                  5.31324,
+                  52.22496
+                ],
+                [
+                  5.3134,
+                  52.22466
+                ],
+                [
+                  5.3126,
+                  52.22455
+                ],
+                [
+                  5.312,
+                  52.22478
+                ],
+                [
+                  5.31121,
+                  52.22457
+                ],
+                [
+                  5.31068,
+                  52.22542
+                ],
+                [
+                  5.31008,
+                  52.22596
+                ],
+                [
+                  5.31079,
+                  52.22633
+                ],
+                [
+                  5.31159,
+                  52.22651
+                ],
+                [
+                  5.31043,
+                  52.22776
+                ],
+                [
+                  5.30717,
+                  52.22937
+                ],
+                [
+                  5.30672,
+                  52.22988
+                ],
+                [
+                  5.30661,
+                  52.23055
+                ],
+                [
+                  5.307,
+                  52.23117
+                ],
+                [
+                  5.30797,
+                  52.23174
+                ],
+                [
+                  5.31241,
+                  52.2328
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080200",
+          "buurtnaam": "Wilhelminapark",
+          "bedrijven_landbouw": 0,
+          "land_ha": 140,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.26138,
+                  52.21909
+                ],
+                [
+                  5.26308,
+                  52.21805
+                ],
+                [
+                  5.27005,
+                  52.21865
+                ],
+                [
+                  5.27464,
+                  52.21882
+                ],
+                [
+                  5.27518,
+                  52.21759
+                ],
+                [
+                  5.27507,
+                  52.21748
+                ],
+                [
+                  5.27576,
+                  52.21698
+                ],
+                [
+                  5.27804,
+                  52.2157
+                ],
+                [
+                  5.28153,
+                  52.21482
+                ],
+                [
+                  5.27654,
+                  52.21329
+                ],
+                [
+                  5.27574,
+                  52.21273
+                ],
+                [
+                  5.27564,
+                  52.21246
+                ],
+                [
+                  5.27777,
+                  52.20995
+                ],
+                [
+                  5.27806,
+                  52.20952
+                ],
+                [
+                  5.27807,
+                  52.20909
+                ],
+                [
+                  5.27628,
+                  52.20929
+                ],
+                [
+                  5.26771,
+                  52.20928
+                ],
+                [
+                  5.25821,
+                  52.20955
+                ],
+                [
+                  5.25792,
+                  52.21199
+                ],
+                [
+                  5.25752,
+                  52.2127
+                ],
+                [
+                  5.2571,
+                  52.21543
+                ],
+                [
+                  5.25621,
+                  52.21877
+                ],
+                [
+                  5.26071,
+                  52.21923
+                ],
+                [
+                  5.26092,
+                  52.21936
+                ],
+                [
+                  5.26138,
+                  52.21909
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080201",
+          "buurtnaam": "Pr. Hendrikpark",
+          "bedrijven_landbouw": 0,
+          "land_ha": 34,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.27366,
+                  52.20933
+                ],
+                [
+                  5.27628,
+                  52.20929
+                ],
+                [
+                  5.27912,
+                  52.20891
+                ],
+                [
+                  5.28214,
+                  52.20802
+                ],
+                [
+                  5.28338,
+                  52.20739
+                ],
+                [
+                  5.27445,
+                  52.20309
+                ],
+                [
+                  5.2701,
+                  52.2093
+                ],
+                [
+                  5.27366,
+                  52.20933
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080400",
+          "buurtnaam": "Verspreide huizen Baarn",
+          "bedrijven_landbouw": 5,
+          "land_ha": 1491,
+          "per_100ha": 0.3
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.23279,
+                  52.22498
+                ],
+                [
+                  5.25559,
+                  52.22441
+                ],
+                [
+                  5.25499,
+                  52.22208
+                ],
+                [
+                  5.2568,
+                  52.22162
+                ],
+                [
+                  5.25837,
+                  52.22101
+                ],
+                [
+                  5.26092,
+                  52.21936
+                ],
+                [
+                  5.26071,
+                  52.21923
+                ],
+                [
+                  5.25621,
+                  52.21877
+                ],
+                [
+                  5.2571,
+                  52.21543
+                ],
+                [
+                  5.25752,
+                  52.2127
+                ],
+                [
+                  5.25792,
+                  52.21199
+                ],
+                [
+                  5.25821,
+                  52.20955
+                ],
+                [
+                  5.26109,
+                  52.20939
+                ],
+                [
+                  5.2701,
+                  52.2093
+                ],
+                [
+                  5.27445,
+                  52.20309
+                ],
+                [
+                  5.28338,
+                  52.20739
+                ],
+                [
+                  5.28522,
+                  52.20637
+                ],
+                [
+                  5.29109,
+                  52.20221
+                ],
+                [
+                  5.29541,
+                  52.19905
+                ],
+                [
+                  5.29712,
+                  52.1975
+                ],
+                [
+                  5.2825,
+                  52.19207
+                ],
+                [
+                  5.28234,
+                  52.19286
+                ],
+                [
+                  5.28148,
+                  52.19257
+                ],
+                [
+                  5.28153,
+                  52.19247
+                ],
+                [
+                  5.27443,
+                  52.19025
+                ],
+                [
+                  5.26841,
+                  52.18768
+                ],
+                [
+                  5.26195,
+                  52.18401
+                ],
+                [
+                  5.26208,
+                  52.18394
+                ],
+                [
+                  5.24717,
+                  52.17438
+                ],
+                [
+                  5.24643,
+                  52.1737
+                ],
+                [
+                  5.24526,
+                  52.17186
+                ],
+                [
+                  5.24317,
+                  52.17008
+                ],
+                [
+                  5.24307,
+                  52.17028
+                ],
+                [
+                  5.23904,
+                  52.16762
+                ],
+                [
+                  5.23836,
+                  52.16777
+                ],
+                [
+                  5.23716,
+                  52.17703
+                ],
+                [
+                  5.23838,
+                  52.17783
+                ],
+                [
+                  5.23849,
+                  52.17837
+                ],
+                [
+                  5.23711,
+                  52.17955
+                ],
+                [
+                  5.23324,
+                  52.1883
+                ],
+                [
+                  5.22957,
+                  52.19179
+                ],
+                [
+                  5.23345,
+                  52.19881
+                ],
+                [
+                  5.23454,
+                  52.20214
+                ],
+                [
+                  5.23349,
+                  52.20221
+                ],
+                [
+                  5.23036,
+                  52.20353
+                ],
+                [
+                  5.2274,
+                  52.2037
+                ],
+                [
+                  5.21653,
+                  52.20545
+                ],
+                [
+                  5.21721,
+                  52.20623
+                ],
+                [
+                  5.21649,
+                  52.20637
+                ],
+                [
+                  5.22058,
+                  52.21597
+                ],
+                [
+                  5.23209,
+                  52.21388
+                ],
+                [
+                  5.23163,
+                  52.21619
+                ],
+                [
+                  5.23175,
+                  52.21632
+                ],
+                [
+                  5.23324,
+                  52.21647
+                ],
+                [
+                  5.23218,
+                  52.2211
+                ],
+                [
+                  5.23289,
+                  52.22104
+                ],
+                [
+                  5.23283,
+                  52.22198
+                ],
+                [
+                  5.23237,
+                  52.22197
+                ],
+                [
+                  5.23225,
+                  52.22335
+                ],
+                [
+                  5.23255,
+                  52.22334
+                ],
+                [
+                  5.23263,
+                  52.22499
+                ],
+                [
+                  5.23279,
+                  52.22498
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080401",
+          "buurtnaam": "Amerpoort Sherpa",
+          "bedrijven_landbouw": 0,
+          "land_ha": 78,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.22482,
+                  52.22519
+                ],
+                [
+                  5.23263,
+                  52.22499
+                ],
+                [
+                  5.23255,
+                  52.22334
+                ],
+                [
+                  5.23225,
+                  52.22335
+                ],
+                [
+                  5.23237,
+                  52.22197
+                ],
+                [
+                  5.23283,
+                  52.22198
+                ],
+                [
+                  5.23289,
+                  52.22104
+                ],
+                [
+                  5.23218,
+                  52.2211
+                ],
+                [
+                  5.23324,
+                  52.21647
+                ],
+                [
+                  5.23175,
+                  52.21632
+                ],
+                [
+                  5.23163,
+                  52.21619
+                ],
+                [
+                  5.23209,
+                  52.21388
+                ],
+                [
+                  5.22058,
+                  52.21597
+                ],
+                [
+                  5.22346,
+                  52.2225
+                ],
+                [
+                  5.22482,
+                  52.22519
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080500",
+          "buurtnaam": "Lage Vuursche",
+          "bedrijven_landbouw": 0,
+          "land_ha": 67,
+          "per_100ha": 0.0
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.22557,
+                  52.18479
+                ],
+                [
+                  5.22674,
+                  52.18375
+                ],
+                [
+                  5.22757,
+                  52.184
+                ],
+                [
+                  5.22869,
+                  52.18298
+                ],
+                [
+                  5.22793,
+                  52.18212
+                ],
+                [
+                  5.22777,
+                  52.18172
+                ],
+                [
+                  5.22768,
+                  52.17999
+                ],
+                [
+                  5.22783,
+                  52.17831
+                ],
+                [
+                  5.22753,
+                  52.1772
+                ],
+                [
+                  5.22703,
+                  52.17693
+                ],
+                [
+                  5.22112,
+                  52.17637
+                ],
+                [
+                  5.22099,
+                  52.17826
+                ],
+                [
+                  5.21413,
+                  52.17667
+                ],
+                [
+                  5.21412,
+                  52.17728
+                ],
+                [
+                  5.21526,
+                  52.18081
+                ],
+                [
+                  5.2159,
+                  52.18187
+                ],
+                [
+                  5.21652,
+                  52.1824
+                ],
+                [
+                  5.21818,
+                  52.18339
+                ],
+                [
+                  5.22178,
+                  52.18432
+                ],
+                [
+                  5.22459,
+                  52.18547
+                ],
+                [
+                  5.22557,
+                  52.18479
+                ]
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "buurtcode": "BU03080501",
+          "buurtnaam": "Verspreide huizen Lage Vuursche",
+          "bedrijven_landbouw": null,
+          "land_ha": 448,
+          "per_100ha": null
+        },
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  5.21778,
+                  52.2052
+                ],
+                [
+                  5.2274,
+                  52.2037
+                ],
+                [
+                  5.23036,
+                  52.20353
+                ],
+                [
+                  5.23349,
+                  52.20221
+                ],
+                [
+                  5.23454,
+                  52.20214
+                ],
+                [
+                  5.23345,
+                  52.19881
+                ],
+                [
+                  5.22957,
+                  52.19179
+                ],
+                [
+                  5.23324,
+                  52.1883
+                ],
+                [
+                  5.23711,
+                  52.17955
+                ],
+                [
+                  5.23849,
+                  52.17837
+                ],
+                [
+                  5.23838,
+                  52.17783
+                ],
+                [
+                  5.23716,
+                  52.17703
+                ],
+                [
+                  5.2379,
+                  52.17125
+                ],
+                [
+                  5.23599,
+                  52.1711
+                ],
+                [
+                  5.23632,
+                  52.16746
+                ],
+                [
+                  5.23442,
+                  52.16743
+                ],
+                [
+                  5.22532,
+                  52.16579
+                ],
+                [
+                  5.22389,
+                  52.16538
+                ],
+                [
+                  5.2238,
+                  52.16668
+                ],
+                [
+                  5.22291,
+                  52.17022
+                ],
+                [
+                  5.2227,
+                  52.17469
+                ],
+                [
+                  5.22122,
+                  52.17457
+                ],
+                [
+                  5.22112,
+                  52.17637
+                ],
+                [
+                  5.22703,
+                  52.17693
+                ],
+                [
+                  5.22753,
+                  52.1772
+                ],
+                [
+                  5.22783,
+                  52.17831
+                ],
+                [
+                  5.22768,
+                  52.17999
+                ],
+                [
+                  5.22777,
+                  52.18172
+                ],
+                [
+                  5.22793,
+                  52.18212
+                ],
+                [
+                  5.22869,
+                  52.18298
+                ],
+                [
+                  5.22757,
+                  52.184
+                ],
+                [
+                  5.22674,
+                  52.18375
+                ],
+                [
+                  5.22459,
+                  52.18547
+                ],
+                [
+                  5.22178,
+                  52.18432
+                ],
+                [
+                  5.21818,
+                  52.18339
+                ],
+                [
+                  5.21652,
+                  52.1824
+                ],
+                [
+                  5.2159,
+                  52.18187
+                ],
+                [
+                  5.21526,
+                  52.18081
+                ],
+                [
+                  5.21412,
+                  52.17728
+                ],
+                [
+                  5.21413,
+                  52.17667
+                ],
+                [
+                  5.21218,
+                  52.17622
+                ],
+                [
+                  5.21208,
+                  52.17637
+                ],
+                [
+                  5.216,
+                  52.18806
+                ],
+                [
+                  5.21325,
+                  52.19008
+                ],
+                [
+                  5.21423,
+                  52.20079
+                ],
+                [
+                  5.2163,
+                  52.20304
+                ],
+                [
+                  5.2155,
+                  52.20427
+                ],
+                [
+                  5.21653,
+                  52.20545
+                ],
+                [
+                  5.21778,
+                  52.2052
+                ]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}

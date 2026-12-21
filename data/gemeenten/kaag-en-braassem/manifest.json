@@ -1,0 +1,27 @@
+{
+ "schema": "findata/1",
+ "slug": "kaag-en-braassem",
+ "naam": "Kaag en Braassem",
+ "inwoners": 29467,
+ "bron": "Jaarstukken 2021-2025 (incl. SiSa-bijlage 2025) · Programmabegrotingen 2021-2027 (BBV-overzichten, taakveldenoverzicht 2025, geprognosticeerde balans) · Voortgangsmonitors 2019-2024 · Rapportages van Afwijkingen 2025-2026",
+ "dataVersie": "2026-12-02-v2",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "weerstand",
+  "duiding",
+  "tv_data",
+  "reserves",
+  "gf",
+  "spuk",
+  "keten",
+  "rapportages",
+  "bestuur",
+  "buurten",
+  "arbeidsmarkt",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

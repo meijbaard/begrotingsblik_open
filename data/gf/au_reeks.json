@@ -1,0 +1,3412 @@
+{
+ "schema": "au-reeks/1",
+ "metadata": {
+  "opgehaald": "2026-12-10",
+  "eenheid": "euro",
+  "overzicht": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/financien-gemeenten-en-provincies/gemeentefonds/circulaires-gemeentefonds",
+  "toelichting": "Algemene uitkering per cluster per gemeente volgens het rekenmodel van BZK, per uitkeringsjaar de laatste circulaire van dat jaar met rekenmodel. Een rekenkundige verdeelsleutel, geen geoormerkt budget. Vanaf 2023 (nieuw verdeelmodel).",
+  "script": "scripts/fetch_au_reeks.py"
+ },
+ "jaren": {
+  "2023": {
+   "circulaire": "septembercirculaire-2023",
+   "naam": "Septembercirculaire gemeentefonds 2023",
+   "uitgegeven": "2023-09-19",
+   "circulaire_pagina": "https://www.rijksoverheid.nl/documenten/2023/09/19/septembercirculaire-gemeentefonds-2023",
+   "pagina": "https://www.rijksoverheid.nl/documenten/2023/09/19/rekenmodel-septembercirculaire-2023---uitkeringsjaar-2023",
+   "titel": "Rekenmodel septembercirculaire 2023 – uitkeringsjaar 2023 en verder",
+   "gepubliceerd": "2023-09-19T14:00:00.000Z",
+   "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2023/09/19/rekenmodel-septembercirculaire-2023---uitkeringsjaar-2023/rekenmodel+septembercirculaire+2023+gecorrigeerd+-+ODS.ods",
+   "sha256": "72c0bda41cbe0aa8c05547cfebf7bc992300f88b4981e6574ada89e1abb8e9a7",
+   "blad": "AU per cluster 2023",
+   "gemeenten": {
+    "GM0484": {
+     "naam": "Alphen aan den Rijn",
+     "rij": 194,
+     "clusters": {
+      "Sociale basisvoorzieningen": 28001541.6,
+      "Participatie": 16404174.59,
+      "Individuele voorzieningen Wmo": 24811762.34,
+      "Individuele voorzieningen Jeugd": 37373594.34,
+      "Bestuur en ondersteuning": 37344608.53,
+      "Orde en veiligheid": 14760351.79,
+      "Onderwijs": 16332089.51,
+      "Sport, cultuur en recreatie": 31673917.61,
+      "Infrastructuur, ruimte en milieu": 36338552.82,
+      "Overig": 1731212.0,
+      "Overige eigen middelen": -17647260.85,
+      "Onroerendezaakbelasting": -25028941.49
+     },
+     "totaal": 202095602.78
+    },
+    "GM0307": {
+     "naam": "Amersfoort",
+     "rij": 122,
+     "clusters": {
+      "Sociale basisvoorzieningen": 46087614.87,
+      "Participatie": 31722832.22,
+      "Individuele voorzieningen Wmo": 34205364.21,
+      "Individuele voorzieningen Jeugd": 58248167.25,
+      "Bestuur en ondersteuning": 52533743.33,
+      "Orde en veiligheid": 23352463.22,
+      "Onderwijs": 28509587.66,
+      "Sport, cultuur en recreatie": 58205890.46,
+      "Infrastructuur, ruimte en milieu": 36132234.45,
+      "Overig": 2480281.0,
+      "Overige eigen middelen": -24845912.73,
+      "Onroerendezaakbelasting": -39881051.33
+     },
+     "totaal": 306751214.61
+    },
+    "GM0308": {
+     "naam": "Baarn",
+     "rij": 123,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5620866.92,
+      "Participatie": 3447932.37,
+      "Individuele voorzieningen Wmo": 6340250.83,
+      "Individuele voorzieningen Jeugd": 7311288.79,
+      "Bestuur en ondersteuning": 8906932.07,
+      "Orde en veiligheid": 3257952.05,
+      "Onderwijs": 3105795.61,
+      "Sport, cultuur en recreatie": 5866328.0,
+      "Infrastructuur, ruimte en milieu": 6380060.44,
+      "Overig": 3527359.0,
+      "Overige eigen middelen": -3865081.18,
+      "Onroerendezaakbelasting": -6283953.17
+     },
+     "totaal": 43615731.74
+    },
+    "GM0203": {
+     "naam": "Barneveld",
+     "rij": 74,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13508922.51,
+      "Participatie": 6471272.56,
+      "Individuele voorzieningen Wmo": 11535307.49,
+      "Individuele voorzieningen Jeugd": 19411393.54,
+      "Bestuur en ondersteuning": 20382569.52,
+      "Orde en veiligheid": 7122331.4,
+      "Onderwijs": 11349569.48,
+      "Sport, cultuur en recreatie": 15966304.41,
+      "Infrastructuur, ruimte en milieu": 18936456.64,
+      "Overig": 255681.0,
+      "Overige eigen middelen": -9529013.92,
+      "Onroerendezaakbelasting": -16451844.82
+     },
+     "totaal": 98958949.8
+    },
+    "GM0312": {
+     "naam": "Bunnik",
+     "rij": 124,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3119734.27,
+      "Participatie": 1295260.37,
+      "Individuele voorzieningen Wmo": 2542027.55,
+      "Individuele voorzieningen Jeugd": 3038834.96,
+      "Bestuur en ondersteuning": 5771389.14,
+      "Orde en veiligheid": 1784363.7,
+      "Onderwijs": 1576927.61,
+      "Sport, cultuur en recreatie": 3211167.02,
+      "Infrastructuur, ruimte en milieu": 4094619.23,
+      "Overig": 1287722.0,
+      "Overige eigen middelen": -2476879.04,
+      "Onroerendezaakbelasting": -4052173.52
+     },
+     "totaal": 21192993.28
+    },
+    "GM0313": {
+     "naam": "Bunschoten",
+     "rij": 125,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4717991.25,
+      "Participatie": 2029338.42,
+      "Individuele voorzieningen Wmo": 3839181.22,
+      "Individuele voorzieningen Jeugd": 6287252.66,
+      "Bestuur en ondersteuning": 7777277.59,
+      "Orde en veiligheid": 2315796.56,
+      "Onderwijs": 2734541.74,
+      "Sport, cultuur en recreatie": 5263738.81,
+      "Infrastructuur, ruimte en milieu": 5641257.89,
+      "Overig": 618113.0,
+      "Overige eigen middelen": -3477460.27,
+      "Onroerendezaakbelasting": -5226726.95
+     },
+     "totaal": 32520301.91
+    },
+    "GM0310": {
+     "naam": "De Bilt",
+     "rij": 126,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9655133.13,
+      "Participatie": 5519136.17,
+      "Individuele voorzieningen Wmo": 10057668.19,
+      "Individuele voorzieningen Jeugd": 12109364.63,
+      "Bestuur en ondersteuning": 14849446.98,
+      "Orde en veiligheid": 5493193.9,
+      "Onderwijs": 6551556.24,
+      "Sport, cultuur en recreatie": 10185153.02,
+      "Infrastructuur, ruimte en milieu": 10465482.24,
+      "Overig": 1783542.0,
+      "Overige eigen middelen": -6782438.52,
+      "Onroerendezaakbelasting": -12026425.24
+     },
+     "totaal": 67860812.74
+    },
+    "GM0736": {
+     "naam": "De Ronde Venen",
+     "rij": 127,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9524420.8,
+      "Participatie": 4559858.86,
+      "Individuele voorzieningen Wmo": 8775997.54,
+      "Individuele voorzieningen Jeugd": 11868488.75,
+      "Bestuur en ondersteuning": 15205180.08,
+      "Orde en veiligheid": 5462410.79,
+      "Onderwijs": 5102954.4,
+      "Sport, cultuur en recreatie": 9701328.71,
+      "Infrastructuur, ruimte en milieu": 17914675.65,
+      "Overig": -1644080.0,
+      "Overige eigen middelen": -7043325.32,
+      "Onroerendezaakbelasting": -12038005.84
+     },
+     "totaal": 67389904.4
+    },
+    "GM0228": {
+     "naam": "Ede",
+     "rij": 86,
+     "clusters": {
+      "Sociale basisvoorzieningen": 30729593.51,
+      "Participatie": 17861006.4,
+      "Individuele voorzieningen Wmo": 28258663.99,
+      "Individuele voorzieningen Jeugd": 43027328.45,
+      "Bestuur en ondersteuning": 39774209.62,
+      "Orde en veiligheid": 15276662.52,
+      "Onderwijs": 18062131.8,
+      "Sport, cultuur en recreatie": 37946474.06,
+      "Infrastructuur, ruimte en milieu": 31873713.48,
+      "Overig": -136006.0,
+      "Overige eigen middelen": -18857417.03,
+      "Onroerendezaakbelasting": -28868472.06
+     },
+     "totaal": 214947888.75
+    },
+    "GM0317": {
+     "naam": "Eemnes",
+     "rij": 128,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1940279.71,
+      "Participatie": 863748.6,
+      "Individuele voorzieningen Wmo": 1517656.91,
+      "Individuele voorzieningen Jeugd": 2352312.47,
+      "Bestuur en ondersteuning": 3745261.61,
+      "Orde en veiligheid": 1109550.57,
+      "Onderwijs": 969594.85,
+      "Sport, cultuur en recreatie": 1989413.89,
+      "Infrastructuur, ruimte en milieu": 2877035.48,
+      "Overig": 893384.0,
+      "Overige eigen middelen": -1483407.28,
+      "Onroerendezaakbelasting": -2415038.95
+     },
+     "totaal": 14359791.87
+    },
+    "GM0534": {
+     "naam": "Hillegom",
+     "rij": 205,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4810805.05,
+      "Participatie": 2817421.63,
+      "Individuele voorzieningen Wmo": 4961905.55,
+      "Individuele voorzieningen Jeugd": 7211700.32,
+      "Bestuur en ondersteuning": 7918371.83,
+      "Orde en veiligheid": 2712358.96,
+      "Onderwijs": 2604881.64,
+      "Sport, cultuur en recreatie": 5089732.38,
+      "Infrastructuur, ruimte en milieu": 6894552.11,
+      "Overig": 321488.0,
+      "Overige eigen middelen": -3470196.25,
+      "Onroerendezaakbelasting": -5143622.54
+     },
+     "totaal": 36729398.67
+    },
+    "GM0321": {
+     "naam": "Houten",
+     "rij": 129,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11890016.45,
+      "Participatie": 5061858.89,
+      "Individuele voorzieningen Wmo": 6417541.5,
+      "Individuele voorzieningen Jeugd": 12881796.75,
+      "Bestuur en ondersteuning": 16788977.99,
+      "Orde en veiligheid": 5771851.26,
+      "Onderwijs": 6830694.17,
+      "Sport, cultuur en recreatie": 13666500.96,
+      "Infrastructuur, ruimte en milieu": 12654687.94,
+      "Overig": 4813725.0,
+      "Overige eigen middelen": -7817485.25,
+      "Onroerendezaakbelasting": -12721650.63
+     },
+     "totaal": 76238515.04
+    },
+    "GM0353": {
+     "naam": "IJsselstein",
+     "rij": 130,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7943527.96,
+      "Participatie": 4778328.4,
+      "Individuele voorzieningen Wmo": 6323724.32,
+      "Individuele voorzieningen Jeugd": 10289896.93,
+      "Bestuur en ondersteuning": 11424053.68,
+      "Orde en veiligheid": 4354968.81,
+      "Onderwijs": 4304749.67,
+      "Sport, cultuur en recreatie": 8527830.37,
+      "Infrastructuur, ruimte en milieu": 8108167.04,
+      "Overig": 3694840.0,
+      "Overige eigen middelen": -5176315.53,
+      "Onroerendezaakbelasting": -6676883.05
+     },
+     "totaal": 57896888.61
+    },
+    "GM1884": {
+     "naam": "Kaag en Braassem",
+     "rij": 207,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5762597.2,
+      "Participatie": 2990406.79,
+      "Individuele voorzieningen Wmo": 5668826.52,
+      "Individuele voorzieningen Jeugd": 7966817.7,
+      "Bestuur en ondersteuning": 9813023.69,
+      "Orde en veiligheid": 3441742.09,
+      "Onderwijs": 2754636.61,
+      "Sport, cultuur en recreatie": 6049466.18,
+      "Infrastructuur, ruimte en milieu": 10539968.4,
+      "Overig": -1832497.0,
+      "Overige eigen middelen": -4416065.44,
+      "Onroerendezaakbelasting": -6651461.17
+     },
+     "totaal": 42087461.58
+    },
+    "GM0537": {
+     "naam": "Katwijk",
+     "rij": 208,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15776562.46,
+      "Participatie": 9122389.25,
+      "Individuele voorzieningen Wmo": 14879295.9,
+      "Individuele voorzieningen Jeugd": 22822967.59,
+      "Bestuur en ondersteuning": 21907815.1,
+      "Orde en veiligheid": 7435259.4,
+      "Onderwijs": 9022817.61,
+      "Sport, cultuur en recreatie": 18827241.92,
+      "Infrastructuur, ruimte en milieu": 14732614.29,
+      "Overig": 0.0,
+      "Overige eigen middelen": -10294364.29,
+      "Onroerendezaakbelasting": -13727067.47
+     },
+     "totaal": 110505531.76
+    },
+    "GM0546": {
+     "naam": "Leiden",
+     "rij": 212,
+     "clusters": {
+      "Sociale basisvoorzieningen": 38278136.09,
+      "Participatie": 28742890.4,
+      "Individuele voorzieningen Wmo": 29951074.51,
+      "Individuele voorzieningen Jeugd": 41964840.63,
+      "Bestuur en ondersteuning": 43318823.66,
+      "Orde en veiligheid": 21973812.27,
+      "Onderwijs": 20068817.0,
+      "Sport, cultuur en recreatie": 46754310.62,
+      "Infrastructuur, ruimte en milieu": 44966519.93,
+      "Overig": -1661747.0,
+      "Overige eigen middelen": -19642086.62,
+      "Onroerendezaakbelasting": -30870975.53
+     },
+     "totaal": 263844415.96
+    },
+    "GM0547": {
+     "naam": "Leiderdorp",
+     "rij": 213,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6559157.67,
+      "Participatie": 3602843.07,
+      "Individuele voorzieningen Wmo": 5758539.68,
+      "Individuele voorzieningen Jeugd": 6992072.44,
+      "Bestuur en ondersteuning": 9683175.4,
+      "Orde en veiligheid": 3793090.34,
+      "Onderwijs": 3402899.36,
+      "Sport, cultuur en recreatie": 6287616.99,
+      "Infrastructuur, ruimte en milieu": 8124589.7,
+      "Overig": 2065122.0,
+      "Overige eigen middelen": -4274494.17,
+      "Onroerendezaakbelasting": -5916656.92
+     },
+     "totaal": 46077955.56
+    },
+    "GM0327": {
+     "naam": "Leusden",
+     "rij": 131,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6817497.0,
+      "Participatie": 3136502.4,
+      "Individuele voorzieningen Wmo": 5864678.1,
+      "Individuele voorzieningen Jeugd": 7654106.91,
+      "Bestuur en ondersteuning": 10733746.86,
+      "Orde en veiligheid": 3450189.45,
+      "Onderwijs": 3090409.74,
+      "Sport, cultuur en recreatie": 7656175.66,
+      "Infrastructuur, ruimte en milieu": 6841985.99,
+      "Overig": 2052411.0,
+      "Overige eigen middelen": -4863344.11,
+      "Onroerendezaakbelasting": -7343179.31
+     },
+     "totaal": 45091179.69
+    },
+    "GM0553": {
+     "naam": "Lisse",
+     "rij": 215,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4960067.92,
+      "Participatie": 2748693.69,
+      "Individuele voorzieningen Wmo": 5707248.19,
+      "Individuele voorzieningen Jeugd": 7815640.02,
+      "Bestuur en ondersteuning": 8215791.81,
+      "Orde en veiligheid": 2817505.77,
+      "Onderwijs": 3049795.02,
+      "Sport, cultuur en recreatie": 5282696.92,
+      "Infrastructuur, ruimte en milieu": 6523524.45,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3615013.15,
+      "Onroerendezaakbelasting": -5890984.54
+     },
+     "totaal": 37614966.09
+    },
+    "GM0331": {
+     "naam": "Lopik",
+     "rij": 132,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2870397.44,
+      "Participatie": 1458670.08,
+      "Individuele voorzieningen Wmo": 2487413.94,
+      "Individuele voorzieningen Jeugd": 3534305.82,
+      "Bestuur en ondersteuning": 5315213.27,
+      "Orde en veiligheid": 1510990.39,
+      "Onderwijs": 1646446.27,
+      "Sport, cultuur en recreatie": 2940109.09,
+      "Infrastructuur, ruimte en milieu": 7105151.84,
+      "Overig": -607088.0,
+      "Overige eigen middelen": -2272558.93,
+      "Onroerendezaakbelasting": -3270730.28
+     },
+     "totaal": 22718320.94
+    },
+    "GM0335": {
+     "naam": "Montfoort",
+     "rij": 133,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2714277.57,
+      "Participatie": 1248043.19,
+      "Individuele voorzieningen Wmo": 2547054.72,
+      "Individuele voorzieningen Jeugd": 3508418.71,
+      "Bestuur en ondersteuning": 5095461.27,
+      "Orde en veiligheid": 1509038.82,
+      "Onderwijs": 1435433.35,
+      "Sport, cultuur en recreatie": 3075985.85,
+      "Infrastructuur, ruimte en milieu": 4625573.37,
+      "Overig": -24586.0,
+      "Overige eigen middelen": -2152779.74,
+      "Onroerendezaakbelasting": -2975797.58
+     },
+     "totaal": 20606123.52
+    },
+    "GM0356": {
+     "naam": "Nieuwegein",
+     "rij": 134,
+     "clusters": {
+      "Sociale basisvoorzieningen": 17330002.07,
+      "Participatie": 12131535.97,
+      "Individuele voorzieningen Wmo": 15225103.32,
+      "Individuele voorzieningen Jeugd": 23580559.49,
+      "Bestuur en ondersteuning": 21915536.13,
+      "Orde en veiligheid": 9589711.69,
+      "Onderwijs": 9860719.46,
+      "Sport, cultuur en recreatie": 18575282.98,
+      "Infrastructuur, ruimte en milieu": 16527673.46,
+      "Overig": 3717243.0,
+      "Overige eigen middelen": -10111836.26,
+      "Onroerendezaakbelasting": -16702563.89
+     },
+     "totaal": 121638967.43
+    },
+    "GM0569": {
+     "naam": "Nieuwkoop",
+     "rij": 219,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5716565.2,
+      "Participatie": 2790197.99,
+      "Individuele voorzieningen Wmo": 5703561.47,
+      "Individuele voorzieningen Jeugd": 7840215.1,
+      "Bestuur en ondersteuning": 9999267.36,
+      "Orde en veiligheid": 3138315.95,
+      "Onderwijs": 2979772.22,
+      "Sport, cultuur en recreatie": 6069853.94,
+      "Infrastructuur, ruimte en milieu": 11917838.88,
+      "Overig": -76352.0,
+      "Overige eigen middelen": -4553618.31,
+      "Onroerendezaakbelasting": -6795756.12
+     },
+     "totaal": 44729861.68
+    },
+    "GM0267": {
+     "naam": "Nijkerk",
+     "rij": 99,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9882614.26,
+      "Participatie": 5212754.02,
+      "Individuele voorzieningen Wmo": 9059344.64,
+      "Individuele voorzieningen Jeugd": 13754041.49,
+      "Bestuur en ondersteuning": 14900473.69,
+      "Orde en veiligheid": 4846159.08,
+      "Onderwijs": 6513413.3,
+      "Sport, cultuur en recreatie": 11792476.88,
+      "Infrastructuur, ruimte en milieu": 11817984.75,
+      "Overig": 1515187.0,
+      "Overige eigen middelen": -6951056.71,
+      "Onroerendezaakbelasting": -11069648.06
+     },
+     "totaal": 71273744.35
+    },
+    "GM0575": {
+     "naam": "Noordwijk",
+     "rij": 221,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9581130.77,
+      "Participatie": 5297969.73,
+      "Individuele voorzieningen Wmo": 9704889.57,
+      "Individuele voorzieningen Jeugd": 13089957.63,
+      "Bestuur en ondersteuning": 15504849.3,
+      "Orde en veiligheid": 5527497.69,
+      "Onderwijs": 5481638.05,
+      "Sport, cultuur en recreatie": 10224367.39,
+      "Infrastructuur, ruimte en milieu": 11574764.15,
+      "Overig": 3245187.0,
+      "Overige eigen middelen": -6982585.68,
+      "Onroerendezaakbelasting": -13523168.81
+     },
+     "totaal": 68726496.8
+    },
+    "GM0579": {
+     "naam": "Oegstgeest",
+     "rij": 222,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5693626.56,
+      "Participatie": 2927024.72,
+      "Individuele voorzieningen Wmo": 3714066.48,
+      "Individuele voorzieningen Jeugd": 4596112.29,
+      "Bestuur en ondersteuning": 8943566.33,
+      "Orde en veiligheid": 2987433.98,
+      "Onderwijs": 4509426.66,
+      "Sport, cultuur en recreatie": 5774940.26,
+      "Infrastructuur, ruimte en milieu": 5604790.34,
+      "Overig": 2989862.0,
+      "Overige eigen middelen": -3979141.88,
+      "Onroerendezaakbelasting": -6725666.93
+     },
+     "totaal": 37036040.81
+    },
+    "GM0589": {
+     "naam": "Oudewater",
+     "rij": 135,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1994228.07,
+      "Participatie": 966687.08,
+      "Individuele voorzieningen Wmo": 2107936.68,
+      "Individuele voorzieningen Jeugd": 2631162.89,
+      "Bestuur en ondersteuning": 3944701.8,
+      "Orde en veiligheid": 1112303.74,
+      "Onderwijs": 1017006.68,
+      "Sport, cultuur en recreatie": 2501236.0,
+      "Infrastructuur, ruimte en milieu": 4883376.48,
+      "Overig": -353277.0,
+      "Overige eigen middelen": -1581394.38,
+      "Onroerendezaakbelasting": -2130452.25
+     },
+     "totaal": 17093515.78
+    },
+    "GM0339": {
+     "naam": "Renswoude",
+     "rij": 136,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1077574.36,
+      "Participatie": 381720.89,
+      "Individuele voorzieningen Wmo": 632520.8,
+      "Individuele voorzieningen Jeugd": 1519357.64,
+      "Bestuur en ondersteuning": 2485130.58,
+      "Orde en veiligheid": 592004.72,
+      "Onderwijs": 658320.29,
+      "Sport, cultuur en recreatie": 1171663.8,
+      "Infrastructuur, ruimte en milieu": 2120196.3,
+      "Overig": 9428.0,
+      "Overige eigen middelen": -888220.63,
+      "Onroerendezaakbelasting": -1409079.67
+     },
+     "totaal": 8350617.08
+    },
+    "GM0340": {
+     "naam": "Rhenen",
+     "rij": 137,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4197052.14,
+      "Participatie": 2625853.83,
+      "Individuele voorzieningen Wmo": 4698390.7,
+      "Individuele voorzieningen Jeugd": 7002160.41,
+      "Bestuur en ondersteuning": 7135669.52,
+      "Orde en veiligheid": 2404912.63,
+      "Onderwijs": 2418687.44,
+      "Sport, cultuur en recreatie": 4638381.58,
+      "Infrastructuur, ruimte en milieu": 5634547.05,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3141924.0,
+      "Onroerendezaakbelasting": -4034966.31
+     },
+     "totaal": 33578765.0
+    },
+    "GM0279": {
+     "naam": "Scherpenzeel",
+     "rij": 110,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2058998.87,
+      "Participatie": 909819.48,
+      "Individuele voorzieningen Wmo": 1954564.13,
+      "Individuele voorzieningen Jeugd": 2873091.12,
+      "Bestuur en ondersteuning": 3984678.75,
+      "Orde en veiligheid": 1064377.87,
+      "Onderwijs": 1090195.25,
+      "Sport, cultuur en recreatie": 2247381.7,
+      "Infrastructuur, ruimte en milieu": 2847166.62,
+      "Overig": 759671.0,
+      "Overige eigen middelen": -1605195.66,
+      "Onroerendezaakbelasting": -1958343.0
+     },
+     "totaal": 16226406.13
+    },
+    "GM0342": {
+     "naam": "Soest",
+     "rij": 138,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11172970.35,
+      "Participatie": 6329290.84,
+      "Individuele voorzieningen Wmo": 11176839.46,
+      "Individuele voorzieningen Jeugd": 14203987.26,
+      "Bestuur en ondersteuning": 15961835.13,
+      "Orde en veiligheid": 6127776.01,
+      "Onderwijs": 6115102.45,
+      "Sport, cultuur en recreatie": 12014432.49,
+      "Infrastructuur, ruimte en milieu": 10705154.65,
+      "Overig": 2256767.0,
+      "Overige eigen middelen": -7331877.24,
+      "Onroerendezaakbelasting": -11563889.13
+     },
+     "totaal": 77168389.27
+    },
+    "GM1904": {
+     "naam": "Stichtse Vecht",
+     "rij": 139,
+     "clusters": {
+      "Sociale basisvoorzieningen": 14393593.0,
+      "Participatie": 7352213.84,
+      "Individuele voorzieningen Wmo": 12742551.25,
+      "Individuele voorzieningen Jeugd": 18833030.19,
+      "Bestuur en ondersteuning": 21746067.4,
+      "Orde en veiligheid": 8225551.22,
+      "Onderwijs": 8545135.16,
+      "Sport, cultuur en recreatie": 14974900.99,
+      "Infrastructuur, ruimte en milieu": 19412589.39,
+      "Overig": 1278265.0,
+      "Overige eigen middelen": -10165157.32,
+      "Onroerendezaakbelasting": -15226518.8
+     },
+     "totaal": 102112221.32
+    },
+    "GM1525": {
+     "naam": "Teylingen",
+     "rij": 231,
+     "clusters": {
+      "Sociale basisvoorzieningen": 8374708.91,
+      "Participatie": 3566318.24,
+      "Individuele voorzieningen Wmo": 6756482.29,
+      "Individuele voorzieningen Jeugd": 9627140.39,
+      "Bestuur en ondersteuning": 13007857.04,
+      "Orde en veiligheid": 4274567.28,
+      "Onderwijs": 4589364.14,
+      "Sport, cultuur en recreatie": 9229423.61,
+      "Infrastructuur, ruimte en milieu": 10062946.72,
+      "Overig": 1260993.0,
+      "Overige eigen middelen": -5951866.45,
+      "Onroerendezaakbelasting": -9484447.07
+     },
+     "totaal": 55313488.1
+    },
+    "GM0344": {
+     "naam": "Utrecht",
+     "rij": 140,
+     "clusters": {
+      "Sociale basisvoorzieningen": 123373402.99,
+      "Participatie": 84549958.51,
+      "Individuele voorzieningen Wmo": 88451223.96,
+      "Individuele voorzieningen Jeugd": 132841614.76,
+      "Bestuur en ondersteuning": 121423185.74,
+      "Orde en veiligheid": 65533672.79,
+      "Onderwijs": 62863153.03,
+      "Sport, cultuur en recreatie": 157609980.59,
+      "Infrastructuur, ruimte en milieu": 101862090.23,
+      "Overig": 13732159.0,
+      "Overige eigen middelen": -56867603.37,
+      "Onroerendezaakbelasting": -110075260.12
+     },
+     "totaal": 785297578.11
+    },
+    "GM1581": {
+     "naam": "Utrechtse Heuvelrug",
+     "rij": 141,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10772962.43,
+      "Participatie": 6144429.16,
+      "Individuele voorzieningen Wmo": 12101733.95,
+      "Individuele voorzieningen Jeugd": 12644636.38,
+      "Bestuur en ondersteuning": 17081383.42,
+      "Orde en veiligheid": 6003140.42,
+      "Onderwijs": 6402192.36,
+      "Sport, cultuur en recreatie": 11831781.87,
+      "Infrastructuur, ruimte en milieu": 12394772.74,
+      "Overig": 5260393.0,
+      "Overige eigen middelen": -7793993.08,
+      "Onroerendezaakbelasting": -12914553.59
+     },
+     "totaal": 79928879.06
+    },
+    "GM0345": {
+     "naam": "Veenendaal",
+     "rij": 142,
+     "clusters": {
+      "Sociale basisvoorzieningen": 18393105.09,
+      "Participatie": 11603752.34,
+      "Individuele voorzieningen Wmo": 16569776.12,
+      "Individuele voorzieningen Jeugd": 28253269.6,
+      "Bestuur en ondersteuning": 22642537.18,
+      "Orde en veiligheid": 9083970.19,
+      "Onderwijs": 11383331.97,
+      "Sport, cultuur en recreatie": 21983609.17,
+      "Infrastructuur, ruimte en milieu": 16103960.64,
+      "Overig": 1045237.0,
+      "Overige eigen middelen": -10590798.46,
+      "Onroerendezaakbelasting": -15106208.25
+     },
+     "totaal": 131365542.58
+    },
+    "GM1961": {
+     "naam": "Vijfheerenlanden",
+     "rij": 143,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13149471.07,
+      "Participatie": 7919053.6,
+      "Individuele voorzieningen Wmo": 12670681.32,
+      "Individuele voorzieningen Jeugd": 19684488.26,
+      "Bestuur en ondersteuning": 19708505.37,
+      "Orde en veiligheid": 7271806.36,
+      "Onderwijs": 8003252.04,
+      "Sport, cultuur en recreatie": 14324262.52,
+      "Infrastructuur, ruimte en milieu": 18281224.75,
+      "Overig": 3648777.0,
+      "Overige eigen middelen": -9281264.2,
+      "Onroerendezaakbelasting": -13047411.34
+     },
+     "totaal": 102332846.75
+    },
+    "GM0626": {
+     "naam": "Voorschoten",
+     "rij": 234,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5682525.87,
+      "Participatie": 2835973.54,
+      "Individuele voorzieningen Wmo": 5192080.3,
+      "Individuele voorzieningen Jeugd": 5960044.09,
+      "Bestuur en ondersteuning": 8968684.36,
+      "Orde en veiligheid": 3118609.32,
+      "Onderwijs": 2527115.26,
+      "Sport, cultuur en recreatie": 5690732.43,
+      "Infrastructuur, ruimte en milieu": 6145348.77,
+      "Overig": 3394861.0,
+      "Overige eigen middelen": -3966623.02,
+      "Onroerendezaakbelasting": -5704293.28
+     },
+     "totaal": 39845058.65
+    },
+    "GM0289": {
+     "naam": "Wageningen",
+     "rij": 113,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10801517.28,
+      "Participatie": 6288602.4,
+      "Individuele voorzieningen Wmo": 9518098.44,
+      "Individuele voorzieningen Jeugd": 12265107.34,
+      "Bestuur en ondersteuning": 14165250.14,
+      "Orde en veiligheid": 5727247.63,
+      "Onderwijs": 4713477.02,
+      "Sport, cultuur en recreatie": 12378996.94,
+      "Infrastructuur, ruimte en milieu": 9328157.92,
+      "Overig": -1214431.0,
+      "Overige eigen middelen": -6330523.24,
+      "Onroerendezaakbelasting": -9380900.34
+     },
+     "totaal": 68260600.53
+    },
+    "GM0352": {
+     "naam": "Wijk bij Duurstede",
+     "rij": 144,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5020749.05,
+      "Participatie": 2621033.04,
+      "Individuele voorzieningen Wmo": 4058755.24,
+      "Individuele voorzieningen Jeugd": 6585119.41,
+      "Bestuur en ondersteuning": 8343859.45,
+      "Orde en veiligheid": 2724909.94,
+      "Onderwijs": 2690197.36,
+      "Sport, cultuur en recreatie": 5907497.7,
+      "Infrastructuur, ruimte en milieu": 6026402.1,
+      "Overig": 1726359.0,
+      "Overige eigen middelen": -3708518.19,
+      "Onroerendezaakbelasting": -4700214.49
+     },
+     "totaal": 37296149.61
+    },
+    "GM0632": {
+     "naam": "Woerden",
+     "rij": 145,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11912245.58,
+      "Participatie": 6356876.94,
+      "Individuele voorzieningen Wmo": 9887107.98,
+      "Individuele voorzieningen Jeugd": 14755367.83,
+      "Bestuur en ondersteuning": 17659647.1,
+      "Orde en veiligheid": 6403891.71,
+      "Onderwijs": 8201353.66,
+      "Sport, cultuur en recreatie": 13420185.17,
+      "Infrastructuur, ruimte en milieu": 19816558.78,
+      "Overig": 3135679.0,
+      "Overige eigen middelen": -8229061.99,
+      "Onroerendezaakbelasting": -11907914.71
+     },
+     "totaal": 91411937.03
+    },
+    "GM0351": {
+     "naam": "Woudenberg",
+     "rij": 146,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2947124.02,
+      "Participatie": 1197214.85,
+      "Individuele voorzieningen Wmo": 2278801.73,
+      "Individuele voorzieningen Jeugd": 3849836.01,
+      "Bestuur en ondersteuning": 5210410.89,
+      "Orde en veiligheid": 1490867.99,
+      "Onderwijs": 1613720.52,
+      "Sport, cultuur en recreatie": 3185002.11,
+      "Infrastructuur, ruimte en milieu": 3655016.53,
+      "Overig": 1468454.0,
+      "Overige eigen middelen": -2219083.32,
+      "Onroerendezaakbelasting": -2933452.94
+     },
+     "totaal": 21743912.39
+    },
+    "GM0355": {
+     "naam": "Zeist",
+     "rij": 147,
+     "clusters": {
+      "Sociale basisvoorzieningen": 16647777.88,
+      "Participatie": 11589234.02,
+      "Individuele voorzieningen Wmo": 15922214.68,
+      "Individuele voorzieningen Jeugd": 22451838.43,
+      "Bestuur en ondersteuning": 22309999.39,
+      "Orde en veiligheid": 9152756.95,
+      "Onderwijs": 12702267.9,
+      "Sport, cultuur en recreatie": 18531642.78,
+      "Infrastructuur, ruimte en milieu": 13706906.5,
+      "Overig": 7469432.0,
+      "Overige eigen middelen": -10297764.47,
+      "Onroerendezaakbelasting": -18324274.43
+     },
+     "totaal": 121862031.63
+    },
+    "GM0638": {
+     "naam": "Zoeterwoude",
+     "rij": 239,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1879284.32,
+      "Participatie": 682441.86,
+      "Individuele voorzieningen Wmo": 1511378.73,
+      "Individuele voorzieningen Jeugd": 1879684.99,
+      "Bestuur en ondersteuning": 3715202.94,
+      "Orde en veiligheid": 1112189.43,
+      "Onderwijs": 868060.36,
+      "Sport, cultuur en recreatie": 1860201.6,
+      "Infrastructuur, ruimte en milieu": 4330507.93,
+      "Overig": 1522458.0,
+      "Overige eigen middelen": -1459451.44,
+      "Onroerendezaakbelasting": -2672190.85
+     },
+     "totaal": 15229767.88
+    }
+   }
+  },
+  "2024": {
+   "circulaire": "septembercirculaire-2024",
+   "naam": "Septembercirculaire gemeentefonds 2024",
+   "uitgegeven": "2024-09-17",
+   "circulaire_pagina": "https://www.rijksoverheid.nl/documenten/2024/09/17/septembercirculaire-gemeentefonds-2024",
+   "pagina": "https://www.rijksoverheid.nl/documenten/2024/09/17/rekenmodel-septembercirculaire-2024",
+   "titel": "Rekenmodel septembercirculaire 2024 – uitkeringsjaar 2024",
+   "gepubliceerd": "2024-09-13T09:43:00.000Z",
+   "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2024/09/17/rekenmodel-septembercirculaire-2024/rekenmodel+GF+septembercirculaire+2024.ods",
+   "sha256": "f4db5e6c7638abfb8bca359aceaa9ff8402948475faf7858994040ce526a7ed5",
+   "blad": "AU per cluster 2024",
+   "gemeenten": {
+    "GM0484": {
+     "naam": "Alphen aan den Rijn",
+     "rij": 194,
+     "clusters": {
+      "Sociale basisvoorzieningen": 30518970.53,
+      "Participatie": 17918355.83,
+      "Individuele voorzieningen Wmo": 27525607.28,
+      "Individuele voorzieningen Jeugd": 41111825.7,
+      "Bestuur en ondersteuning": 40806093.98,
+      "Orde en veiligheid": 16552483.71,
+      "Onderwijs": 17749545.46,
+      "Sport, cultuur en recreatie": 34539510.38,
+      "Infrastructuur, ruimte en milieu": 39961057.45,
+      "Overig": 42407.0,
+      "Overige eigen middelen": -19245745.27,
+      "Onroerendezaakbelasting": -27723314.25
+     },
+     "totaal": 219756797.8
+    },
+    "GM0307": {
+     "naam": "Amersfoort",
+     "rij": 122,
+     "clusters": {
+      "Sociale basisvoorzieningen": 50170316.12,
+      "Participatie": 33983052.59,
+      "Individuele voorzieningen Wmo": 37835367.53,
+      "Individuele voorzieningen Jeugd": 64839276.19,
+      "Bestuur en ondersteuning": 57352457.5,
+      "Orde en veiligheid": 25724380.78,
+      "Onderwijs": 31223310.12,
+      "Sport, cultuur en recreatie": 63379079.05,
+      "Infrastructuur, ruimte en milieu": 39488611.12,
+      "Overig": 1299316.0,
+      "Overige eigen middelen": -27094639.84,
+      "Onroerendezaakbelasting": -42075540.8
+     },
+     "totaal": 336124986.37
+    },
+    "GM0308": {
+     "naam": "Baarn",
+     "rij": 123,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6092216.51,
+      "Participatie": 3823041.67,
+      "Individuele voorzieningen Wmo": 7015455.22,
+      "Individuele voorzieningen Jeugd": 7961067.5,
+      "Bestuur en ondersteuning": 9690526.59,
+      "Orde en veiligheid": 3601890.22,
+      "Onderwijs": 3373909.94,
+      "Sport, cultuur en recreatie": 6362917.9,
+      "Infrastructuur, ruimte en milieu": 7011057.43,
+      "Overig": 3155479.0,
+      "Overige eigen middelen": -4195976.25,
+      "Onroerendezaakbelasting": -6852118.01
+     },
+     "totaal": 47039467.72
+    },
+    "GM0203": {
+     "naam": "Barneveld",
+     "rij": 74,
+     "clusters": {
+      "Sociale basisvoorzieningen": 14821650.81,
+      "Participatie": 7299635.88,
+      "Individuele voorzieningen Wmo": 12913266.7,
+      "Individuele voorzieningen Jeugd": 21581960.12,
+      "Bestuur en ondersteuning": 22443707.62,
+      "Orde en veiligheid": 7826687.39,
+      "Onderwijs": 12530469.21,
+      "Sport, cultuur en recreatie": 17552086.96,
+      "Infrastructuur, ruimte en milieu": 20669217.45,
+      "Overig": 0.0,
+      "Overige eigen middelen": -10478138.65,
+      "Onroerendezaakbelasting": -18157685.16
+     },
+     "totaal": 109002858.33
+    },
+    "GM0312": {
+     "naam": "Bunnik",
+     "rij": 124,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3388022.43,
+      "Participatie": 1426355.28,
+      "Individuele voorzieningen Wmo": 2741472.45,
+      "Individuele voorzieningen Jeugd": 3299410.51,
+      "Bestuur en ondersteuning": 6285893.09,
+      "Orde en veiligheid": 1972800.19,
+      "Onderwijs": 1676099.91,
+      "Sport, cultuur en recreatie": 3495636.83,
+      "Infrastructuur, ruimte en milieu": 4449839.66,
+      "Overig": 1057607.0,
+      "Overige eigen middelen": -2696540.41,
+      "Onroerendezaakbelasting": -4279485.92
+     },
+     "totaal": 22817111.02
+    },
+    "GM0313": {
+     "naam": "Bunschoten",
+     "rij": 125,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5125435.71,
+      "Participatie": 2271625.16,
+      "Individuele voorzieningen Wmo": 4318283.02,
+      "Individuele voorzieningen Jeugd": 7202482.63,
+      "Bestuur en ondersteuning": 8480430.05,
+      "Orde en veiligheid": 2586576.61,
+      "Onderwijs": 2923028.0,
+      "Sport, cultuur en recreatie": 5731117.22,
+      "Infrastructuur, ruimte en milieu": 6147699.18,
+      "Overig": 287828.0,
+      "Overige eigen middelen": -3786506.55,
+      "Onroerendezaakbelasting": -5725292.05
+     },
+     "totaal": 35562706.98
+    },
+    "GM0310": {
+     "naam": "De Bilt",
+     "rij": 126,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10415976.12,
+      "Participatie": 6007667.67,
+      "Individuele voorzieningen Wmo": 11183212.2,
+      "Individuele voorzieningen Jeugd": 13557533.73,
+      "Bestuur en ondersteuning": 16056758.93,
+      "Orde en veiligheid": 6071962.28,
+      "Onderwijs": 7199517.38,
+      "Sport, cultuur en recreatie": 10975349.8,
+      "Infrastructuur, ruimte en milieu": 11478917.97,
+      "Overig": 1132782.0,
+      "Overige eigen middelen": -7318559.33,
+      "Onroerendezaakbelasting": -12809210.06
+     },
+     "totaal": 73951908.69
+    },
+    "GM0736": {
+     "naam": "De Ronde Venen",
+     "rij": 127,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10369445.34,
+      "Participatie": 4790791.7,
+      "Individuele voorzieningen Wmo": 9884333.5,
+      "Individuele voorzieningen Jeugd": 12955507.79,
+      "Bestuur en ondersteuning": 16576217.38,
+      "Orde en veiligheid": 6065886.68,
+      "Onderwijs": 5590454.12,
+      "Sport, cultuur en recreatie": 10569954.43,
+      "Infrastructuur, ruimte en milieu": 19521606.18,
+      "Overig": -973280.0,
+      "Overige eigen middelen": -7669270.29,
+      "Onroerendezaakbelasting": -12854778.9
+     },
+     "totaal": 74826867.92
+    },
+    "GM0228": {
+     "naam": "Ede",
+     "rij": 86,
+     "clusters": {
+      "Sociale basisvoorzieningen": 33674368.48,
+      "Participatie": 19314496.28,
+      "Individuele voorzieningen Wmo": 31791636.19,
+      "Individuele voorzieningen Jeugd": 48129390.17,
+      "Bestuur en ondersteuning": 43653099.98,
+      "Orde en veiligheid": 16648853.25,
+      "Onderwijs": 19799926.51,
+      "Sport, cultuur en recreatie": 41709674.37,
+      "Infrastructuur, ruimte en milieu": 34861257.5,
+      "Overig": 0.0,
+      "Overige eigen middelen": -20679726.22,
+      "Onroerendezaakbelasting": -32163152.78
+     },
+     "totaal": 236739823.73
+    },
+    "GM0317": {
+     "naam": "Eemnes",
+     "rij": 128,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2142046.25,
+      "Participatie": 915657.74,
+      "Individuele voorzieningen Wmo": 1674442.9,
+      "Individuele voorzieningen Jeugd": 2565513.56,
+      "Bestuur en ondersteuning": 4130825.75,
+      "Orde en veiligheid": 1253781.04,
+      "Onderwijs": 1074073.24,
+      "Sport, cultuur en recreatie": 2191317.59,
+      "Infrastructuur, ruimte en milieu": 3177548.94,
+      "Overig": 752954.0,
+      "Overige eigen middelen": -1633024.07,
+      "Onroerendezaakbelasting": -2709410.69
+     },
+     "totaal": 15535726.25
+    },
+    "GM0534": {
+     "naam": "Hillegom",
+     "rij": 205,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5289910.98,
+      "Participatie": 3106628.97,
+      "Individuele voorzieningen Wmo": 5409365.84,
+      "Individuele voorzieningen Jeugd": 8265610.8,
+      "Bestuur en ondersteuning": 8713271.64,
+      "Orde en veiligheid": 2978346.48,
+      "Onderwijs": 2842309.44,
+      "Sport, cultuur en recreatie": 5611125.63,
+      "Infrastructuur, ruimte en milieu": 7561904.34,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3820489.52,
+      "Onroerendezaakbelasting": -5590382.4
+     },
+     "totaal": 40367602.2
+    },
+    "GM0321": {
+     "naam": "Houten",
+     "rij": 129,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12924094.13,
+      "Participatie": 5739044.51,
+      "Individuele voorzieningen Wmo": 7312372.82,
+      "Individuele voorzieningen Jeugd": 14309744.48,
+      "Bestuur en ondersteuning": 18291631.57,
+      "Orde en veiligheid": 6415009.51,
+      "Onderwijs": 7475424.13,
+      "Sport, cultuur en recreatie": 14850274.12,
+      "Infrastructuur, ruimte en milieu": 13817119.09,
+      "Overig": 4060380.0,
+      "Overige eigen middelen": -8511981.02,
+      "Onroerendezaakbelasting": -13567752.78
+     },
+     "totaal": 83115360.56
+    },
+    "GM0353": {
+     "naam": "IJsselstein",
+     "rij": 130,
+     "clusters": {
+      "Sociale basisvoorzieningen": 8551665.66,
+      "Participatie": 5142364.58,
+      "Individuele voorzieningen Wmo": 6881876.74,
+      "Individuele voorzieningen Jeugd": 10391737.36,
+      "Bestuur en ondersteuning": 12363571.09,
+      "Orde en veiligheid": 4738122.42,
+      "Onderwijs": 4581929.52,
+      "Sport, cultuur en recreatie": 9184226.58,
+      "Infrastructuur, ruimte en milieu": 8809118.57,
+      "Overig": 3187555.0,
+      "Overige eigen middelen": -5594802.4,
+      "Onroerendezaakbelasting": -7291706.16
+     },
+     "totaal": 60945658.97
+    },
+    "GM1884": {
+     "naam": "Kaag en Braassem",
+     "rij": 207,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6379330.05,
+      "Participatie": 3418459.25,
+      "Individuele voorzieningen Wmo": 6328328.42,
+      "Individuele voorzieningen Jeugd": 8739746.65,
+      "Bestuur en ondersteuning": 10871438.35,
+      "Orde en veiligheid": 3873564.21,
+      "Onderwijs": 3057581.81,
+      "Sport, cultuur en recreatie": 6715000.91,
+      "Infrastructuur, ruimte en milieu": 11661280.53,
+      "Overig": -1419382.0,
+      "Overige eigen middelen": -4882834.04,
+      "Onroerendezaakbelasting": -7335565.63
+     },
+     "totaal": 47406948.51
+    },
+    "GM0537": {
+     "naam": "Katwijk",
+     "rij": 208,
+     "clusters": {
+      "Sociale basisvoorzieningen": 17140204.68,
+      "Participatie": 9920379.85,
+      "Individuele voorzieningen Wmo": 16194651.71,
+      "Individuele voorzieningen Jeugd": 25596013.65,
+      "Bestuur en ondersteuning": 23870397.84,
+      "Orde en veiligheid": 8251432.15,
+      "Onderwijs": 9967377.84,
+      "Sport, cultuur en recreatie": 20475803.12,
+      "Infrastructuur, ruimte en milieu": 16001266.11,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11210362.87,
+      "Onroerendezaakbelasting": -15287587.42
+     },
+     "totaal": 120919576.64
+    },
+    "GM0546": {
+     "naam": "Leiden",
+     "rij": 212,
+     "clusters": {
+      "Sociale basisvoorzieningen": 42462516.54,
+      "Participatie": 30619168.15,
+      "Individuele voorzieningen Wmo": 34039003.82,
+      "Individuele voorzieningen Jeugd": 47191181.95,
+      "Bestuur en ondersteuning": 48074153.46,
+      "Orde en veiligheid": 24884085.79,
+      "Onderwijs": 21869157.93,
+      "Sport, cultuur en recreatie": 51762352.85,
+      "Infrastructuur, ruimte en milieu": 49699812.94,
+      "Overig": 0.0,
+      "Overige eigen middelen": -21780573.61,
+      "Onroerendezaakbelasting": -36956727.01
+     },
+     "totaal": 291864132.81
+    },
+    "GM0547": {
+     "naam": "Leiderdorp",
+     "rij": 213,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7119710.05,
+      "Participatie": 3830597.27,
+      "Individuele voorzieningen Wmo": 6744702.2,
+      "Individuele voorzieningen Jeugd": 8006633.85,
+      "Bestuur en ondersteuning": 10522445.43,
+      "Orde en veiligheid": 4189868.42,
+      "Onderwijs": 3794864.76,
+      "Sport, cultuur en recreatie": 6827605.18,
+      "Infrastructuur, ruimte en milieu": 8798994.91,
+      "Overig": 1654467.0,
+      "Overige eigen middelen": -4643111.8,
+      "Onroerendezaakbelasting": -6587406.82
+     },
+     "totaal": 50259370.45
+    },
+    "GM0327": {
+     "naam": "Leusden",
+     "rij": 131,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7419577.35,
+      "Participatie": 3519517.26,
+      "Individuele voorzieningen Wmo": 6701028.29,
+      "Individuele voorzieningen Jeugd": 8731623.73,
+      "Bestuur en ondersteuning": 11705507.08,
+      "Orde en veiligheid": 3830922.24,
+      "Onderwijs": 3409917.58,
+      "Sport, cultuur en recreatie": 8340491.92,
+      "Infrastructuur, ruimte en milieu": 7510654.62,
+      "Overig": 1594251.0,
+      "Overige eigen middelen": -5303519.79,
+      "Onroerendezaakbelasting": -7919932.21
+     },
+     "totaal": 49540039.07
+    },
+    "GM0553": {
+     "naam": "Lisse",
+     "rij": 215,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5368123.07,
+      "Participatie": 3025886.02,
+      "Individuele voorzieningen Wmo": 6309311.15,
+      "Individuele voorzieningen Jeugd": 8890068.53,
+      "Bestuur en ondersteuning": 8930778.97,
+      "Orde en veiligheid": 3117290.99,
+      "Onderwijs": 3411573.44,
+      "Sport, cultuur en recreatie": 5728278.18,
+      "Infrastructuur, ruimte en milieu": 7082023.8,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3925116.9,
+      "Onroerendezaakbelasting": -6324766.67
+     },
+     "totaal": 41613450.59
+    },
+    "GM0331": {
+     "naam": "Lopik",
+     "rij": 132,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3101821.82,
+      "Participatie": 1636873.26,
+      "Individuele voorzieningen Wmo": 2884177.06,
+      "Individuele voorzieningen Jeugd": 4198201.68,
+      "Bestuur en ondersteuning": 5772851.62,
+      "Orde en veiligheid": 1680250.92,
+      "Onderwijs": 1790369.97,
+      "Sport, cultuur en recreatie": 3190098.5,
+      "Infrastructuur, ruimte en milieu": 7754780.19,
+      "Overig": -390248.0,
+      "Overige eigen middelen": -2464853.55,
+      "Onroerendezaakbelasting": -3458004.3
+     },
+     "totaal": 25696319.16
+    },
+    "GM0335": {
+     "naam": "Montfoort",
+     "rij": 133,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2923450.39,
+      "Participatie": 1304575.17,
+      "Individuele voorzieningen Wmo": 2789937.04,
+      "Individuele voorzieningen Jeugd": 3786074.11,
+      "Bestuur en ondersteuning": 5508231.31,
+      "Orde en veiligheid": 1661783.99,
+      "Onderwijs": 1531485.14,
+      "Sport, cultuur en recreatie": 3315646.15,
+      "Infrastructuur, ruimte en milieu": 5061384.19,
+      "Overig": 0.0,
+      "Overige eigen middelen": -2321555.9,
+      "Onroerendezaakbelasting": -3283847.58
+     },
+     "totaal": 22277164.01
+    },
+    "GM0356": {
+     "naam": "Nieuwegein",
+     "rij": 134,
+     "clusters": {
+      "Sociale basisvoorzieningen": 18977724.86,
+      "Participatie": 13047762.45,
+      "Individuele voorzieningen Wmo": 17216794.42,
+      "Individuele voorzieningen Jeugd": 26871164.34,
+      "Bestuur en ondersteuning": 23956811.34,
+      "Orde en veiligheid": 10769862.02,
+      "Onderwijs": 10875278.17,
+      "Sport, cultuur en recreatie": 20246081.34,
+      "Infrastructuur, ruimte en milieu": 18068026.2,
+      "Overig": 2759253.0,
+      "Overige eigen middelen": -11043796.09,
+      "Onroerendezaakbelasting": -18027783.19
+     },
+     "totaal": 133717178.88
+    },
+    "GM0569": {
+     "naam": "Nieuwkoop",
+     "rij": 219,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6175399.4,
+      "Participatie": 3048541.23,
+      "Individuele voorzieningen Wmo": 6492043.6,
+      "Individuele voorzieningen Jeugd": 8889818.61,
+      "Bestuur en ondersteuning": 10864954.01,
+      "Orde en veiligheid": 3478127.29,
+      "Onderwijs": 3253111.99,
+      "Sport, cultuur en recreatie": 6579748.15,
+      "Infrastructuur, ruimte en milieu": 12974722.42,
+      "Overig": 0.0,
+      "Overige eigen middelen": -4938579.5,
+      "Onroerendezaakbelasting": -7489465.84
+     },
+     "totaal": 49328421.36
+    },
+    "GM0267": {
+     "naam": "Nijkerk",
+     "rij": 99,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10777263.47,
+      "Participatie": 5611661.46,
+      "Individuele voorzieningen Wmo": 9904139.42,
+      "Individuele voorzieningen Jeugd": 15755270.64,
+      "Bestuur en ondersteuning": 16306794.73,
+      "Orde en veiligheid": 5428340.17,
+      "Onderwijs": 7087920.41,
+      "Sport, cultuur en recreatie": 12911758.79,
+      "Infrastructuur, ruimte en milieu": 13072592.65,
+      "Overig": 861187.0,
+      "Overige eigen middelen": -7593603.77,
+      "Onroerendezaakbelasting": -12267800.85
+     },
+     "totaal": 77855524.12
+    },
+    "GM0575": {
+     "naam": "Noordwijk",
+     "rij": 221,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10479132.31,
+      "Participatie": 5728692.06,
+      "Individuele voorzieningen Wmo": 10930156.87,
+      "Individuele voorzieningen Jeugd": 14662651.7,
+      "Bestuur en ondersteuning": 17025584.6,
+      "Orde en veiligheid": 6168373.6,
+      "Onderwijs": 6103609.66,
+      "Sport, cultuur en recreatie": 11204547.12,
+      "Infrastructuur, ruimte en milieu": 12626339.92,
+      "Overig": 2584257.0,
+      "Overige eigen middelen": -7656045.39,
+      "Onroerendezaakbelasting": -14496523.11
+     },
+     "totaal": 75360776.36
+    },
+    "GM0579": {
+     "naam": "Oegstgeest",
+     "rij": 222,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6198168.05,
+      "Participatie": 3211617.07,
+      "Individuele voorzieningen Wmo": 4197160.7,
+      "Individuele voorzieningen Jeugd": 5030418.39,
+      "Bestuur en ondersteuning": 9770097.93,
+      "Orde en veiligheid": 3306833.07,
+      "Onderwijs": 5095381.43,
+      "Sport, cultuur en recreatie": 6298872.75,
+      "Infrastructuur, ruimte en milieu": 6111759.2,
+      "Overig": 2613902.0,
+      "Overige eigen middelen": -4343793.8,
+      "Onroerendezaakbelasting": -7413281.33
+     },
+     "totaal": 40077135.48
+    },
+    "GM0589": {
+     "naam": "Oudewater",
+     "rij": 135,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2152977.39,
+      "Participatie": 1120933.79,
+      "Individuele voorzieningen Wmo": 2526445.82,
+      "Individuele voorzieningen Jeugd": 3229542.18,
+      "Bestuur en ondersteuning": 4283562.01,
+      "Orde en veiligheid": 1249724.86,
+      "Onderwijs": 1123129.26,
+      "Sport, cultuur en recreatie": 2704578.89,
+      "Infrastructuur, ruimte en milieu": 5342156.36,
+      "Overig": -201207.0,
+      "Overige eigen middelen": -1711369.05,
+      "Onroerendezaakbelasting": -2287579.95
+     },
+     "totaal": 19532894.55
+    },
+    "GM0339": {
+     "naam": "Renswoude",
+     "rij": 136,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1165319.48,
+      "Participatie": 431047.53,
+      "Individuele voorzieningen Wmo": 761495.7,
+      "Individuele voorzieningen Jeugd": 1654449.09,
+      "Bestuur en ondersteuning": 2697342.79,
+      "Orde en veiligheid": 651422.21,
+      "Onderwijs": 716327.47,
+      "Sport, cultuur en recreatie": 1269167.29,
+      "Infrastructuur, ruimte en milieu": 2323681.99,
+      "Overig": 0.0,
+      "Overige eigen middelen": -963074.06,
+      "Onroerendezaakbelasting": -1563971.22
+     },
+     "totaal": 9143208.26
+    },
+    "GM0340": {
+     "naam": "Rhenen",
+     "rij": 137,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4558539.8,
+      "Participatie": 3024212.97,
+      "Individuele voorzieningen Wmo": 5306370.36,
+      "Individuele voorzieningen Jeugd": 8066902.92,
+      "Bestuur en ondersteuning": 7714007.82,
+      "Orde en veiligheid": 2533650.2,
+      "Onderwijs": 2600302.58,
+      "Sport, cultuur en recreatie": 5147751.85,
+      "Infrastructuur, ruimte en milieu": 5903151.0,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3387415.89,
+      "Onroerendezaakbelasting": -4484597.74
+     },
+     "totaal": 36982875.86
+    },
+    "GM0279": {
+     "naam": "Scherpenzeel",
+     "rij": 110,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2207244.62,
+      "Participatie": 1017973.34,
+      "Individuele voorzieningen Wmo": 2278242.23,
+      "Individuele voorzieningen Jeugd": 3492985.99,
+      "Bestuur en ondersteuning": 4305495.8,
+      "Orde en veiligheid": 1180355.17,
+      "Onderwijs": 1212843.31,
+      "Sport, cultuur en recreatie": 2418267.92,
+      "Infrastructuur, ruimte en milieu": 3108169.47,
+      "Overig": 607751.0,
+      "Overige eigen middelen": -1731457.5,
+      "Onroerendezaakbelasting": -2211042.41
+     },
+     "totaal": 17886828.93
+    },
+    "GM0342": {
+     "naam": "Soest",
+     "rij": 138,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12126807.13,
+      "Participatie": 6833379.37,
+      "Individuele voorzieningen Wmo": 12636002.25,
+      "Individuele voorzieningen Jeugd": 15475255.08,
+      "Bestuur en ondersteuning": 17394119.3,
+      "Orde en veiligheid": 6773559.07,
+      "Onderwijs": 6643302.76,
+      "Sport, cultuur en recreatie": 13049310.7,
+      "Infrastructuur, ruimte en milieu": 11613217.21,
+      "Overig": 1553177.0,
+      "Overige eigen middelen": -7982147.99,
+      "Onroerendezaakbelasting": -12774755.5
+     },
+     "totaal": 83341226.39
+    },
+    "GM1904": {
+     "naam": "Stichtse Vecht",
+     "rij": 139,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15629980.72,
+      "Participatie": 7872981.9,
+      "Individuele voorzieningen Wmo": 14436012.62,
+      "Individuele voorzieningen Jeugd": 20879702.82,
+      "Bestuur en ondersteuning": 23634317.0,
+      "Orde en veiligheid": 9133803.39,
+      "Onderwijs": 9323124.89,
+      "Sport, cultuur en recreatie": 16233339.72,
+      "Infrastructuur, ruimte en milieu": 21386353.71,
+      "Overig": 301645.0,
+      "Overige eigen middelen": -11028227.54,
+      "Onroerendezaakbelasting": -15855088.9
+     },
+     "totaal": 111947945.34
+    },
+    "GM1525": {
+     "naam": "Teylingen",
+     "rij": 231,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9046338.07,
+      "Participatie": 4050050.33,
+      "Individuele voorzieningen Wmo": 7691523.25,
+      "Individuele voorzieningen Jeugd": 11178531.36,
+      "Bestuur en ondersteuning": 14104343.92,
+      "Orde en veiligheid": 4750024.71,
+      "Onderwijs": 5048510.97,
+      "Sport, cultuur en recreatie": 9973493.4,
+      "Infrastructuur, ruimte en milieu": 11034680.23,
+      "Overig": 694128.0,
+      "Overige eigen middelen": -6440024.19,
+      "Onroerendezaakbelasting": -10253291.2
+     },
+     "totaal": 60878308.85
+    },
+    "GM0344": {
+     "naam": "Utrecht",
+     "rij": 140,
+     "clusters": {
+      "Sociale basisvoorzieningen": 135487011.18,
+      "Participatie": 89384503.03,
+      "Individuele voorzieningen Wmo": 96843836.01,
+      "Individuele voorzieningen Jeugd": 145164380.84,
+      "Bestuur en ondersteuning": 133765169.49,
+      "Orde en veiligheid": 72256793.37,
+      "Onderwijs": 68147712.64,
+      "Sport, cultuur en recreatie": 173427698.78,
+      "Infrastructuur, ruimte en milieu": 112003200.82,
+      "Overig": 8341609.0,
+      "Overige eigen middelen": -62648863.3,
+      "Onroerendezaakbelasting": -116156910.37
+     },
+     "totaal": 856016141.49
+    },
+    "GM1581": {
+     "naam": "Utrechtse Heuvelrug",
+     "rij": 141,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11650668.28,
+      "Participatie": 6597130.6,
+      "Individuele voorzieningen Wmo": 13672098.14,
+      "Individuele voorzieningen Jeugd": 14493564.84,
+      "Bestuur en ondersteuning": 18511950.35,
+      "Orde en veiligheid": 6733490.56,
+      "Onderwijs": 6951398.22,
+      "Sport, cultuur en recreatie": 12844160.57,
+      "Infrastructuur, ruimte en milieu": 13453898.53,
+      "Overig": 4511203.0,
+      "Overige eigen middelen": -8462262.09,
+      "Onroerendezaakbelasting": -13364547.51
+     },
+     "totaal": 87592753.48
+    },
+    "GM0345": {
+     "naam": "Veenendaal",
+     "rij": 142,
+     "clusters": {
+      "Sociale basisvoorzieningen": 20165569.48,
+      "Participatie": 12586677.9,
+      "Individuele voorzieningen Wmo": 18568686.01,
+      "Individuele voorzieningen Jeugd": 31199370.65,
+      "Bestuur en ondersteuning": 24881088.1,
+      "Orde en veiligheid": 10164309.33,
+      "Onderwijs": 12591511.3,
+      "Sport, cultuur en recreatie": 24082875.53,
+      "Infrastructuur, ruimte en milieu": 17788134.58,
+      "Overig": 543397.0,
+      "Overige eigen middelen": -11624519.87,
+      "Onroerendezaakbelasting": -16637210.86
+     },
+     "totaal": 144309889.15
+    },
+    "GM1961": {
+     "naam": "Vijfheerenlanden",
+     "rij": 143,
+     "clusters": {
+      "Sociale basisvoorzieningen": 14674548.7,
+      "Participatie": 8630663.84,
+      "Individuele voorzieningen Wmo": 14193455.98,
+      "Individuele voorzieningen Jeugd": 23163500.69,
+      "Bestuur en ondersteuning": 21939339.91,
+      "Orde en veiligheid": 8306831.4,
+      "Onderwijs": 9011051.4,
+      "Sport, cultuur en recreatie": 15979943.22,
+      "Infrastructuur, ruimte en milieu": 20178707.63,
+      "Overig": 2781342.0,
+      "Overige eigen middelen": -10323624.94,
+      "Onroerendezaakbelasting": -14162271.8
+     },
+     "totaal": 114373488.04
+    },
+    "GM0626": {
+     "naam": "Voorschoten",
+     "rij": 234,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6130261.64,
+      "Participatie": 3081406.35,
+      "Individuele voorzieningen Wmo": 5852944.43,
+      "Individuele voorzieningen Jeugd": 6437278.7,
+      "Bestuur en ondersteuning": 9710735.85,
+      "Orde en veiligheid": 3436089.3,
+      "Onderwijs": 2726337.59,
+      "Sport, cultuur en recreatie": 6141277.06,
+      "Infrastructuur, ruimte en milieu": 6600238.61,
+      "Overig": 3010111.0,
+      "Overige eigen middelen": -4289722.38,
+      "Onroerendezaakbelasting": -6148170.0
+     },
+     "totaal": 42688788.16
+    },
+    "GM0289": {
+     "naam": "Wageningen",
+     "rij": 113,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12180897.21,
+      "Participatie": 6945622.44,
+      "Individuele voorzieningen Wmo": 11275659.65,
+      "Individuele voorzieningen Jeugd": 14535484.57,
+      "Bestuur en ondersteuning": 15907263.15,
+      "Orde en veiligheid": 6548884.29,
+      "Onderwijs": 5307275.99,
+      "Sport, cultuur en recreatie": 13978443.48,
+      "Infrastructuur, ruimte en milieu": 10265577.86,
+      "Overig": -619906.0,
+      "Overige eigen middelen": -7127886.4,
+      "Onroerendezaakbelasting": -10418057.11
+     },
+     "totaal": 78779259.13
+    },
+    "GM0352": {
+     "naam": "Wijk bij Duurstede",
+     "rij": 144,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5467902.94,
+      "Participatie": 2891574.28,
+      "Individuele voorzieningen Wmo": 4943374.19,
+      "Individuele voorzieningen Jeugd": 7607677.17,
+      "Bestuur en ondersteuning": 9037225.32,
+      "Orde en veiligheid": 3013895.8,
+      "Onderwijs": 2975252.15,
+      "Sport, cultuur en recreatie": 6421764.49,
+      "Infrastructuur, ruimte en milieu": 6633682.58,
+      "Overig": 1367484.0,
+      "Overige eigen middelen": -4008483.99,
+      "Onroerendezaakbelasting": -5119649.73
+     },
+     "totaal": 41231699.21
+    },
+    "GM0632": {
+     "naam": "Woerden",
+     "rij": 145,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13027524.99,
+      "Participatie": 7092723.51,
+      "Individuele voorzieningen Wmo": 11222239.62,
+      "Individuele voorzieningen Jeugd": 16780892.98,
+      "Bestuur en ondersteuning": 19330365.32,
+      "Orde en veiligheid": 7174410.7,
+      "Onderwijs": 9009124.53,
+      "Sport, cultuur en recreatie": 14671861.4,
+      "Infrastructuur, ruimte en milieu": 21722752.57,
+      "Overig": 2345269.0,
+      "Overige eigen middelen": -8993601.75,
+      "Onroerendezaakbelasting": -12754763.6
+     },
+     "totaal": 100628799.25
+    },
+    "GM0351": {
+     "naam": "Woudenberg",
+     "rij": 146,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3246223.38,
+      "Participatie": 1298067.32,
+      "Individuele voorzieningen Wmo": 2540146.02,
+      "Individuele voorzieningen Jeugd": 4217336.12,
+      "Bestuur en ondersteuning": 5744564.52,
+      "Orde en veiligheid": 1668340.19,
+      "Onderwijs": 1778166.81,
+      "Sport, cultuur en recreatie": 3524591.12,
+      "Infrastructuur, ruimte en milieu": 4007673.27,
+      "Overig": 1263869.0,
+      "Overige eigen middelen": -2450289.42,
+      "Onroerendezaakbelasting": -3428667.7
+     },
+     "totaal": 23410020.63
+    },
+    "GM0355": {
+     "naam": "Zeist",
+     "rij": 147,
+     "clusters": {
+      "Sociale basisvoorzieningen": 17965107.3,
+      "Participatie": 12368852.65,
+      "Individuele voorzieningen Wmo": 17658310.32,
+      "Individuele voorzieningen Jeugd": 23959092.32,
+      "Bestuur en ondersteuning": 24201248.97,
+      "Orde en veiligheid": 10036292.7,
+      "Onderwijs": 13738687.39,
+      "Sport, cultuur en recreatie": 20058438.14,
+      "Infrastructuur, ruimte en milieu": 14912731.66,
+      "Overig": 6493787.0,
+      "Overige eigen middelen": -11155956.64,
+      "Onroerendezaakbelasting": -19452725.7
+     },
+     "totaal": 130783866.12
+    },
+    "GM0638": {
+     "naam": "Zoeterwoude",
+     "rij": 239,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2100171.67,
+      "Participatie": 785721.9,
+      "Individuele voorzieningen Wmo": 1716130.18,
+      "Individuele voorzieningen Jeugd": 2036968.65,
+      "Bestuur en ondersteuning": 4139018.37,
+      "Orde en veiligheid": 1265587.45,
+      "Onderwijs": 998452.13,
+      "Sport, cultuur en recreatie": 2077011.59,
+      "Infrastructuur, ruimte en milieu": 4722483.7,
+      "Overig": 1389813.0,
+      "Overige eigen middelen": -1629173.78,
+      "Onroerendezaakbelasting": -2990662.75
+     },
+     "totaal": 16611522.12
+    }
+   }
+  },
+  "2025": {
+   "circulaire": "septembercirculaire-2025",
+   "naam": "Septembercirculaire gemeentefonds 2025",
+   "uitgegeven": "2025-09-16",
+   "circulaire_pagina": "https://www.rijksoverheid.nl/documenten/2025/09/16/septembercirculaire-gemeentefonds-2025",
+   "pagina": "https://www.rijksoverheid.nl/documenten/2025/09/16/rekenmodel-septembercirculaire-2025",
+   "titel": "Rekenmodel septembercirculaire 2025",
+   "gepubliceerd": "2025-09-16T14:08:00.000Z",
+   "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2025/09/16/rekenmodel-septembercirculaire-2025/rekenmodel+septembercirculaire+2025.ods",
+   "sha256": "d5ed7ff5a795db254bcb2c4dbb0d6314c4a731045bdb999a3233407cad7afa93",
+   "blad": "AU_per_cluster_2025",
+   "gemeenten": {
+    "GM0484": {
+     "naam": "Alphen aan den Rijn",
+     "rij": 194,
+     "clusters": {
+      "Sociale basisvoorzieningen": 32143605.78,
+      "Participatie": 18912772.51,
+      "Individuele voorzieningen Wmo": 30233646.09,
+      "Individuele voorzieningen Jeugd": 48905396.47,
+      "Bestuur en ondersteuning": 43377379.75,
+      "Orde en veiligheid": 17356858.41,
+      "Onderwijs": 18648522.52,
+      "Sport, cultuur en recreatie": 36403591.23,
+      "Infrastructuur, ruimte en milieu": 42120316.49,
+      "Overig": 0.0,
+      "Overige eigen middelen": -20281639.75,
+      "Onroerendezaakbelasting": -30297544.63
+     },
+     "totaal": 237522904.88
+    },
+    "GM0307": {
+     "naam": "Amersfoort",
+     "rij": 122,
+     "clusters": {
+      "Sociale basisvoorzieningen": 53073735.3,
+      "Participatie": 35833014.15,
+      "Individuele voorzieningen Wmo": 41155834.49,
+      "Individuele voorzieningen Jeugd": 76693444.36,
+      "Bestuur en ondersteuning": 61151457.35,
+      "Orde en veiligheid": 27366779.81,
+      "Onderwijs": 32615122.68,
+      "Sport, cultuur en recreatie": 66902221.12,
+      "Infrastructuur, ruimte en milieu": 41966241.83,
+      "Overig": 0.0,
+      "Overige eigen middelen": -28607285.01,
+      "Onroerendezaakbelasting": -46080292.84
+     },
+     "totaal": 362070273.23
+    },
+    "GM0308": {
+     "naam": "Baarn",
+     "rij": 123,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6398031.58,
+      "Participatie": 4031391.21,
+      "Individuele voorzieningen Wmo": 7698767.07,
+      "Individuele voorzieningen Jeugd": 9351473.64,
+      "Bestuur en ondersteuning": 10266176.2,
+      "Orde en veiligheid": 3826965.94,
+      "Onderwijs": 3566209.47,
+      "Sport, cultuur en recreatie": 6692745.38,
+      "Infrastructuur, ruimte en milieu": 7348030.21,
+      "Overig": 2783599.0,
+      "Overige eigen middelen": -4411847.46,
+      "Onroerendezaakbelasting": -7232289.15
+     },
+     "totaal": 50319253.11
+    },
+    "GM0203": {
+     "naam": "Barneveld",
+     "rij": 74,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15604385.62,
+      "Participatie": 7963341.56,
+      "Individuele voorzieningen Wmo": 14083229.66,
+      "Individuele voorzieningen Jeugd": 26377672.87,
+      "Bestuur en ondersteuning": 23933885.11,
+      "Orde en veiligheid": 8265036.44,
+      "Onderwijs": 13362322.55,
+      "Sport, cultuur en recreatie": 18551218.09,
+      "Infrastructuur, ruimte en milieu": 21603206.73,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11063254.07,
+      "Onroerendezaakbelasting": -19814439.46
+     },
+     "totaal": 118866605.09
+    },
+    "GM0312": {
+     "naam": "Bunnik",
+     "rij": 124,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3582536.94,
+      "Participatie": 1516639.12,
+      "Individuele voorzieningen Wmo": 2950930.43,
+      "Individuele voorzieningen Jeugd": 3931740.37,
+      "Bestuur en ondersteuning": 6692853.1,
+      "Orde en veiligheid": 2230536.17,
+      "Onderwijs": 1773441.11,
+      "Sport, cultuur en recreatie": 3696306.92,
+      "Infrastructuur, ruimte en milieu": 4709322.32,
+      "Overig": 827492.0,
+      "Overige eigen middelen": -2851829.13,
+      "Onroerendezaakbelasting": -4721126.09
+     },
+     "totaal": 24338843.24
+    },
+    "GM0313": {
+     "naam": "Bunschoten",
+     "rij": 125,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5372839.79,
+      "Participatie": 2474399.99,
+      "Individuele voorzieningen Wmo": 4733228.09,
+      "Individuele voorzieningen Jeugd": 8471793.38,
+      "Bestuur en ondersteuning": 8972372.05,
+      "Orde en veiligheid": 2730814.68,
+      "Onderwijs": 3058978.94,
+      "Sport, cultuur en recreatie": 6015941.63,
+      "Infrastructuur, ruimte en milieu": 6466273.44,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3973886.11,
+      "Onroerendezaakbelasting": -6253256.26
+     },
+     "totaal": 38069499.63
+    },
+    "GM0310": {
+     "naam": "De Bilt",
+     "rij": 126,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10896450.49,
+      "Participatie": 6305691.69,
+      "Individuele voorzieningen Wmo": 12127114.56,
+      "Individuele voorzieningen Jeugd": 15854195.64,
+      "Bestuur en ondersteuning": 16988384.05,
+      "Orde en veiligheid": 6403315.1,
+      "Onderwijs": 7415987.0,
+      "Sport, cultuur en recreatie": 11457437.18,
+      "Infrastructuur, ruimte en milieu": 12249073.26,
+      "Overig": 482022.0,
+      "Overige eigen middelen": -7671681.38,
+      "Onroerendezaakbelasting": -13736083.6
+     },
+     "totaal": 78771905.98
+    },
+    "GM0736": {
+     "naam": "De Ronde Venen",
+     "rij": 127,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10872036.61,
+      "Participatie": 5185656.71,
+      "Individuele voorzieningen Wmo": 10715318.27,
+      "Individuele voorzieningen Jeugd": 15676156.34,
+      "Bestuur en ondersteuning": 17536693.02,
+      "Orde en veiligheid": 6430376.26,
+      "Onderwijs": 5910100.67,
+      "Sport, cultuur en recreatie": 11085657.87,
+      "Infrastructuur, ruimte en milieu": 20530564.45,
+      "Overig": -302480.0,
+      "Overige eigen middelen": -8044649.26,
+      "Onroerendezaakbelasting": -14045658.19
+     },
+     "totaal": 81549772.76
+    },
+    "GM0228": {
+     "naam": "Ede",
+     "rij": 86,
+     "clusters": {
+      "Sociale basisvoorzieningen": 35503128.19,
+      "Participatie": 20505203.14,
+      "Individuele voorzieningen Wmo": 34719532.83,
+      "Individuele voorzieningen Jeugd": 57720767.88,
+      "Bestuur en ondersteuning": 46529078.51,
+      "Orde en veiligheid": 17939219.63,
+      "Onderwijs": 20727711.88,
+      "Sport, cultuur en recreatie": 44072499.7,
+      "Infrastructuur, ruimte en milieu": 36879862.51,
+      "Overig": 0.0,
+      "Overige eigen middelen": -21760372.45,
+      "Onroerendezaakbelasting": -35152200.62
+     },
+     "totaal": 257684431.21
+    },
+    "GM0317": {
+     "naam": "Eemnes",
+     "rij": 128,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2287137.99,
+      "Participatie": 1030120.66,
+      "Individuele voorzieningen Wmo": 1916892.35,
+      "Individuele voorzieningen Jeugd": 3000299.44,
+      "Bestuur en ondersteuning": 4414528.15,
+      "Orde en veiligheid": 1347010.44,
+      "Onderwijs": 1116085.07,
+      "Sport, cultuur en recreatie": 2336506.04,
+      "Infrastructuur, ruimte en milieu": 3346434.87,
+      "Overig": 612524.0,
+      "Overige eigen middelen": -1739056.93,
+      "Onroerendezaakbelasting": -2904854.48
+     },
+     "totaal": 16763627.59
+    },
+    "GM0534": {
+     "naam": "Hillegom",
+     "rij": 205,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5510850.56,
+      "Participatie": 3225146.61,
+      "Individuele voorzieningen Wmo": 5966735.72,
+      "Individuele voorzieningen Jeugd": 9716910.43,
+      "Bestuur en ondersteuning": 9185116.96,
+      "Orde en veiligheid": 3129090.58,
+      "Onderwijs": 2972055.7,
+      "Sport, cultuur en recreatie": 5852850.19,
+      "Infrastructuur, ruimte en milieu": 7919680.01,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3991754.93,
+      "Onroerendezaakbelasting": -6327945.73
+     },
+     "totaal": 43158736.09
+    },
+    "GM0321": {
+     "naam": "Houten",
+     "rij": 129,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13562666.76,
+      "Participatie": 6101508.79,
+      "Individuele voorzieningen Wmo": 8422135.16,
+      "Individuele voorzieningen Jeugd": 16779968.94,
+      "Bestuur en ondersteuning": 19370971.4,
+      "Orde en veiligheid": 6806073.58,
+      "Onderwijs": 7727540.77,
+      "Sport, cultuur en recreatie": 15562984.69,
+      "Infrastructuur, ruimte en milieu": 14567939.81,
+      "Overig": 3307035.0,
+      "Overige eigen middelen": -8924776.39,
+      "Onroerendezaakbelasting": -14693527.41
+     },
+     "totaal": 88590521.1
+    },
+    "GM0353": {
+     "naam": "IJsselstein",
+     "rij": 130,
+     "clusters": {
+      "Sociale basisvoorzieningen": 8925655.1,
+      "Participatie": 5577187.55,
+      "Individuele voorzieningen Wmo": 7580338.13,
+      "Individuele voorzieningen Jeugd": 12539451.42,
+      "Bestuur en ondersteuning": 13028754.13,
+      "Orde en veiligheid": 5017797.35,
+      "Onderwijs": 4814484.86,
+      "Sport, cultuur en recreatie": 9556071.29,
+      "Infrastructuur, ruimte en milieu": 9243607.32,
+      "Overig": 2680270.0,
+      "Overige eigen middelen": -5840477.38,
+      "Onroerendezaakbelasting": -8017632.9
+     },
+     "totaal": 65105506.86
+    },
+    "GM1884": {
+     "naam": "Kaag en Braassem",
+     "rij": 207,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6705929.16,
+      "Participatie": 3722267.47,
+      "Individuele voorzieningen Wmo": 7095797.04,
+      "Individuele voorzieningen Jeugd": 10759891.85,
+      "Bestuur en ondersteuning": 11529143.86,
+      "Orde en veiligheid": 4107966.0,
+      "Onderwijs": 3271031.76,
+      "Sport, cultuur en recreatie": 7064362.8,
+      "Infrastructuur, ruimte en milieu": 12471666.96,
+      "Overig": -1006267.0,
+      "Overige eigen middelen": -5135709.97,
+      "Onroerendezaakbelasting": -7966453.99
+     },
+     "totaal": 52619625.95
+    },
+    "GM0537": {
+     "naam": "Katwijk",
+     "rij": 208,
+     "clusters": {
+      "Sociale basisvoorzieningen": 17951640.4,
+      "Participatie": 10385275.36,
+      "Individuele voorzieningen Wmo": 17881844.06,
+      "Individuele voorzieningen Jeugd": 29991665.33,
+      "Bestuur en ondersteuning": 25277487.49,
+      "Orde en veiligheid": 8710521.54,
+      "Onderwijs": 10231785.35,
+      "Sport, cultuur en recreatie": 21462368.35,
+      "Infrastructuur, ruimte en milieu": 16846089.02,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11752955.6,
+      "Onroerendezaakbelasting": -17100629.67
+     },
+     "totaal": 129885091.63
+    },
+    "GM0546": {
+     "naam": "Leiden",
+     "rij": 212,
+     "clusters": {
+      "Sociale basisvoorzieningen": 44906329.53,
+      "Participatie": 31952576.36,
+      "Individuele voorzieningen Wmo": 36958200.56,
+      "Individuele voorzieningen Jeugd": 56283154.12,
+      "Bestuur en ondersteuning": 51102056.89,
+      "Orde en veiligheid": 26540355.14,
+      "Onderwijs": 22666740.53,
+      "Sport, cultuur en recreatie": 54285354.97,
+      "Infrastructuur, ruimte en milieu": 53241053.08,
+      "Overig": 0.0,
+      "Overige eigen middelen": -22885757.94,
+      "Onroerendezaakbelasting": -40197424.04
+     },
+     "totaal": 314852639.22
+    },
+    "GM0547": {
+     "naam": "Leiderdorp",
+     "rij": 213,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7436181.85,
+      "Participatie": 4003676.97,
+      "Individuele voorzieningen Wmo": 7288520.86,
+      "Individuele voorzieningen Jeugd": 9424142.1,
+      "Bestuur en ondersteuning": 11106097.34,
+      "Orde en veiligheid": 4392395.09,
+      "Onderwijs": 4020334.05,
+      "Sport, cultuur en recreatie": 7173173.67,
+      "Infrastructuur, ruimte en milieu": 9268843.07,
+      "Overig": 1243812.0,
+      "Overige eigen middelen": -4861546.17,
+      "Onroerendezaakbelasting": -6899378.47
+     },
+     "totaal": 53596252.36
+    },
+    "GM0327": {
+     "naam": "Leusden",
+     "rij": 131,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7803778.63,
+      "Participatie": 3865407.37,
+      "Individuele voorzieningen Wmo": 7437915.47,
+      "Individuele voorzieningen Jeugd": 10749587.78,
+      "Bestuur en ondersteuning": 12444559.72,
+      "Orde en veiligheid": 4078407.36,
+      "Onderwijs": 3463789.41,
+      "Sport, cultuur en recreatie": 8795258.28,
+      "Infrastructuur, ruimte en milieu": 7948351.54,
+      "Overig": 1136091.0,
+      "Overige eigen middelen": -5590313.86,
+      "Onroerendezaakbelasting": -8553697.41
+     },
+     "totaal": 53579135.3
+    },
+    "GM0553": {
+     "naam": "Lisse",
+     "rij": 215,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5655112.69,
+      "Participatie": 3247128.53,
+      "Individuele voorzieningen Wmo": 7112517.51,
+      "Individuele voorzieningen Jeugd": 10845695.79,
+      "Bestuur en ondersteuning": 9475792.29,
+      "Orde en veiligheid": 3327745.09,
+      "Onderwijs": 3534244.3,
+      "Sport, cultuur en recreatie": 6031059.72,
+      "Infrastructuur, ruimte en milieu": 7486612.92,
+      "Overig": 0.0,
+      "Overige eigen middelen": -4131201.82,
+      "Onroerendezaakbelasting": -6817955.08
+     },
+     "totaal": 45766751.93
+    },
+    "GM0331": {
+     "naam": "Lopik",
+     "rij": 132,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3254263.66,
+      "Participatie": 1799809.03,
+      "Individuele voorzieningen Wmo": 3095886.7,
+      "Individuele voorzieningen Jeugd": 4940998.98,
+      "Bestuur en ondersteuning": 6115894.42,
+      "Orde en veiligheid": 1779232.19,
+      "Onderwijs": 1872844.8,
+      "Sport, cultuur en recreatie": 3353829.19,
+      "Infrastructuur, ruimte en milieu": 8190543.74,
+      "Overig": -173408.0,
+      "Overige eigen middelen": -2592731.19,
+      "Onroerendezaakbelasting": -3732390.86
+     },
+     "totaal": 27904772.65
+    },
+    "GM0335": {
+     "naam": "Montfoort",
+     "rij": 133,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3028664.66,
+      "Participatie": 1346099.27,
+      "Individuele voorzieningen Wmo": 3083974.52,
+      "Individuele voorzieningen Jeugd": 4417973.94,
+      "Bestuur en ondersteuning": 5780138.3,
+      "Orde en veiligheid": 1745449.69,
+      "Onderwijs": 1602667.25,
+      "Sport, cultuur en recreatie": 3445587.34,
+      "Infrastructuur, ruimte en milieu": 5301048.5,
+      "Overig": 0.0,
+      "Overige eigen middelen": -2412641.48,
+      "Onroerendezaakbelasting": -3582389.45
+     },
+     "totaal": 23756572.53
+    },
+    "GM0356": {
+     "naam": "Nieuwegein",
+     "rij": 134,
+     "clusters": {
+      "Sociale basisvoorzieningen": 20270964.31,
+      "Participatie": 13604512.58,
+      "Individuele voorzieningen Wmo": 18978046.5,
+      "Individuele voorzieningen Jeugd": 31558755.21,
+      "Bestuur en ondersteuning": 25630497.65,
+      "Orde en veiligheid": 11621439.26,
+      "Onderwijs": 11370522.51,
+      "Sport, cultuur en recreatie": 21479611.95,
+      "Infrastructuur, ruimte en milieu": 19267671.19,
+      "Overig": 1801263.0,
+      "Overige eigen middelen": -11700225.06,
+      "Onroerendezaakbelasting": -19677514.39
+     },
+     "totaal": 144205544.71
+    },
+    "GM0569": {
+     "naam": "Nieuwkoop",
+     "rij": 219,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6487627.46,
+      "Participatie": 3234303.99,
+      "Individuele voorzieningen Wmo": 7136713.5,
+      "Individuele voorzieningen Jeugd": 10485163.72,
+      "Bestuur en ondersteuning": 11476306.17,
+      "Orde en veiligheid": 3567320.87,
+      "Onderwijs": 3436851.48,
+      "Sport, cultuur en recreatie": 7012528.9,
+      "Infrastructuur, ruimte en milieu": 13507045.86,
+      "Overig": 0.0,
+      "Overige eigen middelen": -5171622.81,
+      "Onroerendezaakbelasting": -8092647.33
+     },
+     "totaal": 53079591.82
+    },
+    "GM0267": {
+     "naam": "Nijkerk",
+     "rij": 99,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11346918.28,
+      "Participatie": 6058572.13,
+      "Individuele voorzieningen Wmo": 11075537.54,
+      "Individuele voorzieningen Jeugd": 18987731.79,
+      "Bestuur en ondersteuning": 17330784.3,
+      "Orde en veiligheid": 5764449.03,
+      "Onderwijs": 7356385.16,
+      "Sport, cultuur en recreatie": 13626044.2,
+      "Infrastructuur, ruimte en milieu": 13832566.19,
+      "Overig": 207187.0,
+      "Overige eigen middelen": -8009437.17,
+      "Onroerendezaakbelasting": -13211149.86
+     },
+     "totaal": 84365588.59
+    },
+    "GM0575": {
+     "naam": "Noordwijk",
+     "rij": 221,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10996510.53,
+      "Participatie": 6143310.31,
+      "Individuele voorzieningen Wmo": 12058520.58,
+      "Individuele voorzieningen Jeugd": 17657743.91,
+      "Bestuur en ondersteuning": 18049551.05,
+      "Orde en veiligheid": 6551698.95,
+      "Onderwijs": 6442442.11,
+      "Sport, cultuur en recreatie": 11759426.88,
+      "Infrastructuur, ruimte en milieu": 13319741.09,
+      "Overig": 1923327.0,
+      "Overige eigen middelen": -8046050.74,
+      "Onroerendezaakbelasting": -15906253.78
+     },
+     "totaal": 80949967.89
+    },
+    "GM0579": {
+     "naam": "Oegstgeest",
+     "rij": 222,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6528028.06,
+      "Participatie": 3360436.89,
+      "Individuele voorzieningen Wmo": 4579523.05,
+      "Individuele voorzieningen Jeugd": 5908396.8,
+      "Bestuur en ondersteuning": 10342502.06,
+      "Orde en veiligheid": 3509791.86,
+      "Onderwijs": 5388574.65,
+      "Sport, cultuur en recreatie": 6626190.32,
+      "Infrastructuur, ruimte en milieu": 6441609.47,
+      "Overig": 2237942.0,
+      "Overige eigen middelen": -4564958.74,
+      "Onroerendezaakbelasting": -7998558.01
+     },
+     "totaal": 42359478.41
+    },
+    "GM0589": {
+     "naam": "Oudewater",
+     "rij": 135,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2285115.47,
+      "Participatie": 1166311.12,
+      "Individuele voorzieningen Wmo": 2710070.54,
+      "Individuele voorzieningen Jeugd": 3806819.77,
+      "Bestuur en ondersteuning": 4569004.56,
+      "Orde en veiligheid": 1339037.64,
+      "Onderwijs": 1186873.9,
+      "Sport, cultuur en recreatie": 2862269.96,
+      "Infrastructuur, ruimte en milieu": 5627701.6,
+      "Overig": -49137.0,
+      "Overige eigen middelen": -1814035.91,
+      "Onroerendezaakbelasting": -2497176.62
+     },
+     "totaal": 21192855.02
+    },
+    "GM0339": {
+     "naam": "Renswoude",
+     "rij": 136,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1221444.75,
+      "Participatie": 510977.32,
+      "Individuele voorzieningen Wmo": 898557.02,
+      "Individuele voorzieningen Jeugd": 2368314.1,
+      "Bestuur en ondersteuning": 2852447.16,
+      "Orde en veiligheid": 759255.47,
+      "Onderwijs": 780767.33,
+      "Sport, cultuur en recreatie": 1334699.22,
+      "Infrastructuur, ruimte en milieu": 2452841.93,
+      "Overig": 0.0,
+      "Overige eigen middelen": -1012917.01,
+      "Onroerendezaakbelasting": -1639231.04
+     },
+     "totaal": 10527156.24
+    },
+    "GM0340": {
+     "naam": "Rhenen",
+     "rij": 137,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4791660.52,
+      "Participatie": 3143051.68,
+      "Individuele voorzieningen Wmo": 5773611.89,
+      "Individuele voorzieningen Jeugd": 9003216.14,
+      "Bestuur en ondersteuning": 8194813.98,
+      "Orde en veiligheid": 2653398.06,
+      "Onderwijs": 2668604.91,
+      "Sport, cultuur en recreatie": 5416604.16,
+      "Infrastructuur, ruimte en milieu": 6339289.42,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3572363.14,
+      "Onroerendezaakbelasting": -4918311.66
+     },
+     "totaal": 39493575.96
+    },
+    "GM0279": {
+     "naam": "Scherpenzeel",
+     "rij": 110,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2343066.56,
+      "Participatie": 1119740.81,
+      "Individuele voorzieningen Wmo": 2463661.4,
+      "Individuele voorzieningen Jeugd": 4135490.06,
+      "Bestuur en ondersteuning": 4602424.34,
+      "Orde en veiligheid": 1250886.25,
+      "Onderwijs": 1280650.91,
+      "Sport, cultuur en recreatie": 2580720.36,
+      "Infrastructuur, ruimte en milieu": 3235068.26,
+      "Overig": 455831.0,
+      "Overige eigen middelen": -1846269.87,
+      "Onroerendezaakbelasting": -2370409.16
+     },
+     "totaal": 19250860.9
+    },
+    "GM0342": {
+     "naam": "Soest",
+     "rij": 138,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12758532.43,
+      "Participatie": 7143461.71,
+      "Individuele voorzieningen Wmo": 13703557.4,
+      "Individuele voorzieningen Jeugd": 18183360.19,
+      "Bestuur en ondersteuning": 18480967.11,
+      "Orde en veiligheid": 7179656.48,
+      "Onderwijs": 6997819.05,
+      "Sport, cultuur en recreatie": 13713725.37,
+      "Infrastructuur, ruimte en milieu": 12254566.31,
+      "Overig": 849587.0,
+      "Overige eigen middelen": -8408682.74,
+      "Onroerendezaakbelasting": -13702781.97
+     },
+     "totaal": 89153768.34
+    },
+    "GM1904": {
+     "naam": "Stichtse Vecht",
+     "rij": 139,
+     "clusters": {
+      "Sociale basisvoorzieningen": 16422287.92,
+      "Participatie": 8095562.6,
+      "Individuele voorzieningen Wmo": 15740331.73,
+      "Individuele voorzieningen Jeugd": 24477514.09,
+      "Bestuur en ondersteuning": 25063217.58,
+      "Orde en veiligheid": 9655073.83,
+      "Onderwijs": 9736745.62,
+      "Sport, cultuur en recreatie": 17032732.61,
+      "Infrastructuur, ruimte en milieu": 22462823.66,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11584953.63,
+      "Onroerendezaakbelasting": -17828141.85
+     },
+     "totaal": 119273194.15
+    },
+    "GM1525": {
+     "naam": "Teylingen",
+     "rij": 231,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9421925.49,
+      "Participatie": 4243209.43,
+      "Individuele voorzieningen Wmo": 8450477.63,
+      "Individuele voorzieningen Jeugd": 13100632.41,
+      "Bestuur en ondersteuning": 14872671.39,
+      "Orde en veiligheid": 5025307.22,
+      "Onderwijs": 5294651.25,
+      "Sport, cultuur en recreatie": 10381387.19,
+      "Infrastructuur, ruimte en milieu": 11442539.9,
+      "Overig": 127263.0,
+      "Overige eigen middelen": -6729013.37,
+      "Onroerendezaakbelasting": -11103320.07
+     },
+     "totaal": 64527731.47
+    },
+    "GM0344": {
+     "naam": "Utrecht",
+     "rij": 140,
+     "clusters": {
+      "Sociale basisvoorzieningen": 143141393.13,
+      "Participatie": 93972340.55,
+      "Individuele voorzieningen Wmo": 104213466.69,
+      "Individuele voorzieningen Jeugd": 174426676.2,
+      "Bestuur en ondersteuning": 142216033.33,
+      "Orde en veiligheid": 76618074.38,
+      "Onderwijs": 71570009.04,
+      "Sport, cultuur en recreatie": 183042001.39,
+      "Infrastructuur, ruimte en milieu": 118489560.59,
+      "Overig": 2951059.0,
+      "Overige eigen middelen": -66002001.74,
+      "Onroerendezaakbelasting": -126730012.97
+     },
+     "totaal": 917908599.59
+    },
+    "GM1581": {
+     "naam": "Utrechtse Heuvelrug",
+     "rij": 141,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12272896.71,
+      "Participatie": 6879946.7,
+      "Individuele voorzieningen Wmo": 14911896.55,
+      "Individuele voorzieningen Jeugd": 16655718.02,
+      "Bestuur en ondersteuning": 19686857.44,
+      "Orde en veiligheid": 7080304.81,
+      "Onderwijs": 7169485.51,
+      "Sport, cultuur en recreatie": 13537776.22,
+      "Infrastructuur, ruimte en milieu": 14012600.3,
+      "Overig": 3762013.0,
+      "Overige eigen middelen": -8924776.39,
+      "Onroerendezaakbelasting": -14558957.3
+     },
+     "totaal": 92485761.59
+    },
+    "GM0345": {
+     "naam": "Veenendaal",
+     "rij": 142,
+     "clusters": {
+      "Sociale basisvoorzieningen": 21413666.54,
+      "Participatie": 13356457.38,
+      "Individuele voorzieningen Wmo": 20363146.84,
+      "Individuele voorzieningen Jeugd": 36704283.13,
+      "Bestuur en ondersteuning": 26608930.6,
+      "Orde en veiligheid": 10855234.03,
+      "Onderwijs": 13410345.72,
+      "Sport, cultuur en recreatie": 25528614.43,
+      "Infrastructuur, ruimte en milieu": 18973493.94,
+      "Overig": 0.0,
+      "Overige eigen middelen": -12324582.76,
+      "Onroerendezaakbelasting": -17962714.4
+     },
+     "totaal": 156926875.44
+    },
+    "GM1961": {
+     "naam": "Vijfheerenlanden",
+     "rij": 143,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15571531.47,
+      "Participatie": 9136216.52,
+      "Individuele voorzieningen Wmo": 15732489.98,
+      "Individuele voorzieningen Jeugd": 27379916.36,
+      "Bestuur en ondersteuning": 23480960.78,
+      "Orde en veiligheid": 8857501.88,
+      "Onderwijs": 9584700.62,
+      "Sport, cultuur en recreatie": 16967539.47,
+      "Infrastructuur, ruimte en milieu": 21377093.5,
+      "Overig": 1913907.0,
+      "Overige eigen middelen": -10958493.72,
+      "Onroerendezaakbelasting": -15345894.69
+     },
+     "totaal": 123697469.18
+    },
+    "GM0626": {
+     "naam": "Voorschoten",
+     "rij": 234,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6493231.33,
+      "Participatie": 3246936.48,
+      "Individuele voorzieningen Wmo": 6548082.94,
+      "Individuele voorzieningen Jeugd": 7541474.99,
+      "Bestuur en ondersteuning": 10340808.6,
+      "Orde en veiligheid": 3659009.03,
+      "Onderwijs": 2856067.22,
+      "Sport, cultuur en recreatie": 6505452.71,
+      "Infrastructuur, ruimte en milieu": 6986153.16,
+      "Overig": 2625361.0,
+      "Overige eigen middelen": -4537279.59,
+      "Onroerendezaakbelasting": -6677805.77
+     },
+     "totaal": 45587492.1
+    },
+    "GM0289": {
+     "naam": "Wageningen",
+     "rij": 113,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12813547.38,
+      "Participatie": 7594889.12,
+      "Individuele voorzieningen Wmo": 12448033.82,
+      "Individuele voorzieningen Jeugd": 17578440.85,
+      "Bestuur en ondersteuning": 16873073.92,
+      "Orde en veiligheid": 6942171.45,
+      "Onderwijs": 5568478.95,
+      "Sport, cultuur en recreatie": 14735751.74,
+      "Infrastructuur, ruimte en milieu": 10853649.4,
+      "Overig": -25381.0,
+      "Overige eigen middelen": -7496146.47,
+      "Onroerendezaakbelasting": -11124574.86
+     },
+     "totaal": 86761934.29
+    },
+    "GM0352": {
+     "naam": "Wijk bij Duurstede",
+     "rij": 144,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5681130.21,
+      "Participatie": 3085690.68,
+      "Individuele voorzieningen Wmo": 5487906.88,
+      "Individuele voorzieningen Jeugd": 8895860.31,
+      "Bestuur en ondersteuning": 9505955.57,
+      "Orde en veiligheid": 3169668.86,
+      "Onderwijs": 3077531.38,
+      "Sport, cultuur en recreatie": 6683535.42,
+      "Infrastructuur, ruimte en milieu": 7002852.48,
+      "Overig": 1008609.0,
+      "Overige eigen middelen": -4174822.77,
+      "Onroerendezaakbelasting": -5509459.61
+     },
+     "totaal": 43914458.41
+    },
+    "GM0632": {
+     "naam": "Woerden",
+     "rij": 145,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13689448.13,
+      "Participatie": 7565797.72,
+      "Individuele voorzieningen Wmo": 12366528.19,
+      "Individuele voorzieningen Jeugd": 19725005.16,
+      "Bestuur en ondersteuning": 20496425.87,
+      "Orde en veiligheid": 7677488.8,
+      "Onderwijs": 9466665.22,
+      "Sport, cultuur en recreatie": 15422576.09,
+      "Infrastructuur, ruimte en milieu": 22784802.08,
+      "Overig": 1554859.0,
+      "Overige eigen middelen": -9455760.73,
+      "Onroerendezaakbelasting": -13793800.0
+     },
+     "totaal": 107500035.54
+    },
+    "GM0351": {
+     "naam": "Woudenberg",
+     "rij": 146,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3416065.52,
+      "Participatie": 1391069.49,
+      "Individuele voorzieningen Wmo": 2836120.2,
+      "Individuele voorzieningen Jeugd": 5024970.06,
+      "Bestuur en ondersteuning": 6101105.05,
+      "Orde en veiligheid": 1767817.74,
+      "Onderwijs": 1882006.62,
+      "Sport, cultuur en recreatie": 3721316.99,
+      "Infrastructuur, ruimte en milieu": 4211334.69,
+      "Overig": 1059284.0,
+      "Overige eigen middelen": -2585723.81,
+      "Onroerendezaakbelasting": -3618619.48
+     },
+     "totaal": 25206747.07
+    },
+    "GM0355": {
+     "naam": "Zeist",
+     "rij": 147,
+     "clusters": {
+      "Sociale basisvoorzieningen": 18757944.41,
+      "Participatie": 13071001.26,
+      "Individuele voorzieningen Wmo": 19229472.73,
+      "Individuele voorzieningen Jeugd": 28523714.46,
+      "Bestuur en ondersteuning": 25555781.85,
+      "Orde en veiligheid": 10576273.92,
+      "Onderwijs": 14440100.75,
+      "Sport, cultuur en recreatie": 20953124.65,
+      "Infrastructuur, ruimte en milieu": 15659995.43,
+      "Overig": 5518142.0,
+      "Overige eigen middelen": -11679728.47,
+      "Onroerendezaakbelasting": -21467684.35
+     },
+     "totaal": 139138138.65
+    },
+    "GM0638": {
+     "naam": "Zoeterwoude",
+     "rij": 239,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2302245.28,
+      "Participatie": 854144.54,
+      "Individuele voorzieningen Wmo": 2019252.42,
+      "Individuele voorzieningen Jeugd": 2810700.53,
+      "Bestuur en ondersteuning": 4542183.82,
+      "Orde en veiligheid": 1432436.0,
+      "Onderwijs": 1105209.65,
+      "Sport, cultuur en recreatie": 2265705.18,
+      "Infrastructuur, ruimte en milieu": 5074574.65,
+      "Overig": 1257168.0,
+      "Overige eigen middelen": -1776546.42,
+      "Onroerendezaakbelasting": -3378991.54
+     },
+     "totaal": 18508082.11
+    }
+   }
+  },
+  "2026": {
+   "circulaire": "septembercirculaire-2026",
+   "naam": "Septembercirculaire gemeentefonds 2026",
+   "uitgegeven": "2026-09-15",
+   "circulaire_pagina": "https://www.rijksoverheid.nl/documenten/2026/09/15/septembercirculaire-gemeentefonds-2026",
+   "pagina": "https://www.rijksoverheid.nl/documenten/2026/09/15/rekenmodel-septembercirculaire-2026",
+   "titel": "Rekenmodel septembercirculaire 2026 – uitkeringsjaar 2026 en verder (versie 23-9-2026)",
+   "gepubliceerd": "2026-09-15T16:10:27.343Z",
+   "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/rekenmodel-septembercirculaire-2026/rekenmodel-septembercirculaire-2026-versie-23-9-2026.ods",
+   "sha256": "444ded98e1521a80f3fd12061dfd5e8365376e81c5690a8138b13da7182553cb",
+   "blad": "AU per cluster 2026",
+   "gemeenten": {
+    "GM0484": {
+     "naam": "Alphen aan den Rijn",
+     "rij": 194,
+     "clusters": {
+      "Sociale basisvoorzieningen": 32994855.63,
+      "Participatie": 19317148.96,
+      "Individuele voorzieningen Wmo": 31291763.47,
+      "Individuele voorzieningen Jeugd": 45936194.1,
+      "Bestuur en ondersteuning": 43756069.58,
+      "Orde en veiligheid": 17972671.13,
+      "Onderwijs": 18907768.93,
+      "Sport, cultuur en recreatie": 37027264.21,
+      "Infrastructuur, ruimte en milieu": 42839264.33,
+      "Overig": 0.0,
+      "Overige eigen middelen": -20643129.86,
+      "Onroerendezaakbelasting": -32428701.6
+     },
+     "totaal": 236971168.88
+    },
+    "GM0307": {
+     "naam": "Amersfoort",
+     "rij": 122,
+     "clusters": {
+      "Sociale basisvoorzieningen": 53779176.62,
+      "Participatie": 36377954.31,
+      "Individuele voorzieningen Wmo": 42920903.85,
+      "Individuele voorzieningen Jeugd": 71835462.28,
+      "Bestuur en ondersteuning": 61029544.54,
+      "Orde en veiligheid": 27921165.76,
+      "Onderwijs": 32484235.5,
+      "Sport, cultuur en recreatie": 67391614.15,
+      "Infrastructuur, ruimte en milieu": 43056409.43,
+      "Overig": 0.0,
+      "Overige eigen middelen": -28824063.97,
+      "Onroerendezaakbelasting": -48891167.89
+     },
+     "totaal": 359081234.58
+    },
+    "GM0308": {
+     "naam": "Baarn",
+     "rij": 123,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6549149.4,
+      "Participatie": 4065819.7,
+      "Individuele voorzieningen Wmo": 7913267.01,
+      "Individuele voorzieningen Jeugd": 8815856.56,
+      "Bestuur en ondersteuning": 10312456.37,
+      "Orde en veiligheid": 3922550.54,
+      "Onderwijs": 3589552.07,
+      "Sport, cultuur en recreatie": 6801676.82,
+      "Infrastructuur, ruimte en milieu": 7504679.2,
+      "Overig": 2783599.0,
+      "Overige eigen middelen": -4476808.5,
+      "Onroerendezaakbelasting": -7464282.43
+     },
+     "totaal": 50317515.73
+    },
+    "GM0203": {
+     "naam": "Barneveld",
+     "rij": 74,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15929573.43,
+      "Participatie": 8245607.18,
+      "Individuele voorzieningen Wmo": 14667829.99,
+      "Individuele voorzieningen Jeugd": 25297688.19,
+      "Bestuur en ondersteuning": 24078101.06,
+      "Orde en veiligheid": 8457500.94,
+      "Onderwijs": 13628079.48,
+      "Sport, cultuur en recreatie": 18858500.98,
+      "Infrastructuur, ruimte en milieu": 21927106.52,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11251600.56,
+      "Onroerendezaakbelasting": -20498022.66
+     },
+     "totaal": 119340364.56
+    },
+    "GM0312": {
+     "naam": "Bunnik",
+     "rij": 124,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3643068.87,
+      "Participatie": 1712671.76,
+      "Individuele voorzieningen Wmo": 3162436.79,
+      "Individuele voorzieningen Jeugd": 4110761.27,
+      "Bestuur en ondersteuning": 6709310.53,
+      "Orde en veiligheid": 2154423.93,
+      "Onderwijs": 1821918.82,
+      "Sport, cultuur en recreatie": 3742511.04,
+      "Infrastructuur, ruimte en milieu": 4784813.03,
+      "Overig": 827492.0,
+      "Overige eigen middelen": -2886912.25,
+      "Onroerendezaakbelasting": -5000150.75
+     },
+     "totaal": 24782345.06
+    },
+    "GM0313": {
+     "naam": "Bunschoten",
+     "rij": 125,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5491789.97,
+      "Participatie": 2589054.49,
+      "Individuele voorzieningen Wmo": 4940602.44,
+      "Individuele voorzieningen Jeugd": 7965293.41,
+      "Bestuur en ondersteuning": 9024852.04,
+      "Orde en veiligheid": 2810443.77,
+      "Onderwijs": 3085468.07,
+      "Sport, cultuur en recreatie": 6111243.9,
+      "Infrastructuur, ruimte en milieu": 6628933.17,
+      "Overig": 0.0,
+      "Overige eigen middelen": -4031503.78,
+      "Onroerendezaakbelasting": -6535925.51
+     },
+     "totaal": 38080251.96
+    },
+    "GM0310": {
+     "naam": "De Bilt",
+     "rij": 126,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10970757.8,
+      "Participatie": 6535869.72,
+      "Individuele voorzieningen Wmo": 12568481.9,
+      "Individuele voorzieningen Jeugd": 14917394.58,
+      "Bestuur en ondersteuning": 16875635.99,
+      "Orde en veiligheid": 6487072.05,
+      "Onderwijs": 7443682.35,
+      "Sport, cultuur en recreatie": 11466526.09,
+      "Infrastructuur, ruimte en milieu": 12465899.6,
+      "Overig": 482022.0,
+      "Overige eigen middelen": -7689338.82,
+      "Onroerendezaakbelasting": -14589589.31
+     },
+     "totaal": 77934413.95
+    },
+    "GM0736": {
+     "naam": "De Ronde Venen",
+     "rij": 127,
+     "clusters": {
+      "Sociale basisvoorzieningen": 10937508.17,
+      "Participatie": 5368995.85,
+      "Individuele voorzieningen Wmo": 11291649.13,
+      "Individuele voorzieningen Jeugd": 15108992.22,
+      "Bestuur en ondersteuning": 17401321.38,
+      "Orde en veiligheid": 6541091.52,
+      "Onderwijs": 6010251.86,
+      "Sport, cultuur en recreatie": 11082334.07,
+      "Infrastructuur, ruimte en milieu": 20800047.15,
+      "Overig": -302480.0,
+      "Overige eigen middelen": -8052270.97,
+      "Onroerendezaakbelasting": -14619824.87
+     },
+     "totaal": 81567615.51
+    },
+    "GM0228": {
+     "naam": "Ede",
+     "rij": 86,
+     "clusters": {
+      "Sociale basisvoorzieningen": 36217132.04,
+      "Participatie": 21136283.84,
+      "Individuele voorzieningen Wmo": 36032567.94,
+      "Individuele voorzieningen Jeugd": 54778986.23,
+      "Bestuur en ondersteuning": 46825850.35,
+      "Orde en veiligheid": 18299645.93,
+      "Onderwijs": 21018613.08,
+      "Sport, cultuur en recreatie": 44796863.11,
+      "Infrastructuur, ruimte en milieu": 37967677.86,
+      "Overig": 0.0,
+      "Overige eigen middelen": -22059480.48,
+      "Onroerendezaakbelasting": -37093601.71
+     },
+     "totaal": 257920538.18
+    },
+    "GM0317": {
+     "naam": "Eemnes",
+     "rij": 128,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2345716.9,
+      "Participatie": 1133537.02,
+      "Individuele voorzieningen Wmo": 2075018.75,
+      "Individuele voorzieningen Jeugd": 3217128.26,
+      "Bestuur en ondersteuning": 4450058.83,
+      "Orde en veiligheid": 1399897.16,
+      "Onderwijs": 1151566.07,
+      "Sport, cultuur en recreatie": 2380467.72,
+      "Infrastructuur, ruimte en milieu": 3439435.9,
+      "Overig": 612524.0,
+      "Overige eigen middelen": -1771538.34,
+      "Onroerendezaakbelasting": -3005107.5
+     },
+     "totaal": 17428704.76
+    },
+    "GM0534": {
+     "naam": "Hillegom",
+     "rij": 205,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5636793.12,
+      "Participatie": 3265824.33,
+      "Individuele voorzieningen Wmo": 6244300.02,
+      "Individuele voorzieningen Jeugd": 9135586.73,
+      "Bestuur en ondersteuning": 9243247.84,
+      "Orde en veiligheid": 3186239.94,
+      "Onderwijs": 2932221.74,
+      "Sport, cultuur en recreatie": 5975157.37,
+      "Infrastructuur, ruimte en milieu": 7995230.71,
+      "Overig": 0.0,
+      "Overige eigen middelen": -4061953.47,
+      "Onroerendezaakbelasting": -6598068.97
+     },
+     "totaal": 42954579.36
+    },
+    "GM0321": {
+     "naam": "Houten",
+     "rij": 129,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13696997.59,
+      "Participatie": 6242874.0,
+      "Individuele voorzieningen Wmo": 9074637.38,
+      "Individuele voorzieningen Jeugd": 15653021.7,
+      "Bestuur en ondersteuning": 19291798.78,
+      "Orde en veiligheid": 6914987.53,
+      "Onderwijs": 7732558.31,
+      "Sport, cultuur en recreatie": 15630754.36,
+      "Infrastructuur, ruimte en milieu": 14946121.82,
+      "Overig": 3307035.0,
+      "Overige eigen middelen": -8968049.8,
+      "Onroerendezaakbelasting": -15515538.23
+     },
+     "totaal": 88007198.43
+    },
+    "GM0353": {
+     "naam": "IJsselstein",
+     "rij": 130,
+     "clusters": {
+      "Sociale basisvoorzieningen": 8952647.03,
+      "Participatie": 5701039.09,
+      "Individuele voorzieningen Wmo": 7842888.09,
+      "Individuele voorzieningen Jeugd": 11728483.23,
+      "Bestuur en ondersteuning": 12917236.45,
+      "Orde en veiligheid": 5052119.89,
+      "Onderwijs": 4879247.69,
+      "Sport, cultuur en recreatie": 9531988.93,
+      "Infrastructuur, ruimte en milieu": 9421308.34,
+      "Overig": 2680270.0,
+      "Overige eigen middelen": -5838420.08,
+      "Onroerendezaakbelasting": -8437874.53
+     },
+     "totaal": 64430934.13
+    },
+    "GM1884": {
+     "naam": "Kaag en Braassem",
+     "rij": 207,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6814258.44,
+      "Participatie": 3728790.11,
+      "Individuele voorzieningen Wmo": 7480686.04,
+      "Individuele voorzieningen Jeugd": 10471063.04,
+      "Bestuur en ondersteuning": 11539153.07,
+      "Orde en veiligheid": 4196812.37,
+      "Onderwijs": 3330375.79,
+      "Sport, cultuur en recreatie": 7132216.0,
+      "Infrastructuur, ruimte en milieu": 12740882.44,
+      "Overig": -1006267.0,
+      "Overige eigen middelen": -5186479.89,
+      "Onroerendezaakbelasting": -8438910.05
+     },
+     "totaal": 52802580.36
+    },
+    "GM0537": {
+     "naam": "Katwijk",
+     "rij": 208,
+     "clusters": {
+      "Sociale basisvoorzieningen": 18112939.58,
+      "Participatie": 10459483.76,
+      "Individuele voorzieningen Wmo": 18629082.95,
+      "Individuele voorzieningen Jeugd": 28185166.02,
+      "Bestuur en ondersteuning": 25155536.14,
+      "Orde en veiligheid": 8810186.17,
+      "Onderwijs": 10244421.23,
+      "Sport, cultuur en recreatie": 21518963.65,
+      "Infrastructuur, ruimte en milieu": 17227404.31,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11818880.05,
+      "Onroerendezaakbelasting": -17788235.15
+     },
+     "totaal": 128736068.6
+    },
+    "GM0546": {
+     "naam": "Leiden",
+     "rij": 212,
+     "clusters": {
+      "Sociale basisvoorzieningen": 45383094.88,
+      "Participatie": 32558379.27,
+      "Individuele voorzieningen Wmo": 38088638.97,
+      "Individuele voorzieningen Jeugd": 53263485.16,
+      "Bestuur en ondersteuning": 50845527.35,
+      "Orde en veiligheid": 27046996.47,
+      "Onderwijs": 22731156.29,
+      "Sport, cultuur en recreatie": 54411113.65,
+      "Infrastructuur, ruimte en milieu": 54394122.87,
+      "Overig": 0.0,
+      "Overige eigen middelen": -22939001.3,
+      "Onroerendezaakbelasting": -41918020.23
+     },
+     "totaal": 313865493.38
+    },
+    "GM0547": {
+     "naam": "Leiderdorp",
+     "rij": 213,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7612054.18,
+      "Participatie": 4258086.2,
+      "Individuele voorzieningen Wmo": 7634247.23,
+      "Individuele voorzieningen Jeugd": 9245846.78,
+      "Bestuur en ondersteuning": 11140356.57,
+      "Orde en veiligheid": 4529336.98,
+      "Onderwijs": 4119715.52,
+      "Sport, cultuur en recreatie": 7244632.13,
+      "Infrastructuur, ruimte en milieu": 9466809.2,
+      "Overig": 1243812.0,
+      "Overige eigen middelen": -4923521.3,
+      "Onroerendezaakbelasting": -7584566.78
+     },
+     "totaal": 53986808.72
+    },
+    "GM0327": {
+     "naam": "Leusden",
+     "rij": 131,
+     "clusters": {
+      "Sociale basisvoorzieningen": 7997747.76,
+      "Participatie": 4019654.2,
+      "Individuele voorzieningen Wmo": 7888436.32,
+      "Individuele voorzieningen Jeugd": 10128613.81,
+      "Bestuur en ondersteuning": 12516374.57,
+      "Orde en veiligheid": 4185728.96,
+      "Onderwijs": 3509649.72,
+      "Sport, cultuur en recreatie": 8948661.46,
+      "Infrastructuur, ruimte en milieu": 8146721.12,
+      "Overig": 1136091.0,
+      "Overige eigen middelen": -5682827.44,
+      "Onroerendezaakbelasting": -9021410.69
+     },
+     "totaal": 53773440.77
+    },
+    "GM0553": {
+     "naam": "Lisse",
+     "rij": 215,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5788426.2,
+      "Participatie": 3319230.62,
+      "Individuele voorzieningen Wmo": 7360350.3,
+      "Individuele voorzieningen Jeugd": 10191896.8,
+      "Bestuur en ondersteuning": 9540714.35,
+      "Orde en veiligheid": 3412248.7,
+      "Onderwijs": 3608287.29,
+      "Sport, cultuur en recreatie": 6139319.64,
+      "Infrastructuur, ruimte en milieu": 7671923.93,
+      "Overig": 0.0,
+      "Overige eigen middelen": -4196424.94,
+      "Onroerendezaakbelasting": -7112787.38
+     },
+     "totaal": 45723185.54
+    },
+    "GM0331": {
+     "naam": "Lopik",
+     "rij": 132,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3280959.87,
+      "Participatie": 1798969.67,
+      "Individuele voorzieningen Wmo": 3167335.99,
+      "Individuele voorzieningen Jeugd": 4622576.31,
+      "Bestuur en ondersteuning": 6100776.22,
+      "Orde en veiligheid": 1802123.21,
+      "Onderwijs": 1846641.06,
+      "Sport, cultuur en recreatie": 3369737.61,
+      "Infrastructuur, ruimte en milieu": 8310838.1,
+      "Overig": -173408.0,
+      "Overige eigen middelen": -2605296.62,
+      "Onroerendezaakbelasting": -4250706.44
+     },
+     "totaal": 27270546.99
+    },
+    "GM0335": {
+     "naam": "Montfoort",
+     "rij": 133,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3060933.07,
+      "Participatie": 1365997.16,
+      "Individuele voorzieningen Wmo": 3165871.67,
+      "Individuele voorzieningen Jeugd": 4154654.05,
+      "Bestuur en ondersteuning": 5766748.11,
+      "Orde en veiligheid": 1765163.08,
+      "Onderwijs": 1615770.09,
+      "Sport, cultuur en recreatie": 3466217.03,
+      "Infrastructuur, ruimte en milieu": 5377857.93,
+      "Overig": 0.0,
+      "Overige eigen middelen": -2428054.78,
+      "Onroerendezaakbelasting": -3829358.13
+     },
+     "totaal": 23481799.3
+    },
+    "GM0356": {
+     "naam": "Nieuwegein",
+     "rij": 134,
+     "clusters": {
+      "Sociale basisvoorzieningen": 21167210.8,
+      "Participatie": 13473475.37,
+      "Individuele voorzieningen Wmo": 19907556.64,
+      "Individuele voorzieningen Jeugd": 29771336.89,
+      "Bestuur en ondersteuning": 26075431.78,
+      "Orde en veiligheid": 12207679.23,
+      "Onderwijs": 11548581.48,
+      "Sport, cultuur en recreatie": 22161125.16,
+      "Infrastructuur, ruimte en milieu": 19997656.91,
+      "Overig": 1801263.0,
+      "Overige eigen middelen": -12013898.87,
+      "Onroerendezaakbelasting": -21681945.89
+     },
+     "totaal": 144415472.5
+    },
+    "GM0569": {
+     "naam": "Nieuwkoop",
+     "rij": 219,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6597771.52,
+      "Participatie": 3285627.4,
+      "Individuele voorzieningen Wmo": 7559156.36,
+      "Individuele voorzieningen Jeugd": 9875755.51,
+      "Bestuur en ondersteuning": 11502319.82,
+      "Orde en veiligheid": 3636821.06,
+      "Onderwijs": 3463978.88,
+      "Sport, cultuur en recreatie": 7097714.06,
+      "Infrastructuur, ruimte en milieu": 13748131.39,
+      "Overig": 0.0,
+      "Overige eigen middelen": -5232418.44,
+      "Onroerendezaakbelasting": -8478951.4
+     },
+     "totaal": 53055906.16
+    },
+    "GM0267": {
+     "naam": "Nijkerk",
+     "rij": 99,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11636590.2,
+      "Participatie": 6491689.94,
+      "Individuele voorzieningen Wmo": 11647236.85,
+      "Individuele voorzieningen Jeugd": 17828904.76,
+      "Bestuur en ondersteuning": 17482631.46,
+      "Orde en veiligheid": 5969632.72,
+      "Onderwijs": 7439068.87,
+      "Sport, cultuur en recreatie": 13887130.54,
+      "Infrastructuur, ruimte en milieu": 14088155.01,
+      "Overig": 207187.0,
+      "Overige eigen middelen": -8146260.18,
+      "Onroerendezaakbelasting": -13732461.6
+     },
+     "totaal": 84799505.56
+    },
+    "GM0575": {
+     "naam": "Noordwijk",
+     "rij": 221,
+     "clusters": {
+      "Sociale basisvoorzieningen": 11241441.47,
+      "Participatie": 6363497.02,
+      "Individuele voorzieningen Wmo": 12706618.49,
+      "Individuele voorzieningen Jeugd": 16622209.89,
+      "Bestuur en ondersteuning": 18169951.37,
+      "Orde en veiligheid": 6706959.54,
+      "Onderwijs": 6582714.71,
+      "Sport, cultuur en recreatie": 11964095.6,
+      "Infrastructuur, ruimte en milieu": 13674571.47,
+      "Overig": 1923327.0,
+      "Overige eigen middelen": -8176181.85,
+      "Onroerendezaakbelasting": -16330264.51
+     },
+     "totaal": 81448940.2
+    },
+    "GM0579": {
+     "naam": "Oegstgeest",
+     "rij": 222,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6613243.63,
+      "Participatie": 3379244.31,
+      "Individuele voorzieningen Wmo": 4892189.42,
+      "Individuele voorzieningen Jeugd": 5907096.86,
+      "Bestuur en ondersteuning": 10324769.67,
+      "Orde en veiligheid": 3600613.87,
+      "Onderwijs": 5268891.47,
+      "Sport, cultuur en recreatie": 6654154.24,
+      "Infrastructuur, ruimte en milieu": 6714947.17,
+      "Overig": 2237942.0,
+      "Overige eigen middelen": -4592974.95,
+      "Onroerendezaakbelasting": -8541582.62
+     },
+     "totaal": 42458535.05
+    },
+    "GM0589": {
+     "naam": "Oudewater",
+     "rij": 135,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2341641.37,
+      "Participatie": 1160361.58,
+      "Individuele voorzieningen Wmo": 2888186.61,
+      "Individuele voorzieningen Jeugd": 3570639.4,
+      "Bestuur en ondersteuning": 4607401.61,
+      "Orde en veiligheid": 1370919.19,
+      "Onderwijs": 1205948.17,
+      "Sport, cultuur en recreatie": 2914860.82,
+      "Infrastructuur, ruimte en milieu": 5769365.43,
+      "Overig": -49137.0,
+      "Overige eigen middelen": -1850390.71,
+      "Onroerendezaakbelasting": -2623653.97
+     },
+     "totaal": 21306142.49
+    },
+    "GM0339": {
+     "naam": "Renswoude",
+     "rij": 136,
+     "clusters": {
+      "Sociale basisvoorzieningen": 1261438.65,
+      "Participatie": 502452.61,
+      "Individuele voorzieningen Wmo": 983962.12,
+      "Individuele voorzieningen Jeugd": 2259300.39,
+      "Bestuur en ondersteuning": 2888547.61,
+      "Orde en veiligheid": 728972.49,
+      "Onderwijs": 795399.02,
+      "Sport, cultuur en recreatie": 1371404.82,
+      "Infrastructuur, ruimte en milieu": 2506665.59,
+      "Overig": 0.0,
+      "Overige eigen middelen": -1039865.72,
+      "Onroerendezaakbelasting": -1779262.05
+     },
+     "totaal": 10479015.54
+    },
+    "GM0340": {
+     "naam": "Rhenen",
+     "rij": 137,
+     "clusters": {
+      "Sociale basisvoorzieningen": 4842392.77,
+      "Participatie": 3232917.92,
+      "Individuele voorzieningen Wmo": 5980284.44,
+      "Individuele voorzieningen Jeugd": 8447579.24,
+      "Bestuur en ondersteuning": 8186341.46,
+      "Orde en veiligheid": 2689004.82,
+      "Onderwijs": 2685354.99,
+      "Sport, cultuur en recreatie": 5459790.04,
+      "Infrastructuur, ruimte en milieu": 6344856.11,
+      "Overig": 0.0,
+      "Overige eigen middelen": -3600631.86,
+      "Onroerendezaakbelasting": -5194285.1
+     },
+     "totaal": 39073604.84
+    },
+    "GM0279": {
+     "naam": "Scherpenzeel",
+     "rij": 110,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2394778.58,
+      "Participatie": 1190422.33,
+      "Individuele voorzieningen Wmo": 2618821.75,
+      "Individuele voorzieningen Jeugd": 3909410.94,
+      "Bestuur en ondersteuning": 4638250.45,
+      "Orde en veiligheid": 1280461.9,
+      "Onderwijs": 1303029.54,
+      "Sport, cultuur en recreatie": 2628557.65,
+      "Infrastructuur, ruimte en milieu": 3331416.4,
+      "Overig": 455831.0,
+      "Overige eigen middelen": -1878728.28,
+      "Onroerendezaakbelasting": -2522769.21
+     },
+     "totaal": 19349483.04
+    },
+    "GM0342": {
+     "naam": "Soest",
+     "rij": 138,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12797847.7,
+      "Participatie": 7256116.59,
+      "Individuele voorzieningen Wmo": 14302188.94,
+      "Individuele voorzieningen Jeugd": 17058702.12,
+      "Bestuur en ondersteuning": 18345147.14,
+      "Orde en veiligheid": 7218625.54,
+      "Onderwijs": 7037271.24,
+      "Sport, cultuur en recreatie": 13725670.77,
+      "Infrastructuur, ruimte en milieu": 12418077.97,
+      "Overig": 849587.0,
+      "Overige eigen middelen": -8422595.52,
+      "Onroerendezaakbelasting": -14590015.74
+     },
+     "totaal": 87996623.77
+    },
+    "GM1904": {
+     "naam": "Stichtse Vecht",
+     "rij": 139,
+     "clusters": {
+      "Sociale basisvoorzieningen": 16583436.83,
+      "Participatie": 8192177.86,
+      "Individuele voorzieningen Wmo": 16463492.42,
+      "Individuele voorzieningen Jeugd": 23263862.15,
+      "Bestuur en ondersteuning": 24976787.16,
+      "Orde en veiligheid": 9872230.85,
+      "Onderwijs": 9825073.0,
+      "Sport, cultuur en recreatie": 16952038.82,
+      "Infrastructuur, ruimte en milieu": 23036584.46,
+      "Overig": 0.0,
+      "Overige eigen middelen": -11651142.73,
+      "Onroerendezaakbelasting": -18769047.0
+     },
+     "totaal": 118745493.81
+    },
+    "GM1525": {
+     "naam": "Teylingen",
+     "rij": 231,
+     "clusters": {
+      "Sociale basisvoorzieningen": 9603973.85,
+      "Participatie": 4307375.14,
+      "Individuele voorzieningen Wmo": 8805138.77,
+      "Individuele voorzieningen Jeugd": 12296523.33,
+      "Bestuur en ondersteuning": 14921008.76,
+      "Orde en veiligheid": 5125308.69,
+      "Onderwijs": 5335176.59,
+      "Sport, cultuur en recreatie": 10517149.66,
+      "Infrastructuur, ruimte en milieu": 11624640.15,
+      "Overig": 127263.0,
+      "Overige eigen middelen": -6818442.48,
+      "Onroerendezaakbelasting": -11470015.02
+     },
+     "totaal": 64375100.44
+    },
+    "GM0344": {
+     "naam": "Utrecht",
+     "rij": 140,
+     "clusters": {
+      "Sociale basisvoorzieningen": 145397746.75,
+      "Participatie": 97999034.2,
+      "Individuele voorzieningen Wmo": 106579051.53,
+      "Individuele voorzieningen Jeugd": 165356880.45,
+      "Bestuur en ondersteuning": 142290544.87,
+      "Orde en veiligheid": 78440908.57,
+      "Onderwijs": 71175607.3,
+      "Sport, cultuur en recreatie": 184529326.09,
+      "Infrastructuur, ruimte en milieu": 122206892.03,
+      "Overig": 2951059.0,
+      "Overige eigen middelen": -66552990.24,
+      "Onroerendezaakbelasting": -132635450.64
+     },
+     "totaal": 917738609.91
+    },
+    "GM1581": {
+     "naam": "Utrechtse Heuvelrug",
+     "rij": 141,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12409178.05,
+      "Participatie": 7295441.89,
+      "Individuele voorzieningen Wmo": 15667572.14,
+      "Individuele voorzieningen Jeugd": 16537448.39,
+      "Bestuur en ondersteuning": 19658979.07,
+      "Orde en veiligheid": 7219568.3,
+      "Onderwijs": 7489690.59,
+      "Sport, cultuur en recreatie": 13628686.15,
+      "Infrastructuur, ruimte en milieu": 14266781.18,
+      "Overig": 3762013.0,
+      "Overige eigen middelen": -8995331.32,
+      "Onroerendezaakbelasting": -15269983.79
+     },
+     "totaal": 93670043.64
+    },
+    "GM0345": {
+     "naam": "Veenendaal",
+     "rij": 142,
+     "clusters": {
+      "Sociale basisvoorzieningen": 21771734.24,
+      "Participatie": 13626093.44,
+      "Individuele voorzieningen Wmo": 21227179.47,
+      "Individuele voorzieningen Jeugd": 34920022.86,
+      "Bestuur en ondersteuning": 26637638.33,
+      "Orde en veiligheid": 11086220.13,
+      "Onderwijs": 13680123.06,
+      "Sport, cultuur en recreatie": 25829521.89,
+      "Infrastructuur, ruimte en milieu": 19368172.33,
+      "Overig": 0.0,
+      "Overige eigen middelen": -12457795.51,
+      "Onroerendezaakbelasting": -19156733.96
+     },
+     "totaal": 156532176.28
+    },
+    "GM1961": {
+     "naam": "Vijfheerenlanden",
+     "rij": 143,
+     "clusters": {
+      "Sociale basisvoorzieningen": 15935991.15,
+      "Participatie": 9329391.15,
+      "Individuele voorzieningen Wmo": 16153153.34,
+      "Individuele voorzieningen Jeugd": 25735944.18,
+      "Bestuur en ondersteuning": 23621293.75,
+      "Orde en veiligheid": 9092400.67,
+      "Onderwijs": 10027737.68,
+      "Sport, cultuur en recreatie": 17259436.17,
+      "Infrastructuur, ruimte en milieu": 21868732.77,
+      "Overig": 1913907.0,
+      "Overige eigen middelen": -11131913.91,
+      "Onroerendezaakbelasting": -16335165.07
+     },
+     "totaal": 123470908.89
+    },
+    "GM0626": {
+     "naam": "Voorschoten",
+     "rij": 234,
+     "clusters": {
+      "Sociale basisvoorzieningen": 6572010.07,
+      "Participatie": 3326209.79,
+      "Individuele voorzieningen Wmo": 6735826.27,
+      "Individuele voorzieningen Jeugd": 7032250.99,
+      "Bestuur en ondersteuning": 10328433.85,
+      "Orde en veiligheid": 3724398.07,
+      "Onderwijs": 2840055.28,
+      "Sport, cultuur en recreatie": 6511061.98,
+      "Infrastructuur, ruimte en milieu": 7079745.01,
+      "Overig": 2625361.0,
+      "Overige eigen middelen": -4571853.78,
+      "Onroerendezaakbelasting": -6897570.77
+     },
+     "totaal": 45305927.78
+    },
+    "GM0289": {
+     "naam": "Wageningen",
+     "rij": 113,
+     "clusters": {
+      "Sociale basisvoorzieningen": 12927728.8,
+      "Participatie": 7822693.17,
+      "Individuele voorzieningen Wmo": 12703111.82,
+      "Individuele voorzieningen Jeugd": 16872334.48,
+      "Bestuur en ondersteuning": 16774797.02,
+      "Orde en veiligheid": 7028429.44,
+      "Onderwijs": 5570837.1,
+      "Sport, cultuur en recreatie": 14791100.36,
+      "Infrastructuur, ruimte en milieu": 11020344.13,
+      "Overig": -25381.0,
+      "Overige eigen middelen": -7529521.95,
+      "Onroerendezaakbelasting": -11174539.72
+     },
+     "totaal": 86781933.64
+    },
+    "GM0352": {
+     "naam": "Wijk bij Duurstede",
+     "rij": 144,
+     "clusters": {
+      "Sociale basisvoorzieningen": 5690678.6,
+      "Participatie": 3170031.08,
+      "Individuele voorzieningen Wmo": 5665141.86,
+      "Individuele voorzieningen Jeugd": 8314359.8,
+      "Bestuur en ondersteuning": 9426923.87,
+      "Orde en veiligheid": 3197716.61,
+      "Onderwijs": 3079562.01,
+      "Sport, cultuur en recreatie": 6663201.19,
+      "Infrastructuur, ruimte en milieu": 7120538.53,
+      "Overig": 1008609.0,
+      "Overige eigen middelen": -4172663.62,
+      "Onroerendezaakbelasting": -5828587.97
+     },
+     "totaal": 43335510.97
+    },
+    "GM0632": {
+     "naam": "Woerden",
+     "rij": 145,
+     "clusters": {
+      "Sociale basisvoorzieningen": 13947744.13,
+      "Participatie": 8017710.13,
+      "Individuele voorzieningen Wmo": 12925751.11,
+      "Individuele voorzieningen Jeugd": 18883235.01,
+      "Bestuur en ondersteuning": 20482957.46,
+      "Orde en veiligheid": 7784456.89,
+      "Onderwijs": 9618538.71,
+      "Sport, cultuur en recreatie": 15564904.16,
+      "Infrastructuur, ruimte en milieu": 23144416.18,
+      "Overig": 1554859.0,
+      "Overige eigen middelen": -9539553.52,
+      "Onroerendezaakbelasting": -14708304.29
+     },
+     "totaal": 107676714.95
+    },
+    "GM0351": {
+     "naam": "Woudenberg",
+     "rij": 146,
+     "clusters": {
+      "Sociale basisvoorzieningen": 3535586.26,
+      "Participatie": 1550749.69,
+      "Individuele voorzieningen Wmo": 2972167.14,
+      "Individuele voorzieningen Jeugd": 5164890.99,
+      "Bestuur en ondersteuning": 6195872.73,
+      "Orde en veiligheid": 1844138.13,
+      "Onderwijs": 2065112.67,
+      "Sport, cultuur en recreatie": 3836049.76,
+      "Infrastructuur, ruimte en milieu": 4334792.88,
+      "Overig": 1059284.0,
+      "Overige eigen middelen": -2657571.52,
+      "Onroerendezaakbelasting": -3851942.44
+     },
+     "totaal": 26049130.29
+    },
+    "GM0355": {
+     "naam": "Zeist",
+     "rij": 147,
+     "clusters": {
+      "Sociale basisvoorzieningen": 18953291.47,
+      "Participatie": 13438672.22,
+      "Individuele voorzieningen Wmo": 19806159.68,
+      "Individuele voorzieningen Jeugd": 26762229.38,
+      "Bestuur en ondersteuning": 25443427.09,
+      "Orde en veiligheid": 10753645.22,
+      "Onderwijs": 14297674.17,
+      "Sport, cultuur en recreatie": 21022669.31,
+      "Infrastructuur, ruimte en milieu": 15950598.98,
+      "Overig": 5518142.0,
+      "Overige eigen middelen": -11730699.15,
+      "Onroerendezaakbelasting": -22514899.72
+     },
+     "totaal": 137700910.64
+    },
+    "GM0638": {
+     "naam": "Zoeterwoude",
+     "rij": 239,
+     "clusters": {
+      "Sociale basisvoorzieningen": 2381910.57,
+      "Participatie": 877739.85,
+      "Individuele voorzieningen Wmo": 2248500.97,
+      "Individuele voorzieningen Jeugd": 2628557.56,
+      "Bestuur en ondersteuning": 4593706.81,
+      "Orde en veiligheid": 1464215.82,
+      "Onderwijs": 1200849.62,
+      "Sport, cultuur en recreatie": 2324652.81,
+      "Infrastructuur, ruimte en milieu": 5349329.24,
+      "Overig": 1257168.0,
+      "Overige eigen middelen": -1822581.17,
+      "Onroerendezaakbelasting": -3479886.12
+     },
+     "totaal": 19024163.97
+    }
+   }
+  }
+ }
+}

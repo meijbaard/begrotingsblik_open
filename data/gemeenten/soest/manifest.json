@@ -1,0 +1,27 @@
+{
+ "schema": "findata/1",
+ "slug": "soest",
+ "naam": "Soest",
+ "inwoners": 47800,
+ "bron": "Jaarstukken 2021-2025 · Begrotingen 2023-2026 · Kadernota 2027 (BBV-overzichten, taakveldenstaten, uitvoeringsinformatie)",
+ "dataVersie": "2026-08-17-v2",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "duiding",
+  "tv_data",
+  "gf",
+  "reserves",
+  "spuk",
+  "bestuur",
+  "keten",
+  "rapportages",
+  "participatie",
+  "arbeidsmarkt",
+  "weerstand",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

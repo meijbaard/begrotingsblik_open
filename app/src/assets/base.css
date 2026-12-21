@@ -1,0 +1,540 @@
+/* De eigen ontwerptokens en basisopmaak van de schil.
+
+   Hier stond tot versie 1.2.0 een Tailwind v4- en shadcn-vue-laag: de theme- en
+   utilities-import, een @custom-variant voor dark, en een @theme inline-blok dat
+   de semantische shadcn-kleurnamen op deze tokens afbeeldde. Die is eruit
+   gehaald omdat er niets gebruik van maakte. Toen het werk twee keer bij een
+   shadcn-component uitkwam koos de code bewust iets anders — BevestigKnop blijft
+   inline in plaats van een dialoog, GemeenteDropdown blijft een native <select>
+   omdat dat op mobiel beter werkt — en de tooltip was alleen nodig voor de
+   Unovis-grafieken die er nooit gekomen zijn. Wat overbleef was 8,7 kB aan
+   --tw-*-variabelen en zes npm-pakketten voor componenten die geen enkele
+   pagina importeerde.
+   De vernieuwing zelf zit in de tokenlaag hieronder; daar is ze ook geland.
+   Terughalen kan met `npx shadcn-vue@latest init`; de oude opzet staat in de
+   geschiedenis van deze branch. */
+/* Ontwerptokens.
+   ===============================================================
+   Het instrument is grijs, zodat de meting kleur mag hebben.
+
+   Hiervoor was blauw de kleur van de interface: menu-items, filterpillen,
+   tegeliconen en links waren allemaal #3b82f6. Dat gaf drie problemen. Het
+   oogde speels waar dit product bestuurlijk hoort te zijn. Het zei overal
+   hetzelfde, namelijk niets — een blauw menu-item betekent niet meer dan een
+   blauwe pil. En het botste met de data: --accent (#3b82f6) en --serie-1
+   (#3987e5) liggen op dE2000 3,1 in het donkere thema, dus een actieve pil en
+   de eerste grafieklijn waren praktisch dezelfde kleur.
+
+   Nu is de hele interface één neutrale grafietladder en dragen alleen de
+   grafiekreeksen, de statuskleuren en het KRW-oordeel nog kleur — precies de
+   plekken waar kleur iets betekent, en precies de plekken die al getoetst
+   zijn. Een toestand wordt aangegeven met helderheid in plaats van kleur:
+   rust → muis erop → gekozen → gekozen met muis erop klimt in het donkere
+   thema omhoog en zakt in het lichte weg, in beide gevallen met minstens
+   1,2:1 per trede zodat elke stap zichtbaar is.
+
+   De neutralen zijn bewust op dezelfde lichtheid gehouden als het oude
+   slate-palet (binnen 2%), zodat de reeks- en KRW-kleuren hun getoetste
+   contrast tegen --surface behouden: contrast is een lichtheidsrelatie, niet
+   een kleurrelatie. Alleen de blauwzweem is eruit.
+
+   Let op bij het wijzigen: --text-muted mag nooit op --hover of --kies staan
+   (respectievelijk 3,4:1 en 2,6:1). De hover-regel zet daarom expliciet
+   color: var(--text). */
+:root {
+  color-scheme: dark;
+  --bg: #15171c;
+  --surface: #26282f;
+  --surface2: #2f323b;
+  --border: #3c4049;
+  /* De rand van iets waar de muis op staat of dat gekozen is. Zelfstandig
+     3:1 tegen --bg, --surface én --surface2, want nu blauw wegvalt is de rand
+     een van de weinige aanwijzingen dat iets bedienbaar is. */
+  --border-sterk: #747b89;
+  --text: #f2f3f5;
+  --text-muted: #9aa0ab;
+  /* --accent en --accent-light houden hun naam zodat de 58 bestaande gebruiken
+     blijven werken, maar hun rol is omgekeerd: van merkkleur naar contrastpool.
+     --accent is het uiterste einde van de ladder, tegenover --bg. */
+  --accent: #e2e5ea;
+  --accent-light: #f5f6f8;
+  /* Nodig zodra --accent bijna wit is: vijf plekken schrijven
+     `background: var(--accent); color: #fff`, en dat wordt onleesbaar. */
+  --accent-contrast: #15171c;
+  /* De vier treden van de bedieningsladder. */
+  --hover: #454a56;
+  --kies: #565c6a;
+  --kies-hover: #646b7a;
+  /* Twee focusringen van tegengestelde toon. De lichte zakt pas onder 3:1 bij
+     een ondergrond met L > 0,265, de donkere pas bij L < 0,126; die gebieden
+     raken elkaar niet, dus er is geen ondergrond waarop beide wegvallen. */
+  --focus: #f2f3f5;
+  --focus-tegen: #15171c;
+  /* De onderstreping onder een tekstlink. Kleur draagt links niet meer, dus
+     de vorm doet dat: 3,9:1 op --surface, ruim boven de 3:1 voor een lijn. */
+  --link-onder: #7e8492;
+  /* Statuskleuren: groen is voordelig of op koers, rood is nadelig of een
+     overschrijding, oranje is let op.
+     Dit waren de standaardkleuren van Tailwind — fel, verzadigd, verkeerslicht.
+     Nu een ingetogen pijnboomgroen, een dieprood en een gebrande oker: de
+     kleuren van een jaarverslag in plaats van een stoplicht.
+
+     Het is niet alleen een kwestie van smaak geworden. De oude combinatie had
+     een echt gebrek: na simulatie van deuteranopie — de meest voorkomende vorm
+     van kleurenblindheid — lagen groen (#22c55e) en rood (#f87171) op dE2000
+     1,9 uit elkaar in dít thema. Dat is praktisch dezelfde kleur, terwijl ze
+     tegengestelde betekenis dragen. Nu is dat 10,5.
+
+     De tweede drager is lichtheid: groen is bewust lichter dan rood, met een
+     L*-gat van 17 tegen 6 eerder. Dat gat werkt ook waar kleur helemaal
+     wegvalt — op een zwart-witafdruk van een raadsstuk.
+
+     Gemeten tegen --surface / --surface2 / --bg: groen 9,15 / 7,96 / 11,15 ·
+     rood 5,48 / 4,77 / 6,68 · oranje 7,68 / 6,68 / 9,36. Alle boven de 4,5
+     voor tekst en de 3,0 voor een stip. */
+  --green: #99dab6;
+  --red: #e6808b;
+  --orange: #f3ad61;
+  /* Reekskleuren voor grafieken met meerdere gebieden naast elkaar. Vaste
+     volgorde, nooit doorgedraaid: een reeks houdt zijn kleur ook als er een
+     andere gemeente actief wordt of er een reeks wegvalt. Acht slots is het
+     maximum; daarboven wordt een reeks gedempt getekend in plaats van dat er
+     een negende kleur bij wordt verzonnen.
+     Gecontroleerd tegen --surface in beide modi op lichtheid, chroma,
+     kleurenblindheid (protan/deutan/tritan) en onderling verschil. Drie
+     lichte slots halen geen 3:1 tegen wit; daarom staat onder elke grafiek
+     ook de tabel met alle gebieden — kleur is nooit de enige drager. */
+  --serie-1: #3987e5;
+  --serie-2: #d95926;
+  --serie-3: #199e70;
+  --serie-4: #c98500;
+  --serie-5: #d55181;
+  --serie-6: #008300;
+  --serie-7: #9085e9;
+  --serie-8: #e66767;
+  /* KRW-eindoordeel als schaal in plaats van als drie kleuren. Vijf klassen
+     op drie kleuren afbeelden maakt 'matig' en 'ontoereikend' identiek, en
+     dat zijn juist de twee waar het gesprek over gaat.
+     Twee eenkleurige verlopen, gesplitst op de norm: wat niet aan de goede
+     toestand voldoet is rood, wat er wel aan voldoet groen. Geen regenboog en
+     geen grijs middelpunt — 'matig' is niet neutraal, het is onvoldoende.
+     Elke helft is met scripts/validate_palette.js --ordinal getoetst op één
+     tint, oplopende lichtheid met zichtbare stappen, en genoeg contrast met
+     --surface. Deze waarden vullen vlakken op de kaart; het woord staat er
+     altijd naast, dus kleur draagt nooit alleen de betekenis. */
+  --krw-slecht: #ff8f8f;
+  --krw-ontoereikend: #e06a6a;
+  --krw-matig: #b85252;
+  --krw-goed: #4ade80;
+  --krw-zeer-goed: #16a34a;
+  /* Vormschaal. De hoeken waren ad hoc gegroeid: 8px, 999px, 4px, 50%, 10px,
+     6px, 5px, 3px, 2px en 12px door elkaar. Vier treden nu, en volronde
+     pillen alleen nog waar iets écht een cirkel is (stippen, avatars).
+     De namen zijn Nederlands en niet --radius-*: die namespace was van
+     Tailwind, en al is die laag nu weg, de Nederlandse namen sluiten aan bij
+     de rest van de tokens hier. */
+  --hoek-xs: 2px;   /* kleurvierkantjes in legenda's, code-tags */
+  --hoek-sm: 4px;   /* alles wat bedienbaar is: knoppen, pillen, velden, badges */
+  --hoek: 6px;      /* vlakken: kaarten, tegels, menu-items, meldingen */
+  --hoek-lg: 10px;  /* grote containers: het chatpaneel, logo's, foto's */
+  --sidebar-w: 240px;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f3f4f6;
+  --surface: #ffffff;
+  --surface2: #eaebee;
+  --border: #d3d5da;
+  --border-sterk: #7f8590;
+  --text: #15171c;
+  --text-muted: #5b5f68;
+  --accent: #1b1e24;
+  --accent-light: #0e1116;
+  --accent-contrast: #ffffff;
+  --hover: #d4d7dd;
+  --kies: #bfc3cb;
+  --kies-hover: #adb2bc;
+  --focus: #15171c;
+  --focus-tegen: #ffffff;
+  --link-onder: #7f8590;
+  --green: #347152;
+  --red: #8c2432;
+  --orange: #965617;
+  --serie-1: #2a78d6;
+  --serie-2: #eb6834;
+  --serie-3: #1baf7a;
+  --serie-4: #eda100;
+  --serie-5: #e87ba4;
+  --serie-6: #008300;
+  --serie-7: #4a3aa7;
+  --serie-8: #e34948;
+  --krw-slecht: #991b1b;
+  --krw-ontoereikend: #c2410c;
+  --krw-matig: #d97706;
+  --krw-goed: #15803d;
+  --krw-zeer-goed: #065f46;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    color-scheme: light;
+    --bg: #f3f4f6;
+    --surface: #ffffff;
+    --surface2: #eaebee;
+    --border: #d3d5da;
+    --border-sterk: #7f8590;
+    --text: #15171c;
+    --text-muted: #5b5f68;
+    --accent: #1b1e24;
+    --accent-light: #0e1116;
+    --accent-contrast: #ffffff;
+    --hover: #d4d7dd;
+    --kies: #bfc3cb;
+    --kies-hover: #adb2bc;
+    --focus: #15171c;
+    --focus-tegen: #ffffff;
+    --link-onder: #7f8590;
+    --green: #347152;
+    --red: #8c2432;
+    --orange: #965617;
+    --serie-1: #2a78d6;
+    --serie-2: #eb6834;
+    --serie-3: #1baf7a;
+    --serie-4: #eda100;
+    --serie-5: #e87ba4;
+    --serie-6: #008300;
+    --serie-7: #4a3aa7;
+    --serie-8: #e34948;
+    --krw-slecht: #991b1b;
+    --krw-ontoereikend: #c2410c;
+    --krw-matig: #d97706;
+    --krw-goed: #15803d;
+    --krw-zeer-goed: #065f46;
+  }
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ── Typografie ───────────────────────────────────────────────────────────
+   De ontwerptaal legde kleur, hoeken en helderheidstreden vast, maar niet de
+   letter. Dat is te zien: er staan tien verschillende `line-height`-waarden in
+   de app — 1.6 veertig keer, 1.5 zestien keer, en dan 1.65, 1.55, 1.7, 1.45,
+   1.35, 1.4, 1.3 en 1.1 in de marge. Dat zijn geen keuzes maar tien keer
+   dezelfde bedoeling, met de hand geraden. Naast elkaar op één scherm zie je
+   het meteen: een alinea die losser staat dan de lijst eronder.
+
+   Drie treden is genoeg voor dit dashboard:
+     --regel-strak   koppen en tabellen, waar regels bij elkaar horen
+     --regel         lopende tekst, de standaard
+     --regel-ruim    lange leesteksten (changelog, handleiding, hulp)
+
+   De waarden staan bewust dicht bij de 1.5/1.6 die er al het meest stonden,
+   zodat overstappen geen herontwerp is maar het opruimen van ruis. */
+:root {
+  --regel-cijfer: 1.2;   /* grote getallen: een KPI-waarde van 24px */
+  --regel-strak: 1.35;   /* koppen, tabellen, korte labels */
+  --regel: 1.55;         /* lopende tekst — de standaard, staat op body */
+  --regel-ruim: 1.7;     /* lange leesteksten: changelog, uitleg, hulp */
+
+  /* DE REGELLENGTE, EN WAAROM ÉÉN WAARDE IN `ch`.
+     Een regel van rond de 70 tekens leest het prettigst; langer en het oog
+     verliest de terugweg naar het begin van de volgende regel.
+
+     Hier stonden zes waarden door elkaar — 70, 72, 76, 78, 80 en 120ch — plus
+     een absolute 900px op de changelog. Dat laatste was de echte fout: `ch`
+     schaalt mee met de lettergrootte, `px` niet. De uitleg bovenaan een pagina
+     staat op 12px, dus 72ch is daar ~590px; de changelog stond op 13px met een
+     absolute 900px, oftewel ~100ch. Twee blokken onder elkaar in dezelfde
+     kaart, de een half zo breed als de ander — en de bovenste leek daardoor
+     veel te smal voor de pagina.
+
+     Eén maat, in tekens en niet in pixels, zodat elk blok dezelfde regellengte
+     leest ongeacht zijn lettergrootte.
+
+     UIT, EN DIT IS DE SCHAKELAAR.
+     Veertig plekken in de schil schrijven `max-width: var(--maat)`. Ze doen
+     allemaal hetzelfde: een alinea afknijpen op ongeveer zeshonderd pixels,
+     terwijl de inhoud eronder tot 1280 loopt. Dat
+     las als halflege kaarten.
+
+     `none` zet ze in één keer uit — de eigenschap wordt dan letterlijk
+     `max-width: none`. Geen veertig bewerkingen, en één regel terug als lange
+     regels in de praktijk tegenvallen: zet er weer `72ch` neer en de hele schil
+     staat terug zoals hij was. Dat is de reden dat het token blijft staan in
+     plaats van dat de veertig regels zijn weggehaald.
+
+     De naam klopt daarmee niet meer helemaal — een maat die `none` is. Dat is
+     een kleine prijs voor een schakelaar die op één plek zit. */
+  --maat: none;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  line-height: var(--regel);
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* FORMULIERVELDEN ERVEN DE LETTER NIET VANZELF, EN DAT IS EEN BROWSERREGEL.
+   `input`, `textarea`, `select` en `button` krijgen van de browser hun eigen
+   lettertype en 13.33px, ongeacht wat er op `body` staat. Deze codebase
+   repareerde dat per geval: tien losse `font-family: inherit` voor zeven
+   textarea's en een reeks inputs. Waar iemand het vergat — en dat gebeurde,
+   laatst in het beheerscherm — staat de browserstandaard midden in het
+   ontwerp.
+
+   `font:` en niet `font-family:`: dan komt de lettergrootte mee. Dat is de
+   tweede helft van hetzelfde probleem en de reden dat invoervelden altijd net
+   iets kleiner oogden dan de tekst ernaast.
+
+   Monospace blijft een uitzondering met een eigen token; zie --mono. */
+input, textarea, select, button { font: inherit; }
+
+/* Voor wat werkelijk als code of ruwe invoer gelezen moet worden: de
+   CSV-invoer in Beheer en de voorbeelden in de hulpteksten. Eén plek, zodat de
+   stack niet in elk bestand opnieuw wordt uitgeschreven. */
+:root { --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+
+/* Links. Kleur draagt ze niet meer, dus de vorm doet dat: een onderstreping
+   die losstaat van de letters en bij hover dikker wordt en de tekstkleur
+   aanneemt. Dat voldoet aan WCAG 1.4.1 én werkt beter dan het oude blauw, dat
+   voor kleurenblinde lezers op een blauwe interface niets zei.
+   Alleen échte tekstlinks krijgen de streep. Menu-items, tegels en de
+   versieregel zijn ook <a>, maar dat zijn vlakken met eigen aanwijzingen; in
+   deze codebase valt die scheiding samen met wel/geen class-attribuut.
+   :where() zet de specificiteit op nul, zodat scoped componentregels winnen. */
+a { color: var(--text); }
+a:where(:not([class])) {
+  text-decoration: underline;
+  text-decoration-color: var(--link-onder);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+a:where(:not([class])):hover {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--hoek);
+  padding: 20px;
+}
+
+.section-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+
+/* Tabellen — de basislaag.
+
+   .tabel stond nergens globaal en werd door negentien pagina's afzonderlijk
+   gedefinieerd, in vijf varianten en drie tekstgroottes (12, 12,5 en 13px).
+   Dat cluster volgt wie-van-wie-gekopieerd-heeft en niet de dichtheid van de
+   tabel: Grip heeft de dichtste cijfermatrix op 13px, Analyse vier kolommen
+   op 12px. Een gedeelde klassenaam die niet gedeeld is, is een val — hij
+   leest als systeem, gedraagt zich als toeval, en doet op een nieuwe pagina
+   stilletjes niets. Een nieuwe reservepagina kreeg daardoor de
+   browserstandaard van 16px, zonder uitlijning en zonder tabelcijfers.
+
+   Dit is nu de enige plek waar het staat. De kopstijl was de echte keuze —
+   elf pagina's toonden een vlakke grijze kop, vijf kleinkapitalen — en die is
+   gemaakt: kleinkapitalen. Daarmee wordt de kolomkop een label in plaats van
+   een regel, en volgt hij dezelfde behandeling als de sectiekoppen in de
+   zijbalk. Een pagina mag nog steeds afwijken, maar dan als bewust besluit
+   en niet omdat er niets stond. */
+.tabel { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+/* Nadrukkelijk `thead th` en niet `th`: een <th> in de body is een RIJkop —
+   Water & bodem zet de naam van het waterlichaam zo neer — en die hoort niet
+   in kapitalen. Alle twintig tabellen in de schil gebruiken een <thead>, dus
+   dit anker dekt ze allemaal en kan nooit een rijkop raken. */
+.tabel thead th {
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+  text-align: left; padding: 6px 8px; font-weight: 500;
+  color: var(--text-muted); border-bottom: 1px solid var(--border);
+}
+.tabel td {
+  padding: 6px 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent);
+}
+/* Bedragen onder elkaar, en niet afbrekend: "€" boven "1.702k" leest als
+   twee getallen. */
+.tabel .num, .tabel th.num {
+  text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.tabel .pos { color: var(--green); }
+.tabel .neg { color: var(--red); }
+/* Een brede tabel scrolt in zijn eigen kader; de pagina zelf hoort nooit
+   horizontaal mee te schuiven. */
+.tabel-wrap { overflow-x: auto; }
+
+/* Zichtbare focus voor toetsenbordgebruikers. :focus-visible en niet :focus,
+   zodat een muisklik geen ring achterlaat. Eén regel voor alles wat focus
+   kan krijgen — er was er geen enkele, dus op eigen knoppen met een
+   achtergrondvlak was de tabpositie onzichtbaar.
+
+   Twee ringen van tegengestelde toon, samen 4px: de box-shadow met spread 2px
+   vult 0-2px, de outline met offset 2px bezet 2-4px, dus ze sluiten aan. Dat is
+   nodig nu de ring geen eigen kleur meer heeft: de lichte ring zakt pas onder
+   3:1 op een ondergrond met L > 0,265, de donkere pas bij L < 0,126, en die
+   gebieden raken elkaar niet. Op elke denkbare ondergrond haalt er dus één van
+   de twee zijn 3:1 — ook op een grafiek of een gekleurd KRW-vlak.
+
+   De border-radius die hier stond is weg: die veranderde de vorm van het
+   element zélf zodra het focus kreeg, waardoor een rond avatar even een
+   vierkantje werd. Een outline volgt vanzelf de eigen ronding. */
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px var(--focus-tegen);
+}
+.section-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; }
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: var(--hoek-sm);
+  font-size: 11px;
+  font-weight: 600;
+}
+/* .badge-blue heet zo sinds het accent blauw was; het is nu de neutrale badge.
+   De naam blijft staan omdat hij op twaalf plekken in templates gebruikt wordt. */
+.badge-blue { background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
+/* De drie statusbadges: een licht getint vlak met de statuskleur als tekst.
+   De statuskleuren halen 4,5:1 tegen de kale ondergrond (zie de tokens
+   bovenaan), maar een getint vlak schuift naar de tekstkleur toe en dan niet
+   meer: met 20% tint haalde oranje in het lichte thema 4,32:1 en rood in het
+   donkere 4,06:1 (axe, 28 november; rood stond ook nog vier keer apart in
+   scoped blokken, met 18%). Twee kleine stappen, geen nieuwe kleur: het vlak
+   gaat naar 14% en de tekst krijgt 20% van --text erbij, dus iets donkerder
+   in licht en iets lichter in donker. Nagerekend voor alle drie de kleuren op
+   --bg, --surface en --surface2 in beide thema's: minstens 4,61:1 (rood op
+   --surface2, donker). Hier en nergens anders, zodat een volgende aanpassing
+   niet weer vijf plekken heeft. */
+.badge-green { background: color-mix(in srgb, var(--green) 14%, transparent); color: color-mix(in srgb, var(--green) 80%, var(--text)); }
+.badge-orange { background: color-mix(in srgb, var(--orange) 14%, transparent); color: color-mix(in srgb, var(--orange) 80%, var(--text)); }
+.badge-red { background: color-mix(in srgb, var(--red) 14%, transparent); color: color-mix(in srgb, var(--red) 80%, var(--text)); }
+
+/* ---------------------------------------------------------------------
+   Bediening: rust → muis erop → gekozen → gekozen met muis erop.
+   Vier treden op één ladder van helderheid. Kleur doet hier niets meer, het
+   niveau doet alles — daarom werkt dezelfde CSS in beide thema's: donker
+   klimt het vlak op, licht zakt het weg, en in beide gevallen stapt het
+   zichtbaar weg van de ondergrond.
+
+   Dit staat hier en niet in elke pagina apart. .pil stond in zes scoped
+   blokken vrijwel identiek herhaald; scoped styles winnen door hun
+   [data-v-]-attribuut, dus die kopieën zijn verwijderd zodat deze regel pakt. */
+.btn, .pil {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--border);
+  background: var(--surface2);
+  color: var(--text);
+  border-radius: var(--hoek-sm);
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background-color .12s ease, border-color .12s ease, color .12s ease;
+}
+
+/* Het oplichten. Het vlak schuift een hele trede omhoog (1,44:1 in het donkere
+   thema) én de rand verspringt naar --border-sterk: twee dragers tegelijk, dus
+   het valt op ook als je er niet naar zoekt. Eerder veranderde alleen de
+   randkleur, en dat zag je nauwelijks.
+   color: var(--text) is geen franje — gedempte tekst haalt op --hover maar
+   3,4:1, dus die moet mee omhoog. */
+.btn:hover, .pil:hover {
+  background: var(--hover);
+  border-color: var(--border-sterk);
+  color: var(--text);
+}
+.btn:active, .pil:active { background: var(--kies); }
+
+/* De gekozen toestand. De inset-ring verdubbelt de rand naar binnen en is de
+   tweede, niet-kleurige drager. Bewust geen zwaarder lettertype: de pillen
+   staan in een flex-wrap-rij, en een gewicht dat bij het aanklikken verandert
+   maakt de pil breder en laat de hele rij verspringen. */
+.pil.actief {
+  background: var(--kies);
+  border-color: var(--border-sterk);
+  color: var(--accent-light);
+  box-shadow: inset 0 0 0 1px var(--text-muted);
+}
+.pil.actief:hover {
+  background: var(--kies-hover);
+  border-color: var(--text-muted);
+}
+
+
+/* Verminder beweging: één regel voor de hele app.
+   Eerder stond hier een opsomming van klassen, en dat is precies de vorm die
+   stilletjes achterloopt — wie een nieuwe overgang toevoegt en deze regel
+   vergeet, maakt een toegankelijkheidsfout die hij zelf niet ziet. Deze regel
+   dekt alles, in één keer.
+   Niet nul maar 0,01ms: bij duur nul vuurt transitionend niet, en code die op
+   dat event wacht zou blijven hangen.
+   De grafieken staan hier los van — die tekenen op canvas, dus die zet
+   lib/chartthema.ts apart uit. */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Lopende tekst: uitgevuld over de volle breedte.
+   DRIE VORMEN, EN DE DERDE IS DEZE.
+   Eerst krantenkolommen, om te voorkomen dat een korte alinea op een breed
+   scherm halverwege ophoudt. Verworpen: kolommen in een pagina die verticaal
+   scrollt laten je per kolom naar beneden en weer omhoog lezen.
+   Daarna een begrensde tekstkolom van 72ch, met de redenering dat de ruimte
+   ernaast marge is en geen gat. Dat las als
+   halflege kaarten.
+   Dus: geen bovengrens meer, en uitgevuld — allebei de randen recht, zodat de
+   volle breedte ook als een keuze leest en niet als een regel die toevallig
+   ver doorloopt.
+   `hyphens: auto` hoort daarbij en is geen versiering: uitvullen zonder
+   afbreken duwt de spaties uit elkaar en trekt witte rivieren door de tekst,
+   en dat is bij een lange regel het meest zichtbaar. Het werkt omdat
+   index.html `lang="nl"` draagt; zonder die taal weet de browser niet waar een
+   Nederlands woord mag breken.
+   WAT DIT KOST, EN DAT IS BEWUST: op 1280px is een regel van 13px ongeveer
+   190 tekens. Dat leest zwaarder dan tachtig. De uitleg op een pagina staat
+   daarom sinds vandaag achter een knop (PaginaUitleg.vue) — je krijgt de lange
+   regels alleen als je erom vraagt. */
+.tekst, .uitleg, .omschrijving, .hulp, .bronregel, .section-sub, .bron, .iv3-noot {
+  text-wrap: pretty;
+}
+
+/* Uitvullen alleen waar het lopende tekst is. `.bron`, `.bronregel` en
+   `.iv3-noot` zijn bijschriften van één of twee regels; uitvullen doet niets
+   aan een laatste regel — die blijft links — maar trekt de eerste van een
+   tweeregelig bijschrift wél uit elkaar. Dat is de lelijkste plek om het te
+   doen, want daar valt één te ruime spatie meteen op. */
+.tekst, .uitleg, .omschrijving, .hulp, .section-sub,
+/* De klassen die de pagina's zelf gebruiken voor lopende tekst. Ze deelden
+   alleen `max-width: var(--maat)` en verder niets, dus zonder deze regel zouden
+   ze wél de volle breedte pakken maar niet uitvullen — en dan zie je per blok
+   een andere behandeling. Uit de inventarisatie van 11 september: veertig
+   plekken over twintig pagina's en zes componenten. */
+.noot, .inleiding, .voet, .waarschuwing, .samenvatting, .modelnoot,
+.catalogus-intro, .schaalnoot, .terugval-tekst {
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Skip-link: buiten beeld tot hij focus krijgt, dan linksboven in beeld. */
+/* De skip-link is het eerste focusbare element van de app en bestaat puur voor
+   toetsenbordgebruikers. De tekstkleur moet daarom meekantelen met het thema:
+   met een hardgecodeerde #fff was dit wit op het bijna-witte --accent van het
+   donkere thema — 1,3:1, dus een gefocust maar onzichtbaar doel. */
+.skip-link {
+  position: absolute; left: 8px; top: -48px; z-index: 100;
+  background: var(--accent); color: var(--accent-contrast); padding: 8px 14px;
+  border-radius: var(--hoek-sm); text-decoration: none; font-size: 14px;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: 8px; }

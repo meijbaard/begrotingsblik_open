@@ -1,0 +1,25 @@
+{
+ "schema": "findata/1",
+ "slug": "de-bilt",
+ "naam": "De Bilt",
+ "inwoners": 43687,
+ "bron": "Begroting 2026 (recapitulatiestaat, incl. rekening 2024 en begroting 2025 na wijziging)",
+ "dataVersie": "2026-08-16-v1",
+ "eigen": false,
+ "capabilities": [
+  "basefin",
+  "kengetallen",
+  "duiding",
+  "reserves",
+  "spuk",
+  "gf",
+  "bestuur",
+  "keten",
+  "rapportages",
+  "arbeidsmarkt",
+  "werk_iv3",
+  "landelijk_gebied",
+  "uplg",
+  "structureel"
+ ]
+}

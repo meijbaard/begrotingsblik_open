@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-11-29",
+    "gemeente": "Leusden",
+    "bron": "Eigen analyse op de UPLG-kaarten van de provincie Utrecht en de BRP-gewaspercelen (RVO, via PDOK)",
+    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Leusden, Amersfoort, Barneveld, Woudenberg, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+    "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Utrecht (Barneveld (Gelderland)) bestaan de UPLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
+  },
+  "methode": {
+    "cel_m": 500,
+    "raster": {
+      "crs": "EPSG:28992",
+      "oorsprong_rd": [
+        0,
+        0
+      ],
+      "cel_m": 500,
+      "uitleg": "Cel (i, j) beslaat RD x 500·i tot 500·(i+1) en y 500·j tot 500·(j+1), onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
+      "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
+    },
+    "min_landbouw_ha": 2.0,
+    "min_opgaven": 3,
+    "min_eigen_ha": 5.0,
+    "min_deelbaar_ha": 40.0,
+    "opgaven": {
+      "beekdal": "Beekdal en waterberging",
+      "nnn": "Natuurnetwerk (NNN)",
+      "groene_contour": "Groene contour",
+      "essentieel": "Essentiële percelen natuur",
+      "verdroging": "Verdrogingsgevoelige natuur",
+      "drinkwater": "Drinkwaterbescherming"
+    },
+    "niet_meegeteld": [
+      "Toestroomgebied beken (beslaat vrijwel alles)",
+      "Kansenkaart VHR (te grofmazig)"
+    ]
+  },
+  "regio": [
+    {
+      "slug": "leusden",
+      "naam": "Leusden",
+      "uplg": true
+    },
+    {
+      "slug": "amersfoort",
+      "naam": "Amersfoort",
+      "uplg": true
+    },
+    {
+      "slug": "barneveld",
+      "naam": "Barneveld",
+      "uplg": false
+    },
+    {
+      "slug": "woudenberg",
+      "naam": "Woudenberg",
+      "uplg": true
+    },
+    {
+      "slug": "zeist",
+      "naam": "Zeist",
+      "uplg": true
+    }
+  ],
+  "gebieden": [
+    {
+      "naam": "Buitengebied Leusden-Centrum Oost en Buitengebied Achterveld",
+      "cellen": 37,
+      "landbouw_ha": 639.0,
+      "grasland_ha": 542.4,
+      "bouwland_ha": 84.8,
+      "deelbaar": true,
+      "opgaven": [
+        "beekdal",
+        "nnn",
+        "groene_contour",
+        "essentieel",
+        "verdroging"
+      ],
+      "meeste_opgaven_in_een_cel": 4,
+      "landbouw_in_opgave_ha": {
+        "beekdal": 92.3,
+        "nnn": 118.2,
+        "groene_contour": 267.0,
+        "essentieel": 2.8,
+        "verdroging": 42.5,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "leusden",
+          "naam": "Leusden",
+          "ha": 619.2
+        },
+        {
+          "slug": "woudenberg",
+          "naam": "Woudenberg",
+          "ha": 12.5
+        },
+        {
+          "slug": "barneveld",
+          "naam": "Barneveld",
+          "ha": 7.3
+        }
+      ],
+      "id": "gebied-1"
+    },
+    {
+      "naam": "Buitengebied Leusden-Zuid en Buitengebied Leusden-Centrum West",
+      "cellen": 22,
+      "landbouw_ha": 241.8,
+      "grasland_ha": 209.7,
+      "bouwland_ha": 32.1,
+      "deelbaar": true,
+      "opgaven": [
+        "beekdal",
+        "nnn",
+        "groene_contour",
+        "verdroging"
+      ],
+      "meeste_opgaven_in_een_cel": 4,
+      "landbouw_in_opgave_ha": {
+        "beekdal": 111.1,
+        "nnn": 45.4,
+        "groene_contour": 131.1,
+        "essentieel": 0,
+        "verdroging": 6.2,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "leusden",
+          "naam": "Leusden",
+          "ha": 176.6
+        },
+        {
+          "slug": "woudenberg",
+          "naam": "Woudenberg",
+          "ha": 65.1
+        }
+      ],
+      "id": "gebied-2"
+    },
+    {
+      "naam": "Buitengebied Achterveld en Stoutenburg",
+      "cellen": 17,
+      "landbouw_ha": 281.3,
+      "grasland_ha": 223.2,
+      "bouwland_ha": 53.8,
+      "deelbaar": true,
+      "opgaven": [
+        "beekdal",
+        "nnn",
+        "groene_contour",
+        "essentieel",
+        "verdroging",
+        "drinkwater"
+      ],
+      "meeste_opgaven_in_een_cel": 5,
+      "landbouw_in_opgave_ha": {
+        "beekdal": 171.4,
+        "nnn": 51.0,
+        "groene_contour": 9.3,
+        "essentieel": 0,
+        "verdroging": 31.9,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "amersfoort",
+          "naam": "Amersfoort",
+          "ha": 151.2
+        },
+        {
+          "slug": "leusden",
+          "naam": "Leusden",
+          "ha": 96.2
+        },
+        {
+          "slug": "barneveld",
+          "naam": "Barneveld",
+          "ha": 34.0
+        }
+      ],
+      "id": "gebied-3"
+    }
+  ]
+}

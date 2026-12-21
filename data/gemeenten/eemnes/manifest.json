@@ -1,0 +1,18 @@
+{
+  "schema": "findata/1",
+  "slug": "eemnes",
+  "naam": "Eemnes",
+  "inwoners": 9500,
+  "bron": "Jaarstukken 2023-2025 · Begrotingen 2023/2025 · Kadernota 2026",
+  "dataVersie": "2026-08-10-v1",
+  "eigen": false,
+  "capabilities": [
+    "basefin",
+    "kengetallen",
+    "arbeidsmarkt",
+    "werk_iv3",
+    "landelijk_gebied",
+    "uplg",
+    "structureel"
+  ]
+}

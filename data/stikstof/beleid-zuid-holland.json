@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "gegenereerd_op": "2026-12-02",
+    "bron": "Handmatig bijgehouden, op basis van provinciale besluiten en brieven van Gedeputeerde Staten Zuid-Holland en het provinciaal blad",
+    "toelichting": "De beleidslijn achter het Zuid-Hollands Programma Landelijk Gebied (ZH-PLG), als gedateerde feiten met status. Bedoeld om in een overleg te kunnen nazoeken wat vaststaat, wat is aangekondigd en wat nog in onderhandeling is.",
+    "let_op": "Items op controle 'brontekst' zijn gelezen in het provinciale stuk zelf; items op 'samenvatting' komen uit een tweede stuk dat het eerste samenvat (bijvoorbeeld een rijksbesluit zoals GS het beschrijven). Leg ze naast het originele stuk voordat je ze in een advies of raadsvoorstel gebruikt.",
+    "gemeenten": "Wat een item voor één gemeente betekent, hoort in data/stikstof/beleid/<gemeente>.json (gevolg_gemeente per item-id). Dit bestand noemt zelf geen gemeente."
+  },
+  "items": [
+    {
+      "id": "zh-2023-06-28-voorontwerp",
+      "datum": "2023-06-28",
+      "titel": "Voorontwerp ZH-PLG vrijgegeven aan het Rijk",
+      "spoor": "provincie",
+      "status": "vervallen",
+      "samenvatting": "Gedeputeerde Staten geven het voorontwerp van het Zuid-Hollands Programma Landelijk Gebied vrij aan het Rijk, als bouwsteen voor het Nationaal Programma Landelijk Gebied. Na het vervallen van NPLG en Transitiefonds is de programmasturing uit dit voorontwerp niet verder uitgewerkt; de doelen eruit leven voort als indicatieve doelen per deelgebied.",
+      "bron": "zhplg_peilmoment_2025",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/peilmoment-vervolgaanpak-zh-plg-zuid-holland-programma-landelijk-gebied/peilmoment-voortgang-zh-plg-medio-2025-docx.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2024-03-26-maatregelenpakket",
+      "datum": "2024-03-26",
+      "titel": "Maatregelenpakket ZH-PLG ingediend bij LNV",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "De provincie dient het Maatregelenpakket ZH-PLG in bij het ministerie. Daarvoor komt € 188,25 mln aan rijksmiddelen beschikbaar via de specifieke uitkering Regeling provinciale maatregelen landelijk gebied (SPUK). De termijn om verplichtingen aan te gaan is verlengd tot eind 2028, met een mogelijke eenmalige verlenging van vier jaar.",
+      "bron": "zhplg_tweede_peilmoment",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/1-bijlage-i-verdieping-tweede-peilmoment-zh-plg-pdf.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2024-11-12-npl-vervallen",
+      "datum": "2024-11-12",
+      "titel": "GS: Transitiefonds ingetrokken, NPLG gestopt; 2025 wordt overgangsjaar",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Gedeputeerde Staten melden Provinciale Staten dat het Rijk het Transitiefonds heeft ingetrokken en het Nationaal Programma Landelijk Gebied heeft gestopt. De doelen voor natuur, stikstof, water en klimaat blijven overeind, maar de mogelijkheden om tempo te maken zijn fors beperkt. De provincie gaat door met de gebiedsgerichte samenwerking en een gebiedsplan per deelgebied.",
+      "bron": "zhplg_vervolg_2024",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/vervolg-zuid-hollands-programma-landelijk-gebied-zh-plg/gs-brief-aan-ps-vervolg-zuid-hollands-programma-landelijk-gebied-zh-plg-dos-2023.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2025-03-05-vervolgaanpak",
+      "datum": "2025-03-05",
+      "titel": "Statenbesluit Vervolgaanpak ZH-PLG (7712)",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Provinciale Staten stellen de vervolgaanpak vast als de gebiedsgerichte aanpak voor 2025: in alle zestien deelgebieden een gebiedsplan, opgesteld door de gebiedspartners, uiterlijk december 2025.",
+      "bron": "zhplg_peilmoment_2025",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/peilmoment-vervolgaanpak-zh-plg-zuid-holland-programma-landelijk-gebied/peilmoment-voortgang-zh-plg-medio-2025-docx.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2025-07-03-peilmoment",
+      "datum": "2025-07-03",
+      "titel": "Eerste peilmoment: indicatieve doelen per deelgebied",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "GS informeren PS over de voortgang. De doelen uit het voorontwerp zijn uitgewerkt naar indicatieve doelen per deelgebied (drukfactoren rond Natura 2000, NNN, boerenlandvogels, groenblauwe dooradering, bos en bomen, stikstofemissie, KRW, CO2 en methaan). Ze zijn richtinggevend, niet vastgesteld. Voor stikstof gaat de provincie vooralsnog uit van een emissieplafond tussen 35 en 45 kg per hectare.",
+      "bron": "zhplg_peilmoment_2025",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/peilmoment-vervolgaanpak-zh-plg-zuid-holland-programma-landelijk-gebied/peilmoment-voortgang-zh-plg-medio-2025-docx.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2026-01-27-gebiedsplannen",
+      "datum": "2026-01-27",
+      "titel": "Gebiedsplannen met waardering vastgesteld voor analyse",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "GS stellen de gebiedsplannen van december 2025 met waardering vast voor analyse. Dat besluit is geen toezegging van middelen.",
+      "bron": "zhplg_tweede_peilmoment",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/gs-brief-aan-ps-tweede-peilmoment-zh-plg-dos-2023-0000337.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2026-03-24-tweede-peilmoment",
+      "datum": "2026-03-24",
+      "titel": "Tweede Peilmoment ZH-PLG: analyse van de gebiedsplannen",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "De gebiedsplannen leveren 182 nieuwe projectvoorstellen op, samen € 426,6 mln, waarvan € 366,5 mln aan de provincie wordt gevraagd. GS verwachten niet dat de huidige inzet tot volledig doelbereik leidt. Voor de korte termijn is er een Reserve Landelijk Gebied van € 40 mln uit de Investeringsagenda 2026–2030.",
+      "bron": "zhplg_tweede_peilmoment",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/gs-brief-aan-ps-tweede-peilmoment-zh-plg-dos-2023-0000337.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2026-06-03-omgevingsvisie",
+      "datum": "2026-06-03",
+      "titel": "Omgevingsvisie Zuid-Holland, Herziening Omgevingsbeleid 2025",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Provinciale Staten verankeren de provinciale doelen in de Omgevingsvisie: bijdragen aan het landelijke doel van 42–46% minder ammoniak in 2035 (het eerdere provinciale plafond van 2,9 kiloton is geschrapt), circa 3.500 broedparen grutto en 300 paar patrijzen meer dan in 2019, 10% groenblauwe dooradering in 2050 en 0,21 Mton CO2-eq minder uit veen in 2030.",
+      "bron": "omgevingsvisie_zh_2025",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-14710.html",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2026-07-14-sane",
+      "datum": "2026-07-14",
+      "titel": "Voorgenomen: geborgde ammoniakreductie melkveehouderij (SANE) en Modulaire Herziening Landbouw",
+      "spoor": "provincie",
+      "status": "voorgenomen",
+      "samenvatting": "De provincie werkt aan het borgen van een emissie van gemiddeld 35–45 kg NH3 per hectare per jaar voor de melkveehouderij, op gebiedsniveau, en aan zonering voor stikstofreductie rond de Nieuwkoopse Plassen en De Haeck. Daarnaast komen een Modulaire Herziening Landbouw, een nieuwe Nota Grondbeleid en de Herziening Omgevingsbeleid 2028.",
+      "bron": "zhplg_vervolgaanpak_2026",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied.pdf",
+      "controle": "brontekst"
+    },
+    {
+      "id": "zh-2026-09-23-statenbesluit",
+      "datum": "2026-09-23",
+      "titel": "Statenbesluit Vervolgaanpak gebiedsprocessen ZH-PLG",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "Provinciale Staten stellen de vervolgaanpak vast: een uitvoeringsagenda per deelgebied en een voortgangsrapportage in het tweede kwartaal van 2027. Volgens het voorstel van GS geldt het commitment aan de gebiedsprocessen twee jaar, omdat de coalitieperiode begin 2027 afloopt, en beslaat de financieringsvraag voor procesmiddelen vier jaar (2027–2030), omdat de opgaven dan niet weg zijn. De 'vier jaar' in het nieuwsbericht gaat dus over de financiering. Het projectgeld loopt via aparte voorstellen.",
+      "bron": "zh_statenbesluit_vervolgaanpak_2026",
+      "url": "https://www.zuid-holland.nl/actueel/nieuws/oktober-2026/zuid-holland-vervolgt-samenwerking-gebiedspartners/",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "zh-2026-11-17-fieldlab",
+      "datum": "2026-11-17",
+      "titel": "Fieldlab Groene Hart opengesteld voor melkveehouders in de veenweiden",
+      "spoor": "provincie",
+      "status": "vastgesteld",
+      "samenvatting": "GS stellen drie subsidies open voor melkveehouderijen met stallen in kerngebied Veenweiden: een bedrijfs- en investeringsplan, de investeringen en monitoring die daaruit volgen, en meetprojecten. Aanvragen van 1 december 2026 tot en met 31 maart 2027.",
+      "bron": "zh_fieldlab_groene_hart",
+      "url": "https://zoek.officielebekendmakingen.nl/prb-2026-20373.html",
+      "controle": "brontekst"
+    },
+    {
+      "id": "rijk-2026-06-26-taskforce",
+      "datum": "2026-06-26",
+      "titel": "Kabinet schetst koers voor landbouw, natuur en stikstof",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "In een brief van de Ministeriële Taskforce Landbouw, Natuur, Stikstof beschrijft het kabinet de eerste uitwerking van zijn koers voor het landelijk gebied, met een richting voor generieke reductiemaatregelen en een zoneringsaanpak. GS noemen dit een van de ontwikkelingen die de gebiedsprocessen zullen raken.",
+      "bron": "zhplg_vervolgaanpak_2026",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied.pdf",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "rijk-2026-stikstoffonds",
+      "datum": "2026-03-24",
+      "titel": "Coalitieakkoord: Stikstoffonds van € 20 mld (zoals GS het duiden)",
+      "spoor": "rijk",
+      "status": "voorgenomen",
+      "samenvatting": "Volgens GS voorziet het coalitieakkoord in een Stikstoffonds van € 20 mld voor onder meer natuurherstel, gebiedsontwikkeling en de landbouwtransitie, met doelen per gebied in overleg met de provincies en financiële steun voor gebiedsprocessen. GS schrijven dat dit nog niet is uitgewerkt of in beleid geland. De datum is die van de GS-brief, niet van het akkoord.",
+      "bron": "zhplg_tweede_peilmoment",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/tweede-peilmoment-zh-plg/1-bijlage-i-verdieping-tweede-peilmoment-zh-plg-pdf.pdf",
+      "controle": "samenvatting"
+    },
+    {
+      "id": "eu-krw-2027",
+      "datum": "2027-12-22",
+      "titel": "Kaderrichtlijn Water: deadline maatregelen",
+      "spoor": "europa",
+      "status": "vastgesteld",
+      "samenvatting": "In 2027 lopen de deadline voor maatregelen onder de Kaderrichtlijn Water en het Natuurpact af. GS verwachten dat nieuw rijksbeleid daarna doorwerkt in de gebiedsprocessen.",
+      "bron": "zhplg_vervolgaanpak_2026",
+      "url": "https://www.zuid-holland.nl/publish/besluitenattachments/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied/vervolgaanpak-gebiedsprocessen-zuid-hollands-programma-landelijk-gebied.pdf",
+      "controle": "samenvatting"
+    }
+  ],
+  "rollen": [
+    {
+      "partij": "Rijk (LVVN)",
+      "rol": "Stelsel, middelen en juridische randvoorwaarden",
+      "toelichting": "Volgens GS verantwoordelijk voor de juridische randvoorwaarden, zoals het legaliseren van PAS-melders en interimmers en ruimte in wet- en regelgeving; stelde de SPUK-middelen voor het Maatregelenpakket beschikbaar."
+    },
+    {
+      "partij": "Provincie Zuid-Holland",
+      "rol": "Gebiedsautoriteit en gebiedspartner",
+      "toelichting": "Stelt doelen en kaders vast in het omgevingsbeleid en voert als gebiedsregisseur de gebiedsprocessen, meestal als trekker."
+    },
+    {
+      "partij": "Waterschappen",
+      "rol": "Water en bodem",
+      "toelichting": "Gebiedspartner in de deelgebieden; peilbeheer en waterkwaliteit."
+    },
+    {
+      "partij": "Gemeenten",
+      "rol": "Gebiedspartner",
+      "toelichting": "Zitten in het bestuurlijk overleg van het deelgebied. In tien deelgebieden stelden de dagelijks besturen van (een deel van) de medeoverheden het gebiedsplan ook zelf vast."
+    }
+  ],
+  "middelen": [
+    {
+      "regeling": "SPUK Regeling provinciale maatregelen landelijk gebied (Maatregelenpakket ZH-PLG)",
+      "bedrag_mln": 188.25,
+      "periode": "verplichtingen tot eind 2028",
+      "ontvanger": "Provincie Zuid-Holland",
+      "status": "vastgesteld",
+      "bron": "zhplg_tweede_peilmoment",
+      "toelichting": "Rijksmiddelen; € 199,8 mln van het Maatregelenpakket is geprogrammeerd (incl. risicoreservering en indexatie), waarvan in 2025 € 9,9 mln besteed."
+    },
+    {
+      "regeling": "Reserve Landelijk Gebied (Investeringsagenda 2026–2030)",
+      "bedrag_mln": 40,
+      "periode": "2026–2030",
+      "ontvanger": "Projecten uit de gebiedsplannen",
+      "status": "vastgesteld",
+      "bron": "zhplg_tweede_peilmoment",
+      "toelichting": "Provinciale middelen voor de eerste, 'low-regret' projecten uit de gebiedsplannen."
+    },
+    {
+      "regeling": "Procesmiddelen gebiedsprocessen",
+      "bedrag_mln": 13.85,
+      "periode": "2027–2030",
+      "ontvanger": "Gebiedsprocessen ZH-PLG",
+      "status": "voorgenomen",
+      "bron": "zhplg_vervolgaanpak_2026",
+      "toelichting": "Restant van de budgetvraag na de rijksbijdrage: € 3,025 mln in 2027 en 2028, € 3,9 mln in 2029 en 2030. Gevraagd bij de begroting 2027; hier niet nagegaan of die is vastgesteld."
+    }
+  ],
+  "uitleg": {
+    "kop": "Het ZH-PLG in gewone taal",
+    "inleiding": "Voor wie niet dagelijks met het landelijk gebied bezig is: wat het ZH-PLG is, en wat het wel en niet regelt. Feiten met een datum staan in de tijdlijn hieronder, met hun status.",
+    "vragen": [
+      {
+        "vraag": "Wat is het ZH-PLG?",
+        "antwoord": "Het Zuid-Hollands Programma Landelijk Gebied brengt de opgaven voor natuur, water, stikstof en klimaat samen, met toekomst voor de landbouw. Het werkt gebiedsgericht: drie kerngebieden en zestien deelgebieden, elk met een gebiedsplan van de partners zelf.",
+        "bron": "zhplg_vervolgaanpak_2026"
+      },
+      {
+        "vraag": "Is het ZH-PLG een vastgesteld programma?",
+        "antwoord": "Niet als één programmadocument. Het voorontwerp uit 2023 is na het stoppen van het NPLG niet verder uitgewerkt. Wat wel is vastgesteld: de vervolgaanpak van de gebiedsprocessen (Provinciale Staten, maart 2025 en september 2026) en de provinciale doelen in de Omgevingsvisie (juni 2026).",
+        "bron": "zhplg_vervolgaanpak_2026"
+      },
+      {
+        "vraag": "Moet een boer nu iets van het ZH-PLG?",
+        "antwoord": "Uit het ZH-PLG zelf volgt geen plicht voor een bedrijf: de gebiedsplannen zijn vrijwillig en de doelen per deelgebied indicatief. Een geborgde ammoniaknorm van gemiddeld 35–45 kg per hectare voor de melkveehouderij is in voorbereiding, maar nog niet vastgesteld.",
+        "bron": "zhplg_vervolgaanpak_2026"
+      },
+      {
+        "vraag": "Waar komt het geld vandaan?",
+        "antwoord": "Uit € 188,25 mln rijksgeld voor het Maatregelenpakket, uit eerdere provinciale voorfinanciering en impulsgelden, en sinds 2026 uit een provinciale Reserve Landelijk Gebied van € 40 mln. De gebiedsplannen vragen samen € 426,6 mln; dat is meer dan er nu is.",
+        "bron": "zhplg_tweede_peilmoment"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "schema": "reserves/1",
+  "bron": "Jaarstukken 2025, staat van reserves en voorzieningen",
+  "bijgewerkt": "2026-09-02",
+  "eenheid": "× €1.000",
+  "bestemmingsreserves": [
+    {
+      "id": "br-uitv-deelnota-beeldende-kunst",
+      "naam": "Reserve uitv deelnota beeldende kunst",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 67,
+          "storting": 1,
+          "onttrekking": 5,
+          "eind": 64,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-management-traject",
+      "naam": "Reserve management traject",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 82,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 82,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-personeelsfeest",
+      "naam": "Reserve personeelsfeest",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 8,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 8,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-maatregelen-verkeer-en-mobiliteit",
+      "naam": "Reserve maatregelen verkeer en mobiliteit",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1215,
+          "storting": 0,
+          "onttrekking": 199,
+          "eind": 1016,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-organisatie-ontwikkeling",
+      "naam": "Reserve organisatie ontwikkeling",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 263,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 263,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-gebouwen",
+      "naam": "Reserve onderhoud gebouwen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 987,
+          "storting": 195,
+          "onttrekking": 48,
+          "eind": 1133,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-omgevingswet",
+      "naam": "Reserve omgevingswet",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 427,
+          "storting": 100,
+          "onttrekking": 67,
+          "eind": 460,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-gebiedsontwikkeling",
+      "naam": "Reserve gebiedsontwikkeling",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1704,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 1704,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-onderhoud-wegen",
+      "naam": "Reserve onderhoud wegen",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 950,
+          "storting": 425,
+          "onttrekking": 509,
+          "eind": 866,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-budgetoverheveling",
+      "naam": "Reserve budgetoverheveling",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 177,
+          "storting": 71,
+          "resultaatbestemming": 71,
+          "onttrekking": 78,
+          "eind": 170,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-stuurgroep-kromme-rijn-lanschap",
+      "naam": "Reserve stuurgroep kromme rijn lanschap",
+      "doel": "",
+      "soort": "egalisatie",
+      "jaren": {
+        "2025": {
+          "begin": 64,
+          "storting": 7,
+          "onttrekking": 0,
+          "eind": 71,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-resserve-egalisatie-kosten-gem-reiniging",
+      "naam": "Resserve egalisatie kosten gem. reiniging",
+      "doel": "",
+      "soort": "egalisatie",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "storting": 0,
+          "onttrekking": 0,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-egalisatie-leges-omgevingsverg",
+      "naam": "Reserve egalisatie leges omgevingsverg.",
+      "doel": "",
+      "soort": "egalisatie",
+      "jaren": {
+        "2025": {
+          "begin": 374,
+          "storting": 0,
+          "onttrekking": 28,
+          "eind": 346,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "br-dekking-kapitaallasten",
+      "naam": "Reserve dekking kapitaallasten",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 13488,
+          "storting": 267,
+          "onttrekking": 579,
+          "eind": 13176,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ],
+  "voorzieningen": [
+    {
+      "id": "vz-verpl-voormalige-wethouders",
+      "naam": "Voorziening verpl. voormalige wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 6,
+          "toevoeging": 2,
+          "aanwending": 8,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-pensioenverpl-wethouders",
+      "naam": "Voorziening pensioenverpl. wethouders",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1879,
+          "toevoeging": 400,
+          "aanwending": 114,
+          "eind": 2165,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-wachtgelduitk-voormalig-pers",
+      "naam": "Voorziening wachtgelduitk.voormalig pers.",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 35,
+          "toevoeging": 0,
+          "aanwending": 35,
+          "eind": 0,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-verlofsaldo-personeel",
+      "naam": "Voorziening verlofsaldo personeel",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 37,
+          "toevoeging": 49,
+          "aanwending": 5,
+          "eind": 82,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-langdurig-zieken",
+      "naam": "Voorziening langdurig zieken",
+      "categorie": "verplichtingen",
+      "bbv": "art. 44 lid 1a",
+      "doel": "Bunnik is eigenrisicodrager voor de WW, WGA en Ziektewet.",
+      "jaren": {
+        "2025": {
+          "begin": 0,
+          "toevoeging": 508,
+          "aanwending": 0,
+          "eind": 508,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-egalisatie-kosten-riolering",
+      "naam": "Voorziening egalisatie kosten riolering",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 1261,
+          "toevoeging": 316,
+          "aanwending": 0,
+          "eind": 1576,
+          "soort": "realisatie"
+        }
+      }
+    },
+    {
+      "id": "vz-egalisatie-kosten-afval",
+      "naam": "Voorziening egalisatie kosten afval                           -",
+      "categorie": "derden",
+      "bbv": "art. 44 lid 2",
+      "doel": "",
+      "jaren": {
+        "2025": {
+          "begin": 45,
+          "toevoeging": 351,
+          "aanwending": 0,
+          "eind": 396,
+          "soort": "realisatie"
+        }
+      }
+    }
+  ]
+}

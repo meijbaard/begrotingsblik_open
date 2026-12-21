@@ -1,0 +1,6472 @@
+{
+ "PROGRAMMAS": [
+  {
+   "id": "p11",
+   "naam": "1.1 Energietransitie",
+   "hoofd": "Omgeving"
+  },
+  {
+   "id": "p12",
+   "naam": "1.2 Grondexploitatie en Ruimtelijke Ordening",
+   "hoofd": "Omgeving"
+  },
+  {
+   "id": "p13",
+   "naam": "1.3 Wonen",
+   "hoofd": "Omgeving"
+  },
+  {
+   "id": "p14",
+   "naam": "1.4 Mobiliteit",
+   "hoofd": "Omgeving"
+  },
+  {
+   "id": "p21",
+   "naam": "2.1 Zorg, ondersteuning, inclusie en vluchtelingen",
+   "hoofd": "Sociaal"
+  },
+  {
+   "id": "p22",
+   "naam": "2.2 Werk en Inkomen",
+   "hoofd": "Sociaal"
+  },
+  {
+   "id": "p23",
+   "naam": "2.3 Onderwijs en Sport & Bewegen",
+   "hoofd": "Sociaal"
+  },
+  {
+   "id": "p31",
+   "naam": "3.1 Economie",
+   "hoofd": "Bedrijvigheid"
+  },
+  {
+   "id": "p32",
+   "naam": "3.2 Kunst, cultuur en evenementen",
+   "hoofd": "Bedrijvigheid"
+  },
+  {
+   "id": "p33",
+   "naam": "3.3 Handhaving",
+   "hoofd": "Bedrijvigheid"
+  },
+  {
+   "id": "p34",
+   "naam": "3.4 Sociale en fysieke veiligheid",
+   "hoofd": "Bedrijvigheid"
+  },
+  {
+   "id": "p35",
+   "naam": "3.5 Stedelijk beheer, milieu en dierenwelzijn",
+   "hoofd": "Bedrijvigheid"
+  },
+  {
+   "id": "p41",
+   "naam": "4.1 Dienstverlening",
+   "hoofd": "Bestuur"
+  },
+  {
+   "id": "p42",
+   "naam": "4.2 Bestuur en regionale samenwerking",
+   "hoofd": "Bestuur"
+  },
+  {
+   "id": "p43",
+   "naam": "4.3 Bedrijfsvoering",
+   "hoofd": "Bestuur"
+  },
+  {
+   "id": "p51",
+   "naam": "5.1 Financiën en belastingen",
+   "hoofd": "Alg. dekkingsmiddelen"
+  }
+ ],
+ "PROGRAMMAS_OUD": [
+  {
+   "id": "o11",
+   "naam": "1.1 Stedelijk beheer en milieu",
+   "hoofd": "Duurzame en groeiende stad"
+  },
+  {
+   "id": "o12",
+   "naam": "1.2 Ruimtelijke ontwikkeling",
+   "hoofd": "Duurzame en groeiende stad"
+  },
+  {
+   "id": "o13",
+   "naam": "1.3 Wonen",
+   "hoofd": "Duurzame en groeiende stad"
+  },
+  {
+   "id": "o14",
+   "naam": "1.4 Mobiliteit",
+   "hoofd": "Duurzame en groeiende stad"
+  },
+  {
+   "id": "o21",
+   "naam": "2.1 Sociaal Domein",
+   "hoofd": "Inclusieve en veilige stad"
+  },
+  {
+   "id": "o22",
+   "naam": "2.2 Veiligheid en handhaving",
+   "hoofd": "Inclusieve en veilige stad"
+  },
+  {
+   "id": "o31",
+   "naam": "3.1 Economie",
+   "hoofd": "Lerende, werkende en dynamische stad"
+  },
+  {
+   "id": "o32",
+   "naam": "3.2 Onderwijs en jeugd",
+   "hoofd": "Lerende, werkende en dynamische stad"
+  },
+  {
+   "id": "o33",
+   "naam": "3.3 Sport",
+   "hoofd": "Lerende, werkende en dynamische stad"
+  },
+  {
+   "id": "o34",
+   "naam": "3.4 Cultuur",
+   "hoofd": "Lerende, werkende en dynamische stad"
+  },
+  {
+   "id": "o41",
+   "naam": "4.1 Bestuur en dienstverlening",
+   "hoofd": "Bestuur en dienstverlening"
+  },
+  {
+   "id": "o51",
+   "naam": "5.1 Financiën en belastingen",
+   "hoofd": "Financiën en belastingen"
+  },
+  {
+   "id": "o61",
+   "naam": "6.1 Bedrijfsvoering",
+   "hoofd": "Bedrijfsvoering"
+  }
+ ],
+ "BASE_FIN": {
+  "begroting": {
+   "2022": {
+    "o11": {
+     "l": 68668,
+     "b": 9977
+    },
+    "o12": {
+     "l": 62781,
+     "b": 53825
+    },
+    "o13": {
+     "l": 4746,
+     "b": 182
+    },
+    "o14": {
+     "l": 8334,
+     "b": 3856
+    },
+    "o21": {
+     "l": 261549,
+     "b": 56223
+    },
+    "o22": {
+     "l": 16354,
+     "b": 1308
+    },
+    "o31": {
+     "l": 5313,
+     "b": 541
+    },
+    "o32": {
+     "l": 30175,
+     "b": 9544
+    },
+    "o33": {
+     "l": 13402,
+     "b": 122
+    },
+    "o34": {
+     "l": 21979,
+     "b": 341
+    },
+    "o41": {
+     "l": 19370,
+     "b": 7438
+    },
+    "o51": {
+     "l": 5546,
+     "b": 418158
+    },
+    "o61": {
+     "l": 64065,
+     "b": 15316
+    }
+   },
+   "2023": {
+    "o11": {
+     "l": 79672,
+     "b": 49074
+    },
+    "o12": {
+     "l": 46263,
+     "b": 37462
+    },
+    "o13": {
+     "l": 4714,
+     "b": 188
+    },
+    "o14": {
+     "l": 9260,
+     "b": 4525
+    },
+    "o21": {
+     "l": 271563,
+     "b": 55985
+    },
+    "o22": {
+     "l": 15968,
+     "b": 82
+    },
+    "o31": {
+     "l": 5558,
+     "b": 560
+    },
+    "o32": {
+     "l": 31384,
+     "b": 8968
+    },
+    "o33": {
+     "l": 13737,
+     "b": 42
+    },
+    "o34": {
+     "l": 26664,
+     "b": 344
+    },
+    "o41": {
+     "l": 22000,
+     "b": 8875
+    },
+    "o51": {
+     "l": 20324,
+     "b": 410505
+    },
+    "o61": {
+     "l": 65830,
+     "b": 16415
+    }
+   },
+   "2024": {
+    "p11": {
+     "l": 10098,
+     "b": 2583
+    },
+    "p12": {
+     "l": 64019,
+     "b": 54049
+    },
+    "p13": {
+     "l": 5552,
+     "b": 262
+    },
+    "p14": {
+     "l": 14372,
+     "b": 4015
+    },
+    "p21": {
+     "l": 195379,
+     "b": 2221
+    },
+    "p22": {
+     "l": 105015,
+     "b": 53819
+    },
+    "p23": {
+     "l": 48499,
+     "b": 7899
+    },
+    "p31": {
+     "l": 6393,
+     "b": 602
+    },
+    "p32": {
+     "l": 27688,
+     "b": 540
+    },
+    "p33": {
+     "l": -731,
+     "b": 0
+    },
+    "p34": {
+     "l": 18141,
+     "b": 100
+    },
+    "p35": {
+     "l": 82073,
+     "b": 52227
+    },
+    "p41": {
+     "l": 15359,
+     "b": 9202
+    },
+    "p42": {
+     "l": 10097,
+     "b": 482
+    },
+    "p43": {
+     "l": 75010,
+     "b": 17651
+    },
+    "p51": {
+     "l": 6287,
+     "b": 461502
+    }
+   },
+   "2025": {
+    "p11": {
+     "l": 11389,
+     "b": 5183
+    },
+    "p12": {
+     "l": 66802,
+     "b": 55726
+    },
+    "p13": {
+     "l": 5646,
+     "b": 271
+    },
+    "p14": {
+     "l": 15452,
+     "b": 3867
+    },
+    "p21": {
+     "l": 214847,
+     "b": 12552
+    },
+    "p22": {
+     "l": 114551,
+     "b": 59109
+    },
+    "p23": {
+     "l": 50828,
+     "b": 9551
+    },
+    "p31": {
+     "l": 6893,
+     "b": 623
+    },
+    "p32": {
+     "l": 28484,
+     "b": 546
+    },
+    "p33": {
+     "l": -604,
+     "b": 0
+    },
+    "p34": {
+     "l": 19021,
+     "b": 106
+    },
+    "p35": {
+     "l": 83998,
+     "b": 52844
+    },
+    "p41": {
+     "l": 17483,
+     "b": 9391
+    },
+    "p42": {
+     "l": 10591,
+     "b": 946
+    },
+    "p43": {
+     "l": 78429,
+     "b": 18332
+    },
+    "p51": {
+     "l": 8778,
+     "b": 483584
+    }
+   },
+   "2026": {
+    "p11": {
+     "l": 9399,
+     "b": 3947
+    },
+    "p12": {
+     "l": 91611,
+     "b": 76384
+    },
+    "p13": {
+     "l": 5772,
+     "b": 24
+    },
+    "p14": {
+     "l": 15517,
+     "b": 6043
+    },
+    "p21": {
+     "l": 211875,
+     "b": 12015
+    },
+    "p22": {
+     "l": 120740,
+     "b": 65032
+    },
+    "p23": {
+     "l": 50699,
+     "b": 9515
+    },
+    "p31": {
+     "l": 6793,
+     "b": 640
+    },
+    "p32": {
+     "l": 29012,
+     "b": 551
+    },
+    "p33": {
+     "l": -573,
+     "b": 0
+    },
+    "p34": {
+     "l": 20603,
+     "b": 457
+    },
+    "p35": {
+     "l": 91305,
+     "b": 54485
+    },
+    "p41": {
+     "l": 18166,
+     "b": 9555
+    },
+    "p42": {
+     "l": 11088,
+     "b": 1130
+    },
+    "p43": {
+     "l": 81469,
+     "b": 18744
+    },
+    "p51": {
+     "l": 3514,
+     "b": 493503
+    }
+   }
+  },
+  "begrotingNW": {
+   "2022": {
+    "o11": {
+     "l": 69305,
+     "b": 9977
+    },
+    "o12": {
+     "l": 68167,
+     "b": 53394
+    },
+    "o13": {
+     "l": 4746,
+     "b": 182
+    },
+    "o14": {
+     "l": 8694,
+     "b": 3856
+    },
+    "o21": {
+     "l": 278472,
+     "b": 56223
+    },
+    "o22": {
+     "l": 16636,
+     "b": 1308
+    },
+    "o31": {
+     "l": 5468,
+     "b": 541
+    },
+    "o32": {
+     "l": 30441,
+     "b": 9544
+    },
+    "o33": {
+     "l": 13526,
+     "b": 122
+    },
+    "o34": {
+     "l": 22687,
+     "b": 341
+    },
+    "o41": {
+     "l": 20936,
+     "b": 7438
+    },
+    "o51": {
+     "l": 4305,
+     "b": 434621
+    },
+    "o61": {
+     "l": 64547,
+     "b": 15316
+    }
+   },
+   "2023": {
+    "o11": {
+     "l": 81726,
+     "b": 49193
+    },
+    "o12": {
+     "l": 57682,
+     "b": 42996
+    },
+    "o13": {
+     "l": 5339,
+     "b": 1058
+    },
+    "o14": {
+     "l": 9946,
+     "b": 4815
+    },
+    "o21": {
+     "l": 289387,
+     "b": 56033
+    },
+    "o22": {
+     "l": 16738,
+     "b": 84
+    },
+    "o31": {
+     "l": 6068,
+     "b": 573
+    },
+    "o32": {
+     "l": 31592,
+     "b": 8979
+    },
+    "o33": {
+     "l": 14158,
+     "b": 43
+    },
+    "o34": {
+     "l": 26993,
+     "b": 347
+    },
+    "o41": {
+     "l": 24202,
+     "b": 9068
+    },
+    "o51": {
+     "l": 6919,
+     "b": 421118
+    },
+    "o61": {
+     "l": 70789,
+     "b": 16795
+    }
+   },
+   "2024": {
+    "p11": {
+     "l": 10995,
+     "b": 2583
+    },
+    "p12": {
+     "l": 66806,
+     "b": 55830
+    },
+    "p13": {
+     "l": 5636,
+     "b": 262
+    },
+    "p14": {
+     "l": 14372,
+     "b": 4015
+    },
+    "p21": {
+     "l": 210485,
+     "b": 20329
+    },
+    "p22": {
+     "l": 120623,
+     "b": 65604
+    },
+    "p23": {
+     "l": 50969,
+     "b": 9872
+    },
+    "p31": {
+     "l": 6610,
+     "b": 602
+    },
+    "p32": {
+     "l": 27918,
+     "b": 770
+    },
+    "p33": {
+     "l": -506,
+     "b": 0
+    },
+    "p34": {
+     "l": 18544,
+     "b": 100
+    },
+    "p35": {
+     "l": 82639,
+     "b": 52227
+    },
+    "p41": {
+     "l": 15678,
+     "b": 9202
+    },
+    "p42": {
+     "l": 10244,
+     "b": 482
+    },
+    "p43": {
+     "l": 76837,
+     "b": 17651
+    },
+    "p51": {
+     "l": 6286,
+     "b": 467476
+    }
+   },
+   "2025": {
+    "p11": {
+     "l": 13157,
+     "b": 5183
+    },
+    "p12": {
+     "l": 60351,
+     "b": 48475
+    },
+    "p13": {
+     "l": 5776,
+     "b": 271
+    },
+    "p14": {
+     "l": 15452,
+     "b": 3867
+    },
+    "p21": {
+     "l": 227212,
+     "b": 18303
+    },
+    "p22": {
+     "l": 127443,
+     "b": 67471
+    },
+    "p23": {
+     "l": 52302,
+     "b": 10878
+    },
+    "p31": {
+     "l": 6983,
+     "b": 623
+    },
+    "p32": {
+     "l": 29233,
+     "b": 772
+    },
+    "p33": {
+     "l": -604,
+     "b": 0
+    },
+    "p34": {
+     "l": 19745,
+     "b": 106
+    },
+    "p35": {
+     "l": 85309,
+     "b": 52844
+    },
+    "p41": {
+     "l": 18315,
+     "b": 9391
+    },
+    "p42": {
+     "l": 10907,
+     "b": 946
+    },
+    "p43": {
+     "l": 78429,
+     "b": 18332
+    },
+    "p51": {
+     "l": 8764,
+     "b": 502632
+    }
+   }
+  },
+  "jaarrekening": {
+   "2022": {
+    "o11": {
+     "l": 71790,
+     "b": 13146
+    },
+    "o12": {
+     "l": 96573,
+     "b": 61638
+    },
+    "o13": {
+     "l": 4059,
+     "b": 821
+    },
+    "o14": {
+     "l": 8384,
+     "b": 3210
+    },
+    "o21": {
+     "l": 267110,
+     "b": 58920
+    },
+    "o22": {
+     "l": 25648,
+     "b": 15280
+    },
+    "o31": {
+     "l": 5221,
+     "b": 629
+    },
+    "o32": {
+     "l": 29349,
+     "b": 9361
+    },
+    "o33": {
+     "l": 12979,
+     "b": 161
+    },
+    "o34": {
+     "l": 22911,
+     "b": 722
+    },
+    "o41": {
+     "l": 24222,
+     "b": 11725
+    },
+    "o51": {
+     "l": 5938,
+     "b": 461130
+    },
+    "o61": {
+     "l": 62831,
+     "b": 16419
+    },
+    "resultaat": 26695,
+    "resBegPrim": 4800
+   },
+   "2023": {
+    "o11": {
+     "l": 77580,
+     "b": 54426
+    },
+    "o12": {
+     "l": 68950,
+     "b": 54280
+    },
+    "o13": {
+     "l": 4664,
+     "b": 263
+    },
+    "o14": {
+     "l": 16465,
+     "b": 3134
+    },
+    "o21": {
+     "l": 301306,
+     "b": 83189
+    },
+    "o22": {
+     "l": 16234,
+     "b": 336
+    },
+    "o31": {
+     "l": 5675,
+     "b": 629
+    },
+    "o32": {
+     "l": 29627,
+     "b": 9380
+    },
+    "o33": {
+     "l": 13793,
+     "b": 1639
+    },
+    "o34": {
+     "l": 27127,
+     "b": 623
+    },
+    "o41": {
+     "l": 26189,
+     "b": 8840
+    },
+    "o51": {
+     "l": 9730,
+     "b": 435373
+    },
+    "o61": {
+     "l": 68636,
+     "b": 18074
+    },
+    "resultaat": 30953,
+    "resBegPrim": -12400
+   },
+   "2024": {
+    "p11": {
+     "l": 7048,
+     "b": 3119
+    },
+    "p12": {
+     "l": 51876,
+     "b": 50339
+    },
+    "p13": {
+     "l": 5061,
+     "b": 344
+    },
+    "p14": {
+     "l": 11986,
+     "b": 3589
+    },
+    "p21": {
+     "l": 201566,
+     "b": 24479
+    },
+    "p22": {
+     "l": 119352,
+     "b": 65916
+    },
+    "p23": {
+     "l": 45064,
+     "b": 9411
+    },
+    "p31": {
+     "l": 6513,
+     "b": 667
+    },
+    "p32": {
+     "l": 27700,
+     "b": 741
+    },
+    "p33": {
+     "l": -675,
+     "b": 0
+    },
+    "p34": {
+     "l": 18416,
+     "b": 596
+    },
+    "p35": {
+     "l": 78386,
+     "b": 54556
+    },
+    "p41": {
+     "l": 19092,
+     "b": 12967
+    },
+    "p42": {
+     "l": 12513,
+     "b": 1439
+    },
+    "p43": {
+     "l": 74304,
+     "b": 20342
+    },
+    "p51": {
+     "l": 8905,
+     "b": 467808
+    },
+    "resultaat": 46299,
+    "resBegPrim": -11400
+   },
+   "2025": {
+    "p11": {
+     "l": 8095,
+     "b": 1942
+    },
+    "p12": {
+     "l": 59250,
+     "b": 40059
+    },
+    "p13": {
+     "l": 5617,
+     "b": 404
+    },
+    "p14": {
+     "l": 15340,
+     "b": 4085
+    },
+    "p21": {
+     "l": 206872,
+     "b": 19837
+    },
+    "p22": {
+     "l": 125715,
+     "b": 68246
+    },
+    "p23": {
+     "l": 48734,
+     "b": 11877
+    },
+    "p31": {
+     "l": 6427,
+     "b": 603
+    },
+    "p32": {
+     "l": 28684,
+     "b": 755
+    },
+    "p33": {
+     "l": -205,
+     "b": 0
+    },
+    "p34": {
+     "l": 19256,
+     "b": 517
+    },
+    "p35": {
+     "l": 84467,
+     "b": 55549
+    },
+    "p41": {
+     "l": 19564,
+     "b": 10440
+    },
+    "p42": {
+     "l": 13827,
+     "b": 1216
+    },
+    "p43": {
+     "l": 76168,
+     "b": 22622
+    },
+    "p51": {
+     "l": 8042,
+     "b": 501431
+    },
+    "resultaat": 32409,
+    "resBegPrim": -15500
+   }
+  },
+  "saldo": {
+   "2022": 26695,
+   "2023": 30953,
+   "2024": 46299,
+   "2025": 32409,
+   "2026": -4500,
+   "2027": 4000,
+   "2028": 2800,
+   "2029": -500
+  }
+ },
+ "KENGETALLEN": [
+  {
+   "id": "schuldquote",
+   "naam": "Netto schuldquote",
+   "eenheid": "%",
+   "richting": "laag",
+   "grens": [
+    90,
+    130
+   ],
+   "realisatie": {
+    "2022": 33.6,
+    "2023": 31.6,
+    "2024": 28.6,
+    "2025": 33.1
+   },
+   "raming": {
+    "2025": 30.6,
+    "2026": 35.8,
+    "2027": 39.2,
+    "2028": 38.4,
+    "2029": 36.7
+   },
+   "duiding": "Ruim onder de eigen norm van 100%; vooruitontvangen rijksmiddelen en uitgestelde investeringen drukken de quote."
+  },
+  {
+   "id": "solvabiliteit",
+   "naam": "Solvabiliteitsratio",
+   "eenheid": "%",
+   "richting": "hoog",
+   "grens": [
+    50,
+    20
+   ],
+   "realisatie": {
+    "2022": 28.5,
+    "2023": 29,
+    "2024": 31.4,
+    "2025": 32
+   },
+   "raming": {
+    "2025": 28.3,
+    "2026": 25.6,
+    "2027": 22.4,
+    "2028": 21.4,
+    "2029": 20.5
+   },
+   "duiding": "Boven de eigen norm van 20%, maar de raming zakt richting die grens door investeringen en interen op reserves."
+  },
+  {
+   "id": "grondexploitatie",
+   "naam": "Kengetal grondexploitatie",
+   "eenheid": "%",
+   "richting": "laag",
+   "grens": [
+    20,
+    35
+   ],
+   "realisatie": {
+    "2022": 3.8,
+    "2023": 5.8,
+    "2024": 5.4,
+    "2025": 4.9
+   },
+   "raming": {
+    "2025": 5,
+    "2026": 0.6,
+    "2027": 4.3,
+    "2028": 5,
+    "2029": 5.1
+   },
+   "duiding": "Beperkte grondpositie ten opzichte van de omzet; geen signaalwaarde-overschrijding."
+  },
+  {
+   "id": "structureel",
+   "naam": "Structurele exploitatieruimte",
+   "eenheid": "%",
+   "richting": "hoog",
+   "grens": [
+    0,
+    0
+   ],
+   "realisatie": {
+    "2022": 4.3,
+    "2023": 3.8,
+    "2024": 8.3,
+    "2025": 7
+   },
+   "raming": {
+    "2025": 4.9,
+    "2026": 2.1,
+    "2027": 1.6,
+    "2028": 0.9,
+    "2029": 0.4
+   },
+   "duiding": "Structureel positief, mede door structureel aangemerkte gemeentefondsmiddelen; raming loopt terug naar 0,4% in 2029."
+  },
+  {
+   "id": "belastingcap",
+   "naam": "Belastingcapaciteit",
+   "eenheid": "%",
+   "richting": "laag",
+   "grens": [
+    95,
+    105
+   ],
+   "realisatie": {
+    "2022": 95.9,
+    "2023": 96.7,
+    "2024": 98.5,
+    "2025": 94.7
+   },
+   "raming": {
+    "2025": 100.1,
+    "2026": 98.5,
+    "2027": 98.5,
+    "2028": 98.5,
+    "2029": 98.5
+   },
+   "duiding": "Woonlasten rond of net onder het landelijk gemiddelde; onbenutte belastingcapaciteit €2,7 mln (artikel-12-tarief)."
+  },
+  {
+   "id": "weerstand",
+   "naam": "Weerstandsratio",
+   "eenheid": "×",
+   "richting": "hoog",
+   "grens": [
+    1.5,
+    1.2
+   ],
+   "realisatie": {
+    "2022": 2.2,
+    "2023": 2.4,
+    "2024": 2.4,
+    "2025": 2.1
+   },
+   "raming": {
+    "2025": 3.7,
+    "2026": 2.1,
+    "2027": 2.2,
+    "2028": 2.3,
+    "2029": 2.5
+   },
+   "duiding": "Eigen bandbreedte raad: 1,2-1,5; de ratio zit daar ruim boven (saldireserve €119,4 mln tegenover €58,2 mln benodigd)."
+  }
+ ],
+ "WEERSTAND": {
+  "streef": 1.5,
+  "bandbreedte": [
+   1.2,
+   1.5
+  ],
+  "benodigd2025": 58200,
+  "beschikbaar2025": 119400,
+  "noot": "Benodigd: simulatie op 90% zekerheid (jaarrekening 2025); beschikbaar: saldireserve."
+ },
+ "WERK_IV3": {
+  "bron": {
+   "sleutel": "cbs_iv3_gemeenten",
+   "naam": "CBS — Gemeenten <jaar> onbewerkte Iv3-data",
+   "instantie": "CBS",
+   "gemeentecode": "GM0307",
+   "verslagsoort": "jaarrekening",
+   "tabellen": {
+    "2024": "45067NED",
+    "2025": "45071NED"
+   },
+   "urls": {
+    "2024": "https://dataderden.cbs.nl/ODataApi/OData/45067NED/TableInfos",
+    "2025": "https://dataderden.cbs.nl/ODataApi/OData/45071NED/TableInfos"
+   },
+   "plaatsing": {
+    "2024": 2,
+    "2025": 2
+   },
+   "opgehaald": {
+    "2024": "2026-11-04",
+    "2025": "2026-11-04"
+   },
+   "bestand": "data/iv3/gemeente/GM0307.json"
+  },
+  "duiding": {
+   "wat": "Lasten en baten op de taakvelden 6.3 Inkomensregelingen, 6.4 WSW en beschut werk en 6.5 Arbeidsparticipatie, zoals de gemeente ze in de jaarrekening aan het CBS leverde (Iv3).",
+   "hoe": "Overgenomen uit de Iv3-levering: per taakveld de som van alle lasten- en batencategorieën; de tweede, gecorrigeerde plaatsing als die er is. Afgeleid door scripts/genereer_werk_iv3.mjs, niet met de hand.",
+   "peildatum": "jaarrekening 2025 en 2024",
+   "bron": "cbs_iv3_gemeenten",
+   "eenheid": "× € 1.000",
+   "let_op": "Dit is niet de taakveldbijlage uit de eigen jaarstukken. De toerekening in de Iv3-levering kan daarvan afwijken; bij de gemeenten waarvan beide er zijn, verschillen ze op deze drie taakvelden hooguit € 1.000 (afronding)."
+  },
+  "kolommen": {
+   "rek2025": 0,
+   "rek2024": 1
+  },
+  "taakvelden": {
+   "6.3": {
+    "naam": "Inkomensregelingen",
+    "l": [
+     92302,
+     89228
+    ],
+    "b": [
+     67356,
+     63476
+    ]
+   },
+   "6.4": {
+    "naam": "WSW en beschut werk",
+    "l": [
+     19381,
+     18429
+    ],
+    "b": [
+     13,
+     997
+    ]
+   },
+   "6.5": {
+    "naam": "Arbeidsparticipatie",
+    "l": [
+     13304,
+     11566
+    ],
+    "b": [
+     832,
+     1429
+    ]
+   }
+  }
+ },
+ "GF_DATA": {
+  "clusters": [
+   {
+    "naam": "Participatie",
+    "rijk2026": 36378,
+    "inzet2024": 53321,
+    "inzet2025": 56786,
+    "duiding": "Rijksverdeling volgens het rekenmodel bij de septembercirculaire 2026 (uitkeringsjaar 2026); inzet = netto lasten min baten op de taakvelden 6.3–6.5, volgens CBS, Iv3-levering jaarrekening 2025 (2e plaatsing, tabel 45071NED)",
+    "bron": {
+     "document": "Rekenmodel septembercirculaire 2026 – uitkeringsjaar 2026 en verder (versie 23-9-2026)",
+     "url": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/rekenmodel-septembercirculaire-2026/rekenmodel-septembercirculaire-2026-versie-23-9-2026.ods",
+     "pagina": "https://www.rijksoverheid.nl/documenten/2026/09/15/rekenmodel-septembercirculaire-2026",
+     "uitgegeven": "2026-09-15",
+     "blad": "AU per cluster 2026",
+     "rij": 122,
+     "kolom": "E",
+     "gemeentecode": "GM0307",
+     "bedrag_euro": 36377954.31,
+     "sha256": "444ded98e1521a80f3fd12061dfd5e8365376e81c5690a8138b13da7182553cb",
+     "opgehaald": "2026-12-01",
+     "script": "scripts/fetch_gf_clusters.py + scripts/genereer_werk_gf.mjs"
+    },
+    "noot": "De clusterverdeling is een rekenkundige verdeelsleutel binnen de algemene uitkering, geen geoormerkt budget. Rijk 2026 en inzet slaan op verschillende jaren."
+   }
+  ]
+ },
+ "SPUK_DATA": [
+  {
+   "code": "G2",
+   "dept": "SZW",
+   "type": "budget",
+   "looptijd": "jaarlijks",
+   "naam": "Gebundelde uitkering (BUIG)",
+   "doel": "Bijstandsuitkeringen, IOAW, IOAZ, Bbz-levensonderhoud en loonkostensubsidie",
+   "thema": "participatie",
+   "rijksbijdrage": 64974616,
+   "besteed": null,
+   "cumulatief": null,
+   "restant": null,
+   "eind": "nvt",
+   "budgetjaar": 2025,
+   "noot": "Rijksbijdrage = het definitieve BUIG-budget 2025 volgens SZW (\"Definitieve budgetten 2025\", gepubliceerd 30-09-2026), waarvan € 2.811.206 loonkostensubsidie. Besteed en restant over 2025 blijven leeg: die staan per gemeente alleen in de SiSa-bijlage van de eigen jaarstukken, en bij uitvoering via een gemeenschappelijke regeling staat het gemeentedeel daar op nul.",
+   "bron": {
+    "regel": "toegevoegd",
+    "document": "Specificatie definitieve budgetten bijstand en LKS 2025",
+    "uitgever": "ministerie van Sociale Zaken en Werkgelegenheid",
+    "jaar": 2025,
+    "url": "https://open.overheid.nl/documenten/491b147d-a9e5-433f-bca2-aead03f5fec6/zip",
+    "pagina": "https://open.overheid.nl/documenten/491b147d-a9e5-433f-bca2-aead03f5fec6",
+    "document_id": "491b147d-a9e5-433f-bca2-aead03f5fec6",
+    "pdf": {
+     "titel": "Definitieve budgetten 2025",
+     "url": "https://open.overheid.nl/documenten/823f2922-1077-42f1-8015-6d676963a8dc/pdf",
+     "sha256": "d856347949b13fdc0a7f0e49f61ca16455a27749161f514eba15be49a2d2035f"
+    },
+    "uitgegeven": "2026-09-30",
+    "blad": "Data",
+    "rij": 86,
+    "gemeentecode": "GM0307",
+    "totaal_exact": 64974616.180549,
+    "lks": 2811206,
+    "overig": 62163410,
+    "sha256": "9b088248c8c3794b662212f549fc285e6c93099b4865ea6084d5485b2340ec18",
+    "opgehaald": "2026-12-01",
+    "script": "scripts/fetch_buig_budgetten.py + scripts/genereer_buig.mjs"
+   }
+  }
+ ],
+ "STRUCTUREEL": {
+  "schema": "structureel/1",
+  "duiding": {
+   "wat": "Of de begroting structureel sluit: de saldi van kaderbrief, begroting, begroting na wijziging en jaarrekening naast elkaar, het structurele saldo zoals de gemeente het rapporteert, en per taakveld en kostensoort wat de primitieve begroting jaar na jaar te laag of te hoog raamt.",
+   "hoe": "Saldi en structureel saldo met de hand overgenomen uit de openbare P&C-stukken (per getal bestand en regel). Taakvelden en kostensoorten afgeleid uit de Iv3-levering aan het CBS door scripts/genereer_structureel.mjs. Een patroon heet structureel als minstens 70% van de jaren dezelfde kant op afwijkt, boven € 75.000 en boven 3% van de netto lasten.",
+   "peildatum": "Iv3-levering aan het CBS, opgehaald 2026-11-04",
+   "bron": "pc-stukken en cbs_iv3_gemeenten",
+   "eenheid": "× € 1.000",
+   "let_op": "De Iv3-begroting is de primitieve begroting, vóór alle wijzigingen in het jaar. Een afwijking tegen de primitieve begroting is dus niet hetzelfde als een overschrijding: een deel is in het jaar zelf al bijgeraamd. Het gaat hier om de vraag wat de begroting bij de start structureel mist."
+  },
+  "bron": {
+   "register": {},
+   "iv3": {
+    "sleutel": "cbs_iv3_gemeenten",
+    "gemeentecode": "GM0307",
+    "tabellen": {
+     "2017": "45038NED",
+     "2018": "45042NED",
+     "2019": "45046NED",
+     "2020": "45050NED",
+     "2021": "45054NED",
+     "2022": "45059NED",
+     "2023": "45063NED",
+     "2024": "45067NED",
+     "2025": "45071NED",
+     "2026": "45078NED"
+    },
+    "bestand": "data/iv3/gemeente/GM0307.json"
+   }
+  },
+  "rekening": {},
+  "begrotingNW": {},
+  "vintages": [],
+  "rapportages": [],
+  "maatregelen": [],
+  "conclusies": [],
+  "noten": {},
+  "handwerk": false,
+  "iv3": {
+   "jaren": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ketting": {
+    "2017": {
+     "prim": 0,
+     "prim_voor_bestemming": -1468,
+     "rek": 22153,
+     "rek_voor_bestemming": 18760,
+     "rek_reserves": 3390
+    },
+    "2018": {
+     "prim": 0,
+     "prim_voor_bestemming": -2217,
+     "rek": 28665,
+     "rek_voor_bestemming": 23983,
+     "rek_reserves": 4689
+    },
+    "2019": {
+     "prim": 0,
+     "prim_voor_bestemming": -20155,
+     "rek": 5718,
+     "rek_voor_bestemming": -26929,
+     "rek_reserves": 32658
+    },
+    "2020": {
+     "prim": 0,
+     "prim_voor_bestemming": -26709,
+     "rek": 9652,
+     "rek_voor_bestemming": -20593,
+     "rek_reserves": 30245
+    },
+    "2021": {
+     "prim": 0,
+     "prim_voor_bestemming": -27063,
+     "rek": 52129,
+     "rek_voor_bestemming": 23993,
+     "rek_reserves": 28087
+    },
+    "2022": {
+     "prim": 0,
+     "prim_voor_bestemming": -5450,
+     "rek": 26694,
+     "rek_voor_bestemming": 16157,
+     "rek_reserves": 10543
+    },
+    "2023": {
+     "prim": 0,
+     "prim_voor_bestemming": -19375,
+     "rek": 30953,
+     "rek_voor_bestemming": 4215,
+     "rek_reserves": 26745
+    },
+    "2024": {
+     "prim": 0,
+     "prim_voor_bestemming": -16100,
+     "rek": 46299,
+     "rek_voor_bestemming": 29219,
+     "rek_reserves": 17093
+    },
+    "2025": {
+     "prim": 0,
+     "prim_voor_bestemming": -19264,
+     "rek": 32409,
+     "rek_voor_bestemming": 13727,
+     "rek_reserves": 18682
+    },
+    "2026": {
+     "prim": 0,
+     "prim_voor_bestemming": -14962,
+     "rek": null,
+     "rek_voor_bestemming": null,
+     "rek_reserves": null
+    }
+   },
+   "clusters": [
+    {
+     "id": "au",
+     "naam": "Algemene uitkering gemeentefonds",
+     "codes": [
+      "0.7"
+     ],
+     "dekking": true,
+     "prim": {
+      "2017": -253252,
+      "2018": -267204,
+      "2019": -285215,
+      "2020": -298528,
+      "2021": -301295,
+      "2022": -324034,
+      "2023": -350309,
+      "2024": -396984,
+      "2025": -414617,
+      "2026": -422719
+     },
+     "rek": {
+      "2017": -267893,
+      "2018": -274188,
+      "2019": -291124,
+      "2020": -316278,
+      "2021": -323729,
+      "2022": -365853,
+      "2023": -370138,
+      "2024": -397836,
+      "2025": -429494
+     },
+     "verschil": {
+      "2017": -14641,
+      "2018": -6984,
+      "2019": -5909,
+      "2020": -17750,
+      "2021": -22434,
+      "2022": -41819,
+      "2023": -19829,
+      "2024": -852,
+      "2025": -14877
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 0,
+      "jaren_onder": 6,
+      "jaren": 9,
+      "gemiddeld": -16122,
+      "gemiddeld_laatste4": -19344
+     },
+     "toelichting": null
+    },
+    {
+     "id": "belasting",
+     "naam": "OZB en overige belastingen",
+     "codes": [
+      "0.61",
+      "0.62",
+      "0.63",
+      "0.64"
+     ],
+     "dekking": true,
+     "prim": {
+      "2017": -44684,
+      "2018": -46814,
+      "2019": -48746,
+      "2020": -50445,
+      "2021": -52930,
+      "2022": -54598,
+      "2023": -57435,
+      "2024": -58811,
+      "2025": -63416,
+      "2026": -68570
+     },
+     "rek": {
+      "2017": -44239,
+      "2018": -46967,
+      "2019": -48042,
+      "2020": -49023,
+      "2021": -53069,
+      "2022": -54584,
+      "2023": -56282,
+      "2024": -59492,
+      "2025": -64199
+     },
+     "verschil": {
+      "2017": 445,
+      "2018": -153,
+      "2019": 704,
+      "2020": 1422,
+      "2021": -139,
+      "2022": 14,
+      "2023": 1153,
+      "2024": -681,
+      "2025": -783
+     },
+     "patroon": {
+      "soort": "geen",
+      "jaren_boven": 0,
+      "jaren_onder": 0,
+      "jaren": 9,
+      "gemiddeld": 220,
+      "gemiddeld_laatste4": -74
+     },
+     "toelichting": null
+    },
+    {
+     "id": "treasury",
+     "naam": "Treasury, overige dekking, Vpb",
+     "codes": [
+      "0.5",
+      "0.8",
+      "0.9"
+     ],
+     "dekking": true,
+     "prim": {
+      "2017": -797,
+      "2018": -3514,
+      "2019": -3348,
+      "2020": -2498,
+      "2021": -756,
+      "2022": -1639,
+      "2023": 13582,
+      "2024": -1422,
+      "2025": 572,
+      "2026": -3243
+     },
+     "rek": {
+      "2017": -1180,
+      "2018": -1618,
+      "2019": -496,
+      "2020": -492,
+      "2021": -607,
+      "2022": -1530,
+      "2023": -1452,
+      "2024": -3604,
+      "2025": -2004
+     },
+     "verschil": {
+      "2017": -383,
+      "2018": 1896,
+      "2019": 2852,
+      "2020": 2006,
+      "2021": 149,
+      "2022": 109,
+      "2023": -15034,
+      "2024": -2182,
+      "2025": -2576
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 5,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": -1463,
+      "gemiddeld_laatste4": -4921
+     },
+     "toelichting": null
+    },
+    {
+     "id": "bestuur",
+     "naam": "Bestuur en burgerzaken",
+     "codes": [
+      "0.1",
+      "0.2"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 8648,
+      "2018": 8352,
+      "2019": 9681,
+      "2020": 9495,
+      "2021": 10245,
+      "2022": 10304,
+      "2023": 11504,
+      "2024": 13200,
+      "2025": 13989,
+      "2026": 14921
+     },
+     "rek": {
+      "2017": 8302,
+      "2018": 9391,
+      "2019": 12106,
+      "2020": 10981,
+      "2021": 10642,
+      "2022": 11613,
+      "2023": 14255,
+      "2024": 15913,
+      "2025": 18159
+     },
+     "verschil": {
+      "2017": -346,
+      "2018": 1039,
+      "2019": 2425,
+      "2020": 1486,
+      "2021": 397,
+      "2022": 1309,
+      "2023": 2751,
+      "2024": 2713,
+      "2025": 4170
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 8,
+      "jaren_onder": 1,
+      "jaren": 9,
+      "gemiddeld": 1772,
+      "gemiddeld_laatste4": 2736
+     },
+     "toelichting": null
+    },
+    {
+     "id": "overhead",
+     "naam": "Overhead",
+     "codes": [
+      "0.4"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 34672,
+      "2018": 40217,
+      "2019": 43288,
+      "2020": 47282,
+      "2021": 48067,
+      "2022": 48750,
+      "2023": 49417,
+      "2024": 57360,
+      "2025": 59899,
+      "2026": 62726
+     },
+     "rek": {
+      "2017": 31783,
+      "2018": 37208,
+      "2019": 41523,
+      "2020": 41180,
+      "2021": 44047,
+      "2022": 46411,
+      "2023": 50563,
+      "2024": 53966,
+      "2025": 53534
+     },
+     "verschil": {
+      "2017": -2889,
+      "2018": -3009,
+      "2019": -1765,
+      "2020": -6102,
+      "2021": -4020,
+      "2022": -2339,
+      "2023": 1146,
+      "2024": -3394,
+      "2025": -6365
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 0,
+      "jaren_onder": 8,
+      "jaren": 9,
+      "gemiddeld": -3193,
+      "gemiddeld_laatste4": -2738
+     },
+     "toelichting": null
+    },
+    {
+     "id": "vastgoed",
+     "naam": "Overige gebouwen en gronden",
+     "codes": [
+      "0.3"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 486,
+      "2018": 394,
+      "2019": 1644,
+      "2020": 1519,
+      "2021": 1650,
+      "2022": 2129,
+      "2023": 3633,
+      "2024": 2815,
+      "2025": 3092,
+      "2026": 3198
+     },
+     "rek": {
+      "2017": -2347,
+      "2018": -263,
+      "2019": 831,
+      "2020": 1837,
+      "2021": 359,
+      "2022": 1078,
+      "2023": 2426,
+      "2024": 1059,
+      "2025": 2036
+     },
+     "verschil": {
+      "2017": -2833,
+      "2018": -657,
+      "2019": -813,
+      "2020": 318,
+      "2021": -1291,
+      "2022": -1051,
+      "2023": -1207,
+      "2024": -1756,
+      "2025": -1056
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 1,
+      "jaren_onder": 8,
+      "jaren": 9,
+      "gemiddeld": -1150,
+      "gemiddeld_laatste4": -1267
+     },
+     "toelichting": null
+    },
+    {
+     "id": "veiligheid",
+     "naam": "Veiligheid (incl. VRU)",
+     "codes": [
+      "1.1",
+      "1.2"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 10820,
+      "2018": 10600,
+      "2019": 11901,
+      "2020": 12742,
+      "2021": 13137,
+      "2022": 14565,
+      "2023": 15796,
+      "2024": 17528,
+      "2025": 17778,
+      "2026": 19552
+     },
+     "rek": {
+      "2017": 11117,
+      "2018": 11007,
+      "2019": 12605,
+      "2020": 15094,
+      "2021": 13555,
+      "2022": 14314,
+      "2023": 15717,
+      "2024": 17061,
+      "2025": 18556
+     },
+     "verschil": {
+      "2017": 297,
+      "2018": 407,
+      "2019": 704,
+      "2020": 2352,
+      "2021": 418,
+      "2022": -251,
+      "2023": -79,
+      "2024": -467,
+      "2025": 778
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 5,
+      "jaren_onder": 0,
+      "jaren": 9,
+      "gemiddeld": 462,
+      "gemiddeld_laatste4": -5
+     },
+     "toelichting": null
+    },
+    {
+     "id": "verkeer",
+     "naam": "Verkeer, wegen en openbaar vervoer",
+     "codes": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 19823,
+      "2018": 21225,
+      "2019": 21056,
+      "2020": 23525,
+      "2021": 23645,
+      "2022": 23016,
+      "2023": 24447,
+      "2024": 29730,
+      "2025": 33125,
+      "2026": 34399
+     },
+     "rek": {
+      "2017": 21163,
+      "2018": 10578,
+      "2019": 20905,
+      "2020": 22391,
+      "2021": 22660,
+      "2022": 22853,
+      "2023": 31516,
+      "2024": 27432,
+      "2025": 30197
+     },
+     "verschil": {
+      "2017": 1340,
+      "2018": -10647,
+      "2019": -151,
+      "2020": -1134,
+      "2021": -985,
+      "2022": -163,
+      "2023": 7069,
+      "2024": -2298,
+      "2025": -2928
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 2,
+      "jaren_onder": 5,
+      "jaren": 9,
+      "gemiddeld": -1100,
+      "gemiddeld_laatste4": 420
+     },
+     "toelichting": null
+    },
+    {
+     "id": "economie",
+     "naam": "Economie",
+     "codes": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 3245,
+      "2018": 2198,
+      "2019": 2622,
+      "2020": 3868,
+      "2021": 2385,
+      "2022": 2524,
+      "2023": 2180,
+      "2024": 3308,
+      "2025": 2933,
+      "2026": 2655
+     },
+     "rek": {
+      "2017": -20792,
+      "2018": 3214,
+      "2019": -1325,
+      "2020": 22271,
+      "2021": 20511,
+      "2022": 30340,
+      "2023": 2601,
+      "2024": -1440,
+      "2025": 2637
+     },
+     "verschil": {
+      "2017": -24037,
+      "2018": 1016,
+      "2019": -3947,
+      "2020": 18403,
+      "2021": 18126,
+      "2022": 27816,
+      "2023": 421,
+      "2024": -4748,
+      "2025": -296
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 5,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": 3639,
+      "gemiddeld_laatste4": 5798
+     },
+     "toelichting": null
+    },
+    {
+     "id": "onderwijs",
+     "naam": "Onderwijs (incl. huisvesting)",
+     "codes": [
+      "4.1",
+      "4.2",
+      "4.3"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 18703,
+      "2018": 18843,
+      "2019": 19699,
+      "2020": 22291,
+      "2021": 24463,
+      "2022": 23102,
+      "2023": 24742,
+      "2024": 27993,
+      "2025": 28455,
+      "2026": 29198
+     },
+     "rek": {
+      "2017": 18918,
+      "2018": 16084,
+      "2019": 16234,
+      "2020": 20992,
+      "2021": 22003,
+      "2022": 22563,
+      "2023": 22128,
+      "2024": 24058,
+      "2025": 26664
+     },
+     "verschil": {
+      "2017": 215,
+      "2018": -2759,
+      "2019": -3465,
+      "2020": -1299,
+      "2021": -2460,
+      "2022": -539,
+      "2023": -2614,
+      "2024": -3935,
+      "2025": -1791
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 0,
+      "jaren_onder": 7,
+      "jaren": 9,
+      "gemiddeld": -2072,
+      "gemiddeld_laatste4": -2220
+     },
+     "toelichting": null
+    },
+    {
+     "id": "sport",
+     "naam": "Sport, cultuur, recreatie en groen",
+     "codes": [
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 34090,
+      "2018": 43460,
+      "2019": 49804,
+      "2020": 50305,
+      "2021": 50900,
+      "2022": 51238,
+      "2023": 60409,
+      "2024": 66075,
+      "2025": 68048,
+      "2026": 72276
+     },
+     "rek": {
+      "2017": 38796,
+      "2018": 35954,
+      "2019": 52173,
+      "2020": 52699,
+      "2021": 52849,
+      "2022": 52615,
+      "2023": 55784,
+      "2024": 59976,
+      "2025": 66888
+     },
+     "verschil": {
+      "2017": 4706,
+      "2018": -7506,
+      "2019": 2369,
+      "2020": 2394,
+      "2021": 1949,
+      "2022": 1377,
+      "2023": -4625,
+      "2024": -6099,
+      "2025": -1160
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 4,
+      "jaren_onder": 3,
+      "jaren": 9,
+      "gemiddeld": -733,
+      "gemiddeld_laatste4": -2627
+     },
+     "toelichting": null
+    },
+    {
+     "id": "toegang",
+     "naam": "Samenkracht, toegang en wijkteam",
+     "codes": [
+      "6.1",
+      "6.2"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 25089,
+      "2018": 26863,
+      "2019": 27262,
+      "2020": 28326,
+      "2021": 29448,
+      "2022": 34956,
+      "2023": 37398,
+      "2024": 41920,
+      "2025": 46406,
+      "2026": 49465
+     },
+     "rek": {
+      "2017": 25553,
+      "2018": 27229,
+      "2019": 28695,
+      "2020": 28654,
+      "2021": 31604,
+      "2022": 29882,
+      "2023": 32062,
+      "2024": 33686,
+      "2025": 41372
+     },
+     "verschil": {
+      "2017": 464,
+      "2018": 366,
+      "2019": 1433,
+      "2020": 328,
+      "2021": 2156,
+      "2022": -5074,
+      "2023": -5336,
+      "2024": -8234,
+      "2025": -5034
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 2,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": -2103,
+      "gemiddeld_laatste4": -5919
+     },
+     "toelichting": null
+    },
+    {
+     "id": "inkomen",
+     "naam": "Inkomen, participatie en WSW",
+     "codes": [
+      "6.3",
+      "6.4",
+      "6.5"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 42444,
+      "2018": 43638,
+      "2019": 43849,
+      "2020": 42541,
+      "2021": 44081,
+      "2022": 42558,
+      "2023": 48509,
+      "2024": 50766,
+      "2025": 55427,
+      "2026": 55063
+     },
+     "rek": {
+      "2017": 42103,
+      "2018": 42154,
+      "2019": 38663,
+      "2020": 41962,
+      "2021": 41858,
+      "2022": 56780,
+      "2023": 60688,
+      "2024": 53321,
+      "2025": 56786
+     },
+     "verschil": {
+      "2017": -341,
+      "2018": -1484,
+      "2019": -5186,
+      "2020": -579,
+      "2021": -2223,
+      "2022": 14222,
+      "2023": 12179,
+      "2024": 2555,
+      "2025": 1359
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 3,
+      "jaren_onder": 3,
+      "jaren": 9,
+      "gemiddeld": 2278,
+      "gemiddeld_laatste4": 7579
+     },
+     "toelichting": null
+    },
+    {
+     "id": "wmo",
+     "naam": "Wmo (incl. beschermd wonen)",
+     "codes": [
+      "6.6",
+      "6.71",
+      "6.81"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 52254,
+      "2018": 66157,
+      "2019": 79406,
+      "2020": 82384,
+      "2021": 75999,
+      "2022": 83743,
+      "2023": 83414,
+      "2024": 82333,
+      "2025": 79261,
+      "2026": 70272
+     },
+     "rek": {
+      "2017": 59186,
+      "2018": 65454,
+      "2019": 76542,
+      "2020": 79623,
+      "2021": 67392,
+      "2022": 61112,
+      "2023": 60553,
+      "2024": 71073,
+      "2025": 71593
+     },
+     "verschil": {
+      "2017": 6932,
+      "2018": -703,
+      "2019": -2864,
+      "2020": -2761,
+      "2021": -8607,
+      "2022": -22631,
+      "2023": -22861,
+      "2024": -11260,
+      "2025": -7668
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 1,
+      "jaren_onder": 7,
+      "jaren": 9,
+      "gemiddeld": -8047,
+      "gemiddeld_laatste4": -16105
+     },
+     "toelichting": null
+    },
+    {
+     "id": "jeugd",
+     "naam": "Jeugd (jeugdhulp en jeugdbescherming)",
+     "codes": [
+      "6.72",
+      "6.82"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 40843,
+      "2018": 31773,
+      "2019": 32718,
+      "2020": 37018,
+      "2021": 39172,
+      "2022": 37754,
+      "2023": 39829,
+      "2024": 62530,
+      "2025": 68851,
+      "2026": 72529
+     },
+     "rek": {
+      "2017": 36573,
+      "2018": 44760,
+      "2019": 43199,
+      "2020": 43265,
+      "2021": 45768,
+      "2022": 48979,
+      "2023": 58783,
+      "2024": 65695,
+      "2025": 67370
+     },
+     "verschil": {
+      "2017": -4270,
+      "2018": 12987,
+      "2019": 10481,
+      "2020": 6247,
+      "2021": 6596,
+      "2022": 11225,
+      "2023": 18954,
+      "2024": 3165,
+      "2025": -1481
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 7,
+      "jaren_onder": 1,
+      "jaren": 9,
+      "gemiddeld": 7100,
+      "gemiddeld_laatste4": 7966
+     },
+     "toelichting": null
+    },
+    {
+     "id": "gezondheid",
+     "naam": "Volksgezondheid",
+     "codes": [
+      "7.1"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 5546,
+      "2018": 6246,
+      "2019": 6419,
+      "2020": 7042,
+      "2021": 7297,
+      "2022": 7123,
+      "2023": 7104,
+      "2024": 7764,
+      "2025": 8745,
+      "2026": 9222
+     },
+     "rek": {
+      "2017": 6059,
+      "2018": 6737,
+      "2019": 7409,
+      "2020": 6800,
+      "2021": 6766,
+      "2022": 7746,
+      "2023": 6738,
+      "2024": 7702,
+      "2025": 8418
+     },
+     "verschil": {
+      "2017": 513,
+      "2018": 491,
+      "2019": 990,
+      "2020": -242,
+      "2021": -531,
+      "2022": 623,
+      "2023": -366,
+      "2024": -62,
+      "2025": -327
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 4,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": 121,
+      "gemiddeld_laatste4": -33
+     },
+     "toelichting": null
+    },
+    {
+     "id": "riool_afval",
+     "naam": "Riolering en afval",
+     "codes": [
+      "7.2",
+      "7.3"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": -8453,
+      "2018": -8734,
+      "2019": -8897,
+      "2020": -9144,
+      "2021": -10073,
+      "2022": -10196,
+      "2023": -11226,
+      "2024": -12082,
+      "2025": -12405,
+      "2026": -12787
+     },
+     "rek": {
+      "2017": -10152,
+      "2018": -15672,
+      "2019": -2953,
+      "2020": -7522,
+      "2021": -10908,
+      "2022": -10898,
+      "2023": -13089,
+      "2024": -12863,
+      "2025": -11998
+     },
+     "verschil": {
+      "2017": -1699,
+      "2018": -6938,
+      "2019": 5944,
+      "2020": 1622,
+      "2021": -835,
+      "2022": -702,
+      "2023": -1863,
+      "2024": -781,
+      "2025": 407
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 3,
+      "jaren_onder": 6,
+      "jaren": 9,
+      "gemiddeld": -538,
+      "gemiddeld_laatste4": -735
+     },
+     "toelichting": null
+    },
+    {
+     "id": "milieu",
+     "naam": "Milieu en begraafplaatsen",
+     "codes": [
+      "7.4",
+      "7.5"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 3247,
+      "2018": 3858,
+      "2019": 7826,
+      "2020": 10697,
+      "2021": 10608,
+      "2022": 6242,
+      "2023": 9961,
+      "2024": 13075,
+      "2025": 11748,
+      "2026": 12763
+     },
+     "rek": {
+      "2017": 5226,
+      "2018": 4620,
+      "2019": 5991,
+      "2020": 10406,
+      "2021": 6948,
+      "2022": 6753,
+      "2023": 6192,
+      "2024": 8249,
+      "2025": 11654
+     },
+     "verschil": {
+      "2017": 1979,
+      "2018": 762,
+      "2019": -1835,
+      "2020": -291,
+      "2021": -3660,
+      "2022": 511,
+      "2023": -3769,
+      "2024": -4826,
+      "2025": -94
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 3,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": -1247,
+      "gemiddeld_laatste4": -2044
+     },
+     "toelichting": null
+    },
+    {
+     "id": "ruimte",
+     "naam": "Ruimtelijke ordening, wonen en bouwen",
+     "codes": [
+      "8.1",
+      "8.3"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 8744,
+      "2018": 4659,
+      "2019": 9084,
+      "2020": 7763,
+      "2021": 10519,
+      "2022": 7405,
+      "2023": 5894,
+      "2024": 8463,
+      "2025": 10315,
+      "2026": 12064
+     },
+     "rek": {
+      "2017": 3761,
+      "2018": 3178,
+      "2019": 5308,
+      "2020": 4775,
+      "2021": 6095,
+      "2022": 13580,
+      "2023": 9236,
+      "2024": 7233,
+      "2025": 10388
+     },
+     "verschil": {
+      "2017": -4983,
+      "2018": -1481,
+      "2019": -3776,
+      "2020": -2988,
+      "2021": -4424,
+      "2022": 6175,
+      "2023": 3342,
+      "2024": -1230,
+      "2025": 73
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 2,
+      "jaren_onder": 6,
+      "jaren": 9,
+      "gemiddeld": -1032,
+      "gemiddeld_laatste4": 2090
+     },
+     "toelichting": null
+    },
+    {
+     "id": "grex",
+     "naam": "Grondexploitatie",
+     "codes": [
+      "8.2"
+     ],
+     "dekking": false,
+     "prim": {
+      "2017": 0,
+      "2018": 0,
+      "2019": 102,
+      "2020": 526,
+      "2021": 501,
+      "2022": 508,
+      "2023": 526,
+      "2024": 539,
+      "2025": 1058,
+      "2026": 1978
+     },
+     "rek": {
+      "2017": 19303,
+      "2018": -2843,
+      "2019": 8685,
+      "2020": -9022,
+      "2021": -28737,
+      "2022": -9911,
+      "2023": 7504,
+      "2024": -408,
+      "2025": 7716
+     },
+     "verschil": {
+      "2017": 19303,
+      "2018": -2843,
+      "2019": 8583,
+      "2020": -9548,
+      "2021": -29238,
+      "2022": -10419,
+      "2023": 6978,
+      "2024": -947,
+      "2025": 6658
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 4,
+      "jaren_onder": 5,
+      "jaren": 9,
+      "gemiddeld": -1275,
+      "gemiddeld_laatste4": 568
+     },
+     "toelichting": null
+    }
+   ],
+   "kostensoorten": [
+    {
+     "id": "personeel",
+     "naam": "Eigen personeel (salarissen)",
+     "categorieen": [
+      "L1.1"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 64157,
+      "2018": 71898,
+      "2019": 78033,
+      "2020": 84788,
+      "2021": 91186,
+      "2022": 94688,
+      "2023": 101115,
+      "2024": 117788,
+      "2025": 122739,
+      "2026": 130103
+     },
+     "rek": {
+      "2017": 58785,
+      "2018": 66093,
+      "2019": 71811,
+      "2020": 78524,
+      "2021": 85279,
+      "2022": 86651,
+      "2023": 96898,
+      "2024": 107175,
+      "2025": 115409
+     },
+     "verschil": {
+      "2017": -5372,
+      "2018": -5805,
+      "2019": -6222,
+      "2020": -6264,
+      "2021": -5907,
+      "2022": -8037,
+      "2023": -4217,
+      "2024": -10613,
+      "2025": -7330
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 0,
+      "jaren_onder": 9,
+      "jaren": 9,
+      "gemiddeld": -6641,
+      "gemiddeld_laatste4": -7549
+     },
+     "toelichting": null
+    },
+    {
+     "id": "inhuur",
+     "naam": "Inhuur (ingeleend personeel)",
+     "categorieen": [
+      "L3.5.1"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 433,
+      "2018": 3664,
+      "2019": 7974,
+      "2020": 7466,
+      "2021": 7457,
+      "2022": 7354,
+      "2023": 10096,
+      "2024": 9917,
+      "2025": 9650,
+      "2026": 10085
+     },
+     "rek": {
+      "2017": 17550,
+      "2018": 18675,
+      "2019": 20042,
+      "2020": 21341,
+      "2021": 21441,
+      "2022": 22734,
+      "2023": 26232,
+      "2024": 29621,
+      "2025": 32859
+     },
+     "verschil": {
+      "2017": 17117,
+      "2018": 15011,
+      "2019": 12068,
+      "2020": 13875,
+      "2021": 13984,
+      "2022": 15380,
+      "2023": 16136,
+      "2024": 19704,
+      "2025": 23209
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 9,
+      "jaren_onder": 0,
+      "jaren": 9,
+      "gemiddeld": 16276,
+      "gemiddeld_laatste4": 18607
+     },
+     "toelichting": null
+    },
+    {
+     "id": "goederen",
+     "naam": "Goederen en diensten",
+     "categorieen": [
+      "L3.2",
+      "L3.8"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 91124,
+      "2018": 83743,
+      "2019": 99528,
+      "2020": 99830,
+      "2021": 96226,
+      "2022": 92007,
+      "2023": 123080,
+      "2024": 135509,
+      "2025": 157701,
+      "2026": 164949
+     },
+     "rek": {
+      "2017": 87488,
+      "2018": 82879,
+      "2019": 91497,
+      "2020": 93479,
+      "2021": 92283,
+      "2022": 130395,
+      "2023": 126602,
+      "2024": 142784,
+      "2025": 162643
+     },
+     "verschil": {
+      "2017": -3636,
+      "2018": -864,
+      "2019": -8031,
+      "2020": -6351,
+      "2021": -3943,
+      "2022": 38388,
+      "2023": 3522,
+      "2024": 7275,
+      "2025": 4942
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 3,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": 3478,
+      "gemiddeld_laatste4": 13532
+     },
+     "toelichting": null
+    },
+    {
+     "id": "afschrijving",
+     "naam": "Afschrijvingen",
+     "categorieen": [
+      "L7.3"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 17973,
+      "2018": 19090,
+      "2019": 19929,
+      "2020": 20182,
+      "2021": 19698,
+      "2022": 21301,
+      "2023": 21929,
+      "2024": 23117,
+      "2025": 21527,
+      "2026": 21933
+     },
+     "rek": {
+      "2017": 15882,
+      "2018": 15530,
+      "2019": 16776,
+      "2020": 17325,
+      "2021": 17568,
+      "2022": 17708,
+      "2023": 18961,
+      "2024": 17569,
+      "2025": 18191
+     },
+     "verschil": {
+      "2017": -2091,
+      "2018": -3560,
+      "2019": -3153,
+      "2020": -2857,
+      "2021": -2130,
+      "2022": -3593,
+      "2023": -2968,
+      "2024": -5548,
+      "2025": -3336
+     },
+     "patroon": {
+      "soort": "te_hoog_geraamd",
+      "jaren_boven": 0,
+      "jaren_onder": 9,
+      "jaren": 9,
+      "gemiddeld": -3248,
+      "gemiddeld_laatste4": -3861
+     },
+     "toelichting": null
+    },
+    {
+     "id": "zorg",
+     "naam": "Zorg in natura (Wmo en jeugd)",
+     "categorieen": [
+      "L3.4.1"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 95518,
+      "2018": 71451,
+      "2019": 82275,
+      "2020": 108876,
+      "2021": 104183,
+      "2022": 102326,
+      "2023": 99543,
+      "2024": 119628,
+      "2025": 121510,
+      "2026": 127778
+     },
+     "rek": {
+      "2017": 85612,
+      "2018": 105162,
+      "2019": 134706,
+      "2020": 96307,
+      "2021": 115269,
+      "2022": 115698,
+      "2023": 116952,
+      "2024": 150996,
+      "2025": 125162
+     },
+     "verschil": {
+      "2017": -9906,
+      "2018": 33711,
+      "2019": 52431,
+      "2020": -12569,
+      "2021": 11086,
+      "2022": 13372,
+      "2023": 17409,
+      "2024": 31368,
+      "2025": 3652
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 6,
+      "jaren_onder": 2,
+      "jaren": 9,
+      "gemiddeld": 15617,
+      "gemiddeld_laatste4": 16450
+     },
+     "toelichting": null
+    },
+    {
+     "id": "uitkering",
+     "naam": "Uitkeringen in geld",
+     "categorieen": [
+      "L4.1.1"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 54207,
+      "2018": 56574,
+      "2019": 58363,
+      "2020": 56033,
+      "2021": 55269,
+      "2022": 57793,
+      "2023": 60385,
+      "2024": 59249,
+      "2025": 65395,
+      "2026": 69567
+     },
+     "rek": {
+      "2017": 51290,
+      "2018": 51679,
+      "2019": 50422,
+      "2020": 75328,
+      "2021": 60718,
+      "2022": 70015,
+      "2023": 71922,
+      "2024": 68314,
+      "2025": 70562
+     },
+     "verschil": {
+      "2017": -2917,
+      "2018": -4895,
+      "2019": -7941,
+      "2020": 19295,
+      "2021": 5449,
+      "2022": 12222,
+      "2023": 11537,
+      "2024": 9065,
+      "2025": 5167
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 6,
+      "jaren_onder": 3,
+      "jaren": 9,
+      "gemiddeld": 5220,
+      "gemiddeld_laatste4": 9498
+     },
+     "toelichting": null
+    },
+    {
+     "id": "subsidie",
+     "naam": "Subsidies",
+     "categorieen": [
+      "L4.2"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 6712,
+      "2018": 6579,
+      "2019": 5592,
+      "2020": -111,
+      "2021": 1857,
+      "2022": 671,
+      "2023": 633,
+      "2024": 680,
+      "2025": 689,
+      "2026": 604
+     },
+     "rek": {
+      "2017": 6954,
+      "2018": 7957,
+      "2019": 1363,
+      "2020": 1730,
+      "2021": 2216,
+      "2022": 2649,
+      "2023": 3015,
+      "2024": 3428,
+      "2025": 3242
+     },
+     "verschil": {
+      "2017": 242,
+      "2018": 1378,
+      "2019": -4229,
+      "2020": 1841,
+      "2021": 359,
+      "2022": 1978,
+      "2023": 2382,
+      "2024": 2748,
+      "2025": 2553
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 8,
+      "jaren_onder": 1,
+      "jaren": 9,
+      "gemiddeld": 1028,
+      "gemiddeld_laatste4": 2415
+     },
+     "toelichting": null
+    },
+    {
+     "id": "gr",
+     "naam": "Bijdragen gemeenschappelijke regelingen",
+     "categorieen": [
+      "L4.3.3"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 36477,
+      "2018": 34983,
+      "2019": 40218,
+      "2020": 41257,
+      "2021": 44009,
+      "2022": 44969,
+      "2023": 44427,
+      "2024": 46334,
+      "2025": 48622,
+      "2026": 49201
+     },
+     "rek": {
+      "2017": 37573,
+      "2018": 44065,
+      "2019": 39266,
+      "2020": 39829,
+      "2021": 41480,
+      "2022": 42568,
+      "2023": 44274,
+      "2024": 50711,
+      "2025": 46590
+     },
+     "verschil": {
+      "2017": 1096,
+      "2018": 9082,
+      "2019": -952,
+      "2020": -1428,
+      "2021": -2529,
+      "2022": -2401,
+      "2023": -153,
+      "2024": 4377,
+      "2025": -2032
+     },
+     "patroon": {
+      "soort": "wisselend",
+      "jaren_boven": 2,
+      "jaren_onder": 4,
+      "jaren": 9,
+      "gemiddeld": 562,
+      "gemiddeld_laatste4": -52
+     },
+     "toelichting": null
+    },
+    {
+     "id": "voorziening",
+     "naam": "Toevoeging aan voorzieningen",
+     "categorieen": [
+      "L7.2"
+     ],
+     "samen": false,
+     "prim": {
+      "2017": 9873,
+      "2018": 9988,
+      "2019": 12655,
+      "2020": 11081,
+      "2021": 11103,
+      "2022": 11605,
+      "2023": 13077,
+      "2024": 12730,
+      "2025": 13348,
+      "2026": 13738
+     },
+     "rek": {
+      "2017": 8750,
+      "2018": 8143,
+      "2019": 34088,
+      "2020": 26335,
+      "2021": 14123,
+      "2022": 24134,
+      "2023": 22117,
+      "2024": 17756,
+      "2025": 18245
+     },
+     "verschil": {
+      "2017": -1123,
+      "2018": -1845,
+      "2019": 21433,
+      "2020": 15254,
+      "2021": 3020,
+      "2022": 12529,
+      "2023": 9040,
+      "2024": 5026,
+      "2025": 4897
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 7,
+      "jaren_onder": 2,
+      "jaren": 9,
+      "gemiddeld": 7581,
+      "gemiddeld_laatste4": 7873
+     },
+     "toelichting": null
+    },
+    {
+     "id": "personeel_inhuur",
+     "naam": "Personeel en inhuur samen",
+     "categorieen": [
+      "L1.1",
+      "L3.5.1"
+     ],
+     "samen": true,
+     "prim": {
+      "2017": 64590,
+      "2018": 75562,
+      "2019": 86007,
+      "2020": 92254,
+      "2021": 98643,
+      "2022": 102042,
+      "2023": 111211,
+      "2024": 127705,
+      "2025": 132389,
+      "2026": 140188
+     },
+     "rek": {
+      "2017": 76335,
+      "2018": 84768,
+      "2019": 91853,
+      "2020": 99865,
+      "2021": 106720,
+      "2022": 109385,
+      "2023": 123130,
+      "2024": 136796,
+      "2025": 148268
+     },
+     "verschil": {
+      "2017": 11745,
+      "2018": 9206,
+      "2019": 5846,
+      "2020": 7611,
+      "2021": 8077,
+      "2022": 7343,
+      "2023": 11919,
+      "2024": 9091,
+      "2025": 15879
+     },
+     "patroon": {
+      "soort": "te_laag_geraamd",
+      "jaren_boven": 9,
+      "jaren_onder": 0,
+      "jaren": 9,
+      "gemiddeld": 9635,
+      "gemiddeld_laatste4": 11058
+     },
+     "toelichting": null
+    }
+   ]
+  },
+  "vergelijk": {
+   "groep": {
+    "regel": "omvang",
+    "jaar": "2026",
+    "inwoners": 163764,
+    "omvang": [
+     0.6,
+     1.4
+    ],
+    "gemeenten": [
+     "Alphen aan den Rijn",
+     "Ede",
+     "Leiden"
+    ]
+   },
+   "aantal": 43,
+   "au": {
+    "jaren": [
+     {
+      "jaar": "2023",
+      "soort": "jaarrekening",
+      "circulaire": "Septembercirculaire gemeentefonds 2023",
+      "blad": "AU per cluster 2023",
+      "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2023/09/19/rekenmodel-septembercirculaire-2023---uitkeringsjaar-2023/rekenmodel+septembercirculaire+2023+gecorrigeerd+-+ODS.ods"
+     },
+     {
+      "jaar": "2024",
+      "soort": "jaarrekening",
+      "circulaire": "Septembercirculaire gemeentefonds 2024",
+      "blad": "AU per cluster 2024",
+      "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2024/09/17/rekenmodel-septembercirculaire-2024/rekenmodel+GF+septembercirculaire+2024.ods"
+     },
+     {
+      "jaar": "2025",
+      "soort": "jaarrekening",
+      "circulaire": "Septembercirculaire gemeentefonds 2025",
+      "blad": "AU_per_cluster_2025",
+      "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2025/09/16/rekenmodel-septembercirculaire-2025/rekenmodel+septembercirculaire+2025.ods"
+     },
+     {
+      "jaar": "2026",
+      "soort": "begroting",
+      "circulaire": "Septembercirculaire gemeentefonds 2026",
+      "blad": "AU per cluster 2026",
+      "bestand": "https://www.rijksoverheid.nl/site/binaries/site-content/collections/documents/2026/09/15/rekenmodel-septembercirculaire-2026/rekenmodel-septembercirculaire-2026-versie-23-9-2026.ods"
+     }
+    ],
+    "laatste_rekening": "2025",
+    "clusters": [
+     {
+      "naam": "Sociale basisvoorzieningen",
+      "codes": [
+       "6.1",
+       "6.2",
+       "7.1"
+      ],
+      "toelichting": null,
+      "id": "sociaal",
+      "eigen": {
+       "2023": {
+        "netto": 38800,
+        "au": 46088,
+        "rijk": 20985,
+        "netto_pi": 241,
+        "au_pi": 287,
+        "ratio": 0.84
+       },
+       "2024": {
+        "netto": 41388,
+        "au": 50170,
+        "rijk": 15730,
+        "netto_pi": 256,
+        "au_pi": 310,
+        "ratio": 0.82
+       },
+       "2025": {
+        "netto": 49790,
+        "au": 53074,
+        "rijk": 15123,
+        "netto_pi": 305,
+        "au_pi": 325,
+        "ratio": 0.94
+       },
+       "2026": {
+        "netto": 58687,
+        "au": 53779,
+        "rijk": 9881,
+        "netto_pi": 358,
+        "au_pi": 328,
+        "ratio": 1.09
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 0.72,
+         "mediaan": 0.78,
+         "p75": 0.94,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 198,
+         "mediaan": 198,
+         "p75": 232,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.86,
+         "mediaan": 0.92,
+         "p75": 1.14,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 255,
+         "mediaan": 258,
+         "p75": 311,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.82,
+         "mediaan": 0.86,
+         "p75": 0.98,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 259,
+         "mediaan": 296,
+         "p75": 302,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.92,
+         "mediaan": 0.95,
+         "p75": 1.06,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 293,
+         "mediaan": 327,
+         "p75": 329,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.66,
+         "mediaan": 0.77,
+         "p75": 0.91,
+         "n": 42
+        },
+        "rang": 16,
+        "netto_pi": {
+         "p25": 134,
+         "mediaan": 173,
+         "p75": 204,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.65,
+         "mediaan": 0.85,
+         "p75": 0.99,
+         "n": 43
+        },
+        "rang": 26,
+        "netto_pi": {
+         "p25": 161,
+         "mediaan": 202,
+         "p75": 250,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.76,
+         "mediaan": 0.86,
+         "p75": 1.03,
+         "n": 43
+        },
+        "rang": 19,
+        "netto_pi": {
+         "p25": 190,
+         "mediaan": 227,
+         "p75": 260,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.86,
+         "mediaan": 1.02,
+         "p75": 1.16,
+         "n": 43
+        },
+        "rang": 15,
+        "netto_pi": {
+         "p25": 209,
+         "mediaan": 259,
+         "p75": 298,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 1.11,
+        "netto_pi": 307
+       },
+       {
+        "naam": "Leiden",
+        "ratio": 0.86,
+        "netto_pi": 296
+       },
+       {
+        "naam": "Ede",
+        "ratio": 0.78,
+        "netto_pi": 223
+       }
+      ]
+     },
+     {
+      "naam": "Participatie",
+      "codes": [
+       "6.3",
+       "6.4",
+       "6.5"
+      ],
+      "toelichting": null,
+      "id": "participatie",
+      "eigen": {
+       "2023": {
+        "netto": 60688,
+        "au": 31723,
+        "rijk": 52214,
+        "netto_pi": 378,
+        "au_pi": 197,
+        "ratio": 1.91
+       },
+       "2024": {
+        "netto": 53321,
+        "au": 33983,
+        "rijk": 61151,
+        "netto_pi": 329,
+        "au_pi": 210,
+        "ratio": 1.57
+       },
+       "2025": {
+        "netto": 56786,
+        "au": 35833,
+        "rijk": 64522,
+        "netto_pi": 348,
+        "au_pi": 219,
+        "ratio": 1.58
+       },
+       "2026": {
+        "netto": 55063,
+        "au": 36378,
+        "rijk": 60166,
+        "netto_pi": 336,
+        "au_pi": 222,
+        "ratio": 1.51
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 1.86,
+         "mediaan": 1.87,
+         "p75": 2.28,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 330,
+         "mediaan": 387,
+         "p75": 402,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 1.43,
+         "mediaan": 1.45,
+         "p75": 1.82,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 278,
+         "mediaan": 330,
+         "p75": 336,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 1.5,
+         "mediaan": 1.53,
+         "p75": 1.76,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 290,
+         "mediaan": 326,
+         "p75": 341,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 1.53,
+         "mediaan": 1.58,
+         "p75": 1.83,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 296,
+         "mediaan": 341,
+         "p75": 368,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 1.57,
+         "mediaan": 1.74,
+         "p75": 1.92,
+         "n": 42
+        },
+        "rang": 12,
+        "netto_pi": {
+         "p25": 161,
+         "mediaan": 190,
+         "p75": 268,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 1.19,
+         "mediaan": 1.36,
+         "p75": 1.48,
+         "n": 43
+        },
+        "rang": 7,
+        "netto_pi": {
+         "p25": 134,
+         "mediaan": 160,
+         "p75": 221,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 1.17,
+         "mediaan": 1.33,
+         "p75": 1.51,
+         "n": 43
+        },
+        "rang": 8,
+        "netto_pi": {
+         "p25": 142,
+         "mediaan": 175,
+         "p75": 219,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 1.16,
+         "mediaan": 1.3,
+         "p75": 1.53,
+         "n": 43
+        },
+        "rang": 12,
+        "netto_pi": {
+         "p25": 138,
+         "mediaan": 173,
+         "p75": 231,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 1.99,
+        "netto_pi": 326
+       },
+       {
+        "naam": "Ede",
+        "ratio": 1.53,
+        "netto_pi": 253
+       },
+       {
+        "naam": "Leiden",
+        "ratio": 1.46,
+        "netto_pi": 356
+       }
+      ]
+     },
+     {
+      "naam": "Individuele voorzieningen Wmo",
+      "codes": [
+       "6.6",
+       "6.71",
+       "6.81"
+      ],
+      "toelichting": null,
+      "id": "wmo",
+      "eigen": {
+       "2023": {
+        "netto": 60553,
+        "au": 34205,
+        "rijk": 6,
+        "netto_pi": 377,
+        "au_pi": 213,
+        "ratio": 1.77
+       },
+       "2024": {
+        "netto": 71073,
+        "au": 37835,
+        "rijk": 9,
+        "netto_pi": 439,
+        "au_pi": 234,
+        "ratio": 1.88
+       },
+       "2025": {
+        "netto": 71593,
+        "au": 41156,
+        "rijk": 0,
+        "netto_pi": 438,
+        "au_pi": 252,
+        "ratio": 1.74
+       },
+       "2026": {
+        "netto": 70272,
+        "au": 42921,
+        "rijk": 0,
+        "netto_pi": 429,
+        "au_pi": 262,
+        "ratio": 1.64
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 1.21,
+         "mediaan": 1.96,
+         "p75": 2.31,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 278,
+         "mediaan": 454,
+         "p75": 541,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 1.16,
+         "mediaan": 1.87,
+         "p75": 2.14,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 294,
+         "mediaan": 480,
+         "p75": 555,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 1.56,
+         "mediaan": 2.08,
+         "p75": 2.26,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 426,
+         "mediaan": 582,
+         "p75": 635,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 1.51,
+         "mediaan": 1.9,
+         "p75": 2.17,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 424,
+         "mediaan": 547,
+         "p75": 629,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.81,
+         "mediaan": 0.94,
+         "p75": 1.06,
+         "n": 42
+        },
+        "rang": 4,
+        "netto_pi": {
+         "p25": 152,
+         "mediaan": 187,
+         "p75": 210,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.76,
+         "mediaan": 0.95,
+         "p75": 1.05,
+         "n": 43
+        },
+        "rang": 3,
+        "netto_pi": {
+         "p25": 167,
+         "mediaan": 193,
+         "p75": 237,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.79,
+         "mediaan": 0.88,
+         "p75": 0.99,
+         "n": 43
+        },
+        "rang": 4,
+        "netto_pi": {
+         "p25": 187,
+         "mediaan": 208,
+         "p75": 251,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.81,
+         "mediaan": 0.92,
+         "p75": 1.02,
+         "n": 43
+        },
+        "rang": 4,
+        "netto_pi": {
+         "p25": 193,
+         "mediaan": 222,
+         "p75": 257,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Leiden",
+        "ratio": 2.43,
+        "netto_pi": 688
+       },
+       {
+        "naam": "Ede",
+        "ratio": 2.08,
+        "netto_pi": 582
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 1.04,
+        "netto_pi": 270
+       }
+      ]
+     },
+     {
+      "naam": "Individuele voorzieningen Jeugd",
+      "codes": [
+       "6.72",
+       "6.82"
+      ],
+      "toelichting": null,
+      "id": "jeugd",
+      "eigen": {
+       "2023": {
+        "netto": 58783,
+        "au": 58248,
+        "rijk": 0,
+        "netto_pi": 366,
+        "au_pi": 362,
+        "ratio": 1.01
+       },
+       "2024": {
+        "netto": 65695,
+        "au": 64839,
+        "rijk": 0,
+        "netto_pi": 406,
+        "au_pi": 401,
+        "ratio": 1.01
+       },
+       "2025": {
+        "netto": 67370,
+        "au": 76693,
+        "rijk": 0,
+        "netto_pi": 413,
+        "au_pi": 470,
+        "ratio": 0.88
+       },
+       "2026": {
+        "netto": 72529,
+        "au": 71835,
+        "rijk": 0,
+        "netto_pi": 443,
+        "au_pi": 439,
+        "ratio": 1.01
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 0.81,
+         "mediaan": 0.89,
+         "p75": 0.93,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 278,
+         "mediaan": 313,
+         "p75": 316,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.86,
+         "mediaan": 0.93,
+         "p75": 1.02,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 323,
+         "mediaan": 362,
+         "p75": 381,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.75,
+         "mediaan": 0.89,
+         "p75": 0.93,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 338,
+         "mediaan": 411,
+         "p75": 412,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.84,
+         "mediaan": 0.9,
+         "p75": 0.91,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 340,
+         "mediaan": 362,
+         "p75": 378,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.89,
+         "mediaan": 0.97,
+         "p75": 1.13,
+         "n": 42
+        },
+        "rang": 19,
+        "netto_pi": {
+         "p25": 240,
+         "mediaan": 285,
+         "p75": 316,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.93,
+         "mediaan": 1.05,
+         "p75": 1.2,
+         "n": 43
+        },
+        "rang": 25,
+        "netto_pi": {
+         "p25": 283,
+         "mediaan": 318,
+         "p75": 387,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.85,
+         "mediaan": 0.94,
+         "p75": 1.07,
+         "n": 43
+        },
+        "rang": 30,
+        "netto_pi": {
+         "p25": 296,
+         "mediaan": 346,
+         "p75": 413,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.86,
+         "mediaan": 0.95,
+         "p75": 1.1,
+         "n": 43
+        },
+        "rang": 17,
+        "netto_pi": {
+         "p25": 302,
+         "mediaan": 337,
+         "p75": 389,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 0.97,
+        "netto_pi": 411
+       },
+       {
+        "naam": "Ede",
+        "ratio": 0.89,
+        "netto_pi": 413
+       },
+       {
+        "naam": "Leiden",
+        "ratio": 0.62,
+        "netto_pi": 265
+       }
+      ]
+     },
+     {
+      "naam": "Bestuur en ondersteuning",
+      "codes": [
+       "0.1",
+       "0.2",
+       "0.3",
+       "0.4"
+      ],
+      "toelichting": null,
+      "id": "bestuur",
+      "eigen": {
+       "2023": {
+        "netto": 67244,
+        "au": 52534,
+        "rijk": 111,
+        "netto_pi": 418,
+        "au_pi": 327,
+        "ratio": 1.28
+       },
+       "2024": {
+        "netto": 70938,
+        "au": 57352,
+        "rijk": 530,
+        "netto_pi": 438,
+        "au_pi": 354,
+        "ratio": 1.24
+       },
+       "2025": {
+        "netto": 73729,
+        "au": 61151,
+        "rijk": 834,
+        "netto_pi": 451,
+        "au_pi": 374,
+        "ratio": 1.21
+       },
+       "2026": {
+        "netto": 80845,
+        "au": 61030,
+        "rijk": 0,
+        "netto_pi": 494,
+        "au_pi": 373,
+        "ratio": 1.32
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 1.21,
+         "mediaan": 1.29,
+         "p75": 1.61,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 395,
+         "mediaan": 420,
+         "p75": 538,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 1.23,
+         "mediaan": 1.33,
+         "p75": 2.25,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 436,
+         "mediaan": 473,
+         "p75": 822,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 1.19,
+         "mediaan": 1.31,
+         "p75": 1.53,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 446,
+         "mediaan": 489,
+         "p75": 590,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 1.27,
+         "mediaan": 1.37,
+         "p75": 1.63,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 473,
+         "mediaan": 510,
+         "p75": 623,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 1.24,
+         "mediaan": 1.42,
+         "p75": 1.56,
+         "n": 42
+        },
+        "rang": 28,
+        "netto_pi": {
+         "p25": 419,
+         "mediaan": 483,
+         "p75": 545,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 1.25,
+         "mediaan": 1.4,
+         "p75": 1.54,
+         "n": 43
+        },
+        "rang": 35,
+        "netto_pi": {
+         "p25": 466,
+         "mediaan": 512,
+         "p75": 592,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 1.22,
+         "mediaan": 1.4,
+         "p75": 1.63,
+         "n": 43
+        },
+        "rang": 35,
+        "netto_pi": {
+         "p25": 472,
+         "mediaan": 544,
+         "p75": 655,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 1.24,
+         "mediaan": 1.35,
+         "p75": 1.53,
+         "n": 43
+        },
+        "rang": 25,
+        "netto_pi": {
+         "p25": 482,
+         "mediaan": 520,
+         "p75": 631,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Leiden",
+        "ratio": 1.76,
+        "netto_pi": 690
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 1.31,
+        "netto_pi": 489
+       },
+       {
+        "naam": "Ede",
+        "ratio": 1.08,
+        "netto_pi": 403
+       }
+      ]
+     },
+     {
+      "naam": "Orde en veiligheid",
+      "codes": [
+       "1.1",
+       "1.2"
+      ],
+      "toelichting": null,
+      "id": "veiligheid",
+      "eigen": {
+       "2023": {
+        "netto": 15717,
+        "au": 23352,
+        "rijk": -406,
+        "netto_pi": 98,
+        "au_pi": 145,
+        "ratio": 0.67
+       },
+       "2024": {
+        "netto": 17061,
+        "au": 25724,
+        "rijk": 385,
+        "netto_pi": 105,
+        "au_pi": 159,
+        "ratio": 0.66
+       },
+       "2025": {
+        "netto": 18556,
+        "au": 27367,
+        "rijk": 320,
+        "netto_pi": 114,
+        "au_pi": 168,
+        "ratio": 0.68
+       },
+       "2026": {
+        "netto": 19552,
+        "au": 27921,
+        "rijk": 346,
+        "netto_pi": 119,
+        "au_pi": 170,
+        "ratio": 0.7
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 0.69,
+         "mediaan": 0.7,
+         "p75": 0.82,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 104,
+         "mediaan": 118,
+         "p75": 119,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.71,
+         "mediaan": 0.72,
+         "p75": 0.85,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 117,
+         "mediaan": 131,
+         "p75": 132,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.68,
+         "mediaan": 0.69,
+         "p75": 0.78,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 112,
+         "mediaan": 125,
+         "p75": 133,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.7,
+         "mediaan": 0.73,
+         "p75": 0.8,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 115,
+         "mediaan": 128,
+         "p75": 140,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.74,
+         "mediaan": 0.84,
+         "p75": 0.89,
+         "n": 42
+        },
+        "rang": 36,
+        "netto_pi": {
+         "p25": 91,
+         "mediaan": 95,
+         "p75": 105,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.73,
+         "mediaan": 0.81,
+         "p75": 0.87,
+         "n": 43
+        },
+        "rang": 40,
+        "netto_pi": {
+         "p25": 99,
+         "mediaan": 104,
+         "p75": 116,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.71,
+         "mediaan": 0.82,
+         "p75": 0.87,
+         "n": 43
+        },
+        "rang": 38,
+        "netto_pi": {
+         "p25": 102,
+         "mediaan": 111,
+         "p75": 120,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.78,
+         "mediaan": 0.85,
+         "p75": 0.89,
+         "n": 43
+        },
+        "rang": 39,
+        "netto_pi": {
+         "p25": 109,
+         "mediaan": 119,
+         "p75": 128,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Ede",
+        "ratio": 0.87,
+        "netto_pi": 125
+       },
+       {
+        "naam": "Leiden",
+        "ratio": 0.69,
+        "netto_pi": 141
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 0.66,
+        "netto_pi": 99
+       }
+      ]
+     },
+     {
+      "naam": "Onderwijs",
+      "codes": [
+       "4.1",
+       "4.2",
+       "4.3"
+      ],
+      "toelichting": null,
+      "id": "onderwijs",
+      "eigen": {
+       "2023": {
+        "netto": 22128,
+        "au": 28510,
+        "rijk": 8750,
+        "netto_pi": 138,
+        "au_pi": 177,
+        "ratio": 0.78
+       },
+       "2024": {
+        "netto": 24058,
+        "au": 31223,
+        "rijk": 7937,
+        "netto_pi": 149,
+        "au_pi": 193,
+        "ratio": 0.77
+       },
+       "2025": {
+        "netto": 26664,
+        "au": 32615,
+        "rijk": 10169,
+        "netto_pi": 163,
+        "au_pi": 200,
+        "ratio": 0.82
+       },
+       "2026": {
+        "netto": 29198,
+        "au": 32484,
+        "rijk": 8236,
+        "netto_pi": 178,
+        "au_pi": 198,
+        "ratio": 0.9
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 0.73,
+         "mediaan": 0.92,
+         "p75": 0.92,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 107,
+         "mediaan": 132,
+         "p75": 139,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.75,
+         "mediaan": 0.82,
+         "p75": 0.89,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 118,
+         "mediaan": 127,
+         "p75": 144,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.73,
+         "mediaan": 0.84,
+         "p75": 0.88,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 120,
+         "mediaan": 135,
+         "p75": 148,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.74,
+         "mediaan": 0.85,
+         "p75": 0.94,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 121,
+         "mediaan": 136,
+         "p75": 159,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.62,
+         "mediaan": 0.74,
+         "p75": 0.83,
+         "n": 42
+        },
+        "rang": 16,
+        "netto_pi": {
+         "p25": 77,
+         "mediaan": 88,
+         "p75": 106,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.64,
+         "mediaan": 0.73,
+         "p75": 0.85,
+         "n": 43
+        },
+        "rang": 18,
+        "netto_pi": {
+         "p25": 87,
+         "mediaan": 103,
+         "p75": 121,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.61,
+         "mediaan": 0.69,
+         "p75": 0.78,
+         "n": 43
+        },
+        "rang": 10,
+        "netto_pi": {
+         "p25": 84,
+         "mediaan": 100,
+         "p75": 119,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.67,
+         "mediaan": 0.73,
+         "p75": 0.83,
+         "n": 43
+        },
+        "rang": 7,
+        "netto_pi": {
+         "p25": 92,
+         "mediaan": 109,
+         "p75": 123,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Leiden",
+        "ratio": 0.93,
+        "netto_pi": 161
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 0.84,
+        "netto_pi": 135
+       },
+       {
+        "naam": "Ede",
+        "ratio": 0.63,
+        "netto_pi": 104
+       }
+      ]
+     },
+     {
+      "naam": "Sport, cultuur en recreatie",
+      "codes": [
+       "5.1",
+       "5.2",
+       "5.3",
+       "5.4",
+       "5.5",
+       "5.6",
+       "5.7"
+      ],
+      "toelichting": null,
+      "id": "sport",
+      "eigen": {
+       "2023": {
+        "netto": 55784,
+        "au": 58206,
+        "rijk": 1795,
+        "netto_pi": 347,
+        "au_pi": 362,
+        "ratio": 0.96
+       },
+       "2024": {
+        "netto": 59976,
+        "au": 63379,
+        "rijk": 968,
+        "netto_pi": 371,
+        "au_pi": 392,
+        "ratio": 0.95
+       },
+       "2025": {
+        "netto": 66888,
+        "au": 66902,
+        "rijk": 914,
+        "netto_pi": 410,
+        "au_pi": 410,
+        "ratio": 1
+       },
+       "2026": {
+        "netto": 72276,
+        "au": 67392,
+        "rijk": 719,
+        "netto_pi": 441,
+        "au_pi": 412,
+        "ratio": 1.07
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 0.82,
+         "mediaan": 0.88,
+         "p75": 0.92,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 241,
+         "mediaan": 245,
+         "p75": 299,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.78,
+         "mediaan": 0.83,
+         "p75": 0.93,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 248,
+         "mediaan": 249,
+         "p75": 330,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.77,
+         "mediaan": 0.82,
+         "p75": 0.91,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 257,
+         "mediaan": 259,
+         "p75": 337,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.84,
+         "mediaan": 0.85,
+         "p75": 0.97,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 281,
+         "mediaan": 302,
+         "p75": 378,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.77,
+         "mediaan": 0.83,
+         "p75": 0.93,
+         "n": 42
+        },
+        "rang": 11,
+        "netto_pi": {
+         "p25": 180,
+         "mediaan": 205,
+         "p75": 238,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.76,
+         "mediaan": 0.83,
+         "p75": 0.92,
+         "n": 43
+        },
+        "rang": 11,
+        "netto_pi": {
+         "p25": 204,
+         "mediaan": 214,
+         "p75": 251,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.78,
+         "mediaan": 0.87,
+         "p75": 0.96,
+         "n": 43
+        },
+        "rang": 9,
+        "netto_pi": {
+         "p25": 213,
+         "mediaan": 238,
+         "p75": 281,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.83,
+         "mediaan": 0.89,
+         "p75": 1,
+         "n": 43
+        },
+        "rang": 10,
+        "netto_pi": {
+         "p25": 226,
+         "mediaan": 248,
+         "p75": 289,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Leiden",
+        "ratio": 1,
+        "netto_pi": 415
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 0.82,
+        "netto_pi": 259
+       },
+       {
+        "naam": "Ede",
+        "ratio": 0.72,
+        "netto_pi": 255
+       }
+      ]
+     },
+     {
+      "naam": "Infrastructuur, ruimte en milieu",
+      "codes": [
+       "2.1",
+       "2.2",
+       "2.3",
+       "2.4",
+       "2.5",
+       "3.1",
+       "3.2",
+       "3.3",
+       "3.4",
+       "7.2",
+       "7.3",
+       "7.4",
+       "7.5",
+       "8.1",
+       "8.3"
+      ],
+      "toelichting": null,
+      "id": "irm",
+      "eigen": {
+       "2023": {
+        "netto": 36456,
+        "au": 36132,
+        "rijk": 26,
+        "netto_pi": 227,
+        "au_pi": 225,
+        "ratio": 1.01
+       },
+       "2024": {
+        "netto": 28611,
+        "au": 39489,
+        "rijk": 0,
+        "netto_pi": 177,
+        "au_pi": 244,
+        "ratio": 0.72
+       },
+       "2025": {
+        "netto": 42878,
+        "au": 41966,
+        "rijk": 1693,
+        "netto_pi": 263,
+        "au_pi": 257,
+        "ratio": 1.02
+       },
+       "2026": {
+        "netto": 49094,
+        "au": 43056,
+        "rijk": 4581,
+        "netto_pi": 300,
+        "au_pi": 263,
+        "ratio": 1.14
+       }
+      },
+      "groep": {
+       "2023": {
+        "ratio": {
+         "p25": 1.09,
+         "mediaan": 1.24,
+         "p75": 1.34,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 313,
+         "mediaan": 325,
+         "p75": 417,
+         "n": 3
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.91,
+         "mediaan": 0.92,
+         "p75": 1.05,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 287,
+         "mediaan": 321,
+         "p75": 387,
+         "n": 3
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.76,
+         "mediaan": 0.78,
+         "p75": 1.01,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 250,
+         "mediaan": 267,
+         "p75": 385,
+         "n": 3
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.94,
+         "mediaan": 0.98,
+         "p75": 1.19,
+         "n": 3
+        },
+        "netto_pi": {
+         "p25": 315,
+         "mediaan": 358,
+         "p75": 473,
+         "n": 3
+        }
+       }
+      },
+      "alle": {
+       "2023": {
+        "ratio": {
+         "p25": 0.61,
+         "mediaan": 0.76,
+         "p75": 1,
+         "n": 42
+        },
+        "rang": 12,
+        "netto_pi": {
+         "p25": 180,
+         "mediaan": 210,
+         "p75": 281,
+         "n": 42
+        }
+       },
+       "2024": {
+        "ratio": {
+         "p25": 0.57,
+         "mediaan": 0.7,
+         "p75": 0.9,
+         "n": 43
+        },
+        "rang": 20,
+        "netto_pi": {
+         "p25": 175,
+         "mediaan": 235,
+         "p75": 274,
+         "n": 43
+        }
+       },
+       "2025": {
+        "ratio": {
+         "p25": 0.49,
+         "mediaan": 0.63,
+         "p75": 0.77,
+         "n": 43
+        },
+        "rang": 4,
+        "netto_pi": {
+         "p25": 164,
+         "mediaan": 192,
+         "p75": 267,
+         "n": 43
+        }
+       },
+       "2026": {
+        "ratio": {
+         "p25": 0.58,
+         "mediaan": 0.66,
+         "p75": 0.88,
+         "n": 43
+        },
+        "rang": 4,
+        "netto_pi": {
+         "p25": 186,
+         "mediaan": 226,
+         "p75": 288,
+         "n": 43
+        }
+       }
+      },
+      "buren": [
+       {
+        "naam": "Leiden",
+        "ratio": 1.23,
+        "netto_pi": 503
+       },
+       {
+        "naam": "Ede",
+        "ratio": 0.78,
+        "netto_pi": 232
+       },
+       {
+        "naam": "Alphen aan den Rijn",
+        "ratio": 0.73,
+        "netto_pi": 267
+       }
+      ]
+     }
+    ],
+    "totaal": {
+     "naam": "Totaal vergeleken clusters",
+     "codes": [],
+     "id": "totaal",
+     "eigen": {
+      "2023": {
+       "netto": 416153,
+       "au": 368998,
+       "rijk": 83481,
+       "netto_pi": 2589,
+       "au_pi": 2295,
+       "ratio": 1.13
+      },
+      "2024": {
+       "netto": 432121,
+       "au": 403994,
+       "rijk": 86710,
+       "netto_pi": 2670,
+       "au_pi": 2496,
+       "ratio": 1.07
+      },
+      "2025": {
+       "netto": 474254,
+       "au": 436757,
+       "rijk": 93575,
+       "netto_pi": 2904,
+       "au_pi": 2675,
+       "ratio": 1.09
+      },
+      "2026": {
+       "netto": 507516,
+       "au": 436796,
+       "rijk": 83929,
+       "netto_pi": 3099,
+       "au_pi": 2667,
+       "ratio": 1.16
+      }
+     },
+     "groep": {
+      "2023": {
+       "ratio": {
+        "p25": 1.08,
+        "mediaan": 1.1,
+        "p75": 1.21,
+        "n": 3
+       },
+       "netto_pi": {
+        "p25": 2316,
+        "mediaan": 2369,
+        "p75": 2820,
+        "n": 3
+       }
+      },
+      "2024": {
+       "ratio": {
+        "p25": 1.06,
+        "mediaan": 1.07,
+        "p75": 1.25,
+        "n": 3
+       },
+       "netto_pi": {
+        "p25": 2472,
+        "mediaan": 2487,
+        "p75": 3158,
+        "n": 3
+       }
+      },
+      "2025": {
+       "ratio": {
+        "p25": 1.03,
+        "mediaan": 1.03,
+        "p75": 1.12,
+        "n": 3
+       },
+       "netto_pi": {
+        "p25": 2578,
+        "mediaan": 2591,
+        "p75": 3053,
+        "n": 3
+       }
+      },
+      "2026": {
+       "ratio": {
+        "p25": 1.08,
+        "mediaan": 1.09,
+        "p75": 1.21,
+        "n": 3
+       },
+       "netto_pi": {
+        "p25": 2695,
+        "mediaan": 2698,
+        "p75": 3281,
+        "n": 3
+       }
+      }
+     },
+     "alle": {
+      "2023": {
+       "ratio": {
+        "p25": 0.95,
+        "mediaan": 1,
+        "p75": 1.06,
+        "n": 42
+       },
+       "rang": 4,
+       "netto_pi": {
+        "p25": 1796,
+        "mediaan": 1955,
+        "p75": 2090,
+        "n": 42
+       }
+      },
+      "2024": {
+       "ratio": {
+        "p25": 0.93,
+        "mediaan": 0.98,
+        "p75": 1.03,
+        "n": 43
+       },
+       "rang": 9,
+       "netto_pi": {
+        "p25": 1918,
+        "mediaan": 2107,
+        "p75": 2267,
+        "n": 43
+       }
+      },
+      "2025": {
+       "ratio": {
+        "p25": 0.91,
+        "mediaan": 0.96,
+        "p75": 1.03,
+        "n": 43
+       },
+       "rang": 5,
+       "netto_pi": {
+        "p25": 2067,
+        "mediaan": 2167,
+        "p75": 2386,
+        "n": 43
+       }
+      },
+      "2026": {
+       "ratio": {
+        "p25": 0.96,
+        "mediaan": 0.99,
+        "p75": 1.03,
+        "n": 43
+       },
+       "rang": 3,
+       "netto_pi": {
+        "p25": 2143,
+        "mediaan": 2211,
+        "p75": 2425,
+        "n": 43
+       }
+      }
+     },
+     "buren": [
+      {
+       "naam": "Leiden",
+       "ratio": 1.21,
+       "netto_pi": 3515
+      },
+      {
+       "naam": "Alphen aan den Rijn",
+       "ratio": 1.03,
+       "netto_pi": 2564
+      },
+      {
+       "naam": "Ede",
+       "ratio": 1.02,
+       "netto_pi": 2591
+      }
+     ]
+    }
+   },
+   "raming": {
+    "jaren": [
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "drempel_pi": 5,
+    "clusters": [
+     {
+      "id": "au",
+      "naam": "Algemene uitkering gemeentefonds",
+      "dekking": true,
+      "eigen": {
+       "pi": -121,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -207,
+        "mediaan": -186,
+        "p75": -159,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 2,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -152,
+        "mediaan": -131,
+        "p75": -116,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 20,
+       "n": 43,
+       "rang": 15
+      }
+     },
+     {
+      "id": "belasting",
+      "naam": "OZB en overige belastingen",
+      "dekking": true,
+      "eigen": {
+       "pi": 0,
+       "soort": "geen"
+      },
+      "groep": {
+       "pi": {
+        "p25": -24,
+        "mediaan": -13,
+        "p75": -8,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -10,
+        "mediaan": -5,
+        "p75": 0,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 2,
+       "n": 43,
+       "rang": 13
+      }
+     },
+     {
+      "id": "treasury",
+      "naam": "Treasury, overige dekking, Vpb",
+      "dekking": true,
+      "eigen": {
+       "pi": -31,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -37,
+        "mediaan": -23,
+        "p75": -15,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 2,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -47,
+        "mediaan": -31,
+        "p75": -10,
+        "n": 43
+       },
+       "te_laag": 2,
+       "te_hoog": 16,
+       "n": 43,
+       "rang": 22
+      }
+     },
+     {
+      "id": "bestuur",
+      "naam": "Bestuur en burgerzaken",
+      "dekking": false,
+      "eigen": {
+       "pi": 17,
+       "soort": "te_laag_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": 5,
+        "mediaan": 12,
+        "p75": 12,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": 7,
+        "mediaan": 12,
+        "p75": 17,
+        "n": 43
+       },
+       "te_laag": 6,
+       "te_hoog": 0,
+       "n": 43,
+       "rang": 13
+      }
+     },
+     {
+      "id": "overhead",
+      "naam": "Overhead",
+      "dekking": false,
+      "eigen": {
+       "pi": -17,
+       "soort": "te_hoog_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": 3,
+        "mediaan": 6,
+        "p75": 15,
+        "n": 3
+       },
+       "te_laag": 1,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": 6,
+        "mediaan": 22,
+        "p75": 44,
+        "n": 43
+       },
+       "te_laag": 11,
+       "te_hoog": 0,
+       "n": 43,
+       "rang": 42
+      }
+     },
+     {
+      "id": "vastgoed",
+      "naam": "Overige gebouwen en gronden",
+      "dekking": false,
+      "eigen": {
+       "pi": -8,
+       "soort": "te_hoog_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": -1,
+        "mediaan": 0,
+        "p75": 56,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -7,
+        "mediaan": 0,
+        "p75": 2,
+        "n": 43
+       },
+       "te_laag": 2,
+       "te_hoog": 2,
+       "n": 43,
+       "rang": 33
+      }
+     },
+     {
+      "id": "veiligheid",
+      "naam": "Veiligheid (incl. VRU)",
+      "dekking": false,
+      "eigen": {
+       "pi": 0,
+       "soort": "geen"
+      },
+      "groep": {
+       "pi": {
+        "p25": 0,
+        "mediaan": 3,
+        "p75": 3,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -3,
+        "mediaan": -1,
+        "p75": 2,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 2,
+       "n": 43,
+       "rang": 21
+      }
+     },
+     {
+      "id": "verkeer",
+      "naam": "Verkeer, wegen en openbaar vervoer",
+      "dekking": false,
+      "eigen": {
+       "pi": 3,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -16,
+        "mediaan": -2,
+        "p75": 1,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 1,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -10,
+        "mediaan": -4,
+        "p75": 2,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 4,
+       "n": 43,
+       "rang": 12
+      }
+     },
+     {
+      "id": "economie",
+      "naam": "Economie",
+      "dekking": false,
+      "eigen": {
+       "pi": 37,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": 5,
+        "mediaan": 5,
+        "p75": 7,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -3,
+        "mediaan": 0,
+        "p75": 4,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 1,
+       "n": 43,
+       "rang": 2
+      }
+     },
+     {
+      "id": "onderwijs",
+      "naam": "Onderwijs (incl. huisvesting)",
+      "dekking": false,
+      "eigen": {
+       "pi": -14,
+       "soort": "te_hoog_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": -10,
+        "mediaan": -8,
+        "p75": -5,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -6,
+        "mediaan": -1,
+        "p75": 4,
+        "n": 43
+       },
+       "te_laag": 1,
+       "te_hoog": 0,
+       "n": 43,
+       "rang": 42
+      }
+     },
+     {
+      "id": "sport",
+      "naam": "Sport, cultuur, recreatie en groen",
+      "dekking": false,
+      "eigen": {
+       "pi": -16,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -4,
+        "mediaan": 4,
+        "p75": 14,
+        "n": 3
+       },
+       "te_laag": 1,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -2,
+        "mediaan": 2,
+        "p75": 12,
+        "n": 43
+       },
+       "te_laag": 2,
+       "te_hoog": 2,
+       "n": 43,
+       "rang": 42
+      }
+     },
+     {
+      "id": "toegang",
+      "naam": "Samenkracht, toegang en wijkteam",
+      "dekking": false,
+      "eigen": {
+       "pi": -37,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -52,
+        "mediaan": -28,
+        "p75": -24,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 1,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -54,
+        "mediaan": -30,
+        "p75": -17,
+        "n": 43
+       },
+       "te_laag": 1,
+       "te_hoog": 8,
+       "n": 43,
+       "rang": 26
+      }
+     },
+     {
+      "id": "inkomen",
+      "naam": "Inkomen, participatie en WSW",
+      "dekking": false,
+      "eigen": {
+       "pi": 47,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": 34,
+        "mediaan": 40,
+        "p75": 43,
+        "n": 3
+       },
+       "te_laag": 1,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": 18,
+        "mediaan": 24,
+        "p75": 35,
+        "n": 43
+       },
+       "te_laag": 5,
+       "te_hoog": 1,
+       "n": 43,
+       "rang": 3
+      }
+     },
+     {
+      "id": "wmo",
+      "naam": "Wmo (incl. beschermd wonen)",
+      "dekking": false,
+      "eigen": {
+       "pi": -100,
+       "soort": "te_hoog_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": 17,
+        "mediaan": 32,
+        "p75": 35,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -7,
+        "mediaan": 2,
+        "p75": 11,
+        "n": 43
+       },
+       "te_laag": 5,
+       "te_hoog": 1,
+       "n": 43,
+       "rang": 44
+      }
+     },
+     {
+      "id": "jeugd",
+      "naam": "Jeugd (jeugdhulp en jeugdbescherming)",
+      "dekking": false,
+      "eigen": {
+       "pi": 50,
+       "soort": "te_laag_geraamd"
+      },
+      "groep": {
+       "pi": {
+        "p25": 25,
+        "mediaan": 60,
+        "p75": 60,
+        "n": 3
+       },
+       "te_laag": 2,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": 16,
+        "mediaan": 39,
+        "p75": 69,
+        "n": 43
+       },
+       "te_laag": 33,
+       "te_hoog": 0,
+       "n": 43,
+       "rang": 19
+      }
+     },
+     {
+      "id": "gezondheid",
+      "naam": "Volksgezondheid",
+      "dekking": false,
+      "eigen": {
+       "pi": 0,
+       "soort": "geen"
+      },
+      "groep": {
+       "pi": {
+        "p25": -9,
+        "mediaan": -8,
+        "p75": -4,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -3,
+        "mediaan": 0,
+        "p75": 2,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 43,
+       "rang": 20
+      }
+     },
+     {
+      "id": "riool_afval",
+      "naam": "Riolering en afval",
+      "dekking": false,
+      "eigen": {
+       "pi": -5,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -1,
+        "mediaan": 0,
+        "p75": 1,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -4,
+        "mediaan": 0,
+        "p75": 3,
+        "n": 43
+       },
+       "te_laag": 3,
+       "te_hoog": 1,
+       "n": 43,
+       "rang": 34
+      }
+     },
+     {
+      "id": "milieu",
+      "naam": "Milieu en begraafplaatsen",
+      "dekking": false,
+      "eigen": {
+       "pi": -13,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -2,
+        "mediaan": 0,
+        "p75": 1,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -5,
+        "mediaan": -1,
+        "p75": 1,
+        "n": 43
+       },
+       "te_laag": 0,
+       "te_hoog": 1,
+       "n": 43,
+       "rang": 42
+      }
+     },
+     {
+      "id": "ruimte",
+      "naam": "Ruimtelijke ordening, wonen en bouwen",
+      "dekking": false,
+      "eigen": {
+       "pi": 13,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": -10,
+        "mediaan": -2,
+        "p75": 10,
+        "n": 3
+       },
+       "te_laag": 0,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -12,
+        "mediaan": -3,
+        "p75": 10,
+        "n": 43
+       },
+       "te_laag": 1,
+       "te_hoog": 2,
+       "n": 43,
+       "rang": 11
+      }
+     },
+     {
+      "id": "grex",
+      "naam": "Grondexploitatie",
+      "dekking": false,
+      "eigen": {
+       "pi": 3,
+       "soort": "wisselend"
+      },
+      "groep": {
+       "pi": {
+        "p25": 41,
+        "mediaan": 51,
+        "p75": 54,
+        "n": 3
+       },
+       "te_laag": 2,
+       "te_hoog": 0,
+       "n": 3
+      },
+      "alle": {
+       "pi": {
+        "p25": -9,
+        "mediaan": 0,
+        "p75": 29,
+        "n": 43
+       },
+       "te_laag": 4,
+       "te_hoog": 7,
+       "n": 43,
+       "rang": 21
+      }
+     }
+    ]
+   },
+   "specifiek": [
+    {
+     "taakveld": "0.1",
+     "naam": "Bestuur",
+     "toelichting": null,
+     "jaren": {
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": -350,
+       "lasten": 8140,
+       "netto": 6607
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 242,
+       "lasten": 10339,
+       "netto": 7964
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 108,
+       "lasten": 9802,
+       "netto": 8748
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 468,
+       "lasten": 13080,
+       "netto": 11201
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 223,
+       "lasten": 14095,
+       "netto": 12613
+      }
+     }
+    },
+    {
+     "taakveld": "0.4",
+     "naam": "Overhead",
+     "toelichting": null,
+     "jaren": {
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 1,
+       "lasten": 61756,
+       "netto": 44047
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 3,
+       "lasten": 68637,
+       "netto": 50563
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 62,
+       "lasten": 74306,
+       "netto": 53966
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 611,
+       "lasten": 76177,
+       "netto": 53534
+      }
+     }
+    },
+    {
+     "taakveld": "1.2",
+     "naam": "Openbare orde en veiligheid",
+     "toelichting": null,
+     "jaren": {
+      "2020": {
+       "soort": "jaarrekening",
+       "rijk": 27,
+       "lasten": 4742,
+       "netto": 3431
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 113,
+       "lasten": 5087,
+       "netto": 2972
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 599,
+       "lasten": 5976,
+       "netto": 3680
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": -406,
+       "lasten": 4810,
+       "netto": 4251
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 385,
+       "lasten": 5893,
+       "netto": 5011
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 320,
+       "lasten": 7218,
+       "netto": 6354
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 346,
+       "lasten": 6834,
+       "netto": 6011
+      }
+     }
+    },
+    {
+     "taakveld": "2.1",
+     "naam": "Verkeer en vervoer",
+     "toelichting": null,
+     "jaren": {
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 118,
+       "lasten": 30325,
+       "netto": 25773
+      }
+     }
+    },
+    {
+     "taakveld": "3.1",
+     "naam": "Economische ontwikkeling",
+     "toelichting": null,
+     "jaren": {
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 236,
+       "lasten": 2747,
+       "netto": 2747
+      }
+     }
+    },
+    {
+     "taakveld": "4.2",
+     "naam": "Onderwijshuisvesting",
+     "toelichting": null,
+     "jaren": {
+      "2019": {
+       "soort": "jaarrekening",
+       "rijk": 57,
+       "lasten": 14415,
+       "netto": 11297
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 4,
+       "lasten": 17314,
+       "netto": 14501
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 800,
+       "lasten": 18436,
+       "netto": 14699
+      }
+     }
+    },
+    {
+     "taakveld": "4.3",
+     "naam": "Onderwijsbeleid en leerlingzaken",
+     "toelichting": null,
+     "jaren": {
+      "2017": {
+       "soort": "jaarrekening",
+       "rijk": 4834,
+       "lasten": 10252,
+       "netto": 5334
+      },
+      "2018": {
+       "soort": "jaarrekening",
+       "rijk": 6392,
+       "lasten": 10687,
+       "netto": 4233
+      },
+      "2019": {
+       "soort": "jaarrekening",
+       "rijk": 8232,
+       "lasten": 11407,
+       "netto": 3123
+      },
+      "2020": {
+       "soort": "jaarrekening",
+       "rijk": 6390,
+       "lasten": 12346,
+       "netto": 5856
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 6479,
+       "lasten": 13154,
+       "netto": 6411
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 8712,
+       "lasten": 15411,
+       "netto": 6497
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 7950,
+       "lasten": 14539,
+       "netto": 6429
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 7937,
+       "lasten": 15101,
+       "netto": 6970
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 10169,
+       "lasten": 17421,
+       "netto": 6821
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 8236,
+       "lasten": 16826,
+       "netto": 8535
+      }
+     }
+    },
+    {
+     "taakveld": "5.1",
+     "naam": "Sportbeleid en activering",
+     "toelichting": null,
+     "jaren": {
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 1040,
+       "lasten": 5784,
+       "netto": 5604
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 284,
+       "lasten": 6207,
+       "netto": 6065
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 1091,
+       "lasten": 6096,
+       "netto": 4967
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 758,
+       "lasten": 6722,
+       "netto": 5926
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 792,
+       "lasten": 3920,
+       "netto": 3087
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 719,
+       "lasten": 4471,
+       "netto": 3716
+      }
+     }
+    },
+    {
+     "taakveld": "5.2",
+     "naam": "Sportaccommodaties",
+     "toelichting": null,
+     "jaren": {
+      "2020": {
+       "soort": "jaarrekening",
+       "rijk": 13,
+       "lasten": 9776,
+       "netto": 6362
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 1561,
+       "lasten": 10050,
+       "netto": 6463
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 4,
+       "lasten": 11415,
+       "netto": 7839
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 502,
+       "lasten": 10773,
+       "netto": 6654
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 14,
+       "lasten": 12870,
+       "netto": 10300
+      }
+     }
+    },
+    {
+     "taakveld": "5.3",
+     "naam": "Cultuurpresentatie, cultuurproductie en cultuurparticipatie",
+     "toelichting": null,
+     "jaren": {
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 308,
+       "lasten": 16836,
+       "netto": 12858
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 202,
+       "lasten": 19961,
+       "netto": 15521
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 210,
+       "lasten": 20098,
+       "netto": 15367
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 108,
+       "lasten": 21342,
+       "netto": 16458
+      }
+     }
+    },
+    {
+     "taakveld": "6.1",
+     "naam": "Samenkracht en burgerparticipatie",
+     "toelichting": null,
+     "jaren": {
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 14992,
+       "lasten": 27235,
+       "netto": 11576
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 20207,
+       "lasten": 33958,
+       "netto": 12965
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 14886,
+       "lasten": 30480,
+       "netto": 12290
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 14595,
+       "lasten": 30589,
+       "netto": 15093
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 9583,
+       "lasten": 34100,
+       "netto": 23993
+      }
+     }
+    },
+    {
+     "taakveld": "6.3",
+     "naam": "Inkomensregelingen",
+     "toelichting": null,
+     "jaren": {
+      "2017": {
+       "soort": "jaarrekening",
+       "rijk": 47648,
+       "lasten": 64085,
+       "netto": 14537
+      },
+      "2018": {
+       "soort": "jaarrekening",
+       "rijk": 48504,
+       "lasten": 64982,
+       "netto": 14838
+      },
+      "2019": {
+       "soort": "jaarrekening",
+       "rijk": 50861,
+       "lasten": 64368,
+       "netto": 11667
+      },
+      "2020": {
+       "soort": "jaarrekening",
+       "rijk": 73420,
+       "lasten": 91393,
+       "netto": 15458
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 58773,
+       "lasten": 80471,
+       "netto": 17821
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 47676,
+       "lasten": 82708,
+       "netto": 31695
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 52089,
+       "lasten": 92436,
+       "netto": 37405
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 61054,
+       "lasten": 89228,
+       "netto": 25752
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 64522,
+       "lasten": 92302,
+       "netto": 24946
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 60166,
+       "lasten": 89290,
+       "netto": 24349
+      }
+     }
+    },
+    {
+     "taakveld": "6.5",
+     "naam": "Arbeidsparticipatie",
+     "toelichting": null,
+     "jaren": {
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 960,
+       "lasten": 6945,
+       "netto": 5810
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 233,
+       "lasten": 8049,
+       "netto": 7207
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 125,
+       "lasten": 9113,
+       "netto": 5896
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 97,
+       "lasten": 11566,
+       "netto": 10137
+      }
+     }
+    },
+    {
+     "taakveld": "7.1",
+     "naam": "Volksgezondheid",
+     "toelichting": null,
+     "jaren": {
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 239,
+       "lasten": 8309,
+       "netto": 7746
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 778,
+       "lasten": 7634,
+       "netto": 6738
+      },
+      "2024": {
+       "soort": "jaarrekening",
+       "rijk": 844,
+       "lasten": 8581,
+       "netto": 7702
+      },
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 528,
+       "lasten": 9022,
+       "netto": 8418
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 298,
+       "lasten": 9524,
+       "netto": 9222
+      }
+     }
+    },
+    {
+     "taakveld": "7.3",
+     "naam": "Afval",
+     "toelichting": null,
+     "jaren": {
+      "2019": {
+       "soort": "jaarrekening",
+       "rijk": 449,
+       "lasten": 12431,
+       "netto": -4446
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 135,
+       "lasten": 16115,
+       "netto": -6356
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 90,
+       "lasten": 15994,
+       "netto": -6614
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 634,
+       "lasten": 20399,
+       "netto": -7642
+      }
+     }
+    },
+    {
+     "taakveld": "7.4",
+     "naam": "Milieubeheer",
+     "toelichting": null,
+     "jaren": {
+      "2025": {
+       "soort": "jaarrekening",
+       "rijk": 1339,
+       "lasten": 14069,
+       "netto": 12290
+      },
+      "2026": {
+       "soort": "begroting",
+       "rijk": 3947,
+       "lasten": 16638,
+       "netto": 12643
+      }
+     }
+    },
+    {
+     "taakveld": "8.3",
+     "naam": "Wonen en bouwen",
+     "toelichting": null,
+     "jaren": {
+      "2017": {
+       "soort": "jaarrekening",
+       "rijk": 80,
+       "lasten": 7617,
+       "netto": 1909
+      },
+      "2018": {
+       "soort": "jaarrekening",
+       "rijk": 137,
+       "lasten": 7319,
+       "netto": 1134
+      },
+      "2019": {
+       "soort": "jaarrekening",
+       "rijk": 158,
+       "lasten": 6201,
+       "netto": 1912
+      },
+      "2020": {
+       "soort": "jaarrekening",
+       "rijk": 36,
+       "lasten": 7579,
+       "netto": 842
+      },
+      "2021": {
+       "soort": "jaarrekening",
+       "rijk": 72,
+       "lasten": 9033,
+       "netto": 1795
+      },
+      "2022": {
+       "soort": "jaarrekening",
+       "rijk": 565,
+       "lasten": 9876,
+       "netto": 2490
+      },
+      "2023": {
+       "soort": "jaarrekening",
+       "rijk": 26,
+       "lasten": 10196,
+       "netto": 4854
+      }
+     }
+    }
+   ],
+   "personeel": {
+    "jaren": [
+     "2017",
+     "2018",
+     "2019",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ],
+    "laatste": "2025",
+    "eigen": {
+     "2017": {
+      "personeel": 58785,
+      "inhuur": 17550,
+      "totaal": 76335,
+      "totaal_pi": 495,
+      "inhuur_pct": 23,
+      "elders": false
+     },
+     "2018": {
+      "personeel": 66093,
+      "inhuur": 18675,
+      "totaal": 84768,
+      "totaal_pi": 546,
+      "inhuur_pct": 22,
+      "elders": false
+     },
+     "2019": {
+      "personeel": 71811,
+      "inhuur": 20042,
+      "totaal": 91853,
+      "totaal_pi": 588,
+      "inhuur_pct": 21.8,
+      "elders": false
+     },
+     "2020": {
+      "personeel": 78524,
+      "inhuur": 21341,
+      "totaal": 99865,
+      "totaal_pi": 635,
+      "inhuur_pct": 21.4,
+      "elders": false
+     },
+     "2021": {
+      "personeel": 85279,
+      "inhuur": 21441,
+      "totaal": 106720,
+      "totaal_pi": 678,
+      "inhuur_pct": 20.1,
+      "elders": false
+     },
+     "2022": {
+      "personeel": 86651,
+      "inhuur": 22734,
+      "totaal": 109385,
+      "totaal_pi": 690,
+      "inhuur_pct": 20.8,
+      "elders": false
+     },
+     "2023": {
+      "personeel": 96898,
+      "inhuur": 26232,
+      "totaal": 123130,
+      "totaal_pi": 766,
+      "inhuur_pct": 21.3,
+      "elders": false
+     },
+     "2024": {
+      "personeel": 107175,
+      "inhuur": 29621,
+      "totaal": 136796,
+      "totaal_pi": 845,
+      "inhuur_pct": 21.7,
+      "elders": false
+     },
+     "2025": {
+      "personeel": 115409,
+      "inhuur": 32859,
+      "totaal": 148268,
+      "totaal_pi": 908,
+      "inhuur_pct": 22.2,
+      "elders": false
+     }
+    },
+    "elders_pi": 400,
+    "groep": {
+     "2017": {
+      "totaal_pi": {
+       "p25": 601,
+       "mediaan": 612,
+       "p75": 783,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 19.6,
+       "mediaan": 24.6,
+       "p75": 27.9,
+       "n": 3
+      }
+     },
+     "2018": {
+      "totaal_pi": {
+       "p25": 608,
+       "mediaan": 620,
+       "p75": 825,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 17,
+       "mediaan": 21,
+       "p75": 21.9,
+       "n": 3
+      }
+     },
+     "2019": {
+      "totaal_pi": {
+       "p25": 610,
+       "mediaan": 612,
+       "p75": 844,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 13.9,
+       "mediaan": 15.7,
+       "p75": 18.3,
+       "n": 3
+      }
+     },
+     "2020": {
+      "totaal_pi": {
+       "p25": 628,
+       "mediaan": 634,
+       "p75": 870,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 11.5,
+       "mediaan": 13.3,
+       "p75": 16.4,
+       "n": 3
+      }
+     },
+     "2021": {
+      "totaal_pi": {
+       "p25": 687,
+       "mediaan": 688,
+       "p75": 904,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 15.8,
+       "mediaan": 15.9,
+       "p75": 17.1,
+       "n": 3
+      }
+     },
+     "2022": {
+      "totaal_pi": {
+       "p25": 729,
+       "mediaan": 756,
+       "p75": 961,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 17.6,
+       "mediaan": 18.6,
+       "p75": 19.4,
+       "n": 3
+      }
+     },
+     "2023": {
+      "totaal_pi": {
+       "p25": 826,
+       "mediaan": 870,
+       "p75": 1229,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 18.9,
+       "mediaan": 19.4,
+       "p75": 21.6,
+       "n": 3
+      }
+     },
+     "2024": {
+      "totaal_pi": {
+       "p25": 926,
+       "mediaan": 1011,
+       "p75": 1353,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 17.2,
+       "mediaan": 19,
+       "p75": 22.2,
+       "n": 3
+      }
+     },
+     "2025": {
+      "totaal_pi": {
+       "p25": 931,
+       "mediaan": 991,
+       "p75": 1381,
+       "n": 3
+      },
+      "inhuur_pct": {
+       "p25": 13.9,
+       "mediaan": 15.7,
+       "p75": 16.6,
+       "n": 3
+      }
+     }
+    },
+    "alle": {
+     "2017": {
+      "totaal_pi": {
+       "p25": 461,
+       "mediaan": 520,
+       "p75": 588,
+       "n": 33
+      },
+      "inhuur_pct": {
+       "p25": 12.1,
+       "mediaan": 16.2,
+       "p75": 19.9,
+       "n": 33
+      },
+      "rang_inhuur": 8
+     },
+     "2018": {
+      "totaal_pi": {
+       "p25": 474,
+       "mediaan": 550,
+       "p75": 612,
+       "n": 33
+      },
+      "inhuur_pct": {
+       "p25": 11.9,
+       "mediaan": 16,
+       "p75": 19.3,
+       "n": 33
+      },
+      "rang_inhuur": 6
+     },
+     "2019": {
+      "totaal_pi": {
+       "p25": 483,
+       "mediaan": 581,
+       "p75": 656,
+       "n": 37
+      },
+      "inhuur_pct": {
+       "p25": 11.7,
+       "mediaan": 15.7,
+       "p75": 22.5,
+       "n": 37
+      },
+      "rang_inhuur": 12
+     },
+     "2020": {
+      "totaal_pi": {
+       "p25": 500,
+       "mediaan": 593,
+       "p75": 681,
+       "n": 36
+      },
+      "inhuur_pct": {
+       "p25": 10.6,
+       "mediaan": 15,
+       "p75": 19.6,
+       "n": 36
+      },
+      "rang_inhuur": 9
+     },
+     "2021": {
+      "totaal_pi": {
+       "p25": 542,
+       "mediaan": 622,
+       "p75": 720,
+       "n": 37
+      },
+      "inhuur_pct": {
+       "p25": 12,
+       "mediaan": 16,
+       "p75": 22.9,
+       "n": 37
+      },
+      "rang_inhuur": 14
+     },
+     "2022": {
+      "totaal_pi": {
+       "p25": 574,
+       "mediaan": 681,
+       "p75": 777,
+       "n": 38
+      },
+      "inhuur_pct": {
+       "p25": 14.2,
+       "mediaan": 20,
+       "p75": 25.4,
+       "n": 38
+      },
+      "rang_inhuur": 18
+     },
+     "2023": {
+      "totaal_pi": {
+       "p25": 629,
+       "mediaan": 764,
+       "p75": 882,
+       "n": 37
+      },
+      "inhuur_pct": {
+       "p25": 16.3,
+       "mediaan": 20.9,
+       "p75": 25.1,
+       "n": 37
+      },
+      "rang_inhuur": 19
+     },
+     "2024": {
+      "totaal_pi": {
+       "p25": 689,
+       "mediaan": 806,
+       "p75": 985,
+       "n": 38
+      },
+      "inhuur_pct": {
+       "p25": 15.3,
+       "mediaan": 19.5,
+       "p75": 24.6,
+       "n": 38
+      },
+      "rang_inhuur": 15
+     },
+     "2025": {
+      "totaal_pi": {
+       "p25": 738,
+       "mediaan": 852,
+       "p75": 1007,
+       "n": 38
+      },
+      "inhuur_pct": {
+       "p25": 14,
+       "mediaan": 17.2,
+       "p75": 21.9,
+       "n": 38
+      },
+      "rang_inhuur": 10
+     }
+    },
+    "buren": [
+     {
+      "naam": "Alphen aan den Rijn",
+      "totaal_pi": 991,
+      "inhuur_pct": 17.5,
+      "elders": false
+     },
+     {
+      "naam": "Leiden",
+      "totaal_pi": 1771,
+      "inhuur_pct": 15.7,
+      "elders": false
+     },
+     {
+      "naam": "Ede",
+      "totaal_pi": 870,
+      "inhuur_pct": 12,
+      "elders": false
+     }
+    ]
+   }
+  }
+ }
+}
