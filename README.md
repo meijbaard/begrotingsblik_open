@@ -67,9 +67,13 @@ Wat je moet weten voordat je ze gebruikt:
 
 - Dit is **geen officiële publicatie** van een gemeente. Bij verschil geldt het
   vastgestelde stuk van de gemeente.
-- De cijfers zijn een momentopname. De gemeentecijfers zijn overgenomen uit de
-  bestanden van een eerdere versie van Begrotingsblik; ze zijn nog niet regel
-  voor regel vergeleken met de laatste stand van die versie.
+- De cijfers zijn een momentopname. Op 22 december 2026 zijn de begrotings-,
+  jaarrekening-, reserve- en rapportagecijfers van alle elf gemeenten
+  vergeleken met de database waaruit ze komen: de bedragen zijn gelijk. Bewust
+  weggelaten zijn enkele bedragen waarbij personen herkenbaar konden zijn, en
+  eigen berekeningen bovenop de jaarstukken. De vergelijking bewijst dat het
+  overzetten goed ging, niet dat elk bedrag foutloos uit het bronstuk is
+  overgenomen.
 - Niet elke gemeente heeft evenveel gegevens. Wat ontbreekt, blijft leeg of
   krijgt een melding; er wordt niets geschat zonder dat het erbij staat.
 - Toelichtingen zijn ingekort waar één persoon herkenbaar zou zijn, zoals bij
