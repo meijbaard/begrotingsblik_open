@@ -1,0 +1,100 @@
+# Op een eigen server
+
+Zo zet je de site op een VPS, met https en een eigen adres per gemeente:
+`woudenberg.begrotingsblik.nl`, `soest.begrotingsblik.nl`, enzovoort. Het voorbeeld
+is een VPS en een domein bij TransIP. Vervang `begrotingsblik.nl` door je eigen
+domein.
+
+Waarom een VPS en geen gewone webhosting: er zijn ruim 340 adressen nodig. Op een
+VPS dekken één DNS-regel (`*`) en één certificaat ze allemaal, en een nieuwe of
+gefuseerde gemeente vraagt niets extra's.
+
+## 1. De server
+
+Neem een VPS met Ubuntu 24.04 en minstens **2 GB geheugen**: het bouwen van de site
+gebruikt ongeveer 650 MB. Laat alleen de poorten 22, 80 en 443 open en log in met
+een SSH-sleutel. Installeer Docker met de compose-plugin volgens
+<https://docs.docker.com/engine/install/ubuntu/>.
+
+```bash
+git clone https://github.com/meijbaard/begrotingsblik_open.git
+```
+
+```bash
+cd begrotingsblik_open/deploy/vps && cp .env.example .env && mkdir -m 700 geheim cert
+```
+
+## 2. De sleutel voor het certificaat
+
+Let's Encrypt geeft een certificaat voor alle subdomeinen alleen als je via de DNS
+bewijst dat het domein van jou is. Dat gaat automatisch met de API van TransIP.
+
+1. Zet in het controlepaneel van TransIP de API aan en maak een sleutelpaar.
+2. Laat de sleutel **alleen vanaf het IP-adres van de VPS** werken. De sleutel geeft
+   toegang tot je hele TransIP-account, dus ook tot je andere domeinen.
+3. Zet de sleutel in `geheim/transip.key` en scherm hem af:
+
+```bash
+chmod 600 geheim/transip.key .env
+```
+
+4. Vul in `.env` je domein, je accountnaam en een mailadres in.
+
+`.env`, `geheim/` en `cert/` staan in `.gitignore`. Zet ze nooit in de repo.
+
+## 3. Certificaat en site
+
+Het certificaat kun je aanvragen voordat het domein naar de server wijst:
+
+```bash
+./vernieuw.sh
+```
+
+Start daarna de site:
+
+```bash
+docker compose up -d --build
+```
+
+Test haar vóór de overstap. Vervang `203.0.113.10` door het IP-adres van de VPS:
+
+```bash
+curl -I --resolve soest.begrotingsblik.nl:443:203.0.113.10 https://soest.begrotingsblik.nl/
+```
+
+## 4. DNS omzetten
+
+Zet bij het domein deze regels, met het IPv4-adres van de VPS achter `A` en, als
+je het gebruikt, het IPv6-adres achter `AAAA`:
+
+| Naam | Type | Waarde |
+|---|---|---|
+| `@` | A / AAAA | adres van de VPS |
+| `*` | A / AAAA | adres van de VPS |
+
+Een regel met een eigen naam gaat vóór `*`. Staat er nog een oude regel voor
+`woudenberg` of `www`, dan blijft dat adres naar de oude server wijzen tot je die
+regel weghaalt. Laat regels voor mail (MX, SPF, DKIM) staan.
+
+**Draait er op hetzelfde domein nog een site met een inlog?** Controleer dan eerst
+haar cookies. Een cookie met `Domain=.begrotingsblik.nl` stuurt de browser naar elk
+subdomein, dus ook naar deze server. Geef die site een ander domein, of een cookie
+zonder `Domain`.
+
+## 5. Bijhouden
+
+Het certificaat verlengt zichzelf met een dagelijkse regel in de crontab
+(`crontab -e`), met het juiste pad ervoor:
+
+```
+17 4 * * * /pad/naar/begrotingsblik_open/deploy/vps/vernieuw.sh
+```
+
+Een nieuwe versie van de site of de cijfers:
+
+```bash
+git pull && docker compose up -d --build
+```
+
+De webserver houdt een toegangslog bij met IP-adressen. Docker bewaart daarvan
+hooguit 30 MB; oudere regels vervallen.

@@ -107,6 +107,12 @@ export interface Iv3Gemeente {
 const GM = /^GM\d{4}$/;
 
 export const laadIv3Index = () => laadOpenData<Iv3Index>('iv3', 'index.json');
+/** Alle gemeenten van Nederland, in dezelfde vorm. */
+export const laadLandelijk = async (): Promise<Iv3Index> => {
+  const index = await laadOpenData<Iv3Index>('landelijk', 'index.json');
+  // Het CBS zet soms "(gemeente)" achter een naam; een lezer heeft daar niets aan.
+  return { ...index, gemeenten: index.gemeenten.map((g) => ({ ...g, naam: g.naam.replace(/ \(gemeente\)$/, '') })) };
+};
 export const laadIv3Taakvelden = () => laadOpenData<Iv3Taakvelden>('iv3', 'taakvelden.json');
 
 /** Eén gemeentebestand. De code wordt eerst getoetst: een pad mag nooit uit

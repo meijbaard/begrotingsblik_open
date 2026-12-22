@@ -13,12 +13,17 @@
       <!-- Zonder gemeente zou een pagina met een lege naam laden: eerst kiezen. -->
       <div v-else-if="gemeente.moetKiezen" class="card kiezen">
         <h1>Kies een gemeente</h1>
-        <p>Begrotingsblik toont de openbare cijfers van deze gemeenten. Je keuze blijft bewaard op dit
-          apparaat en staat in het adres, zodat je een link kunt delen.</p>
-        <div class="kiesknoppen">
-          <button v-for="g in gemeente.lijst" :key="g.slug" type="button" class="btn"
-                  @click="gemeente.kies(g.slug)">{{ g.naam }}</button>
-        </div>
+        <p v-if="gemeente.onbekend"><strong>{{ gemeente.onbekend }}</strong> is geen gemeente die we kennen.</p>
+        <p>Begrotingsblik toont waar het geld van een gemeente naartoe gaat, uit openbare cijfers. De keuze staat in
+          het adres, zodat je een link kunt delen.</p>
+        <GemeenteKiezer groot />
+      </div>
+      <!-- Een gemeente zonder verwerkte jaarstukken: de landelijke pagina's. -->
+      <component :is="LANDELIJK[paginaId]" v-else-if="gemeente.landelijk && LANDELIJK[paginaId]" :key="`${paginaId}-${gemeente.actief}`" />
+      <div v-else-if="gemeente.landelijk && route.name !== 'nietgevonden'" class="card laadfout">
+        <h1>Deze pagina is er nog niet voor {{ gemeente.huidige?.naam }}</h1>
+        <p>Hiervoor zijn cijfers uit de eigen jaarstukken nodig, en die zijn voor deze gemeente niet verwerkt. Wel zijn er
+          de <RouterLink :to="{ name: 'start' }">cijfers die elke gemeente aan het CBS levert</RouterLink>.</p>
       </div>
       <!-- De pagina kwam niet: zeg wat er misging in plaats van een leeg vlak. -->
       <div v-else-if="laadfout" class="card laadfout" role="alert">
@@ -53,6 +58,9 @@
         Een fout gezien?
         <a href="https://github.com/meijbaard/begrotingsblik_open/issues" rel="noopener">Meld het op GitHub</a>.
         Er zijn geen accounts en geen cookies; je keuze van gemeente blijft op je eigen apparaat.
+        <template v-if="gemeente.huidige">Dit is geen site van de gemeente {{ gemeente.huidige.naam }}.</template>
+        <template v-if="wapen"> Wapen: <template v-if="wapen.maker">{{ wapen.maker }}, </template>{{ wapen.licentie }}
+          (<a :href="wapen.pagina" rel="noopener">Wikimedia Commons</a>).</template>
       </footer>
       </main>
     </div>
@@ -60,15 +68,33 @@
 </template>
 
 <script setup lang="ts">
-import { onMounted, watch } from 'vue';
+import { computed, defineAsyncComponent, onMounted, ref, watch, type Component } from 'vue';
 import { useRoute } from 'vue-router';
 import { useGemeente } from '@/stores/gemeente';
 import { zetTitel } from '@/lib/titel';
 import { laadfout } from '@/lib/laadfout';
+import { laadWapens, type Wapen } from '@/lib/wapens';
+import type { LANDELIJKE_PAGINAS } from '@/lib/paginas';
 import NavKop from '@/components/NavKop.vue';
+import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
+
+// Elke pagina uit LANDELIJKE_PAGINAS heeft hier haar landelijke versie.
+const LANDELIJK: Record<string, Component> = {
+  start: defineAsyncComponent(() => import('@/pages/landelijk/Start.vue')),
+  analyse: defineAsyncComponent(() => import('@/pages/landelijk/Afwijkingen.vue')),
+  benchmark: defineAsyncComponent(() => import('@/pages/landelijk/Vergelijken.vue')),
+} satisfies Record<(typeof LANDELIJKE_PAGINAS)[number], Component>;
 
 const gemeente = useGemeente();
 const route = useRoute();
+const paginaId = computed(() => String(route.name ?? ''));
+
+// Het wapen vraagt om naamsvermelding: die staat in de voet.
+const wapen = ref<Wapen | null>(null);
+watch(() => gemeente.huidige?.code, async (code) => {
+  const w = code ? (await laadWapens())[code] ?? null : null;
+  if (code === gemeente.huidige?.code) wapen.value = w;
+}, { immediate: true });
 
 /** Opnieuw proberen met een echte herlaad: als een deel van de bundel niet komt,
  *  is een verse index met verse bestandsnamen nodig. */
@@ -114,7 +140,6 @@ watch(() => gemeente.huidige?.naam, (naam) => zetTitel(route.name, naam));
 .kiezen { max-width: 560px; margin: 10vh auto 0; text-align: center; }
 .kiezen h1 { font-size: 20px; margin: 0 0 8px; }
 .kiezen p { color: var(--text-muted); font-size: 14px; margin-bottom: 18px; }
-.kiesknoppen { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 
 @media (max-width: 768px) {
   .schil { flex-direction: column; height: auto; min-height: 100dvh; overflow: visible; }

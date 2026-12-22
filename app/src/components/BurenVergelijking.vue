@@ -1,145 +1,112 @@
 <script setup lang="ts">
-// "Naast vergelijkbare gemeenten": welke verschillen met de buren zijn echt?
+// "Naast vergelijkbare gemeenten": welke verschillen met de groep zijn echt?
 // Netto per inwoner, gemiddeld over de laatste vier jaarrekeningen, tegen de
-// mediaan van gemeenten van vergelijkbare omvang. Per groep een signaal; een
-// klik toont de taakvelden en daarna de kostensoorten erachter. De rekenregels
-// en hun waarom staan in lib/buren.ts.
+// mediaan van de groep. Per groep taakvelden een signaal; een klik toont de
+// taakvelden en daarna de kostensoorten erachter. De rekenregels en hun waarom
+// staan in lib/buren.ts, de keuze van de groep in lib/vergelijkgroep.ts.
 //
-// Alles komt uit data/iv3/: openbare CBS-leveringen over alle gemeenten, dus
-// niets hiervan is gemeente-eigen. De vaste lijst buren per gemeente staat in
-// data/iv3/vergelijking.json (met de hand); ontbreekt die, dan op omvang.
-// Daarnaast de regio's uit datzelfde bestand: een gemeente die in een regio
-// staat, kan zich ook met de andere leden vergelijken.
+// Alles komt uit openbare CBS-leveringen over alle gemeenten. De netto bedragen
+// van heel Nederland staan in één bestand (data/landelijk/netto.json), dus een
+// grotere groep kost geen extra verzoeken. Alleen de kostensoorten zijn een
+// bestand per gemeente; die laden pas bij een klik, voor hooguit acht leden.
 import { ref, computed, watch } from 'vue';
 import Terugval from '@/components/Terugval.vue';
-import { laadIv3Gemeente, sorteerCodes, OntbrekendeData,
-  type Iv3Index, type Iv3Taakvelden, type Iv3GemeenteInfo, type Iv3Gemeente } from '@/lib/iv3';
+import GroepKiezer from '@/components/GroepKiezer.vue';
+import { laadIv3Taakvelden, laadLandelijk, sorteerCodes, OntbrekendeData,
+  type Iv3Index, type Iv3Taakvelden, type Iv3GemeenteInfo } from '@/lib/iv3';
 import { laadOpenData } from '@/lib/opendata';
 import {
-  groepen as alleGroepen, DEKKING, groepVan, klassiekVan, kiesBuren, OMVANG, vergelijkingsjaren, heeftJaren, type Groepering,
+  groepen as alleGroepen, DEKKING, groepVan, klassiekVan, vergelijkingsjaren, heeftJaren,
   reeksen, vergelijk, perCategorie, perSoort, soortRijen, soortVan, SOORTEN, laadIv3Categorie, signaalLabel, verspreid,
-  DREMPEL_EURO, DREMPEL_DEEL, type Rij, type Reeks, type Iv3Categorie, type SoortRij,
+  DREMPEL_EURO, DREMPEL_DEEL, type Rij, type Reeks, type Iv3Categorie, type SoortRij, type Netto,
 } from '@/lib/buren';
+import { kiesGroep, plek, type Regio } from '@/lib/vergelijkgroep';
+import { useVergelijk } from '@/stores/vergelijk';
 
-const props = defineProps<{
-  index: Iv3Index;
-  tv: Iv3Taakvelden;
-  eigen: Iv3GemeenteInfo;
-  slug: string;
-}>();
+const props = defineProps<{ code: string }>();
+const vergelijkKeuze = useVergelijk();
 
-interface Regio { naam: string; gemeenten: string[] }
-interface Vergelijking { buren?: Record<string, string[]>; regios?: Record<string, Regio> }
-
-const status = ref<'laden' | 'klaar' | 'fout'>('laden');
+const status = ref<'laden' | 'klaar' | 'ontbreekt' | 'fout'>('laden');
 const fout = ref('');
-const eigenData = ref<Iv3Gemeente | null>(null);
-const burenData = ref<{ info: Iv3GemeenteInfo; data: Iv3Gemeente }[]>([]);
-const uitgesloten = ref<string[]>([]);
-const vast = ref<string[] | null>(null);
-const regios = ref<{ id: string; naam: string; gemeenten: string[] }[]>([]);
-/** 'omvang', 'stedelijk', 'omvang-stedelijk' of de id van een regio. */
-const modus = ref('omvang');
-const regio = computed(() => regios.value.find((r) => r.id === modus.value) ?? null);
-// Op stedelijkheid: dezelfde CBS-klasse, met of zonder de
-// omvangsgrens. Alleen te kiezen als de eigen gemeente een klasse heeft.
-const KLASSE_MODI: Groepering[] = ['stedelijk', 'omvang-stedelijk'];
-const opKlasse = computed(() => KLASSE_MODI.includes(modus.value as Groepering));
-const eigenKlasse = computed(() => props.eigen.stedelijkheid?.klasse ?? null);
-// Omvang én stedelijkheid kan leeg uitkomen (Woudenberg: geen matig stedelijke
-// gemeente tussen 9.000 en 21.000 inwoners). Dan geen knop die alleen "geen
-// gegevens" oplevert.
-const heeftOmvangStedelijk = computed(() => eigenKlasse.value != null
-  && kiesBuren(props.index, props.eigen, undefined, 'omvang-stedelijk').buren.length > 0);
-const klasseLabel = computed(() => (eigenKlasse.value == null ? ''
-  : props.index.stedelijkheid_duiding?.labels?.[String(eigenKlasse.value)] ?? `klasse ${eigenKlasse.value}`));
+const index = ref<Iv3Index | null>(null);
+const taakvelden = ref<Iv3Taakvelden | null>(null);
+const netto = ref<Netto | null>(null);
+const alleRegios = ref<Regio[]>([]);
+
+const eigen = computed<Iv3GemeenteInfo>(() => index.value!.gemeenten.find((g) => g.code === props.code)!);
+const tv = computed(() => taakvelden.value!);
+const regios = computed(() => alleRegios.value
+  .filter((r) => r.gemeenten.some((n) => n.toLowerCase() === eigen.value.naam.toLowerCase())));
+const jaren = computed(() => (netto.value ? vergelijkingsjaren(netto.value, props.code) : []));
+const groep = computed(() => kiesGroep(index.value!, eigen.value, vergelijkKeuze.keuze, regios.value));
+// Alleen leden met dezelfde jaren: anders vergelijk je een gemiddelde over vier
+// jaar met een gemiddelde over drie.
+const burenData = computed(() => (status.value === 'klaar'
+  ? groep.value.leden.filter((g) => heeftJaren(netto.value!, g.code, jaren.value)) : []));
+const uitgesloten = computed(() => (status.value === 'klaar'
+  ? groep.value.leden.filter((g) => !heeftJaren(netto.value!, g.code, jaren.value)).map((g) => g.naam) : []));
+/** De namen alleen uitschrijven als dat te lezen is. */
+const kleineGroep = computed(() => burenData.value.length <= 40);
+
 const gekozen = ref<string | null>(null);
 const gekozenTaakveld = ref<string | null>(null);
 const categorie = ref<Record<string, Iv3Categorie | null>>({});
 const categorieStatus = ref<'laden' | 'klaar' | 'ontbreekt'>('laden');
 
-const keuze = computed(() => (regio.value
-  ? kiesBuren(props.index, props.eigen, regio.value.gemeenten.filter((n) => n.toLowerCase() !== props.eigen.naam.toLowerCase()))
-  : kiesBuren(props.index, props.eigen, vast.value, opKlasse.value ? modus.value as Groepering : 'omvang')));
-const jaren = computed(() => (eigenData.value ? vergelijkingsjaren(eigenData.value) : []));
 const fmt = (v: number) => (v < 0 ? '−' : '') + '€ ' + Math.abs(v).toLocaleString('nl-NL');
 const fmtVerschil = (v: number) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toLocaleString('nl-NL');
 const fmtN = (v: number) => v.toLocaleString('nl-NL');
 
 async function laad() {
   status.value = 'laden';
-  modus.value = 'omvang';
   try {
-    try {
-      const v = await laadOpenData<Vergelijking>('iv3', 'vergelijking.json');
-      vast.value = v.buren?.[props.slug] ?? null;
-      const eigenNaam = props.eigen.naam.toLowerCase();
-      regios.value = Object.entries(v.regios ?? {})
-        .filter(([, r]) => r.gemeenten.some((n) => n.toLowerCase() === eigenNaam))
-        .map(([id, r]) => ({ id, naam: r.naam, gemeenten: r.gemeenten }));
-    } catch (e) {
-      if (!(e instanceof OntbrekendeData)) throw e;
-      vast.value = null;
-      regios.value = [];
-    }
-    eigenData.value = await laadIv3Gemeente(props.eigen.code);
-    await laadBuren();
+    const [i, t, n, v] = await Promise.all([
+      laadLandelijk(), laadIv3Taakvelden(), laadOpenData<Netto>('landelijk', 'netto.json'),
+      laadOpenData<{ regios?: Record<string, Omit<Regio, 'id'>> }>('iv3', 'vergelijking.json')
+        .catch((): { regios?: Record<string, Omit<Regio, 'id'>> } => ({})),
+    ]);
+    index.value = i; taakvelden.value = t; netto.value = n;
+    alleRegios.value = Object.entries(v.regios ?? {}).map(([id, r]) => ({ id, naam: r.naam, gemeenten: r.gemeenten }));
+    status.value = i.gemeenten.some((g) => g.code === props.code) ? 'klaar' : 'ontbreekt';
   } catch (e) {
     fout.value = e instanceof Error ? e.message : String(e);
-    status.value = 'fout';
+    status.value = e instanceof OntbrekendeData ? 'ontbreekt' : 'fout';
   }
 }
+laad();
 
-async function laadBuren() {
-  gekozen.value = null;
-  gekozenTaakveld.value = null;
-  categorie.value = {};
-  categorieStatus.value = 'laden';
-  try {
-    const j = vergelijkingsjaren(eigenData.value!);
-    const geladen = await Promise.all(keuze.value.buren.map(async (info) => ({ info, data: await laadIv3Gemeente(info.code) })));
-    // Alleen buren met dezelfde jaren: anders vergelijk je een gemiddelde over
-    // vier jaar met een gemiddelde over drie.
-    burenData.value = geladen.filter((b) => heeftJaren(b.data, j));
-    uitgesloten.value = geladen.filter((b) => !heeftJaren(b.data, j)).map((b) => b.info.naam);
-    status.value = 'klaar';
-    laadCategorieen();
-  } catch (e) {
-    fout.value = e instanceof Error ? e.message : String(e);
-    status.value = 'fout';
-  }
-}
-
-// De kostensoorten zijn een tweede, zwaarder bestand per gemeente; pas laden
-// als de rest staat, en zonder die bestanden werkt het blok gewoon.
+// De kostensoorten: de eigen gemeente en de leden die qua inwonertal het dichtst
+// bij liggen. Meer dan acht kolommen leest niemand, en elk lid is een bestand.
+const MAX_KOSTEN = 8;
+const kostenLeden = computed(() => {
+  if (status.value !== 'klaar') return [];
+  const n = groep.value.inwoners ?? 0;
+  const inw = (g: Iv3GemeenteInfo) => g.inwoners[String(groep.value.jaar)] ?? 1;
+  return [...burenData.value]
+    .sort((a, b) => Math.abs(Math.log(inw(a) / n)) - Math.abs(Math.log(inw(b) / n)))
+    .slice(0, MAX_KOSTEN)
+    .sort((a, b) => a.naam.localeCompare(b.naam, 'nl'));
+});
 async function laadCategorieen() {
-  const codes = [props.eigen.code, ...burenData.value.map((b) => b.info.code)];
-  try {
-    const uit: Record<string, Iv3Categorie | null> = {};
-    await Promise.all(codes.map(async (c) => {
-      try { uit[c] = await laadIv3Categorie(c); } catch (e) {
-        if (e instanceof OntbrekendeData) uit[c] = null; else throw e;
-      }
-    }));
-    categorie.value = uit;
-    categorieStatus.value = uit[props.eigen.code] ? 'klaar' : 'ontbreekt';
-  } catch {
-    categorieStatus.value = 'ontbreekt';
-  }
+  const codes = [props.code, ...kostenLeden.value.map((g) => g.code)];
+  const nodig = codes.filter((c) => !(c in categorie.value));
+  if (nodig.length) categorieStatus.value = 'laden';
+  const paren = await Promise.all(nodig.map(async (c) =>
+    [c, await laadIv3Categorie(c).catch(() => null)] as const));
+  categorie.value = { ...categorie.value, ...Object.fromEntries(paren) };
+  categorieStatus.value = categorie.value[props.code] ? 'klaar' : 'ontbreekt';
 }
-
-watch(() => props.eigen.code, laad, { immediate: true });
-watch(modus, () => { if (eigenData.value && status.value !== 'laden') laadBuren(); });
+watch([gekozen, kostenLeden], () => { if (gekozen.value) laadCategorieen(); });
+watch([() => props.code, () => vergelijkKeuze.keuze], () => { gekozen.value = null; gekozenTaakveld.value = null; });
 
 // ── Groepen ───────────────────────────────────────────────────────────────
-const naarGroep = (code: string) => groepVan(code, props.tv);
-const eigenGroep = computed<Reeks>(() =>
-  eigenData.value ? reeksen(eigenData.value, props.eigen, jaren.value, props.tv, naarGroep) : {});
+const naarGroep = (code: string) => groepVan(code, tv.value);
+const eigenGroep = computed<Reeks>(() => reeksen(netto.value!, eigen.value, jaren.value, naarGroep));
 const burenGroep = computed<Record<string, Reeks>>(() =>
-  Object.fromEntries(burenData.value.map((b) => [b.info.naam, reeksen(b.data, b.info, jaren.value, props.tv, naarGroep)])));
+  Object.fromEntries(burenData.value.map((g) => [g.naam, reeksen(netto.value!, g, jaren.value, naarGroep)])));
 const rijen = computed<Rij[]>(() => {
   if (!burenData.value.length) return [];
-  const sleutels = [...alleGroepen(props.tv), DEKKING].map((g) => ({ sleutel: g.id, naam: g.naam }));
+  const sleutels = [...alleGroepen(tv.value), DEKKING].map((g) => ({ sleutel: g.id, naam: g.naam }));
   return vergelijk(sleutels, eigenGroep.value, burenGroep.value, jaren.value)
     .map((r) => (r.sleutel === 'dekking' ? { ...r, signaal: 'binnen' as const } : r));
 });
@@ -154,7 +121,9 @@ const kort = (naam: string) => (naam.length > 34 ? `${naam.slice(0, naam.lastInd
 const schaal = computed(() => {
   const alle = beleidsrijen.value.flatMap((r) => [r.eigen, ...Object.values(r.buren)]);
   if (!alle.length) return { lo: 0, hi: 1, ticks: [] as number[] };
-  const stap = 200;
+  // Meer dan zo'n tien streepjes en de bedragen lopen in elkaar over.
+  const breed = Math.max(...alle) - Math.min(0, ...alle);
+  const stap = [200, 500, 1000, 2000, 5000].find((s) => breed / s <= 9) ?? 10000;
   const lo = Math.floor(Math.min(0, ...alle) / stap) * stap;
   const hi = Math.ceil(Math.max(...alle) / stap) * stap;
   const ticks: number[] = [];
@@ -166,19 +135,18 @@ const hoogte = computed(() => T + beleidsrijen.value.length * RH + 8);
 
 // ── Detail: taakvelden van de gekozen groep ───────────────────────────────
 const gekozenRij = computed(() => rijen.value.find((r) => r.sleutel === gekozen.value) ?? null);
-const naarKlassiek = (code: string) => klassiekVan(code, props.tv);
+const naarKlassiek = (code: string) => klassiekVan(code, tv.value);
 const taakveldRijen = computed<Rij[]>(() => {
-  if (!gekozen.value || !eigenData.value) return [];
+  if (!gekozen.value) return [];
   const g = gekozen.value;
-  const eigenTv = reeksen(eigenData.value, props.eigen, jaren.value, props.tv, naarKlassiek);
-  const burenTv = Object.fromEntries(burenData.value.map((b) =>
-    [b.info.naam, reeksen(b.data, b.info, jaren.value, props.tv, naarKlassiek)]));
+  const eigenTv = reeksen(netto.value!, eigen.value, jaren.value, naarKlassiek);
+  const burenTv = Object.fromEntries(burenData.value.map((b) => [b.naam, reeksen(netto.value!, b, jaren.value, naarKlassiek)]));
   const codes = new Set<string>();
   for (const r of [eigenTv, ...Object.values(burenTv)]) {
-    for (const k of Object.keys(r)) if (groepVan(k, props.tv) === g) codes.add(k);
+    for (const k of Object.keys(r)) if (groepVan(k, tv.value) === g) codes.add(k);
   }
-  const sleutels = sorteerCodes([...codes], props.tv)
-    .map((c) => ({ sleutel: c, naam: `${c} ${props.tv.taakvelden[c]?.naam ?? ''}`.trim() }));
+  const sleutels = sorteerCodes([...codes], tv.value)
+    .map((c) => ({ sleutel: c, naam: `${c} ${tv.value.taakvelden[c]?.naam ?? ''}`.trim() }));
   return vergelijk(sleutels, eigenTv, burenTv, jaren.value)
     .filter((r) => r.eigen !== 0 || r.mediaan !== 0 || r.max !== 0 || r.min !== 0);
 });
@@ -200,20 +168,20 @@ const kostenTitel = computed(() => {
 });
 const kostenRijen = computed<SoortRij[]>(() => {
   const g = gekozen.value;
-  const eigenCat = categorie.value[props.eigen.code];
+  const eigenCat = categorie.value[props.code];
   if (!g || !eigenCat) return [];
   const hoort = gekozenTaakveld.value
     ? (code: string) => naarKlassiek(code) === gekozenTaakveld.value
-    : (code: string) => groepVan(code, props.tv) === g;
+    : (code: string) => groepVan(code, tv.value) === g;
   const buren: Record<string, Record<string, number>> = {};
-  for (const b of burenData.value) {
-    const c = categorie.value[b.info.code];
-    if (c) buren[b.info.naam] = perSoort(perCategorie(c, b.info, jaren.value, hoort));
+  for (const b of kostenLeden.value) {
+    const c = categorie.value[b.code];
+    if (c) buren[b.naam] = perSoort(perCategorie(c, b, jaren.value, hoort));
   }
   if (!Object.keys(buren).length) return [];
-  return soortRijen(perSoort(perCategorie(eigenCat, props.eigen, jaren.value, hoort)), buren);
+  return soortRijen(perSoort(perCategorie(eigenCat, eigen.value, jaren.value, hoort)), buren);
 });
-const kostenBuren = computed(() => burenData.value.map((b) => b.info.naam).filter((n) => kostenRijen.value[0]?.buren[n] != null));
+const kostenBuren = computed(() => kostenLeden.value.map((b) => b.naam).filter((n) => kostenRijen.value[0]?.buren[n] != null));
 // Welke CBS-categorie in welke soort zit: de bundeling is een keuze, dus hij
 // staat op de pagina. De namen komen uit de CBS-dimensie.
 const soortUitleg = computed(() => {
@@ -225,39 +193,48 @@ const soortUitleg = computed(() => {
   })).filter((s) => s.cats.length);
 });
 const burenZonderCategorie = computed(() =>
-  burenData.value.filter((b) => categorie.value[b.info.code] === null).map((b) => b.info.naam));
+  kostenLeden.value.filter((b) => categorie.value[b.code] === null).map((b) => b.naam));
 
-const omvangTekst = computed(() => {
-  const k = keuze.value;
-  if (regio.value) return `de andere leden van ${regio.value.naam}`;
-  if (k.bron === 'vast') return 'vaste lijst voor deze gemeente';
-  const klasse = `${klasseLabel.value} (CBS-klasse ${eigenKlasse.value})`;
-  if (k.bron === 'stedelijk') return `zelfde stedelijkheid: ${klasse}`;
-  if (k.inwoners == null) return 'op omvang';
-  const lo = Math.round(k.inwoners * OMVANG[0]), hi = Math.round(k.inwoners * OMVANG[1]);
-  const omvang = `${fmtN(lo)} tot ${fmtN(hi)} inwoners in ${k.jaar}`;
-  if (k.bron === 'omvang-stedelijk') return `${klasse}, ${omvang}`;
-  return `op omvang: ${omvang}`;
+const klasseLabel = computed(() => {
+  const k = groep.value.klasse;
+  return k == null ? '' : index.value!.stedelijkheid_duiding?.labels?.[String(k)] ?? `klasse ${k}`;
 });
-// Hoe de vergelijkingsgroep heet in koppen en kolommen.
-const groepNaam = computed(() => regio.value?.naam ?? 'de buren');
-const kolomNaam = computed<'buren' | 'regio'>(() => (regio.value ? 'regio' : 'buren'));
-// Een regio is geen groep van gelijke omvang. Wijkt een lid sterk af, dan
-// zegt het blok dat: een centrumgemeente draagt taken die per inwoner
-// zwaarder wegen, en de mediaan is daar minder gevoelig voor dan een
-// gemiddelde, maar niet ongevoelig.
+/** Waarom juist deze gemeenten: staat boven de lijst met namen. */
+const waarom = computed(() => {
+  const g = groep.value;
+  const n = burenData.value.length;
+  if (g.soort === 'regio') return `de andere leden van ${g.regio!.naam}`;
+  if (g.soort === 'provincie') return `alle andere gemeenten in ${eigen.value.provincie}`;
+  if (g.soort === 'nederland') return 'alle andere gemeenten van Nederland';
+  if (g.soort === 'zelf') return 'zelf gekozen';
+  if (!n) return 'op omvang en stedelijkheid';
+  if (g.ruimer === 0) return `de ${n} die qua inwonertal het dichtst bij liggen en net zo stedelijk zijn (${klasseLabel.value})`;
+  if (g.ruimer === 1) {
+    return `de ${n} die qua inwonertal het dichtst bij liggen en ongeveer net zo stedelijk zijn; met precies `
+      + `dezelfde stedelijkheid (${klasseLabel.value}) zijn er te weinig`;
+  }
+  return `de ${n} die qua inwonertal het dichtst bij liggen; vergelijkbaar grote én even stedelijke gemeenten zijn er te weinig`;
+});
+const groepNaam = computed(() => (groep.value.regio ? groep.value.regio.naam
+  : groep.value.soort === 'provincie' ? eigen.value.provincie
+    : groep.value.soort === 'nederland' ? 'Nederland' : 'de groep'));
+// Een provincie, een regio of een eigen keuze is geen groep van gelijke omvang.
+// Verschilt die sterk, dan zegt het blok dat: een grote gemeente draagt taken die
+// per inwoner zwaarder wegen.
 const omvangVerschil = computed(() => {
-  if (!regio.value || !keuze.value.jaar) return null;
-  const j = String(keuze.value.jaar);
-  const eigenInw = props.eigen.inwoners[j];
-  if (!eigenInw) return null;
+  const { soort, inwoners, jaar } = groep.value;
+  if (soort === 'vergelijkbaar' || soort === 'nederland' || !inwoners) return null;
   const ver = burenData.value
-    .map((b) => ({ naam: b.info.naam, inw: b.info.inwoners[j] ?? 0 }))
-    .filter((b) => b.inw > eigenInw * 2.5 || b.inw < eigenInw * 0.4);
+    .map((b) => ({ naam: b.naam, inw: b.inwoners[String(jaar)] ?? 0 }))
+    .filter((b) => b.inw > inwoners * 2.5 || b.inw < inwoners * 0.4);
   if (!ver.length) return null;
-  const groter = ver.every((b) => b.inw > eigenInw), kleiner = ver.every((b) => b.inw < eigenInw);
+  const groter = ver.every((b) => b.inw > inwoners), kleiner = ver.every((b) => b.inw < inwoners);
   return { leden: ver, richting: groter ? 'veel groter' : kleiner ? 'veel kleiner' : 'veel groter of kleiner' };
 });
+const plekTekst = (rij: Rij) => {
+  const p = plek(rij.eigen, Object.values(rij.buren));
+  return `hoger dan ${p.hoger} van ${p.van}`;
+};
 const periode = computed(() => (jaren.value.length ? `${jaren.value[0]}–${jaren.value.at(-1)}` : ''));
 const SIGNAAL_KLASSE: Record<string, string> = {
   buiten: 'sig-buiten', afwijkend: 'sig-afwijkend', wisselend: 'sig-wisselend', binnen: 'sig-binnen',
@@ -266,50 +243,36 @@ const SIGNAAL_KLASSE: Record<string, string> = {
 
 <template>
   <div class="card blok" id="buren">
-    <h3>Naast vergelijkbare gemeenten
-      <span class="eenheid">netto per inwoner · jaarrekeningen {{ periode }} · mediaan van {{ groepNaam }}</span>
+    <h3>Naast andere gemeenten
+      <span v-if="status === 'klaar'" class="eenheid">netto per inwoner · jaarrekeningen {{ periode }} · mediaan van {{ groepNaam }}</span>
     </h3>
     <p v-if="status === 'laden'" class="laden">Laden…</p>
     <Terugval v-else-if="status === 'fout'" soort="fout">{{ fout }}</Terugval>
+    <Terugval v-else-if="status === 'ontbreekt'">De landelijke cijfers zijn er nog niet.</Terugval>
     <template v-else>
       <p class="uitleg">
-        De grafiek hierboven zet bruto lasten van één jaar naast elkaar. Hier staat het netto bedrag (lasten min
-        baten) per inwoner, gemiddeld over vier jaar, naast de middenwaarde van
-        {{ regio ? `de andere leden van ${regio.naam}`
-          : modus === 'stedelijk' ? `gemeenten die net zo stedelijk zijn (${klasseLabel})`
-          : modus === 'omvang-stedelijk' ? `gemeenten van vergelijkbare omvang die net zo stedelijk zijn (${klasseLabel})`
-          : 'gemeenten van vergelijkbare omvang' }}.
-        Grondverkopen en rijksvergoedingen vallen dan weg tegen hun kosten, en één bijzonder jaar weegt minder zwaar.
-        Klik op een groep voor de taakvelden en de kostensoorten erachter.
+        Het netto bedrag (lasten min baten) per inwoner, gemiddeld over de laatste jaarrekeningen, naast de middenwaarde
+        van de groep. Grondverkopen en rijksvergoedingen vallen zo weg tegen hun kosten, en één bijzonder jaar weegt
+        minder zwaar. Klik op een groep taakvelden voor wat erachter zit.
       </p>
-      <div v-if="regios.length || eigenKlasse != null" class="pillen" role="group" aria-label="Vergelijk met">
-        <button type="button" class="pil" :class="{ actief: modus === 'omvang' }" :aria-pressed="modus === 'omvang'"
-                @click="modus = 'omvang'">{{ vast?.length ? 'Vaste buren' : 'Vergelijkbare omvang' }}</button>
-        <template v-if="eigenKlasse != null">
-          <button type="button" class="pil" :class="{ actief: modus === 'stedelijk' }" :aria-pressed="modus === 'stedelijk'"
-                  @click="modus = 'stedelijk'">Zelfde stedelijkheid</button>
-          <button v-if="heeftOmvangStedelijk" type="button" class="pil" :class="{ actief: modus === 'omvang-stedelijk' }"
-                  :aria-pressed="modus === 'omvang-stedelijk'" @click="modus = 'omvang-stedelijk'">Omvang én stedelijkheid</button>
-        </template>
-        <button v-for="r in regios" :key="r.id" type="button" class="pil" :class="{ actief: modus === r.id }"
-                :aria-pressed="modus === r.id" @click="modus = r.id">{{ r.naam }}</button>
-      </div>
+      <GroepKiezer :index="index!" :eigen="eigen" :regios="regios" />
       <Terugval v-if="!burenData.length">
-        Er zijn geen buren met jaarrekeningen over {{ periode || 'dezelfde jaren' }} ({{ omvangTekst }}).
-        <template v-if="keuze.onbekend.length"> Niet gevonden in de Iv3-selectie: {{ keuze.onbekend.join(', ') }}.</template>
+        Er zijn geen gemeenten met jaarrekeningen over {{ periode || 'dezelfde jaren' }} in deze groep ({{ waarom }}).
       </Terugval>
       <template v-else>
         <p class="buren">
-          <strong>{{ regio ? 'Vergelijkingsgroep' : 'Buren' }}</strong> ({{ omvangTekst }}): {{ burenData.map((b) => b.info.naam).join(', ') }}.
-          <template v-if="uitgesloten.length"> Niet meegeteld omdat een jaarrekening ontbreekt: {{ uitgesloten.join(', ') }}.</template>
-          <template v-if="keuze.onbekend.length"> Niet gevonden in de Iv3-selectie: {{ keuze.onbekend.join(', ') }}.</template>
+          <strong>Vergeleken met</strong> {{ waarom }}<template v-if="kleineGroep">: {{ burenData.map((b) => b.naam).join(', ') }}</template>.
+          <template v-if="uitgesloten.length && kleineGroep"> Niet meegeteld omdat een jaarrekening ontbreekt: {{ uitgesloten.join(', ') }}.</template>
+          <template v-else-if="uitgesloten.length"> {{ uitgesloten.length }} gemeenten tellen niet mee omdat een jaarrekening ontbreekt.</template>
+          <template v-if="groep.onbekend.length"> Niet gevonden: {{ groep.onbekend.join(', ') }}.</template>
         </p>
         <p v-if="omvangVerschil" class="noot">
-          Let op: de regio verschilt sterk in omvang. {{ omvangVerschil.leden.map((b) => `${b.naam} (${fmtN(b.inw)})`).join(', ') }}
-          {{ omvangVerschil.leden.length === 1 ? 'is' : 'zijn' }} {{ omvangVerschil.richting }} dan {{ eigen.naam }}
-          ({{ fmtN(eigen.inwoners[String(keuze.jaar)] ?? 0) }} inwoners). Een centrumgemeente draagt taken die per inwoner
-          zwaarder wegen, zoals opvang, cultuur en voorzieningen voor de hele regio. De mediaan is daar minder gevoelig voor
-          dan een gemiddelde, maar niet ongevoelig.
+          Let op: de groep verschilt sterk in omvang.
+          <template v-if="omvangVerschil.leden.length <= 6">{{ omvangVerschil.leden.map((b) => `${b.naam} (${fmtN(b.inw)})`).join(', ') }}
+            {{ omvangVerschil.leden.length === 1 ? 'is' : 'zijn' }}</template>
+          <template v-else>{{ omvangVerschil.leden.length }} gemeenten zijn</template>
+          {{ omvangVerschil.richting }} dan {{ eigen.naam }} ({{ fmtN(groep.inwoners ?? 0) }} inwoners). Een grote gemeente
+          draagt taken die per inwoner zwaarder wegen, zoals opvang en cultuur voor de hele regio.
         </p>
 
         <p v-if="signalen.length" class="samenvatting">
@@ -322,12 +285,12 @@ const SIGNAAL_KLASSE: Record<string, string> = {
 
         <div class="legenda" aria-hidden="true">
           <span><span class="punt eigen"></span>{{ eigen.naam }}</span>
-          <span><span class="punt buur"></span>{{ regio ? 'Lid van de regio' : 'Buurgemeente' }}</span>
+          <span><span class="punt buur"></span>Andere gemeente</span>
           <span><span class="streep"></span>Mediaan van {{ groepNaam }}</span>
         </div>
         <div class="scrollwrap">
           <svg class="strip" :viewBox="`0 0 ${W} ${hoogte}`" role="img"
-               :aria-label="`Puntgrafiek: netto lasten per inwoner per taakveldgroep, ${eigen.naam} naast ${burenData.length} buren. De cijfers staan ook in de tabel.`">
+               :aria-label="`Puntgrafiek: netto lasten per inwoner per taakveldgroep, ${eigen.naam} naast ${burenData.length} andere gemeenten. De cijfers staan ook in de tabel.`">
             <g v-for="t in schaal.ticks" :key="t">
               <line :x1="x(t)" :x2="x(t)" :y1="T - 6" :y2="hoogte - 8" class="raster" :class="{ nul: t === 0 }" />
               <text :x="x(t)" :y="T - 11" text-anchor="middle" class="as">{{ t === 0 ? '0' : fmt(t) }}</text>
@@ -341,7 +304,7 @@ const SIGNAAL_KLASSE: Record<string, string> = {
                 <title>{{ n }} · {{ r.naam }}: {{ fmt(v) }}</title>
               </circle>
               <circle :cx="x(r.eigen)" :cy="T + i * RH + RH / 2" r="6" class="eigen">
-                <title>{{ eigen.naam }} · {{ r.naam }}: {{ fmt(r.eigen) }} (mediaan buren {{ fmt(r.mediaan) }})</title>
+                <title>{{ eigen.naam }} · {{ r.naam }}: {{ fmt(r.eigen) }} (mediaan {{ fmt(r.mediaan) }})</title>
               </circle>
             </g>
           </svg>
@@ -353,9 +316,9 @@ const SIGNAAL_KLASSE: Record<string, string> = {
               <tr>
                 <th scope="col">Groep</th>
                 <th scope="col" class="num">{{ eigen.naam }}</th>
-                <th scope="col" class="num">Mediaan {{ kolomNaam }}</th>
+                <th scope="col" class="num">Mediaan</th>
                 <th scope="col" class="num">Verschil</th>
-                <th scope="col" class="num">{{ regio ? 'Laagste – hoogste lid' : 'Laagste – hoogste buur' }}</th>
+                <th scope="col" class="num">Plek in de groep</th>
                 <th scope="col">Signaal</th>
               </tr>
             </thead>
@@ -365,10 +328,10 @@ const SIGNAAL_KLASSE: Record<string, string> = {
                 <td class="num sterk">{{ fmt(r.eigen) }}</td>
                 <td class="num">{{ fmt(r.mediaan) }}</td>
                 <td class="num">{{ fmtVerschil(r.verschil) }}</td>
-                <td class="num">{{ fmt(r.min) }} – {{ fmt(r.max) }}</td>
+                <td class="num" :title="`laagste ${fmt(r.min)}, hoogste ${fmt(r.max)}`">{{ plekTekst(r) }}</td>
                 <td>
                   <span v-if="r.sleutel === 'dekking'" class="dekking-noot">geen beleidskosten</span>
-                  <span v-else class="signaal" :class="SIGNAAL_KLASSE[r.signaal]">{{ signaalLabel(r.signaal, r.verschil, kolomNaam) }}</span>
+                  <span v-else class="signaal" :class="SIGNAAL_KLASSE[r.signaal]">{{ signaalLabel(r.signaal, r.verschil) }}</span>
                 </td>
               </tr>
             </tbody>
@@ -377,10 +340,10 @@ const SIGNAAL_KLASSE: Record<string, string> = {
         <p class="noot">
           Bestuur en organisatie is taakveld 0.1 tot en met 0.4, 0.8 en 0.9. Algemene uitkering, belastingen,
           treasury, reserves en het rekeningresultaat staan apart onder dekkingsmiddelen; een negatief bedrag is daar
-          een opbrengst. <em>Lager</em> of <em>hoger dan alle buren</em>: onder de laagste of boven de hoogste buur.
+          een opbrengst. <em>Lager</em> of <em>hoger dan de hele groep</em>: onder de laagste of boven de hoogste.
           <em>Duidelijk lager</em> of <em>hoger</em>: binnen de spreiding, maar minstens € {{ DREMPEL_EURO }} en
           {{ DREMPEL_DEEL * 100 }}% naast de mediaan. <em>Wisselt per jaar</em>: het ene jaar ruim boven, het andere ruim
-          onder de buren; het gemiddelde zegt dan weinig. Geen van deze labels is een oordeel: lager is niet vanzelf
+          onder de mediaan; het gemiddelde zegt dan weinig. Geen van deze labels is een oordeel: lager is niet vanzelf
           beter.
         </p>
 
@@ -394,7 +357,7 @@ const SIGNAAL_KLASSE: Record<string, string> = {
             Opgeteld over alle taakvelden is dat {{ fmtVerschil(uitlegVerspreid.somVerschillen) }} per inwoner.
             <template v-if="uitlegVerspreid.somVerschillen !== uitlegVerspreid.groepsverschil">
               Tegen de middenwaarde van de groepstotalen is het {{ fmtVerschil(uitlegVerspreid.groepsverschil) }}, omdat
-              bij elk taakveld een andere buur in het midden kan zitten.
+              bij elk taakveld een andere gemeente in het midden kan zitten.
             </template>
           </p>
           <p v-if="sociaalLetOp" class="noot">
@@ -407,7 +370,7 @@ const SIGNAAL_KLASSE: Record<string, string> = {
                 <tr>
                   <th scope="col">Taakveld</th>
                   <th scope="col" class="num">{{ eigen.naam }}</th>
-                  <th scope="col" class="num">Mediaan {{ kolomNaam }}</th>
+                  <th scope="col" class="num">Mediaan</th>
                   <th scope="col" class="num">Verschil</th>
                   <th v-for="j in jaren" :key="j" scope="col" class="num">{{ j }}</th>
                   <th scope="col">Signaal</th>
@@ -421,7 +384,7 @@ const SIGNAAL_KLASSE: Record<string, string> = {
                   <td class="num">{{ fmt(r.mediaan) }}</td>
                   <td class="num">{{ fmtVerschil(r.verschil) }}</td>
                   <td v-for="j in jaren" :key="j" class="num">{{ fmt(r.eigenPerJaar[String(j)] ?? 0) }}</td>
-                  <td><span class="signaal" :class="SIGNAAL_KLASSE[r.signaal]">{{ signaalLabel(r.signaal, r.verschil, kolomNaam) }}</span></td>
+                  <td><span class="signaal" :class="SIGNAAL_KLASSE[r.signaal]">{{ signaalLabel(r.signaal, r.verschil) }}</span></td>
                 </tr>
               </tbody>
             </table>
@@ -434,10 +397,10 @@ const SIGNAAL_KLASSE: Record<string, string> = {
           </Terugval>
           <template v-else>
             <p class="uitleg">
-              Netto per inwoner, gemiddeld over {{ periode }}, per soort uitgave; baten tellen negatief. Elke buur
+              Netto per inwoner, gemiddeld over {{ periode }}, per soort uitgave; baten tellen negatief. Elke gemeente
               heeft een eigen kolom, want gemeenten organiseren hun werk verschillend: de een heeft personeel in
               dienst, de ander betaalt een andere gemeente of een gemeenschappelijke regeling voor hetzelfde werk.
-              Een mediaan per soort zou dat verbergen. Kies hierboven een taakveld om in te zoomen.
+              Een mediaan per soort zou dat verbergen.<template v-if="burenData.length > kostenLeden.length"> Hier staan de {{ kostenLeden.length }} die qua inwonertal het dichtst bij liggen; de mediaan is van die {{ kostenLeden.length }}.</template> Kies hierboven een taakveld om in te zoomen.
             </p>
             <div v-if="kostenRijen.length" class="scrollwrap">
               <table class="tabel">
@@ -446,7 +409,7 @@ const SIGNAAL_KLASSE: Record<string, string> = {
                     <th scope="col">Soort</th>
                     <th scope="col" class="num">{{ eigen.naam }}</th>
                     <th v-for="n in kostenBuren" :key="n" scope="col" class="num">{{ n }}</th>
-                    <th scope="col" class="num">Mediaan {{ kolomNaam }}</th>
+                    <th scope="col" class="num">Mediaan</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -522,8 +485,6 @@ const SIGNAAL_KLASSE: Record<string, string> = {
 .sig-binnen { color: var(--text-muted); border-color: transparent; }
 .dekking-noot { font-size: 11px; color: var(--text-muted); }
 .code { font-variant-numeric: tabular-nums; color: var(--text-muted); margin-right: 4px; }
-.pillen { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 12px; }
-.pil { padding: 6px 14px; font-size: 12px; }
 .detail { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 4px; }
 .totaal td { font-weight: 600; border-top: 2px solid var(--border-sterk); }
 .verspreid { font-size: 13px; max-width: var(--maat); margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }

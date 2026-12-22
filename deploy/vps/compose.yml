@@ -1,0 +1,44 @@
+# De openbare site op een eigen server. Stappen: README.md in deze map.
+services:
+  web:
+    build:
+      context: ../..
+      dockerfile: deploy/Dockerfile
+      args:
+        VITE_BASISDOMEIN: ${BASISDOMEIN:?vul BASISDOMEIN in .env in}
+    environment:
+      BASISDOMEIN: ${BASISDOMEIN}
+    volumes:
+      - ./nginx.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./cert:/cert:ro
+    ports:
+      - "80:80"
+      - "443:443"
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+    security_opt:
+      - no-new-privileges:true
+
+  # Vraagt één certificaat aan voor het domein en al zijn subdomeinen, of verlengt
+  # het als dat nodig is. Draait niet mee; vernieuw.sh start hem.
+  certificaat:
+    image: goacme/lego:v5.10.3
+    profiles: [certificaat]
+    command: run
+    environment:
+      LEGO_ACCEPT_TOS: "true"
+      LEGO_EMAIL: ${CERTIFICAAT_EMAIL:?vul CERTIFICAAT_EMAIL in .env in}
+      LEGO_DOMAINS: ${BASISDOMEIN},*.${BASISDOMEIN}
+      LEGO_DNS: transip
+      LEGO_PATH: /cert
+      TRANSIP_ACCOUNT_NAME: ${TRANSIP_ACCOUNT_NAME:?vul TRANSIP_ACCOUNT_NAME in .env in}
+      TRANSIP_PRIVATE_KEY_PATH: /run/transip.key
+    volumes:
+      - ./cert:/cert
+      - ./geheim/transip.key:/run/transip.key:ro
+    security_opt:
+      - no-new-privileges:true

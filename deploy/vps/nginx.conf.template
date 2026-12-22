@@ -1,0 +1,33 @@
+# De site op een eigen server, met https en een subdomein per gemeente. Alle
+# subdomeinen krijgen dezelfde bestanden; de site leest de gemeente uit het adres.
+# ${BASISDOMEIN} wordt bij het starten ingevuld vanuit .env.
+server {
+    listen 80 default_server;
+    server_name _;
+    server_tokens off;
+    return 404;
+}
+server {
+    listen 80;
+    server_name ${BASISDOMEIN} *.${BASISDOMEIN};
+    server_tokens off;
+    return 301 https://$host$request_uri;
+}
+
+# Een ander domein dat hierheen wijst, krijgt geen antwoord.
+server {
+    listen 443 ssl default_server;
+    server_name _;
+    ssl_reject_handshake on;
+}
+server {
+    listen 443 ssl;
+    http2 on;
+    server_name ${BASISDOMEIN} *.${BASISDOMEIN};
+    ssl_certificate     /cert/certificates/${BASISDOMEIN}.crt;
+    ssl_certificate_key /cert/certificates/${BASISDOMEIN}.key;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:tls:5m;
+    ssl_session_timeout 1d;
+    include /etc/nginx/begrotingsblik-site.conf;
+}

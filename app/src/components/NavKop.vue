@@ -6,14 +6,15 @@
 import { computed, defineAsyncComponent, ref, watch, nextTick, onMounted, onBeforeUnmount } from 'vue';
 import { useRoute } from 'vue-router';
 import {
-  PAGINAS, SECTIES, toonInMenu, beschikbaar, zichtbareDomeinen,
+  SECTIES, menuVoor, beschikbaar, zichtbareDomeinen,
   type Pagina, type ManifestLite,
 } from '@/lib/paginas';
 import { icoonVan, type IcoonNaam } from '@/lib/iconen';
 import { ChevronDown, Search, Menu, X } from '@lucide/vue';
 import { useGemeente } from '@/stores/gemeente';
 import { laadFinData } from '@/lib/findata';
-import GemeenteDropdown from '@/components/GemeenteDropdown.vue';
+import { laadWapens, type Wapen } from '@/lib/wapens';
+import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
 // Het zoekpalet pas laden als iemand het opent. NavKop staat op elke pagina en
 // zit dus in de startbundel; het palet (met zijn rangschikking en opmaak) zou
 // die bundel voor iedereen zwaarder maken, ook voor wie nooit zoekt. Een
@@ -26,14 +27,14 @@ const route = useRoute();
 const manifest = ref<ManifestLite | null>(null);
 watch(() => gemeente.actief, async (slug) => {
   manifest.value = null;
-  if (!slug) return;
+  if (!slug || gemeente.landelijk) return;
   try { manifest.value = (await laadFinData(slug)).manifest; }
   catch { manifest.value = null; }
 }, { immediate: true });
 
 // De pagina's in het menu voor deze gemeente. De balk, de domeinen, het mobiele
 // menu en het zoekpalet lezen alleen deze lijst, zodat ze gelijk lopen.
-const zichtbaar = computed(() => PAGINAS.filter((p) => toonInMenu(p, manifest.value)));
+const zichtbaar = computed(() => (gemeente.actief ? menuVoor(gemeente.landelijk, manifest.value) : []));
 const secties = computed(() =>
   SECTIES.filter((s) => zichtbaar.value.some((p) => p.sectie === s.naam)));
 const domeinen = computed(() => zichtbareDomeinen(zichtbaar.value));
@@ -46,13 +47,21 @@ const actiefDomein = computed(() => hier.value?.domein ?? '');
 
 const eerste = (sectie: string) => zichtbaar.value.find((p) => p.sectie === sectie);
 const eersteVanDomein = (domein: string) => zichtbaar.value.find((p) => p.domein === domein);
+// Het gemeentewapen, als dat er is (lib/wapens.ts).
+const wapen = ref<Wapen | null>(null);
+watch(() => gemeente.huidige?.code, async (code) => {
+  wapen.value = null;
+  const w = code ? (await laadWapens())[code] ?? null : null;
+  if (code === gemeente.huidige?.code) wapen.value = w;
+}, { immediate: true });
+
 const label = (p: Pagina) => p.tab ?? p.titel;
 
 /** Een pagina waarvan deze gemeente de gegevens niet heeft, blijft klikbaar maar
  *  gedimd — anders verspringt de balk per gemeente en weet je niet of iets weg
  *  is of nooit bestond. De uitleg staat in de tooltip én in de toegankelijke
  *  naam, en op de pagina zelf de terugvalkaart: niet alleen bij hover. */
-const gedimd = (p: Pagina) => !beschikbaar(p.id, manifest.value);
+const gedimd = (p: Pagina) => !gemeente.landelijk && !beschikbaar(p.id, manifest.value);
 const dofUitleg = computed(() => `nog geen gegevens voor ${gemeente.huidige?.naam ?? 'deze gemeente'}`);
 
 /** Eén vorm voor de tabrij, of hij nu pagina's draagt of domeinen. */
@@ -330,7 +339,7 @@ onBeforeUnmount(() => {
   <header ref="kop" class="kop">
     <div class="rij bovenrij">
       <RouterLink class="merkblok" :to="{ name: 'start' }">
-        <img class="merk" :src="'/assets/logo/merk.svg'" alt="" width="26" height="26">
+        <img class="merk" :src="wapen ? `/assets/wapens/${wapen.bestand}` : '/assets/logo/merk.svg'" alt="" width="26" height="26">
         <span class="merknaam">{{ gemeente.huidige?.naam ?? 'Begrotingsblik' }}</span>
       </RouterLink>
 
@@ -352,17 +361,18 @@ onBeforeUnmount(() => {
       </nav>
 
       <div class="rechts">
-        <button class="zoekknop" type="button" aria-haspopup="dialog" @click="openZoeken">
+        <button v-if="gemeente.actief" class="zoekknop" type="button" aria-haspopup="dialog" @click="openZoeken">
           <Search :size="16" :stroke-width="1.75" aria-hidden="true" />
           <span class="zoek-tekst">Zoeken</span>
           <kbd class="sneltoets" aria-hidden="true">{{ sneltoets }}</kbd>
         </button>
-        <div class="kiezer"><GemeenteDropdown /></div>
+        <!-- Zonder gemeente staat de kiezer midden op de pagina (App.vue). -->
+        <div v-if="gemeente.actief" class="kiezer"><GemeenteKiezer /></div>
       </div>
 
       <!-- Alleen tot en met 768px: zie de kop van dit bestand. -->
       <div class="mobiel-knoppen">
-        <button class="mobiel-knop" type="button" aria-label="Zoeken" aria-haspopup="dialog" @click="openZoeken">
+        <button v-if="gemeente.actief" class="mobiel-knop" type="button" aria-label="Zoeken" aria-haspopup="dialog" @click="openZoeken">
           <Search :size="18" :stroke-width="1.75" aria-hidden="true" />
         </button>
         <button ref="menuKnop" class="mobiel-knop menu-knop" type="button"
@@ -402,7 +412,7 @@ onBeforeUnmount(() => {
     </div>
 
     <div v-if="mobielOpen" id="mobiel-menu" ref="paneel" class="paneel">
-      <button class="paneel-item paneel-zoek" type="button" aria-haspopup="dialog" @click="openZoeken">
+      <button v-if="gemeente.actief" class="paneel-item paneel-zoek" type="button" aria-haspopup="dialog" @click="openZoeken">
         <Search :size="16" :stroke-width="1.75" aria-hidden="true" />
         Zoek een pagina
       </button>
@@ -446,9 +456,9 @@ onBeforeUnmount(() => {
         </section>
       </nav>
 
-      <section v-if="gemeente.lijst.length > 1" class="paneel-sectie paneel-wie" aria-labelledby="mm-gemeente">
+      <section v-if="gemeente.alle.length > 1" class="paneel-sectie paneel-wie" aria-labelledby="mm-gemeente">
         <h2 id="mm-gemeente" class="paneel-kop">Gemeente</h2>
-        <div class="paneel-kiezer"><GemeenteDropdown /></div>
+        <div class="paneel-kiezer"><GemeenteKiezer /></div>
       </section>
     </div>
 
@@ -463,16 +473,10 @@ onBeforeUnmount(() => {
   max-width: 1280px; margin-inline: auto; width: 100%; padding: 0 32px; }
 .bovenrij { min-height: 48px; }
 
-.kiezer { flex: 0 0 auto; }
-.kiezer :deep(select) {
-  width: auto;
-  min-width: 7rem;
-  max-width: 12rem;
-  margin-top: 0;
-}
+.kiezer { flex: 0 0 auto; width: 12rem; }
 .merkblok { display: flex; align-items: center; gap: 8px; flex-shrink: 0; color: var(--text); text-decoration: none; }
 .merkblok:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--hoek-sm); }
-.merk { width: 26px; height: 26px; }
+.merk { width: 26px; height: 26px; object-fit: contain; }
 .merknaam { font-weight: 600; font-size: 14px; white-space: nowrap; }
 
 /* De secties staan gecentreerd. Past de rij niet (tablet), dan krimpt hij en scrolt

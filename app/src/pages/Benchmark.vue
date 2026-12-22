@@ -688,8 +688,7 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
         </template>
       </div>
 
-      <BurenVergelijking v-if="iv3Status === 'klaar' && iv3Index && iv3Tv && iv3Eigen"
-                         :index="iv3Index" :tv="iv3Tv" :eigen="iv3Eigen" :slug="gemeente.actief" />
+      <BurenVergelijking v-if="gemeente.huidige?.code" :key="gemeente.huidige.code" :code="gemeente.huidige.code" />
 
       <div class="card blok">
         <h3>BBV-kengetallen naast elkaar <span class="eenheid">laatste realisatie · VNG-signalering</span></h3>

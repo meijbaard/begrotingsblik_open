@@ -67,6 +67,18 @@ export function beschikbaar(paginaId: string, manifest: ManifestLite | null | un
   return eis ? eis(manifest) : true;
 }
 
+/** De pagina's die er voor elke gemeente van Nederland zijn. Ze rusten alleen op
+ *  de Iv3-leveringen aan het CBS; de andere pagina's hebben cijfers nodig die per
+ *  gemeente zijn opgehaald of uit de jaarstukken zijn overgenomen. App.vue heeft
+ *  voor elk van deze pagina's een landelijke versie. */
+export const LANDELIJKE_PAGINAS = ['start', 'analyse', 'benchmark'] as const;
+export const isLandelijk = (id: string): boolean => (LANDELIJKE_PAGINAS as readonly string[]).includes(id);
+
+/** De pagina's in het menu van een gemeente. */
+export function menuVoor(landelijk: boolean, manifest: ManifestLite | null | undefined): Pagina[] {
+  return PAGINAS.filter((p) => (landelijk ? isLandelijk(p.id) : toonInMenu(p, manifest)));
+}
+
 /** Hoort deze pagina in het menu? Mist een gemeente één pagina binnen een
  *  gevulde sectie, dan blijft die gedimd staan; mist ze een heel domein
  *  (verbergZonderData), dan verdwijnt het. Voor dat laatste telt een nog niet

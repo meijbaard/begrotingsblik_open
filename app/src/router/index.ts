@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import Start from '@/pages/Start.vue';
 import { useGemeente, zetInAdres } from '@/stores/gemeente';
+import { useVergelijk } from '@/stores/vergelijk';
 import { zetTitel } from '@/lib/titel';
 import { laadfout, GEDULD_MS } from '@/lib/laadfout';
 
@@ -96,6 +97,7 @@ router.afterEach((naar) => {
   zetTitel(naar.name, gemeente.huidige?.naam);
   // De gekozen gemeente blijft in het adres staan, zodat elke pagina te delen is.
   if (gemeente.actief) zetInAdres(gemeente.actief);
+  useVergelijk().zetInAdres();
 });
 
 // ─── Een nieuwe versie terwijl je tabblad openstaat ──────────────────────────

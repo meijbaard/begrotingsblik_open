@@ -6,3 +6,5 @@
 !deploy/
 app/node_modules/
 app/dist/
+# Hier staan op de server de sleutel en het certificaat.
+deploy/vps/

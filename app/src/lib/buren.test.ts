@@ -6,10 +6,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  groepVan, kiesBuren, peiljaar, reeksen, mediaan, gemiddeldNetto, signaal, vergelijk,
-  vergelijkingsjaren, heeftJaren, signaalLabel, verspreid, perCategorie, perSoort, soortRijen, soortVan, type Iv3Categorie,
+  groepVan, reeksen, mediaan, gemiddeldNetto, signaal, vergelijk,
+  vergelijkingsjaren, heeftJaren, signaalLabel, verspreid, perCategorie, perSoort, soortRijen, soortVan, type Iv3Categorie, type Netto,
 } from './buren.ts';
-import type { Iv3Gemeente, Iv3GemeenteInfo, Iv3Index } from './iv3.ts';
+import type { Iv3GemeenteInfo } from './iv3.ts';
 
 const tv = {
   hoofdgroepen: { '0': 'Bestuur en ondersteuning', '2': 'Verkeer', '6': 'Sociaal domein', '8': 'Volkshuisvesting' },
@@ -40,81 +40,23 @@ test('hoofdgroep 0 splitst in organisatie en dekking; sub-taakvelden volgen hun 
   assert.equal(groepVan('2.1', tv), '2');
 });
 
-test('buren op omvang: 0,6 tot 1,4 keer het gemeten inwonertal, zonder opgeheven gemeenten', () => {
-  const eigen = info('GM0351', 'Woudenberg', 14760);
-  const index = { gemeenten: [
-    eigen,
-    info('GM0331', 'Lopik', 14800),
-    info('GM0339', 'Renswoude', 5782),          // te klein
-    info('GM0340', 'Rhenen', 20235),            // net binnen 1,4 × 14760 = 20664
-    info('GM0307', 'Amersfoort', 161852),       // te groot
-    info('GM0620', 'Vianen', 14000, { opgevolgd_door: 'GM1961' }),
-  ] } as unknown as Iv3Index;
-  assert.equal(peiljaar(eigen), 2024, 'een doorgetrokken inwonertal is geen peiljaar');
-  const k = kiesBuren(index, eigen);
-  assert.deepEqual(k.buren.map((g) => g.naam), ['Lopik', 'Rhenen']);
-  assert.equal(k.bron, 'omvang');
-  assert.equal(k.inwoners, 14760);
-});
-
-test('een vaste lijst wint, en een onbekende naam wordt gemeld in plaats van genegeerd', () => {
-  const eigen = info('GM0351', 'Woudenberg', 14760);
-  const index = { gemeenten: [eigen, info('GM0331', 'Lopik', 14800), info('GM0339', 'Renswoude', 5782)] } as unknown as Iv3Index;
-  const k = kiesBuren(index, eigen, ['renswoude', 'Lopik', 'Atlantis']);
-  assert.deepEqual(k.buren.map((g) => g.naam), ['Renswoude', 'Lopik']);
-  assert.deepEqual(k.onbekend, ['Atlantis']);
-  assert.equal(k.bron, 'vast');
-});
-
-test('buren op stedelijkheid: dezelfde klasse, met of zonder omvangsgrens; de vaste lijst telt dan niet', () => {
-  const k3 = { stedelijkheid: { klasse: 3, oad: 1100 } };
-  const eigen = info('GM0351', 'Woudenberg', 14760, k3);
-  const index = { gemeenten: [
-    eigen,
-    info('GM0327', 'Leusden', 30000, k3),                                    // zelfde klasse, te groot
-    info('GM0313', 'Bunschoten', 22000, k3),                                 // zelfde klasse, te groot (1,4 × 14760 = 20664)
-    info('GM1904', 'Wijk bij Duurstede', 20000, k3),                         // zelfde klasse en omvang
-    info('GM0331', 'Lopik', 14800, { stedelijkheid: { klasse: 5, oad: 300 } }), // andere klasse
-    info('GM0339', 'Renswoude', 5782),                                       // geen klasse
-    info('GM0620', 'Vianen', 14000, { opgevolgd_door: 'GM1961', ...k3 }),     // opgeheven
-  ] } as unknown as Iv3Index;
-  const s = kiesBuren(index, eigen, ['Lopik'], 'stedelijk');
-  assert.deepEqual(s.buren.map((g) => g.naam), ['Bunschoten', 'Leusden', 'Wijk bij Duurstede']);
-  assert.equal(s.bron, 'stedelijk');
-  assert.equal(s.klasse, 3);
-  const b = kiesBuren(index, eigen, null, 'omvang-stedelijk');
-  assert.deepEqual(b.buren.map((g) => g.naam), ['Wijk bij Duurstede']);
-  assert.equal(b.bron, 'omvang-stedelijk');
-  assert.deepEqual(kiesBuren(index, eigen, ['Lopik']).buren.map((g) => g.naam), ['Lopik'], 'op omvang wint de vaste lijst nog steeds');
-});
-
-test('zonder eigen stedelijkheidsklasse geen buren op klasse, ook niet stil op omvang', () => {
-  const eigen = info('GM0351', 'Woudenberg', 14760);
-  const index = { gemeenten: [eigen, info('GM0331', 'Lopik', 14800, { stedelijkheid: { klasse: 3, oad: 1100 } })] } as unknown as Iv3Index;
-  const k = kiesBuren(index, eigen, null, 'stedelijk');
-  assert.deepEqual(k.buren, []);
-  assert.equal(k.klasse, null);
-});
-
-const gem = (jaren: Record<string, Record<string, { l: number; b: number }>>): Iv3Gemeente => ({
-  jaren: Object.fromEntries(Object.entries(jaren).map(([j, t]) => [j, { jaarrekening: { taakvelden: t } }])),
-} as unknown as Iv3Gemeente);
-
-test('netto per inwoner per groep: lasten min baten, per jaar met het inwonertal van dat jaar', () => {
-  const g = gem({
-    '2023': { '0.4': { l: 5000, b: 200 }, '8.2': { l: 9000, b: 9500 }, '6.72': { l: 1000, b: 0 }, '6.72b': { l: 500, b: 0 } },
-    '2024': { '0.4': { l: 5600, b: 0 }, '8.2': { l: 100, b: 0 } },
-  });
+test('netto per inwoner per groep, per jaar met het inwonertal van dat jaar', () => {
+  // De volgorde van de bedragen is die van taakvelden; × €1.000.
+  const netto: Netto = {
+    jaren: [2023, 2024], taakvelden: ['0.4', '6.71', '6.72', '8.2'],
+    gemeenten: { GM0351: { '2023': [4800, 500, 1000, -500], '2024': [5600, 0, 0, 100] }, GM0331: { '2024': [1, 1, 1, 1] } },
+  };
   const i = info('GM0351', 'Woudenberg', 10000);
-  const r = reeksen(g, i, [2023, 2024], tv, (c) => groepVan(c, tv));
-  assert.deepEqual(r.org['2023'], { l: 500, b: 20, n: 480 });
-  assert.equal(r['8']['2023'].n, -50, 'een grondverkoop is netto een opbrengst');
-  assert.equal(r['6']['2023'].n, 150, 'ouder en kind tellen samen');
+  const r = reeksen(netto, i, [2023, 2024], (c) => (c === '0.4' ? 'org' : c.split('.')[0]));
+  assert.equal(r.org['2023'], 480);
+  assert.equal(r['8']['2023'], -50, 'een grondverkoop is netto een opbrengst');
+  assert.equal(r['6']['2023'], 150, 'twee taakvelden van één groep tellen samen');
   assert.equal(gemiddeldNetto(r, 'org', [2023, 2024]), 520);
   assert.equal(gemiddeldNetto(r, '6', [2023, 2024]), 75, 'een jaar zonder boeking telt als nul');
-  assert.deepEqual(vergelijkingsjaren(g, 1), [2024]);
-  assert.equal(heeftJaren(g, [2023, 2024]), true);
-  assert.equal(heeftJaren(g, [2022, 2023]), false);
+  assert.deepEqual(vergelijkingsjaren(netto, 'GM0351', 1), [2024]);
+  assert.deepEqual(vergelijkingsjaren(netto, 'GM9999'), []);
+  assert.equal(heeftJaren(netto, 'GM0351', [2023, 2024]), true);
+  assert.equal(heeftJaren(netto, 'GM0331', [2023, 2024]), false);
 });
 
 test('mediaan: oneven het middelste, even het afgeronde gemiddelde van de twee', () => {
@@ -138,11 +80,11 @@ test('signalen: buiten de spreiding, afwijkend, wisselend en binnen', () => {
 });
 
 test('vergelijk levert per groep eigen, mediaan, spreiding, verschil en signaal', () => {
-  const eigen = { org: { '2023': { n: 300, l: 0, b: 0 }, '2024': { n: 340, l: 0, b: 0 } } };
+  const eigen = { org: { '2023': 300, '2024': 340 } };
   const buren = {
-    A: { org: { '2023': { n: 450, l: 0, b: 0 }, '2024': { n: 470, l: 0, b: 0 } } },
-    B: { org: { '2023': { n: 500, l: 0, b: 0 }, '2024': { n: 520, l: 0, b: 0 } } },
-    C: { org: { '2023': { n: 420, l: 0, b: 0 }, '2024': { n: 440, l: 0, b: 0 } } },
+    A: { org: { '2023': 450, '2024': 470 } },
+    B: { org: { '2023': 500, '2024': 520 } },
+    C: { org: { '2023': 420, '2024': 440 } },
   };
   const [r] = vergelijk([{ sleutel: 'org', naam: 'Bestuur en organisatie' }], eigen, buren, [2023, 2024]);
   assert.equal(r.eigen, 320);
@@ -196,14 +138,12 @@ test('soorten: elke categorie in precies één soort, en de totaalrij is het net
 });
 
 test('labels dragen de richting, en zeggen niets over goed of fout', () => {
-  assert.equal(signaalLabel('buiten', -116), 'Lager dan alle buren');
-  assert.equal(signaalLabel('buiten', 40), 'Hoger dan alle buren');
+  assert.equal(signaalLabel('buiten', -116), 'Lager dan de hele groep');
+  assert.equal(signaalLabel('buiten', 40), 'Hoger dan de hele groep');
   assert.equal(signaalLabel('afwijkend', -52), 'Duidelijk lager');
   assert.equal(signaalLabel('afwijkend', 25), 'Duidelijk hoger');
   assert.equal(signaalLabel('binnen', -3), 'Vergelijkbaar');
   assert.equal(signaalLabel('wisselend', -78), 'Wisselt per jaar');
-  assert.equal(signaalLabel('buiten', -57, 'regio'), 'Lager dan de hele regio');
-  assert.equal(signaalLabel('afwijkend', -47, 'regio'), 'Duidelijk lager');
 });
 
 test('een groepsverschil dat over taakvelden verspreid zit krijgt uitleg; anders niet', () => {

@@ -7,3 +7,9 @@ app/dist/
 .claude/
 __pycache__/
 .cache/
+
+# Op de server: instellingen, sleutel en certificaat.
+deploy/vps/.env
+deploy/vps/geheim/
+deploy/vps/cert/
+!deploy/vps/.env.example

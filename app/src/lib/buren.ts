@@ -22,7 +22,7 @@
 // de buren, een afwijking van minstens een vijfde, of een verschil dat per
 // jaar van teken wisselt. Het blok zegt wáár een verschil zit en waaraan het
 // geld opging; waaróm staat in de eigen stukken.
-import type { Bedrag, Iv3Gemeente, Iv3GemeenteInfo, Iv3Index, Iv3Taakvelden } from './iv3.ts';
+import type { Iv3GemeenteInfo, Iv3Taakvelden } from './iv3.ts';
 import { laadOpenData } from './opendata.ts';
 
 type Indeling = Pick<Iv3Taakvelden, 'taakvelden' | 'hoofdgroepen'>;
@@ -53,124 +53,40 @@ export function groepVan(code: string, tv: Indeling): string {
   return ORGANISATIE.has(klassiekVan(code, tv)) ? 'org' : 'dekking';
 }
 
-// ── De buren kiezen ───────────────────────────────────────────────────────
-
-/** Vergelijkbare omvang: een vijfde tot twee vijfde kleiner of groter. */
-export const OMVANG = [0.6, 1.4] as const;
-
-/** Hoe de buren gekozen worden als er geen vaste lijst of regio is
- * : op omvang, op dezelfde stedelijkheidsklasse, of op allebei. */
-export type Groepering = 'omvang' | 'stedelijk' | 'omvang-stedelijk';
-
-export interface Burenkeuze {
-  buren: Iv3GemeenteInfo[];
-  bron: Groepering | 'vast';
-  /** De stedelijkheidsklasse van de eigen gemeente, als die meetelde. */
-  klasse?: number | null;
-  /** Namen uit de vaste lijst die niet in de Iv3-index staan. */
-  onbekend: string[];
-  /** Het inwonertal waarop de omvang is bepaald, en het jaar ervan. */
-  inwoners: number | null;
-  jaar: number | null;
-}
-
-/** Het laatste jaar met een gemeten (niet doorgetrokken) inwonertal. */
-export function peiljaar(info: Iv3GemeenteInfo): number | null {
-  const jaren = Object.keys(info.inwoners)
-    .filter((j) => !info.inwoners_geschat.includes(j))
-    .map(Number);
-  return jaren.length ? Math.max(...jaren) : null;
-}
-
-/** De buren van een gemeente: een vaste lijst als die er is, anders alle
- *  gemeenten uit de index van vergelijkbare omvang. Opgeheven gemeenten
- *  (opgevolgd_door) doen niet mee: hun reeks stopt. */
-export function kiesBuren(index: Iv3Index, eigen: Iv3GemeenteInfo, vast?: string[] | null,
-                          groepering: Groepering = 'omvang'): Burenkeuze {
-  const jaar = peiljaar(eigen);
-  const inwoners = jaar != null ? eigen.inwoners[String(jaar)] ?? null : null;
-  const kandidaten = index.gemeenten.filter((g) => g.code !== eigen.code && !g.opgevolgd_door);
-  if (groepering !== 'omvang') return kiesOpKlasse(kandidaten, eigen, groepering, inwoners, jaar);
-  if (vast?.length) {
-    const opNaam = new Map(kandidaten.map((g) => [g.naam.toLowerCase(), g]));
-    const buren: Iv3GemeenteInfo[] = [];
-    const onbekend: string[] = [];
-    for (const naam of vast) {
-      const g = opNaam.get(naam.trim().toLowerCase());
-      if (g) buren.push(g); else onbekend.push(naam);
-    }
-    return { buren, bron: 'vast', onbekend, inwoners, jaar };
-  }
-  if (inwoners == null) return { buren: [], bron: 'omvang', onbekend: [], inwoners, jaar };
-  const [lo, hi] = [inwoners * OMVANG[0], inwoners * OMVANG[1]];
-  const buren = kandidaten.filter((g) => {
-    const n = g.inwoners[String(jaar)];
-    return n != null && n >= lo && n <= hi;
-  });
-  buren.sort((a, b) => a.naam.localeCompare(b.naam, 'nl'));
-  return { buren, bron: 'omvang', onbekend: [], inwoners, jaar };
-}
-
-/** Buren op stedelijkheid: dezelfde CBS-klasse als de eigen gemeente, met
- *  ('omvang-stedelijk') of zonder ('stedelijk') de omvangsgrens erbij. Een
- *  vaste lijst telt hier niet: wie op klasse kiest, wil juist een referentie
- *  buiten de eigen buren. Zonder klasse geen buren, in plaats van stil terug
- *  te vallen op omvang. */
-function kiesOpKlasse(kandidaten: Iv3GemeenteInfo[], eigen: Iv3GemeenteInfo, groepering: 'stedelijk' | 'omvang-stedelijk',
-                      inwoners: number | null, jaar: number | null): Burenkeuze {
-  const klasse = eigen.stedelijkheid?.klasse ?? null;
-  const leeg = { buren: [], bron: groepering, onbekend: [], inwoners, jaar, klasse };
-  if (klasse == null) return leeg;
-  if (groepering === 'omvang-stedelijk' && inwoners == null) return leeg;
-  const [lo, hi] = inwoners != null ? [inwoners * OMVANG[0], inwoners * OMVANG[1]] : [0, Infinity];
-  const buren = kandidaten.filter((g) => {
-    if (g.stedelijkheid?.klasse !== klasse) return false;
-    if (groepering === 'stedelijk') return true;
-    const n = g.inwoners[String(jaar)];
-    return n != null && n >= lo && n <= hi;
-  });
-  buren.sort((a, b) => a.naam.localeCompare(b.naam, 'nl'));
-  return { buren, bron: groepering, onbekend: [], inwoners, jaar, klasse };
-}
-
 // ── Rekenen ───────────────────────────────────────────────────────────────
 
-/** De laatste n jaren met een jaarrekening bij de eigen gemeente. */
-export function vergelijkingsjaren(eigen: Iv3Gemeente, n = 4): number[] {
-  return Object.entries(eigen.jaren)
-    .filter(([, blok]) => blok.jaarrekening)
-    .map(([j]) => Number(j))
-    .sort((a, b) => a - b)
-    .slice(-n);
+/** data/landelijk/netto.json: per gemeente en jaar de netto lasten (× €1.000) uit
+ *  de jaarrekening, in de volgorde van `taakvelden` (de klassieke 53). */
+export interface Netto {
+  jaren: number[];
+  taakvelden: string[];
+  gemeenten: Record<string, Record<string, number[]>>;
+}
+
+/** De laatste n jaren waarvoor deze gemeente een jaarrekening leverde. */
+export function vergelijkingsjaren(netto: Netto, code: string, n = 4): number[] {
+  return Object.keys(netto.gemeenten[code] ?? {}).map(Number).sort((a, b) => a - b).slice(-n);
 }
 
 /** Heeft deze gemeente een jaarrekening voor al deze jaren? */
-export function heeftJaren(g: Iv3Gemeente, jaren: number[]): boolean {
-  return jaren.every((j) => g.jaren[String(j)]?.jaarrekening);
+export function heeftJaren(netto: Netto, code: string, jaren: number[]): boolean {
+  return jaren.every((j) => netto.gemeenten[code]?.[String(j)]);
 }
 
-/** Per sleutel (groep of klassiek taakveld) en per jaar: netto, lasten en
- *  baten in hele euro's per inwoner. */
-export type Reeks = Record<string, Record<string, { n: number; l: number; b: number }>>;
+/** Per sleutel (groep of klassiek taakveld) en per jaar: netto in hele euro's
+ *  per inwoner, met het inwonertal van dat jaar. */
+export type Reeks = Record<string, Record<string, number>>;
 
-function perInw(k: number, inw: number) { return Math.round((k * 1000) / inw); }
-
-export function reeksen(g: Iv3Gemeente, info: Iv3GemeenteInfo, jaren: number[], tv: Indeling,
-                        sleutel: (code: string) => string): Reeks {
+export function reeksen(netto: Netto, info: Iv3GemeenteInfo, jaren: number[], sleutel: (code: string) => string): Reeks {
   const uit: Reeks = {};
+  const sleutels = netto.taakvelden.map(sleutel);
   for (const jaar of jaren) {
     const inw = info.inwoners[String(jaar)];
-    const tvs = g.jaren[String(jaar)]?.jaarrekening?.taakvelden;
-    if (!inw || !tvs) continue;
-    const som: Record<string, Bedrag> = {};
-    for (const [code, d] of Object.entries(tvs)) {
-      const k = (som[sleutel(code)] ??= { l: 0, b: 0 });
-      k.l += d.l ?? 0;
-      k.b += d.b ?? 0;
-    }
-    for (const [k, d] of Object.entries(som)) {
-      (uit[k] ??= {})[String(jaar)] = { l: perInw(d.l, inw), b: perInw(d.b, inw), n: perInw(d.l - d.b, inw) };
-    }
+    const rij = netto.gemeenten[info.code]?.[String(jaar)];
+    if (!inw || !rij) continue;
+    const som: Record<string, number> = {};
+    rij.forEach((v, i) => { som[sleutels[i]] = (som[sleutels[i]] ?? 0) + v; });
+    for (const [k, v] of Object.entries(som)) (uit[k] ??= {})[String(jaar)] = Math.round((v * 1000) / inw);
   }
   return uit;
 }
@@ -189,7 +105,7 @@ export function mediaan(waarden: number[]): number | null {
 /** Het gemiddelde netto bedrag per inwoner over de jaren; ontbreekt een
  *  sleutel in een jaar, dan telt dat jaar als nul (er was niets geboekt). */
 export function gemiddeldNetto(r: Reeks, sleutel: string, jaren: number[]): number {
-  return gemiddelde(jaren.map((j) => r[sleutel]?.[String(j)]?.n ?? 0)) ?? 0;
+  return gemiddelde(jaren.map((j) => r[sleutel]?.[String(j)] ?? 0)) ?? 0;
 }
 
 // ── Signalen ──────────────────────────────────────────────────────────────
@@ -205,11 +121,10 @@ export const DREMPEL_DEEL = 0.2;
 /** Het label bij een signaal, met de richting erin: een lezer ziet zo meteen
  *  of het om meer of minder geld gaat, zonder dat het label een oordeel
  *  geeft. Lager is niet vanzelf beter. */
-export function signaalLabel(s: Signaal, verschil: number, groep: 'buren' | 'regio' = 'buren'): string {
+export function signaalLabel(s: Signaal, verschil: number): string {
   const lager = verschil < 0;
-  const wie = groep === 'regio' ? 'de hele regio' : 'alle buren';
   switch (s) {
-    case 'buiten': return `${lager ? 'Lager' : 'Hoger'} dan ${wie}`;
+    case 'buiten': return `${lager ? 'Lager' : 'Hoger'} dan de hele groep`;
     case 'afwijkend': return lager ? 'Duidelijk lager' : 'Duidelijk hoger';
     case 'wisselend': return 'Wisselt per jaar';
     default: return 'Vergelijkbaar';
@@ -262,8 +177,8 @@ export function vergelijk(sleutels: { sleutel: string; naam: string }[], eigen: 
     const b = Object.fromEntries(namen.map((n) => [n, gemiddeldNetto(buren[n], sleutel, jaren)]));
     const waarden = Object.values(b);
     const m = mediaan(waarden) ?? 0;
-    const eigenJaar = jaren.map((j) => eigen[sleutel]?.[String(j)]?.n ?? 0);
-    const mediaanJaar = jaren.map((j) => mediaan(namen.map((n) => buren[n][sleutel]?.[String(j)]?.n ?? 0)) ?? 0);
+    const eigenJaar = jaren.map((j) => eigen[sleutel]?.[String(j)] ?? 0);
+    const mediaanJaar = jaren.map((j) => mediaan(namen.map((n) => buren[n][sleutel]?.[String(j)] ?? 0)) ?? 0);
     return {
       sleutel, naam, eigen: e,
       eigenPerJaar: Object.fromEntries(jaren.map((j, i) => [String(j), eigenJaar[i]])),

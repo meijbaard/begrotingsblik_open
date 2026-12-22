@@ -5,8 +5,8 @@
    de semantische shadcn-kleurnamen op deze tokens afbeeldde. Die is eruit
    gehaald omdat er niets gebruik van maakte. Toen het werk twee keer bij een
    shadcn-component uitkwam koos de code bewust iets anders — BevestigKnop blijft
-   inline in plaats van een dialoog, GemeenteDropdown blijft een native <select>
-   omdat dat op mobiel beter werkt — en de tooltip was alleen nodig voor de
+   inline in plaats van een dialoog, de gemeentekiezer is een eigen
+   combobox (GemeenteKiezer.vue) — en de tooltip was alleen nodig voor de
    Unovis-grafieken die er nooit gekomen zijn. Wat overbleef was 8,7 kB aan
    --tw-*-variabelen en zes npm-pakketten voor componenten die geen enkele
    pagina importeerde.

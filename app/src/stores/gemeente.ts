@@ -1,8 +1,18 @@
 import { defineStore } from 'pinia';
+import { adresVoor, opBasis, voorvoegsel } from '@/lib/adres';
 
-// De actieve gemeente: elke pagina leest haar gegevens via deze store. De lijst
-// komt uit data/gemeenten/index.json en is voor iedereen gelijk. De keuze staat
-// in het adres (?gemeente=, zodat een link te delen is) en in localStorage.
+// De actieve gemeente: elke pagina leest haar gegevens via deze store.
+//
+// Twee lijsten. `lijst` zijn de gemeenten waarvan de jaarstukken verwerkt zijn
+// (data/gemeenten/index.json): die hebben alle pagina's. `alle` is heel Nederland
+// (data/landelijk/gemeenten.json): de rest heeft de pagina's met landelijke
+// cijfers (lib/paginas.ts, LANDELIJKE_PAGINAS).
+//
+// De keuze staat in het adres: als subdomein waar de site dat heeft
+// (lib/adres.ts), anders als ?gemeente=. Zonder subdomein onthoudt localStorage
+// haar ook.
+
+const BASIS = (import.meta.env.VITE_BASISDOMEIN ?? '').toLowerCase();
 
 export interface GemeenteInfo {
   slug: string;
@@ -10,6 +20,25 @@ export interface GemeenteInfo {
   inwoners?: number;
   kleur?: string;
   regios?: string[];
+  /** CBS-code; ontbreekt alleen als de landelijke lijst niet te laden was. */
+  code?: string;
+  provincie?: string;
+  /** Een gangbare andere naam, om op te zoeken. */
+  ook?: string;
+  /** Zijn de jaarstukken verwerkt? */
+  volledig?: boolean;
+}
+interface Landelijk { code: string; adres: string; adres_ook?: string; naam: string; provincie: string; ook?: string }
+
+/** Heel Nederland, met bij de verwerkte gemeenten wat het register ervan weet. */
+export function voegSamen(lijst: readonly GemeenteInfo[], landelijk: readonly Landelijk[]): GemeenteInfo[] {
+  const vol = new Map(lijst.map((g) => [g.slug, g]));
+  const uit = landelijk.map((l) => {
+    const g = vol.get(l.adres);
+    vol.delete(l.adres);
+    return { slug: l.adres, naam: l.naam, code: l.code, provincie: l.provincie, ook: l.ook, ...g, volledig: !!g };
+  });
+  return [...uit, ...[...vol.values()].map((g) => ({ ...g, volledig: true }))];
 }
 
 /** De lijst met de gekozen gemeente vooraan. */
@@ -31,45 +60,77 @@ function schrijf(slug: string) {
   try { localStorage.setItem('gemeente', slug); } catch { /* opslag geblokkeerd: de keuze staat in het adres */ }
 }
 
-/** Zet de keuze in het adres, zonder een stap in de geschiedenis. */
+/** Zet de keuze in het adres, zonder een stap in de geschiedenis. Op een
+ *  subdomein staat ze er al. */
 export function zetInAdres(slug: string) {
+  if (opBasis(window.location.hostname, BASIS)) return;
   const u = new URL(window.location.href);
   if (!slug || u.searchParams.get('gemeente') === slug) return;
   u.searchParams.set('gemeente', slug);
   window.history.replaceState(window.history.state, '', u);
 }
 
+async function haal<T>(pad: string): Promise<T> {
+  const r = await fetch(pad, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(`status ${r.status}`);
+  return r.json() as Promise<T>;
+}
+
 export const useGemeente = defineStore('gemeente', {
   state: () => ({
     lijst: [] as GemeenteInfo[],
+    alle: [] as GemeenteInfo[],
     actief: '',
+    /** Een subdomein dat geen gemeente is. */
+    onbekend: '',
     geladen: false,
     fout: '',
   }),
   actions: {
     async laad() {
       try {
-        const r = await fetch('/data/gemeenten/index.json', { cache: 'no-cache' });
-        if (!r.ok) throw new Error(`status ${r.status}`);
-        this.lijst = ((await r.json()) as { gemeenten: GemeenteInfo[] }).gemeenten;
-        const uitAdres = new URLSearchParams(window.location.search).get('gemeente');
-        this.actief = beginGemeente(this.lijst.map((g) => g.slug), uitAdres, lees());
-        if (this.actief) { schrijf(this.actief); zetInAdres(this.actief); }
+        const [vol, nl] = await Promise.all([
+          haal<{ gemeenten: GemeenteInfo[] }>('/data/gemeenten/index.json'),
+          // Zonder deze lijst werken de verwerkte gemeenten gewoon.
+          haal<{ gemeenten: Landelijk[] }>('/data/landelijk/gemeenten.json').catch(() => ({ gemeenten: [] })),
+        ]);
+        this.lijst = vol.gemeenten;
+        this.alle = voegSamen(vol.gemeenten, nl.gemeenten);
+        const slugs = this.alle.map((g) => g.slug);
+        const vraag = new URLSearchParams(window.location.search).get('gemeente');
+        const host = voorvoegsel(window.location.hostname, BASIS);
+        // 's-gravenhage.… en den-haag.… zijn dezelfde gemeente.
+        const echt = (s: string | null) => nl.gemeenten.find((g) => g.adres_ook === s)?.adres ?? s;
+        if (opBasis(window.location.hostname, BASIS)) {
+          const gevraagd = echt(host || vraag) ?? '';
+          if (gevraagd && slugs.includes(gevraagd)) {
+            if (gevraagd !== host) { window.location.replace(adresVoor(gevraagd, window.location.href, BASIS)); return; }
+            this.actief = gevraagd;
+          } else this.onbekend = host;
+        } else {
+          this.actief = beginGemeente(slugs, echt(vraag), lees());
+          if (this.actief) { schrijf(this.actief); zetInAdres(this.actief); }
+        }
       } catch {
         this.fout = 'De lijst met gemeenten kon niet worden geladen. Probeer het straks opnieuw.';
       }
       this.geladen = true;
     },
     kies(slug: string) {
-      if (!this.lijst.some((g) => g.slug === slug)) return;
+      if (slug === this.actief || !this.alle.some((g) => g.slug === slug)) return;
+      if (opBasis(window.location.hostname, BASIS)) {
+        window.location.assign(adresVoor(slug, window.location.href, BASIS));
+        return;
+      }
       this.actief = slug;
       schrijf(slug);
       zetInAdres(slug);
     },
   },
   getters: {
-    huidige: (s) => s.lijst.find((g) => g.slug === s.actief) ?? null,
-    opVolgorde: (s) => eigenEerst(s.lijst, s.actief),
-    moetKiezen: (s) => !s.actief && s.lijst.length > 1,
+    huidige: (s) => s.alle.find((g) => g.slug === s.actief) ?? null,
+    /** Alleen de landelijke cijfers, geen verwerkte jaarstukken. */
+    landelijk: (s) => !!s.actief && !s.lijst.some((g) => g.slug === s.actief),
+    moetKiezen: (s) => !s.actief && s.alle.length > 1,
   },
 });
