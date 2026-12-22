@@ -167,60 +167,67 @@ const naarKlassiek = (taakvelden) => {
 };
 
 // ── Index: welke gemeenten, welke jaren, hoeveel inwoners ─────────────────
+// Twee lijsten over dezelfde gemeentebestanden: data/iv3/index.json (de gemeenten
+// van het dashboard en hun regio's) en data/landelijk/index.json (heel Nederland).
+const LANDELIJK = '../landelijk/index.json';
 const index = lees('index.json');
+const landelijk = lees(LANDELIJK);
 let dashboardgemeenten = [];
 try { dashboardgemeenten = JSON.parse(readFileSync(REGISTER, 'utf8')).gemeenten ?? []; } catch { /* geen register: dan geen registertoets */ }
 const codes = new Set();
 const perCode = new Map();
-if (!index) {
-  meld('index.json', 'bestand', 'ontbreekt — de pijplijn (scripts/fetch_iv3_gemeenten.py) heeft nog niet gedraaid');
-} else {
-  if (index.schema !== 'iv3-index/1') meld('index.json', 'schema', `onbekend schema '${index.schema}'`);
-  controleerMetadata('index.json', index.metadata);
-  controleerDuiding('index.json', 'inwoners_duiding', index.inwoners_duiding);
-  const jaren = index.selectie?.jaren ?? [];
-  if (!jaren.length || !jaren.every((j) => Number.isInteger(j))) meld('index.json', 'selectie.jaren', 'geen jaren');
+function controleerIndex(naam, lijst) {
+  if (lijst.schema !== 'iv3-index/1') meld(naam, 'schema', `onbekend schema '${lijst.schema}'`);
+  controleerMetadata(naam, lijst.metadata);
+  controleerDuiding(naam, 'inwoners_duiding', lijst.inwoners_duiding);
+  const jaren = lijst.selectie?.jaren ?? [];
+  if (!jaren.length || !jaren.every((j) => Number.isInteger(j))) meld(naam, 'selectie.jaren', 'geen jaren');
+  const hier = new Set();
   const slugs = new Map();
-  for (const g of index.gemeenten ?? []) {
+  for (const g of lijst.gemeenten ?? []) {
     const waar = g.code ?? g.naam ?? '(zonder code)';
-    if (!/^GM\d{4}$/.test(g.code ?? '')) meld('index.json', waar, `code '${g.code}' is geen GM-code`);
-    if (codes.has(g.code)) meld('index.json', waar, 'dubbele code');
+    if (!/^GM\d{4}$/.test(g.code ?? '')) meld(naam, waar, `code '${g.code}' is geen GM-code`);
+    if (hier.has(g.code)) meld(naam, waar, 'dubbele code');
+    hier.add(g.code);
     codes.add(g.code);
     perCode.set(g.code, g);
-    if (!g.naam) meld('index.json', waar, 'geen naam');
-    if (!g.provincie) meld('index.json', waar, 'geen provincie');
-    if (g.bestand !== `gemeente/${g.code}.json`) meld('index.json', waar, `bestand '${g.bestand}' volgt de code niet`);
-    else if (!existsSync(`${DIR}${g.bestand}`)) meld('index.json', waar, `bestand ${g.bestand} ontbreekt`);
-    if (!Array.isArray(g.jaren) || !g.jaren.length) meld('index.json', waar, 'geen jaren');
+    if (!g.naam) meld(naam, waar, 'geen naam');
+    if (!g.provincie) meld(naam, waar, 'geen provincie');
+    if (g.bestand !== `gemeente/${g.code}.json`) meld(naam, waar, `bestand '${g.bestand}' volgt de code niet`);
+    else if (!existsSync(`${DIR}${g.bestand}`)) meld(naam, waar, `bestand ${g.bestand} ontbreekt`);
+    if (!Array.isArray(g.jaren) || !g.jaren.length) meld(naam, waar, 'geen jaren');
     for (const j of g.jaren ?? []) {
-      if (!jaren.includes(j)) meld('index.json', waar, `jaar ${j} valt buiten de selectie`);
+      if (!jaren.includes(j)) meld(naam, waar, `jaar ${j} valt buiten de selectie`);
       const n = g.inwoners?.[String(j)];
-      if (!(Number.isInteger(n) && n > 0)) meld('index.json', waar, `geen inwonertal voor ${j}`);
+      if (!(Number.isInteger(n) && n > 0)) meld(naam, waar, `geen inwonertal voor ${j}`);
     }
     for (const j of g.inwoners_geschat ?? []) {
-      if (!(g.jaren ?? []).includes(Number(j))) meld('index.json', waar, `inwoners_geschat noemt ${j}, geen jaar van deze gemeente`);
+      if (!(g.jaren ?? []).includes(Number(j))) meld(naam, waar, `inwoners_geschat noemt ${j}, geen jaar van deze gemeente`);
     }
-    if ((g.inwoners_geschat ?? []).length) let_op('index.json', waar, `inwoners voor ${g.inwoners_geschat.join(', ')} zijn het laatst bekende jaar`);
+    if ((g.inwoners_geschat ?? []).length) let_op(naam, waar, `inwoners voor ${g.inwoners_geschat.join(', ')} zijn het laatst bekende jaar`);
     if (g.slug) {
-      if (slugs.has(g.slug)) meld('index.json', waar, `slug '${g.slug}' komt ook voor bij ${slugs.get(g.slug)}`);
+      if (slugs.has(g.slug)) meld(naam, waar, `slug '${g.slug}' komt ook voor bij ${slugs.get(g.slug)}`);
       slugs.set(g.slug, g.code);
-      if (dashboardgemeenten.length && !dashboardgemeenten.some((t) => t.slug === g.slug)) meld('index.json', waar, `slug '${g.slug}' staat niet in data/gemeenten/index.json`);
+      if (dashboardgemeenten.length && !dashboardgemeenten.some((t) => t.slug === g.slug)) meld(naam, waar, `slug '${g.slug}' staat niet in data/gemeenten/index.json`);
     }
   }
-  for (const g of index.gemeenten ?? []) {
-    for (const v of g.voorgangers ?? []) if (!codes.has(v)) meld('index.json', g.code, `voorganger ${v} staat niet in de index`);
-    if (g.opgevolgd_door && !codes.has(g.opgevolgd_door)) meld('index.json', g.code, `opvolger ${g.opgevolgd_door} staat niet in de index`);
+  for (const g of lijst.gemeenten ?? []) {
+    for (const v of g.voorgangers ?? []) if (!hier.has(v)) meld(naam, g.code, `voorganger ${v} staat niet in de index`);
+    if (g.opgevolgd_door && !hier.has(g.opgevolgd_door)) meld(naam, g.code, `opvolger ${g.opgevolgd_door} staat niet in de index`);
   }
   for (const t of dashboardgemeenten) {
-    if (!slugs.has(t.slug)) meld('index.json', t.slug, 'gemeente van het dashboard ontbreekt in de Iv3-index');
+    if (!slugs.has(t.slug)) meld(naam, t.slug, 'gemeente van het dashboard ontbreekt in de Iv3-index');
   }
 }
+if (landelijk) controleerIndex(LANDELIJK, landelijk);
+if (!index) meld('index.json', 'bestand', 'ontbreekt — de pijplijn (scripts/fetch_iv3_gemeenten.py) heeft nog niet gedraaid');
+else controleerIndex('index.json', index);
 
 // ── Gemeentebestanden ─────────────────────────────────────────────────────
 const map = `${DIR}gemeente/`;
 const bestanden = existsSync(map) ? readdirSync(map).filter((f) => f.endsWith('.json')) : [];
 for (const f of bestanden) {
-  if (!codes.has(f.replace(/\.json$/, ''))) meld(`gemeente/${f}`, 'bestand', 'staat niet in index.json (wees van een eerdere selectie?)');
+  if (!codes.has(f.replace(/\.json$/, ''))) meld(`gemeente/${f}`, 'bestand', 'staat in geen van beide indexen (wees van een eerdere selectie?)');
 }
 
 for (const [code, rij] of perCode) {
@@ -313,7 +320,7 @@ const CATEGORIE = /^[LB]\d+(\.\d+)*$/;
 for (const f of catBestanden) {
   const code = f.replace(/\.json$/, '');
   const bestand = `categorie/${f}`;
-  if (!codes.has(code)) { meld(bestand, 'bestand', 'staat niet in index.json (wees van een eerdere selectie?)'); continue; }
+  if (!codes.has(code)) { meld(bestand, 'bestand', 'staat in geen van beide indexen (wees van een eerdere selectie?)'); continue; }
   const c = lees(bestand);
   const g = lees(`gemeente/${code}.json`);
   if (!c || !g) continue;

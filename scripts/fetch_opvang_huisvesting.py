@@ -290,6 +290,23 @@ def maandsleutels(peildatum: date) -> list[str]:
     return uit
 
 
+def lege_maanden(kopregels: list[str], maanden: list[str]) -> int:
+    """Hoeveel maandkolommen er staan voor maanden die nog moeten komen.
+
+    Sinds najaar 2026 zet BZK soms het hele halfjaar in de tabel, ook de maand
+    die op de peildatum begint. Die kolom staat dan op nul en hoort niet in de
+    reeks: een nul zou lezen als 'niemand gehuisvest'."""
+    laatste = int(maanden[-1].split("-")[1])
+    eind = 6 if laatste <= 6 else 12
+    kop = " ".join(kopregels).lower()
+    n = 0
+    for m in range(laatste + 1, eind + 1):
+        if not re.search(rf"(?<![-\w]){MAAND_AFK[m - 1]}[a-z]*\b", kop):
+            break
+        n += 1
+    return n
+
+
 def controleer_rij(naam: str, rij: dict, maanden: list[str], is_totaal: bool) -> None:
     """De somrelaties die de bron zelf hanteert. Elke afwijking is een stop."""
     som = sum(rij["realisatie_maand"].values())
@@ -401,7 +418,6 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
         peildatum = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
 
     maanden = maandsleutels(peildatum)
-    vast = len(VOOR) + len(maanden) + len(NA_VAST)
 
     # Naam: mag spaties, koppeltekens en een beginnend aanhalingsteken dragen
     # ('s-Gravenhage, Wijk bij Duurstede). Minstens twee spaties scheiden hem
@@ -418,8 +434,10 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
         kopregels = [r for r in regels[:8] if r.strip()][:4]
         lees_kop(kopregels, maanden)
         grens_pagina = kolomgrens(kopregels)
-        regels_met_grens += [(r, grens_pagina) for r in regels]
-    for regel, grens in regels_met_grens:
+        leeg_pagina = lege_maanden(kopregels, maanden)
+        regels_met_grens += [(r, grens_pagina, leeg_pagina) for r in regels]
+    for regel, grens, leeg in regels_met_grens:
+        vast = len(VOOR) + len(maanden) + leeg + len(NA_VAST)
         m = naamregel.match(regel)
         if not m:
             continue
@@ -441,6 +459,12 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
                 f"Rij '{naam}' heeft {len(treffers)} getallen, verwacht er hoogstens "
                 f"{vast + 2}.\n  {regel.rstrip()}")
         waarden = [getal(x[0], f"{naam}[{i}]") for i, x in enumerate(treffers[:vast])]
+        # Kolommen van maanden die nog moeten komen: alleen nullen, en weg ermee.
+        na = len(VOOR) + len(maanden)
+        if any(waarden[na:na + leeg]):
+            raise SystemExit(f"{naam}: een maand ná de peildatum heeft een realisatie "
+                             f"({waarden[na:na + leeg]}); waarschijnlijk is een kolom verschoven.")
+        del waarden[na:na + leeg]
         achterstand = voorsprong = 0
         for ruw, eind in treffers[vast:]:
             w = getal(ruw, f"{naam}[staart]")
@@ -764,6 +788,13 @@ def zelftest() -> None:
         assert "tellen op tot" in str(e), e
     else:
         raise AssertionError("een onjuiste som had een fout moeten geven")
+
+    # Een tabel met het hele halfjaar in de kop: december telt niet mee op 1 december.
+    kop = ["gemeente 1-jan 1e helft 1-jul 1-jul 2e helft juli aug sept okt nov dec 1-jan"]
+    tot_nov = ["2026-07", "2026-08", "2026-09", "2026-10", "2026-11"]
+    assert lege_maanden(kop, tot_nov) == 1
+    assert lege_maanden(kop, tot_nov + ["2026-12"]) == 0
+    assert lege_maanden([kop[0].replace(" dec", "")], tot_nov) == 0
 
     print("zelftest geslaagd")
 

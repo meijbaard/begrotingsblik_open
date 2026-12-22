@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-12-01",
+    "gegenereerd_op": "2026-12-22",
     "gemeente": "Kaag en Braassem",
     "bron": "Provincie Zuid-Holland: Natuurbeheerplan 2027 (beheergebied, ambitie, agrarisch zoekgebied), open geodata; Natura 2000-begrenzing RVO via PDOK",
     "dienst": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
@@ -19,8 +19,8 @@
     {
       "code": "N04.02",
       "naam": "Zoete plas",
-      "huidig_ha": 91.8,
-      "ambitie_ha": 92.5,
+      "huidig_ha": 92.9,
+      "ambitie_ha": 93.6,
       "verschil_ha": 0.7
     },
     {
@@ -34,7 +34,7 @@
       "code": "N12.02",
       "naam": "Kruiden-en faunarijk grasland",
       "huidig_ha": 12.3,
-      "ambitie_ha": 30.4,
+      "ambitie_ha": 30.5,
       "verschil_ha": 18.2
     },
     {
@@ -61,24 +61,24 @@
     {
       "code": "N10.01",
       "naam": "Nat schraalland",
-      "huidig_ha": 0.8,
+      "huidig_ha": 0.7,
       "ambitie_ha": 0.8,
       "verschil_ha": 0.0
     }
   ],
   "totaal": {
-    "huidig_ha": 176.7,
-    "ambitie_ha": 224.7
+    "huidig_ha": 177.7,
+    "ambitie_ha": 225.9
   },
   "prioriteiten": {},
   "leefgebieden": [
     {
       "soort": "Open grasland",
-      "ha": 3814.9
+      "ha": 3815.1
     },
     {
       "soort": "Open akkerland",
-      "ha": 914.4
+      "ha": 914.1
     },
     {
       "soort": "Dooradering",

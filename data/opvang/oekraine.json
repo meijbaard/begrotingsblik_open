@@ -1302,6 +1302,12 @@
    "ingeschreven": 138890,
    "bedden_in_gebruik": 96910,
    "bedden_beschikbaar": 97120
+  },
+  {
+   "datum": "2026-08-31",
+   "ingeschreven": 140560,
+   "bedden_in_gebruik": 96720,
+   "bedden_beschikbaar": 97000
   }
  ],
  "peilingen": [
@@ -1611,14 +1617,321 @@
     "titel": "CBS, Oekraïense vluchtelingen, 1 november 2025",
     "url": "https://www.cbs.nl/-/media/_excel/2026/06/november2025---oekraensevluchtelingen---demografie.xlsx"
    }
+  },
+  {
+   "peildatum": "2026-05-01",
+   "nederland": {
+    "totaal": 136481,
+    "leeftijd": {
+     "0 tot 4 jaar": 1220,
+     "4 tot 12 jaar": 11436,
+     "12 tot 18 jaar": 12011,
+     "18 tot 25 jaar": 23599,
+     "25 tot 45 jaar": 51496,
+     "45 tot 65 jaar": 29151,
+     "65 jaar of ouder": 7568
+    },
+    "adresbewoning": {
+     "zelfstandig": 54573,
+     "inwonend": 1994,
+     "overig": 79914
+    },
+    "huisvesting": {
+     "voorheen_onbewoond": 77375,
+     "voorheen_bewoond": 59106
+    },
+    "inwoners": 18146404,
+    "per_1000": 7.5
+   },
+   "gemeenten": {
+    "amersfoort": {
+     "totaal": 668,
+     "leeftijd": {
+      "0 tot 4 jaar": 5,
+      "4 tot 12 jaar": 42,
+      "12 tot 18 jaar": 99,
+      "18 tot 25 jaar": 87,
+      "25 tot 45 jaar": 253,
+      "45 tot 65 jaar": 128,
+      "65 jaar of ouder": 54
+     },
+     "adresbewoning": {
+      "zelfstandig": 96,
+      "inwonend": 18,
+      "overig": 554
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 471,
+      "voorheen_bewoond": 197
+     },
+     "naam": "Amersfoort",
+     "gemeentecode": "GM0307",
+     "inwoners": 163673,
+     "per_1000": 4.1
+    },
+    "baarn": {
+     "totaal": 129,
+     "leeftijd": {
+      "0 tot 4 jaar": 0,
+      "4 tot 12 jaar": 15,
+      "12 tot 18 jaar": 13,
+      "18 tot 25 jaar": 11,
+      "25 tot 45 jaar": 38,
+      "45 tot 65 jaar": 33,
+      "65 jaar of ouder": 19
+     },
+     "adresbewoning": {
+      "zelfstandig": 51,
+      "inwonend": 3,
+      "overig": 75
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 41,
+      "voorheen_bewoond": 88
+     },
+     "naam": "Baarn",
+     "gemeentecode": "GM0308",
+     "inwoners": 25425,
+     "per_1000": 5.1
+    },
+    "de-bilt": {
+     "totaal": 206,
+     "leeftijd": {
+      "0 tot 4 jaar": 2,
+      "4 tot 12 jaar": 25,
+      "12 tot 18 jaar": 22,
+      "18 tot 25 jaar": 34,
+      "25 tot 45 jaar": 70,
+      "45 tot 65 jaar": 38,
+      "65 jaar of ouder": 15
+     },
+     "adresbewoning": {
+      "zelfstandig": 76,
+      "inwonend": 1,
+      "overig": 129
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 160,
+      "voorheen_bewoond": 46
+     },
+     "naam": "De Bilt",
+     "gemeentecode": "GM0310",
+     "inwoners": 43689,
+     "per_1000": 4.7
+    },
+    "bunnik": {
+     "totaal": 87,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 15,
+      "12 tot 18 jaar": 4,
+      "18 tot 25 jaar": 13,
+      "25 tot 45 jaar": 36,
+      "45 tot 65 jaar": 14,
+      "65 jaar of ouder": 4
+     },
+     "adresbewoning": {
+      "zelfstandig": 32,
+      "inwonend": 0,
+      "overig": 55
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 5,
+      "voorheen_bewoond": 82
+     },
+     "naam": "Bunnik",
+     "gemeentecode": "GM0312",
+     "inwoners": 16327,
+     "per_1000": 5.3
+    },
+    "bunschoten": {
+     "totaal": 88,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 15,
+      "12 tot 18 jaar": 11,
+      "18 tot 25 jaar": 9,
+      "25 tot 45 jaar": 33,
+      "45 tot 65 jaar": 14,
+      "65 jaar of ouder": 5
+     },
+     "adresbewoning": {
+      "zelfstandig": 10,
+      "inwonend": 0,
+      "overig": 78
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 73,
+      "voorheen_bewoond": 15
+     },
+     "naam": "Bunschoten",
+     "gemeentecode": "GM0313",
+     "inwoners": 22965,
+     "per_1000": 3.8
+    },
+    "eemnes": {
+     "totaal": 98,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 16,
+      "12 tot 18 jaar": 18,
+      "18 tot 25 jaar": 5,
+      "25 tot 45 jaar": 35,
+      "45 tot 65 jaar": 18,
+      "65 jaar of ouder": 5
+     },
+     "adresbewoning": {
+      "zelfstandig": 83,
+      "inwonend": 0,
+      "overig": 15
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 98,
+      "voorheen_bewoond": 0
+     },
+     "naam": "Eemnes",
+     "gemeentecode": "GM0317",
+     "inwoners": 10124,
+     "per_1000": 9.7
+    },
+    "leusden": {
+     "totaal": 268,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 29,
+      "12 tot 18 jaar": 24,
+      "18 tot 25 jaar": 33,
+      "25 tot 45 jaar": 98,
+      "45 tot 65 jaar": 69,
+      "65 jaar of ouder": 14
+     },
+     "adresbewoning": {
+      "zelfstandig": 28,
+      "inwonend": 0,
+      "overig": 240
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 211,
+      "voorheen_bewoond": 57
+     },
+     "naam": "Leusden",
+     "gemeentecode": "GM0327",
+     "inwoners": 32326,
+     "per_1000": 8.3
+    },
+    "soest": {
+     "totaal": 215,
+     "leeftijd": {
+      "0 tot 4 jaar": 1,
+      "4 tot 12 jaar": 28,
+      "12 tot 18 jaar": 25,
+      "18 tot 25 jaar": 21,
+      "25 tot 45 jaar": 69,
+      "45 tot 65 jaar": 46,
+      "65 jaar of ouder": 25
+     },
+     "adresbewoning": {
+      "zelfstandig": 169,
+      "inwonend": 0,
+      "overig": 46
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 105,
+      "voorheen_bewoond": 110
+     },
+     "naam": "Soest",
+     "gemeentecode": "GM0342",
+     "inwoners": 47914,
+     "per_1000": 4.5
+    },
+    "woudenberg": {
+     "totaal": 246,
+     "leeftijd": {
+      "0 tot 4 jaar": 10,
+      "4 tot 12 jaar": 32,
+      "12 tot 18 jaar": 32,
+      "18 tot 25 jaar": 37,
+      "25 tot 45 jaar": 79,
+      "45 tot 65 jaar": 44,
+      "65 jaar of ouder": 12
+     },
+     "adresbewoning": {
+      "zelfstandig": 52,
+      "inwonend": 0,
+      "overig": 194
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 132,
+      "voorheen_bewoond": 114
+     },
+     "naam": "Woudenberg",
+     "gemeentecode": "GM0351",
+     "inwoners": 15119,
+     "per_1000": 16.3
+    },
+    "woerden": {
+     "totaal": 261,
+     "leeftijd": {
+      "0 tot 4 jaar": 4,
+      "4 tot 12 jaar": 29,
+      "12 tot 18 jaar": 41,
+      "18 tot 25 jaar": 32,
+      "25 tot 45 jaar": 85,
+      "45 tot 65 jaar": 41,
+      "65 jaar of ouder": 29
+     },
+     "adresbewoning": {
+      "zelfstandig": 86,
+      "inwonend": 1,
+      "overig": 174
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 207,
+      "voorheen_bewoond": 54
+     },
+     "naam": "Woerden",
+     "gemeentecode": "GM0632",
+     "inwoners": 54302,
+     "per_1000": 4.8
+    },
+    "kaag-en-braassem": {
+     "totaal": 257,
+     "leeftijd": {
+      "0 tot 4 jaar": 0,
+      "4 tot 12 jaar": 16,
+      "12 tot 18 jaar": 16,
+      "18 tot 25 jaar": 40,
+      "25 tot 45 jaar": 112,
+      "45 tot 65 jaar": 58,
+      "65 jaar of ouder": 15
+     },
+     "adresbewoning": {
+      "zelfstandig": 145,
+      "inwonend": 1,
+      "overig": 111
+     },
+     "huisvesting": {
+      "voorheen_onbewoond": 213,
+      "voorheen_bewoond": 44
+     },
+     "naam": "Kaag en Braassem",
+     "gemeentecode": "GM1884",
+     "inwoners": 29451,
+     "per_1000": 8.7
+    }
+   },
+   "publicatie": {
+    "titel": "CBS, Oekraïense vluchtelingen, 1 mei 2026",
+    "url": "https://www.cbs.nl/-/media/_excel/2026/40/mei2026---oekraensevluchtelingen---demografie.xlsx"
+   }
   }
  ],
  "metadata": {
-  "gegenereerd_op": "2026-12-01",
+  "gegenereerd_op": "2026-12-22",
   "bron": "CBS maatwerk 'Oekraïense vluchtelingen' (per gemeente) en Rijksoverheid, cijfers opvang vluchtelingen uit Oekraïne (landelijk)",
   "herkomst": {
-   "gemeenten": "https://www.cbs.nl/-/media/_excel/2026/06/november2025---oekraensevluchtelingen---demografie.xlsx",
-   "landelijk": "https://www.rijksoverheid.nl/site/binaries/site-content/components/charts/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland/30-06-2026-cijfers-opvang-vluchtelingen-oekraine.csv"
+   "gemeenten": "https://www.rijksoverheid.nl/site/binaries/site-content/components/charts/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland/31-08-2026-cijfers-opvang-vluchtelingen-oekraine.csv",
+   "landelijk": "https://www.rijksoverheid.nl/site/binaries/site-content/components/charts/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland/31-08-2026-cijfers-opvang-vluchtelingen-oekraine.csv"
   },
   "toelichting": "Inschrijvingen per gemeente uit de Basisregistratie Personen, en landelijk het aantal opvangbedden. Twee tellingen met een eigen definitie, naast elkaar.",
   "let_op": "Oekraïense ontheemden vallen onder de Richtlijn Tijdelijke Bescherming. Niet optellen bij de taakstelling huisvesting vergunninghouders of bij de opvangplaatsen uit de Spreidingswet, en de landelijke bedden niet verrekenen met de gemeentelijke inschrijvingen: dat zijn andere tellingen.",
@@ -1629,7 +1942,7 @@
     "duiding": {
      "wat": "Het aantal mensen met de Oekraïense nationaliteit dat sinds 24 februari 2022 in deze gemeente staat ingeschreven.",
      "hoe": "Geteld in de Basisregistratie Personen door het CBS.",
-     "peildatum": "2025-11-01",
+     "peildatum": "2026-05-01",
      "bron": "cbs_oekraine_maatwerk",
      "eenheid": "personen",
      "let_op": "Inschrijving is geen opvangbezetting: wie zelfstandig huurt of bij familie woont, staat hier ook in."
@@ -1640,7 +1953,7 @@
     "duiding": {
      "wat": "Het aantal ingeschreven Oekraïners per duizend inwoners van de gemeente.",
      "hoe": "Berekend door het CBS uit de inschrijvingen en het inwonertal.",
-     "peildatum": "2025-11-01",
+     "peildatum": "2026-05-01",
      "bron": "cbs_oekraine_maatwerk",
      "eenheid": "personen per 1.000 inwoners"
     }
@@ -1650,7 +1963,7 @@
     "duiding": {
      "wat": "Woont iemand zelfstandig, in bij andere Oekraïners, of anders (waaronder een opvanglocatie).",
      "hoe": "Afgeleid uit de adresgegevens in de Basisregistratie Personen.",
-     "peildatum": "2025-11-01",
+     "peildatum": "2026-05-01",
      "bron": "cbs_oekraine_maatwerk",
      "eenheid": "personen",
      "let_op": "'Overig' is geen synoniem voor gemeentelijke opvang; het bevat elk adres dat niet zelfstandig of inwonend is."
@@ -1661,7 +1974,7 @@
     "duiding": {
      "wat": "Hoeveel Oekraïners wonen op een adres dat op 1 januari 2022 leegstond, en hoeveel op een adres dat toen al bewoond was.",
      "hoe": "Afgeleid door het CBS door adressen te vergelijken met 1 januari 2022.",
-     "peildatum": "2025-11-01",
+     "peildatum": "2026-05-01",
      "bron": "cbs_oekraine_maatwerk",
      "eenheid": "personen",
      "let_op": "Een voorheen bewoond adres betekent niet dat er iemand is verdrongen; het gaat vaak om inwoning bij bewoners."
@@ -1672,7 +1985,7 @@
     "duiding": {
      "wat": "Het aantal bezette opvangplekken voor ontheemden in Nederland.",
      "hoe": "Opgave van gemeenten aan het ministerie van Justitie en Veiligheid.",
-     "peildatum": "2026-06-30",
+     "peildatum": "2026-08-31",
      "bron": "rijksoverheid_oekraine_csv",
      "eenheid": "bedden",
      "let_op": "Alleen landelijk beschikbaar. Er bestaat geen openbare reeks per gemeente, dus dit cijfer staat nooit naast een gemeentecijfer."
@@ -1683,7 +1996,7 @@
     "duiding": {
      "wat": "Het aantal gerealiseerde opvangplekken voor ontheemden, bezet en onbezet samen.",
      "hoe": "Opgave van gemeenten aan het ministerie van Justitie en Veiligheid.",
-     "peildatum": "2026-06-30",
+     "peildatum": "2026-08-31",
      "bron": "rijksoverheid_oekraine_csv",
      "eenheid": "bedden"
     }

@@ -100,6 +100,10 @@ FIXTURE_CSV = FIXTURES / "findo_utrecht_begroting_woudenberg.csv"
 CACHE = WORTEL / "scripts" / ".cache" / "iv3"
 GEMEENTEN_INDEX = WORTEL / "data" / "gemeenten" / "index.json"
 VERGELIJKING = UITVOER / "vergelijking.json"
+# De index van --alles. Een eigen bestand: data/iv3/index.json is de lijst waar
+# de andere ophaalscripts hun vergelijkingsgemeenten uit halen, en die hoort niet
+# mee te groeien als hier heel Nederland binnenkomt.
+LANDELIJK = WORTEL / "data" / "landelijk" / "index.json"
 
 DATADERDEN = "https://dataderden.cbs.nl/ODataApi/OData"
 DATADERDEN_CATALOGUS = "https://dataderden.cbs.nl/ODataCatalog/Tables"
@@ -668,6 +672,19 @@ def controleer_categorieen(waar: str, cats: dict, som: dict, dim: dict) -> None:
                              f"het taakveld zegt l={d['l']}, b={d['b']}.")
 
 
+class OnbruikbareLevering(Exception):
+    """De bron heeft wel cellen, maar geen begroting of rekening."""
+
+
+# Onder dit bedrag aan lasten per inwoner is een levering half gevuld: de
+# goedkoopste gemeente van Nederland zit ruim boven de € 2.000.
+MINIMUM_PER_INWONER = 1000
+
+
+def half_gevuld(lasten_k: int, inwoners: int | None) -> bool:
+    return bool(inwoners) and lasten_k * 1000 / inwoners < MINIMUM_PER_INWONER
+
+
 def controleer_levering(waar: str, som: dict, verwacht: dict) -> None:
     """Harde stops op wat een verschoven of half binnengekomen levering
     verraadt; aandachtspunten voor wat kán maar opvalt."""
@@ -678,8 +695,9 @@ def controleer_levering(waar: str, som: dict, verwacht: dict) -> None:
                          f"(ontbreekt {ontbreekt}, onbekend {extra}).")
     totaal_l = sum(d["l"] for d in som.values())
     if totaal_l <= 0:
-        raise SystemExit(f"{waar}: totale lasten zijn {totaal_l}; een geleverde "
-                         "begroting of rekening zonder lasten bestaat niet.")
+        # Gezien bij Lisse, begroting 2027: een handvol losse posten. Dat is een
+        # halve levering van één gemeente en geen reden om de rest te laten staan.
+        raise OnbruikbareLevering(f"totale lasten zijn {totaal_l} (× €1.000): half geleverd in de bron")
     # Negatief is structureel op treasury (0.5), overige baten en lasten (0.8),
     # vennootschapsbelasting (0.9), mutaties reserves (0.10) en het resultaat
     # (0.11); elders is het een correctie of een verkeerd teken en verdient het
@@ -1167,9 +1185,12 @@ def bouw_index(keuze: dict[str, dict], jaren: list[int], provincies: list[str], 
     }
 
 
-def schrijf(pad: Path, data: dict) -> None:
+def schrijf(pad: Path, data: dict, compact: bool = False) -> None:
+    """compact: zonder inspringing, voor de bestanden per gemeente. Met heel
+    Nederland scheelt dat de helft van de omvang."""
     pad.parent.mkdir(parents=True, exist_ok=True)
-    pad.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    opmaak = {"separators": (",", ":")} if compact else {"indent": 1}
+    pad.write_text(json.dumps(data, ensure_ascii=False, **opmaak) + "\n", encoding="utf-8")
 
 
 # ── Tonen ─────────────────────────────────────────────────────────────────
@@ -1357,6 +1378,13 @@ def zelftest() -> int:
     eis(sum(d["l"] for c, d in som.items() if c.startswith("5.")) == 2443, "som lasten 5.x ≠ 2443")
     eis(ander == 0, f"{ander} cellen alleen in de 1e plaatsing; de fixture hoort er geen te hebben")
     controleer_levering("fixture", som, dim["taakvelden"])
+    leeg = {c: {"l": 0, "b": 0} for c in dim["taakvelden"]}
+    try:
+        controleer_levering("half", leeg, dim["taakvelden"])
+        raise SystemExit("zelftest: een levering zonder lasten is niet geweigerd")
+    except OnbruikbareLevering:
+        pass
+    assert half_gevuld(6000, 15000) and not half_gevuld(60000, 15000) and not half_gevuld(1, None)
     # 1b. De uitsplitsing naar categorie telt op tot het taakveld, zonder nullen.
     cats = per_categorie(rijen, dim, 2)
     try:
@@ -1501,7 +1529,8 @@ def main() -> int:
                     help="alleen deze gemeente(n) ophalen (naam, GM-code, slug, of regio:<sleutel> uit "
                          "vergelijking.json; komma's of herhalen). Geen provincies; de rest van "
                          "data/iv3/ blijft staan. Voor een nieuwe gemeente zonder de hele selectie te herhalen")
-    ap.add_argument("--alles", action="store_true", help="alle Nederlandse gemeenten (traag, ~9 MB)")
+    ap.add_argument("--alles", action="store_true", help="alle Nederlandse gemeenten; schrijft data/landelijk/index.json in plaats "
+                    "van data/iv3/index.json. Uren werk en ~35 MB; draai daarna maak_landelijk.py")
     ap.add_argument("--jaren", help="'2024' of '2017-2026'; standaard alles vanaf 2017")
     ap.add_argument("--ververs", action="store_true", help="schijfcache negeren")
     ap.add_argument("--vervang", action="store_true",
@@ -1646,7 +1675,12 @@ def main() -> int:
                     continue
                 som, gevuld, ander = sommeer(rijen, dim, pl)
                 waar = f"{info['naam']} {soort} {jaar}"
-                controleer_levering(waar, som, dim["taakvelden"])
+                try:
+                    controleer_levering(waar, som, dim["taakvelden"])
+                except OnbruikbareLevering as e:
+                    ontbrekend[code].append({"jaar": jaar, "verslagsoort": soort, "reden": str(e)})
+                    let_op(f"{waar}: {e}; niet meegenomen")
+                    continue
                 cats = per_categorie(rijen, dim, pl)
                 controleer_categorieen(waar, cats, som, dim)
                 cat_jaar[soort] = cats
@@ -1679,10 +1713,25 @@ def main() -> int:
             zonder = [j for j in keuze[code]["jaren"] if j not in inwoners_per_code[code]]
             if zonder and zonder != [j for j in zonder if j > max(inwoners_per_code[code], default=0)]:
                 let_op(f"{keuze[code]['naam']}: geen inwonertal voor {zonder} terwijl de reeks doorloopt")
+        # Nu de inwonertallen er zijn: ook een positieve maar half gevulde levering
+        # eruit. Als begroting van € 300 per inwoner zou ze elke mediaan vertekenen.
+        for code in keuze:
+            for jaar, per_jaar in resultaat[code].items():
+                bekend = inwoners_per_code[code]
+                inw = bekend.get(jaar) or (bekend[max(bekend)] if bekend else None)
+                for soort in list(per_jaar):
+                    lasten = sum(d["l"] for d in per_jaar[soort]["taakvelden"].values())
+                    if half_gevuld(lasten, inw):
+                        del per_jaar[soort]
+                        resultaat_cat[code][jaar].pop(soort, None)
+                        reden = f"totale lasten zijn {lasten} (× €1.000) op {inw} inwoners: half geleverd in de bron"
+                        ontbrekend[code].append({"jaar": jaar, "verslagsoort": soort, "reden": reden})
+                        let_op(f"{keuze[code]['naam']} {soort} {jaar}: {reden}; niet meegenomen")
         print("Schrijven…")
         # Een deelrun (--jaren) vult aan; hij vervangt alleen de jaren die hij
         # zelf heeft opgehaald. Met --vervang gaat de oude uitvoer eraan.
-        oude_index = None if args.vervang else lees_bestaand(UITVOER / "index.json")
+        index_pad = LANDELIJK if args.alles else UITVOER / "index.json"
+        oude_index = None if args.vervang else lees_bestaand(index_pad)
         if args.vervang:
             print("  --vervang: eerdere jaren worden niet bewaard")
         elif oude_index and set(jaren) != set(oude_index.get("selectie", {}).get("jaren") or jaren):
@@ -1693,10 +1742,12 @@ def main() -> int:
         for code, info in keuze.items():
             oud_gem = None if args.vervang else lees_bestaand(UITVOER / "gemeente" / f"{code}.json")
             schrijf(UITVOER / "gemeente" / f"{code}.json",
-                    bouw_gemeente(code, info, resultaat[code], tabellen, ontbrekend[code], oud_gem))
+                    bouw_gemeente(code, info, resultaat[code], tabellen, ontbrekend[code], oud_gem),
+                    compact=True)
             oud_cat = None if args.vervang else lees_bestaand(UITVOER / "categorie" / f"{code}.json")
             schrijf(UITVOER / "categorie" / f"{code}.json",
-                    bouw_categorie(code, info, resultaat_cat[code], dims, tabellen, oud_cat))
+                    bouw_categorie(code, info, resultaat_cat[code], dims, tabellen, oud_cat),
+                    compact=True)
         if alleen is not None:
             # Een --alleen-run voegt toe aan de bestaande selectie; de
             # provincies van de volle run blijven in de index staan.
@@ -1705,8 +1756,8 @@ def main() -> int:
             extra = zonder_dubbel(list(vorige_sel.get("extra") or []) + extra)
         index = bouw_index(keuze, jaren, provincies, extra, inwoners_per_code, oude_index)
         voeg_stedelijkheid_toe(index, args.ververs)
-        schrijf(UITVOER / "index.json", index)
-        print(f"  ✓ {UITVOER}/taakvelden.json, index.json, {len(keuze)} gemeentebestanden "
+        schrijf(index_pad, index, compact=args.alles)
+        print(f"  ✓ {UITVOER}/taakvelden.json, {index_pad.relative_to(WORTEL)}, {len(keuze)} gemeentebestanden "
               f"en {len(keuze)} categoriebestanden")
         ontbrekende = sum(len(v) for v in ontbrekend.values())
         if ontbrekende:

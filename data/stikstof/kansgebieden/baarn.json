@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-11-29",
+    "gegenereerd_op": "2026-12-22",
     "gemeente": "Baarn",
     "bron": "Eigen analyse op de UPLG-kaarten van de provincie Utrecht en de BRP-gewaspercelen (RVO, via PDOK)",
     "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Baarn, Amersfoort, Bunschoten, De Bilt, Eemnes, Hilversum, Laren, Soest, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",

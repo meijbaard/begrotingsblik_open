@@ -1969,6 +1969,1896 @@
     "url": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/attachment/840c653c-18bb-4c47-b693-b1605857cb2f",
     "datum": "2026-07-01"
    }
+  },
+  {
+   "peildatum": "2026-12-01",
+   "periode": {
+    "label": "2026-II",
+    "maanden": [
+     "2026-07",
+     "2026-08",
+     "2026-09",
+     "2026-10",
+     "2026-11"
+    ]
+   },
+   "provincies": {
+    "Utrecht": {
+     "vorige": {
+      "stand_begin": 735,
+      "taakstelling": 1171,
+      "realisatie": 1269
+     },
+     "stand_begin": 634,
+     "taakstelling": 1272,
+     "correcties": 0,
+     "taakstelling_incl": 1906,
+     "realisatie_maand": {
+      "2026-07": 254,
+      "2026-08": 156,
+      "2026-09": 158,
+      "2026-10": 140,
+      "2026-11": 182
+     },
+     "realisatie_tot_peildatum": 890,
+     "saldo": -1016,
+     "achterstand": 1033,
+     "voorsprong": 17
+    },
+    "Zuid-Holland": {
+     "vorige": {
+      "stand_begin": 1558,
+      "taakstelling": 3210,
+      "realisatie": 3297
+     },
+     "stand_begin": 1474,
+     "taakstelling": 3492,
+     "correcties": 0,
+     "taakstelling_incl": 4966,
+     "realisatie_maand": {
+      "2026-07": 637,
+      "2026-08": 611,
+      "2026-09": 528,
+      "2026-10": 454,
+      "2026-11": 567
+     },
+     "realisatie_tot_peildatum": 2797,
+     "saldo": -2169,
+     "achterstand": 2197,
+     "voorsprong": 28
+    }
+   },
+   "gemeenten": {
+    "alblasserdam": {
+     "naam": "Alblasserdam",
+     "vorige": {
+      "stand_begin": 13,
+      "taakstelling": 17,
+      "realisatie": 16
+     },
+     "stand_begin": 14,
+     "taakstelling": 18,
+     "correcties": 0,
+     "taakstelling_incl": 32,
+     "realisatie_maand": {
+      "2026-07": 4,
+      "2026-08": 8,
+      "2026-09": 7,
+      "2026-10": 1,
+      "2026-11": 7
+     },
+     "realisatie_tot_peildatum": 27,
+     "saldo": -5,
+     "achterstand": 5,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "albrandswaard": {
+     "naam": "Albrandswaard",
+     "vorige": {
+      "stand_begin": 35,
+      "taakstelling": 22,
+      "realisatie": 24
+     },
+     "stand_begin": 36,
+     "taakstelling": 24,
+     "correcties": 0,
+     "taakstelling_incl": 60,
+     "realisatie_maand": {
+      "2026-07": 7,
+      "2026-08": 1,
+      "2026-09": 0,
+      "2026-10": 10,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 24,
+     "saldo": -36,
+     "achterstand": 36,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "alphen-aan-den-rijn": {
+     "naam": "Alphen a/d Rijn",
+     "vorige": {
+      "stand_begin": 33,
+      "taakstelling": 96,
+      "realisatie": 132
+     },
+     "stand_begin": -3,
+     "taakstelling": 105,
+     "correcties": 0,
+     "taakstelling_incl": 102,
+     "realisatie_maand": {
+      "2026-07": 26,
+      "2026-08": 21,
+      "2026-09": 15,
+      "2026-10": 15,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 83,
+     "saldo": -19,
+     "achterstand": 19,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "amersfoort": {
+     "naam": "Amersfoort",
+     "vorige": {
+      "stand_begin": 229,
+      "taakstelling": 136,
+      "realisatie": 143
+     },
+     "stand_begin": 222,
+     "taakstelling": 148,
+     "correcties": 0,
+     "taakstelling_incl": 370,
+     "realisatie_maand": {
+      "2026-07": 62,
+      "2026-08": 21,
+      "2026-09": 28,
+      "2026-10": 18,
+      "2026-11": 33
+     },
+     "realisatie_tot_peildatum": 162,
+     "saldo": -208,
+     "achterstand": 208,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "baarn": {
+     "naam": "Baarn",
+     "vorige": {
+      "stand_begin": 0,
+      "taakstelling": 21,
+      "realisatie": 23
+     },
+     "stand_begin": -2,
+     "taakstelling": 23,
+     "correcties": 0,
+     "taakstelling_incl": 21,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 0,
+      "2026-09": 2,
+      "2026-10": 0,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 9,
+     "saldo": -12,
+     "achterstand": 12,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "barendrecht": {
+     "naam": "Barendrecht",
+     "vorige": {
+      "stand_begin": 32,
+      "taakstelling": 40,
+      "realisatie": 62
+     },
+     "stand_begin": 10,
+     "taakstelling": 44,
+     "correcties": 0,
+     "taakstelling_incl": 54,
+     "realisatie_maand": {
+      "2026-07": 6,
+      "2026-08": 11,
+      "2026-09": 4,
+      "2026-10": 4,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 30,
+     "saldo": -24,
+     "achterstand": 24,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "bodegraven-reewijk": {
+     "naam": "Bodegraven-Reewijk",
+     "vorige": {
+      "stand_begin": -1,
+      "taakstelling": 31,
+      "realisatie": 16
+     },
+     "stand_begin": 14,
+     "taakstelling": 34,
+     "correcties": 0,
+     "taakstelling_incl": 48,
+     "realisatie_maand": {
+      "2026-07": 12,
+      "2026-08": 0,
+      "2026-09": 1,
+      "2026-10": 5,
+      "2026-11": 7
+     },
+     "realisatie_tot_peildatum": 25,
+     "saldo": -23,
+     "achterstand": 23,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "bunnik": {
+     "naam": "Bunnik",
+     "vorige": {
+      "stand_begin": 4,
+      "taakstelling": 14,
+      "realisatie": 13
+     },
+     "stand_begin": 5,
+     "taakstelling": 15,
+     "correcties": 0,
+     "taakstelling_incl": 20,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 10,
+      "2026-10": 4,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 14,
+     "saldo": -6,
+     "achterstand": 6,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "bunschoten": {
+     "naam": "Bunschoten",
+     "vorige": {
+      "stand_begin": 12,
+      "taakstelling": 19,
+      "realisatie": 20
+     },
+     "stand_begin": 11,
+     "taakstelling": 20,
+     "correcties": 0,
+     "taakstelling_incl": 31,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 3,
+      "2026-09": 11,
+      "2026-10": 0,
+      "2026-11": 1
+     },
+     "realisatie_tot_peildatum": 15,
+     "saldo": -16,
+     "achterstand": 16,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "capelle-aan-den-ijssel": {
+     "naam": "Capelle a/d IJssel",
+     "vorige": {
+      "stand_begin": -2,
+      "taakstelling": 57,
+      "realisatie": 29
+     },
+     "stand_begin": 26,
+     "taakstelling": 62,
+     "correcties": 0,
+     "taakstelling_incl": 88,
+     "realisatie_maand": {
+      "2026-07": 10,
+      "2026-08": 5,
+      "2026-09": 9,
+      "2026-10": 1,
+      "2026-11": 10
+     },
+     "realisatie_tot_peildatum": 35,
+     "saldo": -53,
+     "achterstand": 53,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "de-bilt": {
+     "naam": "De Bilt",
+     "vorige": {
+      "stand_begin": 0,
+      "taakstelling": 36,
+      "realisatie": 22
+     },
+     "stand_begin": 14,
+     "taakstelling": 40,
+     "correcties": 0,
+     "taakstelling_incl": 54,
+     "realisatie_maand": {
+      "2026-07": 8,
+      "2026-08": 5,
+      "2026-09": 9,
+      "2026-10": 4,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 31,
+     "saldo": -23,
+     "achterstand": 23,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "de-ronde-venen": {
+     "naam": "De Ronde Venen",
+     "vorige": {
+      "stand_begin": -18,
+      "taakstelling": 38,
+      "realisatie": 43
+     },
+     "stand_begin": -23,
+     "taakstelling": 41,
+     "correcties": 0,
+     "taakstelling_incl": 18,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 2,
+      "2026-09": 1,
+      "2026-10": 3,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 12,
+     "saldo": -6,
+     "achterstand": 6,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "delft": {
+     "naam": "Delft",
+     "vorige": {
+      "stand_begin": 24,
+      "taakstelling": 92,
+      "realisatie": 86
+     },
+     "stand_begin": 30,
+     "taakstelling": 100,
+     "correcties": 0,
+     "taakstelling_incl": 130,
+     "realisatie_maand": {
+      "2026-07": 23,
+      "2026-08": 8,
+      "2026-09": 24,
+      "2026-10": 25,
+      "2026-11": 1
+     },
+     "realisatie_tot_peildatum": 81,
+     "saldo": -49,
+     "achterstand": 49,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "dordrecht": {
+     "naam": "Dordrecht",
+     "vorige": {
+      "stand_begin": 99,
+      "taakstelling": 102,
+      "realisatie": 151
+     },
+     "stand_begin": 50,
+     "taakstelling": 111,
+     "correcties": 0,
+     "taakstelling_incl": 161,
+     "realisatie_maand": {
+      "2026-07": 28,
+      "2026-08": 10,
+      "2026-09": 14,
+      "2026-10": 13,
+      "2026-11": 20
+     },
+     "realisatie_tot_peildatum": 85,
+     "saldo": -76,
+     "achterstand": 76,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "eemnes": {
+     "naam": "Eemnes",
+     "vorige": {
+      "stand_begin": 0,
+      "taakstelling": 8,
+      "realisatie": 11
+     },
+     "stand_begin": -3,
+     "taakstelling": 9,
+     "correcties": 0,
+     "taakstelling_incl": 6,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 3,
+      "2026-10": 1,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 4,
+     "saldo": -2,
+     "achterstand": 2,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "goeree-overflakkee": {
+     "naam": "Goeree-Overflakkee",
+     "vorige": {
+      "stand_begin": -17,
+      "taakstelling": 43,
+      "realisatie": 34
+     },
+     "stand_begin": -8,
+     "taakstelling": 47,
+     "correcties": 0,
+     "taakstelling_incl": 39,
+     "realisatie_maand": {
+      "2026-07": 15,
+      "2026-08": 4,
+      "2026-09": 8,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 27,
+     "saldo": -12,
+     "achterstand": 12,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "gorinchem": {
+     "naam": "Gorinchem",
+     "vorige": {
+      "stand_begin": -2,
+      "taakstelling": 32,
+      "realisatie": 33
+     },
+     "stand_begin": -3,
+     "taakstelling": 35,
+     "correcties": 0,
+     "taakstelling_incl": 32,
+     "realisatie_maand": {
+      "2026-07": 6,
+      "2026-08": 2,
+      "2026-09": 2,
+      "2026-10": 4,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 20,
+     "saldo": -12,
+     "achterstand": 12,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "gouda": {
+     "naam": "Gouda",
+     "vorige": {
+      "stand_begin": 45,
+      "taakstelling": 64,
+      "realisatie": 76
+     },
+     "stand_begin": 33,
+     "taakstelling": 69,
+     "correcties": 0,
+     "taakstelling_incl": 102,
+     "realisatie_maand": {
+      "2026-07": 21,
+      "2026-08": 29,
+      "2026-09": 19,
+      "2026-10": 11,
+      "2026-11": 10
+     },
+     "realisatie_tot_peildatum": 90,
+     "saldo": -12,
+     "achterstand": 12,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "hardinxveld-giessendam": {
+     "naam": "Hardinxveld-Giessendam",
+     "vorige": {
+      "stand_begin": -11,
+      "taakstelling": 16,
+      "realisatie": 21
+     },
+     "stand_begin": -16,
+     "taakstelling": 17,
+     "correcties": 0,
+     "taakstelling_incl": 1,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 1,
+      "2026-09": 0,
+      "2026-10": 5,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 11,
+     "saldo": 10,
+     "achterstand": 0,
+     "voorsprong": 10,
+     "provincie": "Zuid-Holland"
+    },
+    "hendrik-ido-ambacht": {
+     "naam": "Hendrik-Ido-Ambacht",
+     "vorige": {
+      "stand_begin": 13,
+      "taakstelling": 27,
+      "realisatie": 35
+     },
+     "stand_begin": 5,
+     "taakstelling": 30,
+     "correcties": 0,
+     "taakstelling_incl": 35,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 1,
+      "2026-09": 3,
+      "2026-10": 1,
+      "2026-11": 10
+     },
+     "realisatie_tot_peildatum": 15,
+     "saldo": -20,
+     "achterstand": 20,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "hillegom": {
+     "naam": "Hillegom",
+     "vorige": {
+      "stand_begin": 6,
+      "taakstelling": 19,
+      "realisatie": 16
+     },
+     "stand_begin": 9,
+     "taakstelling": 21,
+     "correcties": 0,
+     "taakstelling_incl": 30,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 0,
+      "2026-09": 1,
+      "2026-10": 0,
+      "2026-11": 3
+     },
+     "realisatie_tot_peildatum": 5,
+     "saldo": -25,
+     "achterstand": 25,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "hoeksche-waard": {
+     "naam": "Hoeksche Waard",
+     "vorige": {
+      "stand_begin": 118,
+      "taakstelling": 75,
+      "realisatie": 166
+     },
+     "stand_begin": 27,
+     "taakstelling": 82,
+     "correcties": 0,
+     "taakstelling_incl": 109,
+     "realisatie_maand": {
+      "2026-07": 12,
+      "2026-08": 9,
+      "2026-09": 2,
+      "2026-10": 14,
+      "2026-11": 7
+     },
+     "realisatie_tot_peildatum": 44,
+     "saldo": -65,
+     "achterstand": 65,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "houten": {
+     "naam": "Houten",
+     "vorige": {
+      "stand_begin": 34,
+      "taakstelling": 42,
+      "realisatie": 36
+     },
+     "stand_begin": 40,
+     "taakstelling": 46,
+     "correcties": 0,
+     "taakstelling_incl": 86,
+     "realisatie_maand": {
+      "2026-07": 7,
+      "2026-08": 8,
+      "2026-09": 15,
+      "2026-10": 3,
+      "2026-11": 13
+     },
+     "realisatie_tot_peildatum": 46,
+     "saldo": -40,
+     "achterstand": 40,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "ijsselstein": {
+     "naam": "IJsselstein",
+     "vorige": {
+      "stand_begin": 1,
+      "taakstelling": 28,
+      "realisatie": 19
+     },
+     "stand_begin": 10,
+     "taakstelling": 30,
+     "correcties": 0,
+     "taakstelling_incl": 40,
+     "realisatie_maand": {
+      "2026-07": 8,
+      "2026-08": 2,
+      "2026-09": 0,
+      "2026-10": 6,
+      "2026-11": 8
+     },
+     "realisatie_tot_peildatum": 24,
+     "saldo": -16,
+     "achterstand": 16,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "kaag-en-braassem": {
+     "naam": "Kaag en Braassem",
+     "vorige": {
+      "stand_begin": 33,
+      "taakstelling": 24,
+      "realisatie": 27
+     },
+     "stand_begin": 30,
+     "taakstelling": 26,
+     "correcties": 0,
+     "taakstelling_incl": 56,
+     "realisatie_maand": {
+      "2026-07": 30,
+      "2026-08": 17,
+      "2026-09": 6,
+      "2026-10": 3,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 56,
+     "saldo": 0,
+     "achterstand": 0,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "katwijk": {
+     "naam": "Katwijk",
+     "vorige": {
+      "stand_begin": 28,
+      "taakstelling": 56,
+      "realisatie": 48
+     },
+     "stand_begin": 36,
+     "taakstelling": 61,
+     "correcties": 0,
+     "taakstelling_incl": 97,
+     "realisatie_maand": {
+      "2026-07": 6,
+      "2026-08": 11,
+      "2026-09": 0,
+      "2026-10": 2,
+      "2026-11": 28
+     },
+     "realisatie_tot_peildatum": 47,
+     "saldo": -50,
+     "achterstand": 50,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "krimpen-aan-den-ijssel": {
+     "naam": "Krimpen a/d IJssel",
+     "vorige": {
+      "stand_begin": 37,
+      "taakstelling": 25,
+      "realisatie": 13
+     },
+     "stand_begin": 49,
+     "taakstelling": 27,
+     "correcties": 0,
+     "taakstelling_incl": 76,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 4,
+      "2026-09": 6,
+      "2026-10": 5,
+      "2026-11": 12
+     },
+     "realisatie_tot_peildatum": 27,
+     "saldo": -49,
+     "achterstand": 49,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "krimpenerwaard": {
+     "naam": "Krimpenerwaard",
+     "vorige": {
+      "stand_begin": 46,
+      "taakstelling": 48,
+      "realisatie": 45
+     },
+     "stand_begin": 49,
+     "taakstelling": 52,
+     "correcties": 0,
+     "taakstelling_incl": 101,
+     "realisatie_maand": {
+      "2026-07": 12,
+      "2026-08": 6,
+      "2026-09": 5,
+      "2026-10": 6,
+      "2026-11": 12
+     },
+     "realisatie_tot_peildatum": 41,
+     "saldo": -60,
+     "achterstand": 60,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "lansingerland": {
+     "naam": "Lansingerland",
+     "vorige": {
+      "stand_begin": 102,
+      "taakstelling": 55,
+      "realisatie": 31
+     },
+     "stand_begin": 126,
+     "taakstelling": 60,
+     "correcties": 0,
+     "taakstelling_incl": 186,
+     "realisatie_maand": {
+      "2026-07": 6,
+      "2026-08": 6,
+      "2026-09": 7,
+      "2026-10": 14,
+      "2026-11": 13
+     },
+     "realisatie_tot_peildatum": 46,
+     "saldo": -140,
+     "achterstand": 140,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "leiden": {
+     "naam": "Leiden",
+     "vorige": {
+      "stand_begin": 1,
+      "taakstelling": 109,
+      "realisatie": 102
+     },
+     "stand_begin": 8,
+     "taakstelling": 118,
+     "correcties": 0,
+     "taakstelling_incl": 126,
+     "realisatie_maand": {
+      "2026-07": 24,
+      "2026-08": 42,
+      "2026-09": 12,
+      "2026-10": 7,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 85,
+     "saldo": -41,
+     "achterstand": 41,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "leiderdorp": {
+     "naam": "Leiderdorp",
+     "vorige": {
+      "stand_begin": 6,
+      "taakstelling": 23,
+      "realisatie": 29
+     },
+     "stand_begin": 0,
+     "taakstelling": 25,
+     "correcties": 0,
+     "taakstelling_incl": 25,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 4,
+      "2026-09": 4,
+      "2026-10": 2,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 11,
+     "saldo": -14,
+     "achterstand": 14,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "leidschendam-voorburg": {
+     "naam": "Leidschendam-Voorburg",
+     "vorige": {
+      "stand_begin": 182,
+      "taakstelling": 65,
+      "realisatie": 57
+     },
+     "stand_begin": 190,
+     "taakstelling": 71,
+     "correcties": 0,
+     "taakstelling_incl": 261,
+     "realisatie_maand": {
+      "2026-07": 11,
+      "2026-08": 10,
+      "2026-09": 33,
+      "2026-10": 59,
+      "2026-11": 76
+     },
+     "realisatie_tot_peildatum": 189,
+     "saldo": -72,
+     "achterstand": 72,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "leusden": {
+     "naam": "Leusden",
+     "vorige": {
+      "stand_begin": -2,
+      "taakstelling": 27,
+      "realisatie": 23
+     },
+     "stand_begin": 2,
+     "taakstelling": 29,
+     "correcties": 0,
+     "taakstelling_incl": 31,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 7,
+      "2026-09": 6,
+      "2026-10": 0,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 19,
+     "saldo": -12,
+     "achterstand": 12,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "lisse": {
+     "naam": "Lisse",
+     "vorige": {
+      "stand_begin": 5,
+      "taakstelling": 20,
+      "realisatie": 18
+     },
+     "stand_begin": 7,
+     "taakstelling": 21,
+     "correcties": 0,
+     "taakstelling_incl": 28,
+     "realisatie_maand": {
+      "2026-07": 5,
+      "2026-08": 2,
+      "2026-09": 0,
+      "2026-10": 3,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 10,
+     "saldo": -18,
+     "achterstand": 18,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "lopik": {
+     "naam": "Lopik",
+     "vorige": {
+      "stand_begin": 17,
+      "taakstelling": 12,
+      "realisatie": 17
+     },
+     "stand_begin": 12,
+     "taakstelling": 13,
+     "correcties": 0,
+     "taakstelling_incl": 25,
+     "realisatie_maand": {
+      "2026-07": 4,
+      "2026-08": 1,
+      "2026-09": 0,
+      "2026-10": 5,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 10,
+     "saldo": -15,
+     "achterstand": 15,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "maassluis": {
+     "naam": "Maassluis",
+     "vorige": {
+      "stand_begin": -24,
+      "taakstelling": 30,
+      "realisatie": 22
+     },
+     "stand_begin": -16,
+     "taakstelling": 33,
+     "correcties": 0,
+     "taakstelling_incl": 17,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 5,
+      "2026-09": 2,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 7,
+     "saldo": -10,
+     "achterstand": 10,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "midden-delfland": {
+     "naam": "Midden-Delfland",
+     "vorige": {
+      "stand_begin": 17,
+      "taakstelling": 16,
+      "realisatie": 23
+     },
+     "stand_begin": 10,
+     "taakstelling": 18,
+     "correcties": 0,
+     "taakstelling_incl": 28,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 2,
+      "2026-09": 5,
+      "2026-10": 1,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 9,
+     "saldo": -19,
+     "achterstand": 19,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "molenlanden": {
+     "naam": "Molenlanden",
+     "vorige": {
+      "stand_begin": 45,
+      "taakstelling": 38,
+      "realisatie": 52
+     },
+     "stand_begin": 31,
+     "taakstelling": 41,
+     "correcties": 0,
+     "taakstelling_incl": 72,
+     "realisatie_maand": {
+      "2026-07": 13,
+      "2026-08": 31,
+      "2026-09": 5,
+      "2026-10": 8,
+      "2026-11": 10
+     },
+     "realisatie_tot_peildatum": 67,
+     "saldo": -5,
+     "achterstand": 5,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "montfoort": {
+     "naam": "Montfoort",
+     "vorige": {
+      "stand_begin": 8,
+      "taakstelling": 11,
+      "realisatie": 29
+     },
+     "stand_begin": -10,
+     "taakstelling": 12,
+     "correcties": 0,
+     "taakstelling_incl": 2,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 0,
+     "saldo": -2,
+     "achterstand": 2,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "nieuwegein": {
+     "naam": "Nieuwegein",
+     "vorige": {
+      "stand_begin": 33,
+      "taakstelling": 56,
+      "realisatie": 79
+     },
+     "stand_begin": 10,
+     "taakstelling": 60,
+     "correcties": 0,
+     "taakstelling_incl": 70,
+     "realisatie_maand": {
+      "2026-07": 6,
+      "2026-08": 4,
+      "2026-09": 0,
+      "2026-10": 2,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 12,
+     "saldo": -58,
+     "achterstand": 58,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "nieuwkoop": {
+     "naam": "Nieuwkoop",
+     "vorige": {
+      "stand_begin": 19,
+      "taakstelling": 25,
+      "realisatie": 38
+     },
+     "stand_begin": 6,
+     "taakstelling": 27,
+     "correcties": 0,
+     "taakstelling_incl": 33,
+     "realisatie_maand": {
+      "2026-07": 10,
+      "2026-08": 2,
+      "2026-09": 4,
+      "2026-10": 3,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 19,
+     "saldo": -14,
+     "achterstand": 14,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "nissewaard": {
+     "naam": "Nissewaard",
+     "vorige": {
+      "stand_begin": -9,
+      "taakstelling": 73,
+      "realisatie": 60
+     },
+     "stand_begin": 4,
+     "taakstelling": 80,
+     "correcties": 0,
+     "taakstelling_incl": 84,
+     "realisatie_maand": {
+      "2026-07": 7,
+      "2026-08": 18,
+      "2026-09": 27,
+      "2026-10": 2,
+      "2026-11": 11
+     },
+     "realisatie_tot_peildatum": 65,
+     "saldo": -19,
+     "achterstand": 19,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "noordwijk": {
+     "naam": "Noordwijk",
+     "vorige": {
+      "stand_begin": 2,
+      "taakstelling": 38,
+      "realisatie": 27
+     },
+     "stand_begin": 13,
+     "taakstelling": 41,
+     "correcties": 0,
+     "taakstelling_incl": 54,
+     "realisatie_maand": {
+      "2026-07": 10,
+      "2026-08": 18,
+      "2026-09": 0,
+      "2026-10": 3,
+      "2026-11": 16
+     },
+     "realisatie_tot_peildatum": 47,
+     "saldo": -7,
+     "achterstand": 7,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "oegstgeest": {
+     "naam": "Oegstgeest",
+     "vorige": {
+      "stand_begin": 17,
+      "taakstelling": 22,
+      "realisatie": 16
+     },
+     "stand_begin": 23,
+     "taakstelling": 24,
+     "correcties": 0,
+     "taakstelling_incl": 47,
+     "realisatie_maand": {
+      "2026-07": 12,
+      "2026-08": 3,
+      "2026-09": 17,
+      "2026-10": 6,
+      "2026-11": 1
+     },
+     "realisatie_tot_peildatum": 39,
+     "saldo": -8,
+     "achterstand": 8,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "oudewater": {
+     "naam": "Oudewater",
+     "vorige": {
+      "stand_begin": 4,
+      "taakstelling": 9,
+      "realisatie": 11
+     },
+     "stand_begin": 2,
+     "taakstelling": 9,
+     "correcties": 0,
+     "taakstelling_incl": 11,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 4
+     },
+     "realisatie_tot_peildatum": 4,
+     "saldo": -7,
+     "achterstand": 7,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "papendrecht": {
+     "naam": "Papendrecht",
+     "vorige": {
+      "stand_begin": 50,
+      "taakstelling": 27,
+      "realisatie": 51
+     },
+     "stand_begin": 26,
+     "taakstelling": 29,
+     "correcties": 0,
+     "taakstelling_incl": 55,
+     "realisatie_maand": {
+      "2026-07": 13,
+      "2026-08": 10,
+      "2026-09": 5,
+      "2026-10": 1,
+      "2026-11": 1
+     },
+     "realisatie_tot_peildatum": 30,
+     "saldo": -25,
+     "achterstand": 25,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "pijnacker-nootdorp": {
+     "naam": "Pijnacker-Nootdorp",
+     "vorige": {
+      "stand_begin": 65,
+      "taakstelling": 48,
+      "realisatie": 37
+     },
+     "stand_begin": 76,
+     "taakstelling": 53,
+     "correcties": 0,
+     "taakstelling_incl": 129,
+     "realisatie_maand": {
+      "2026-07": 11,
+      "2026-08": 12,
+      "2026-09": 8,
+      "2026-10": 2,
+      "2026-11": 14
+     },
+     "realisatie_tot_peildatum": 47,
+     "saldo": -82,
+     "achterstand": 82,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "renswoude": {
+     "naam": "Renswoude",
+     "vorige": {
+      "stand_begin": 6,
+      "taakstelling": 5,
+      "realisatie": 5
+     },
+     "stand_begin": 6,
+     "taakstelling": 5,
+     "correcties": 0,
+     "taakstelling_incl": 11,
+     "realisatie_maand": {
+      "2026-07": 7,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 7,
+     "saldo": -4,
+     "achterstand": 4,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "rhenen": {
+     "naam": "Rhenen",
+     "vorige": {
+      "stand_begin": 0,
+      "taakstelling": 17,
+      "realisatie": 8
+     },
+     "stand_begin": 9,
+     "taakstelling": 18,
+     "correcties": 0,
+     "taakstelling_incl": 27,
+     "realisatie_maand": {
+      "2026-07": 23,
+      "2026-08": 2,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 4
+     },
+     "realisatie_tot_peildatum": 29,
+     "saldo": 2,
+     "achterstand": 0,
+     "voorsprong": 2,
+     "provincie": "Utrecht"
+    },
+    "ridderkerk": {
+     "naam": "Ridderkerk",
+     "vorige": {
+      "stand_begin": -18,
+      "taakstelling": 40,
+      "realisatie": 41
+     },
+     "stand_begin": -19,
+     "taakstelling": 43,
+     "correcties": 0,
+     "taakstelling_incl": 24,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 5,
+      "2026-09": 3,
+      "2026-10": 2,
+      "2026-11": 10
+     },
+     "realisatie_tot_peildatum": 21,
+     "saldo": -3,
+     "achterstand": 3,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "rijswijk": {
+     "naam": "Rijswijk",
+     "vorige": {
+      "stand_begin": -31,
+      "taakstelling": 50,
+      "realisatie": 11
+     },
+     "stand_begin": 8,
+     "taakstelling": 55,
+     "correcties": 0,
+     "taakstelling_incl": 63,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 18,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 25,
+     "saldo": -38,
+     "achterstand": 38,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "rotterdam": {
+     "naam": "Rotterdam",
+     "vorige": {
+      "stand_begin": 0,
+      "taakstelling": 559,
+      "realisatie": 473
+     },
+     "stand_begin": 86,
+     "taakstelling": 608,
+     "correcties": 0,
+     "taakstelling_incl": 694,
+     "realisatie_maand": {
+      "2026-07": 64,
+      "2026-08": 71,
+      "2026-09": 59,
+      "2026-10": 30,
+      "2026-11": 56
+     },
+     "realisatie_tot_peildatum": 280,
+     "saldo": -414,
+     "achterstand": 414,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "s-gravenhage": {
+     "naam": "'s Gravenhage",
+     "vorige": {
+      "stand_begin": 213,
+      "taakstelling": 473,
+      "realisatie": 629
+     },
+     "stand_begin": 57,
+     "taakstelling": 514,
+     "correcties": 0,
+     "taakstelling_incl": 571,
+     "realisatie_maand": {
+      "2026-07": 132,
+      "2026-08": 93,
+      "2026-09": 80,
+      "2026-10": 73,
+      "2026-11": 61
+     },
+     "realisatie_tot_peildatum": 439,
+     "saldo": -132,
+     "achterstand": 132,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "schiedam": {
+     "naam": "Schiedam",
+     "vorige": {
+      "stand_begin": 105,
+      "taakstelling": 68,
+      "realisatie": 44
+     },
+     "stand_begin": 129,
+     "taakstelling": 74,
+     "correcties": 0,
+     "taakstelling_incl": 203,
+     "realisatie_maand": {
+      "2026-07": 3,
+      "2026-08": 28,
+      "2026-09": 13,
+      "2026-10": 13,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 63,
+     "saldo": -140,
+     "achterstand": 140,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "sliedrecht": {
+     "naam": "Sliedrecht",
+     "vorige": {
+      "stand_begin": -10,
+      "taakstelling": 22,
+      "realisatie": 20
+     },
+     "stand_begin": -8,
+     "taakstelling": 24,
+     "correcties": 0,
+     "taakstelling_incl": 16,
+     "realisatie_maand": {
+      "2026-07": 5,
+      "2026-08": 4,
+      "2026-09": 1,
+      "2026-10": 0,
+      "2026-11": 2
+     },
+     "realisatie_tot_peildatum": 12,
+     "saldo": -4,
+     "achterstand": 4,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "soest": {
+     "naam": "Soest",
+     "vorige": {
+      "stand_begin": 13,
+      "taakstelling": 40,
+      "realisatie": 46
+     },
+     "stand_begin": 7,
+     "taakstelling": 43,
+     "correcties": 0,
+     "taakstelling_incl": 50,
+     "realisatie_maand": {
+      "2026-07": 2,
+      "2026-08": 1,
+      "2026-09": 3,
+      "2026-10": 13,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 24,
+     "saldo": -26,
+     "achterstand": 26,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "stichtse-vecht": {
+     "naam": "Stichtse Vecht",
+     "vorige": {
+      "stand_begin": 117,
+      "taakstelling": 55,
+      "realisatie": 40
+     },
+     "stand_begin": 132,
+     "taakstelling": 60,
+     "correcties": 0,
+     "taakstelling_incl": 192,
+     "realisatie_maand": {
+      "2026-07": 15,
+      "2026-08": 11,
+      "2026-09": 8,
+      "2026-10": 11,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 50,
+     "saldo": -142,
+     "achterstand": 142,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "teylingen": {
+     "naam": "Teylingen",
+     "vorige": {
+      "stand_begin": 9,
+      "taakstelling": 32,
+      "realisatie": 24
+     },
+     "stand_begin": 17,
+     "taakstelling": 35,
+     "correcties": 0,
+     "taakstelling_incl": 52,
+     "realisatie_maand": {
+      "2026-07": 4,
+      "2026-08": 2,
+      "2026-09": 11,
+      "2026-10": 0,
+      "2026-11": 17
+     },
+     "realisatie_tot_peildatum": 34,
+     "saldo": -18,
+     "achterstand": 18,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "utrecht": {
+     "naam": "Utrecht",
+     "vorige": {
+      "stand_begin": 160,
+      "taakstelling": 313,
+      "realisatie": 321
+     },
+     "stand_begin": 152,
+     "taakstelling": 340,
+     "correcties": 0,
+     "taakstelling_incl": 492,
+     "realisatie_maand": {
+      "2026-07": 53,
+      "2026-08": 44,
+      "2026-09": 28,
+      "2026-10": 52,
+      "2026-11": 36
+     },
+     "realisatie_tot_peildatum": 213,
+     "saldo": -279,
+     "achterstand": 279,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "utrechtse-heuvelrug": {
+     "naam": "Utrechtse Heuvelrug",
+     "vorige": {
+      "stand_begin": 21,
+      "taakstelling": 42,
+      "realisatie": 48
+     },
+     "stand_begin": 12,
+     "taakstelling": 46,
+     "correcties": 0,
+     "taakstelling_incl": 58,
+     "realisatie_maand": {
+      "2026-07": 9,
+      "2026-08": 0,
+      "2026-09": 9,
+      "2026-10": 3,
+      "2026-11": 5
+     },
+     "realisatie_tot_peildatum": 26,
+     "saldo": -32,
+     "achterstand": 32,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "veenendaal": {
+     "naam": "Veenendaal",
+     "vorige": {
+      "stand_begin": -5,
+      "taakstelling": 58,
+      "realisatie": 55
+     },
+     "stand_begin": -2,
+     "taakstelling": 64,
+     "correcties": 0,
+     "taakstelling_incl": 62,
+     "realisatie_maand": {
+      "2026-07": 23,
+      "2026-08": 14,
+      "2026-09": 14,
+      "2026-10": 1,
+      "2026-11": 25
+     },
+     "realisatie_tot_peildatum": 77,
+     "saldo": 15,
+     "achterstand": 0,
+     "voorsprong": 15,
+     "provincie": "Utrecht"
+    },
+    "vijfheerenlanden": {
+     "naam": "Vijfheerenlanden",
+     "vorige": {
+      "stand_begin": 65,
+      "taakstelling": 52,
+      "realisatie": 77
+     },
+     "stand_begin": 40,
+     "taakstelling": 57,
+     "correcties": 0,
+     "taakstelling_incl": 97,
+     "realisatie_maand": {
+      "2026-07": 5,
+      "2026-08": 14,
+      "2026-09": 4,
+      "2026-10": 1,
+      "2026-11": 9
+     },
+     "realisatie_tot_peildatum": 33,
+     "saldo": -64,
+     "achterstand": 64,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "vlaardingen": {
+     "naam": "Vlaardingen",
+     "vorige": {
+      "stand_begin": 27,
+      "taakstelling": 64,
+      "realisatie": 41
+     },
+     "stand_begin": 50,
+     "taakstelling": 70,
+     "correcties": 0,
+     "taakstelling_incl": 120,
+     "realisatie_maand": {
+      "2026-07": 13,
+      "2026-08": 2,
+      "2026-09": 12,
+      "2026-10": 23,
+      "2026-11": 4
+     },
+     "realisatie_tot_peildatum": 54,
+     "saldo": -66,
+     "achterstand": 66,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "voorne-aan-zee": {
+     "naam": "Voorne aan Zee",
+     "vorige": {
+      "stand_begin": 68,
+      "taakstelling": 62,
+      "realisatie": 89
+     },
+     "stand_begin": 41,
+     "taakstelling": 67,
+     "correcties": 0,
+     "taakstelling_incl": 108,
+     "realisatie_maand": {
+      "2026-07": 17,
+      "2026-08": 16,
+      "2026-09": 4,
+      "2026-10": 8,
+      "2026-11": 39
+     },
+     "realisatie_tot_peildatum": 84,
+     "saldo": -24,
+     "achterstand": 24,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "voorschoten": {
+     "naam": "Voorschoten",
+     "vorige": {
+      "stand_begin": -7,
+      "taakstelling": 22,
+      "realisatie": 17
+     },
+     "stand_begin": -2,
+     "taakstelling": 23,
+     "correcties": 0,
+     "taakstelling_incl": 21,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 6,
+      "2026-09": 4,
+      "2026-10": 0,
+      "2026-11": 6
+     },
+     "realisatie_tot_peildatum": 16,
+     "saldo": -5,
+     "achterstand": 5,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "waddinxveen": {
+     "naam": "Waddinxveen",
+     "vorige": {
+      "stand_begin": 7,
+      "taakstelling": 29,
+      "realisatie": 35
+     },
+     "stand_begin": 1,
+     "taakstelling": 32,
+     "correcties": 0,
+     "taakstelling_incl": 33,
+     "realisatie_maand": {
+      "2026-07": 10,
+      "2026-08": 13,
+      "2026-09": 7,
+      "2026-10": 6,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 36,
+     "saldo": 3,
+     "achterstand": 0,
+     "voorsprong": 3,
+     "provincie": "Zuid-Holland"
+    },
+    "wassenaar": {
+     "naam": "Wassenaar",
+     "vorige": {
+      "stand_begin": 21,
+      "taakstelling": 23,
+      "realisatie": 33
+     },
+     "stand_begin": 11,
+     "taakstelling": 25,
+     "correcties": 0,
+     "taakstelling_incl": 36,
+     "realisatie_maand": {
+      "2026-07": 9,
+      "2026-08": 1,
+      "2026-09": 4,
+      "2026-10": 4,
+      "2026-11": 2
+     },
+     "realisatie_tot_peildatum": 20,
+     "saldo": -16,
+     "achterstand": 16,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "westland": {
+     "naam": "Westland",
+     "vorige": {
+      "stand_begin": 42,
+      "taakstelling": 97,
+      "realisatie": 71
+     },
+     "stand_begin": 68,
+     "taakstelling": 106,
+     "correcties": 0,
+     "taakstelling_incl": 174,
+     "realisatie_maand": {
+      "2026-07": 8,
+      "2026-08": 4,
+      "2026-09": 9,
+      "2026-10": 50,
+      "2026-11": 38
+     },
+     "realisatie_tot_peildatum": 109,
+     "saldo": -65,
+     "achterstand": 65,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "wijk-bij-duurstede": {
+     "naam": "Wijk bij Duurstede",
+     "vorige": {
+      "stand_begin": 24,
+      "taakstelling": 20,
+      "realisatie": 34
+     },
+     "stand_begin": 10,
+     "taakstelling": 22,
+     "correcties": 0,
+     "taakstelling_incl": 32,
+     "realisatie_maand": {
+      "2026-07": 1,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 4,
+      "2026-11": 7
+     },
+     "realisatie_tot_peildatum": 12,
+     "saldo": -20,
+     "achterstand": 20,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "woerden": {
+     "naam": "Woerden",
+     "vorige": {
+      "stand_begin": -24,
+      "taakstelling": 45,
+      "realisatie": 41
+     },
+     "stand_begin": -20,
+     "taakstelling": 49,
+     "correcties": 0,
+     "taakstelling_incl": 29,
+     "realisatie_maand": {
+      "2026-07": 4,
+      "2026-08": 11,
+      "2026-09": 4,
+      "2026-10": 8,
+      "2026-11": 2
+     },
+     "realisatie_tot_peildatum": 29,
+     "saldo": 0,
+     "achterstand": 0,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "woudenberg": {
+     "naam": "Woudenberg",
+     "vorige": {
+      "stand_begin": -4,
+      "taakstelling": 12,
+      "realisatie": 18
+     },
+     "stand_begin": -10,
+     "taakstelling": 13,
+     "correcties": 0,
+     "taakstelling_incl": 3,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 0,
+      "2026-09": 3,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 3,
+     "saldo": 0,
+     "achterstand": 0,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "zeist": {
+     "naam": "Zeist",
+     "vorige": {
+      "stand_begin": 40,
+      "taakstelling": 55,
+      "realisatie": 87
+     },
+     "stand_begin": 8,
+     "taakstelling": 60,
+     "correcties": 0,
+     "taakstelling_incl": 68,
+     "realisatie_maand": {
+      "2026-07": 15,
+      "2026-08": 6,
+      "2026-09": 0,
+      "2026-10": 1,
+      "2026-11": 3
+     },
+     "realisatie_tot_peildatum": 25,
+     "saldo": -43,
+     "achterstand": 43,
+     "voorsprong": 0,
+     "provincie": "Utrecht"
+    },
+    "zoetermeer": {
+     "naam": "Zoetermeer",
+     "vorige": {
+      "stand_begin": 43,
+      "taakstelling": 108,
+      "realisatie": 74
+     },
+     "stand_begin": 77,
+     "taakstelling": 117,
+     "correcties": 0,
+     "taakstelling_incl": 194,
+     "realisatie_maand": {
+      "2026-07": 0,
+      "2026-08": 15,
+      "2026-09": 21,
+      "2026-10": 1,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 37,
+     "saldo": -157,
+     "achterstand": 157,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "zoeterwoude": {
+     "naam": "Zoeterwoude",
+     "vorige": {
+      "stand_begin": 7,
+      "taakstelling": 8,
+      "realisatie": 15
+     },
+     "stand_begin": 0,
+     "taakstelling": 9,
+     "correcties": 0,
+     "taakstelling_incl": 9,
+     "realisatie_maand": {
+      "2026-07": 2,
+      "2026-08": 0,
+      "2026-09": 0,
+      "2026-10": 0,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 2,
+     "saldo": -7,
+     "achterstand": 7,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "zuidplas": {
+     "naam": "Zuidplas",
+     "vorige": {
+      "stand_begin": 34,
+      "taakstelling": 41,
+      "realisatie": 40
+     },
+     "stand_begin": 35,
+     "taakstelling": 44,
+     "correcties": 0,
+     "taakstelling_incl": 79,
+     "realisatie_maand": {
+      "2026-07": 16,
+      "2026-08": 0,
+      "2026-09": 13,
+      "2026-10": 6,
+      "2026-11": 0
+     },
+     "realisatie_tot_peildatum": 35,
+     "saldo": -44,
+     "achterstand": 44,
+     "voorsprong": 0,
+     "provincie": "Zuid-Holland"
+    },
+    "zwijndrecht": {
+     "naam": "Zwijndrecht",
+     "vorige": {
+      "stand_begin": 41,
+      "taakstelling": 37,
+      "realisatie": 47
+     },
+     "stand_begin": 31,
+     "taakstelling": 40,
+     "correcties": 0,
+     "taakstelling_incl": 71,
+     "realisatie_maand": {
+      "2026-07": 9,
+      "2026-08": 20,
+      "2026-09": 32,
+      "2026-10": 2,
+      "2026-11": 23
+     },
+     "realisatie_tot_peildatum": 86,
+     "saldo": 15,
+     "achterstand": 0,
+     "voorsprong": 15,
+     "provincie": "Zuid-Holland"
+    }
+   },
+   "publicatie": {
+    "titel": "Overzicht huisvesting vergunninghouders, peildatum 1 december 2026",
+    "url": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/attachment/1a586956-ddc9-4374-938f-facf6e6e1f52",
+    "datum": "2026-12-01"
+   }
   }
  ],
  "landelijk": [
@@ -1992,9 +3882,9 @@
   }
  ],
  "metadata": {
-  "gegenereerd_op": "2026-12-01",
+  "gegenereerd_op": "2026-12-22",
   "bron": "Overzicht huisvesting vergunninghouders (ministerie van BZK), provincies Utrecht en Zuid-Holland",
-  "herkomst": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/attachment/840c653c-18bb-4c47-b693-b1605857cb2f",
+  "herkomst": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/attachment/1a586956-ddc9-4374-938f-facf6e6e1f52",
   "toelichting": "Maandcijfers van BZK, gefixeerd op de eerste dag van de maand. De taakstelling is een halfjaarsopgave, verdeeld naar inwonertal; de realisatie telt personen die in die periode zijn gehuisvest.",
   "let_op": "Deze cijfers gaan over vergunninghouders die een woning krijgen. Niet optellen bij de opvangplaatsen uit de Spreidingswet of bij de Oekraïense ontheemden: dat zijn andere mensen onder andere regels, en verrekenen levert een getal op dat niet bestaat.",
   "velden": {
@@ -2003,7 +3893,7 @@
     "duiding": {
      "wat": "Het aantal vergunninghouders dat de gemeente in dit halfjaar moet huisvesten.",
      "hoe": "Geteld door het COA en gerapporteerd door BZK; gefixeerde stand op de eerste dag van de maand.",
-     "peildatum": "2026-07-01",
+     "peildatum": "2026-12-01",
      "bron": "bzk_huisvesting",
      "eenheid": "personen",
      "let_op": "Dit is een opgave voor woningen, geen opvangplekken."
@@ -2014,7 +3904,7 @@
     "duiding": {
      "wat": "Bijstellingen van de taakstelling door BZK, bijvoorbeeld na een herberekening of een gemeentelijke herindeling.",
      "hoe": "Geteld door het COA en gerapporteerd door BZK; gefixeerde stand op de eerste dag van de maand.",
-     "peildatum": "2026-07-01",
+     "peildatum": "2026-12-01",
      "bron": "bzk_huisvesting",
      "eenheid": "personen"
     }
@@ -2024,7 +3914,7 @@
     "duiding": {
      "wat": "De opgave van dit halfjaar plus het tekort of overschot waarmee de gemeente het halfjaar begon.",
      "hoe": "Geteld door het COA en gerapporteerd door BZK; gefixeerde stand op de eerste dag van de maand.",
-     "peildatum": "2026-07-01",
+     "peildatum": "2026-12-01",
      "bron": "bzk_huisvesting",
      "eenheid": "personen",
      "let_op": "Een negatieve waarde betekent dat de voorsprong groter is dan de nieuwe opgave; de gemeente hoeft dit halfjaar dan niets te doen."
@@ -2035,7 +3925,7 @@
     "duiding": {
      "wat": "Het aantal vergunninghouders dat sinds het begin van het halfjaar in deze gemeente is gehuisvest.",
      "hoe": "Geteld door het COA en gerapporteerd door BZK; gefixeerde stand op de eerste dag van de maand.",
-     "peildatum": "2026-07-01",
+     "peildatum": "2026-12-01",
      "bron": "bzk_huisvesting",
      "eenheid": "personen"
     }
@@ -2045,7 +3935,7 @@
     "duiding": {
      "wat": "Gehuisvest min opgave. Positief is voorsprong, negatief is achterstand.",
      "hoe": "Geteld door het COA en gerapporteerd door BZK; gefixeerde stand op de eerste dag van de maand.",
-     "peildatum": "2026-07-01",
+     "peildatum": "2026-12-01",
      "bron": "bzk_huisvesting",
      "eenheid": "personen",
      "let_op": "Een achterstand zegt niets over de bereidheid van een gemeente: huisvesting hangt aan vrijkomende woningen en aan de koppeling van kandidaten door het COA."

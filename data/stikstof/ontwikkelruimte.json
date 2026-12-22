@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-09-03",
+    "gegenereerd_op": "2026-12-22",
     "bron": "AERIUS Register via open data — gereserveerde en beschikbare stikstofruimte",
     "toelichting": "Stand van de stikstofbanken per hexagoon, gekoppeld aan de Natura 2000-gebieden van de depositiepagina en samengevat als verdeling. De bron ververst dagelijks.",
     "let_op": "Waarden staan in mol per hectare per jaar en zijn niet optelbaar over hexagonen; daarom staat er geen totaal. Beschikbaar in het register is bovendien niet hetzelfde als vergunbaar. En dit is geen gemeentelijk cijfer: de banken liggen op stikstofgevoelige Natura 2000-natuur, niet binnen gemeentegrenzen."
   },
   "bankruimte": {
-    "peildatum": "2026-09-03",
+    "peildatum": "2026-12-22",
     "bron": "aerius_ruimte",
     "gebieden": [
       {
@@ -18,7 +18,7 @@
             "naam": "GSB (Gelderse Stikstof Bank)",
             "beschikbaar": {
               "hexagonen": 42,
-              "metRuimte": 41,
+              "metRuimte": 40,
               "mediaan": 0.04,
               "p90": 0.06,
               "maximum": 0.14
@@ -122,7 +122,6 @@
             }
           }
         ],
-        "peildatum": "2026-12-01",
         "omgeving": [
           "kaag-en-braassem"
         ]
@@ -167,7 +166,6 @@
             }
           }
         ],
-        "peildatum": "2026-12-01",
         "omgeving": [
           "kaag-en-braassem"
         ]
@@ -248,7 +246,6 @@
             }
           }
         ],
-        "peildatum": "2026-12-01",
         "omgeving": [
           "kaag-en-braassem"
         ]
@@ -256,19 +253,19 @@
       {
         "id": "naardermeer",
         "naam": "Naardermeer",
-        "hexagonen": 685,
+        "hexagonen": 705,
         "banken": [
           {
             "naam": "EceVI (Energietransitie, circulaire economie en verduurzaming industrie)",
             "beschikbaar": {
-              "hexagonen": 297,
-              "metRuimte": 285,
+              "hexagonen": 285,
+              "metRuimte": 275,
               "mediaan": 0.49,
               "p90": 0.53,
               "maximum": 0.56
             },
             "gereserveerd": {
-              "hexagonen": 297,
+              "hexagonen": 285,
               "metRuimte": 0,
               "mediaan": 0,
               "p90": 0,
@@ -278,14 +275,14 @@
           {
             "naam": "De SSRS-bank",
             "beschikbaar": {
-              "hexagonen": 201,
-              "metRuimte": 201,
+              "hexagonen": 178,
+              "metRuimte": 178,
               "mediaan": 0.04,
               "p90": 0.06,
-              "maximum": 0.07
+              "maximum": 0.06
             },
             "gereserveerd": {
-              "hexagonen": 201,
+              "hexagonen": 178,
               "metRuimte": 0,
               "mediaan": 0,
               "p90": 0,
@@ -329,7 +326,6 @@
             }
           }
         ],
-        "peildatum": "2026-12-01",
         "omgeving": [
           "kaag-en-braassem"
         ]
@@ -390,19 +386,19 @@
       {
         "id": "rijntakken",
         "naam": "Rijntakken",
-        "hexagonen": 5868,
+        "hexagonen": 5866,
         "banken": [
           {
             "naam": "De SSRS-bank",
             "beschikbaar": {
-              "hexagonen": 4147,
-              "metRuimte": 4143,
+              "hexagonen": 4145,
+              "metRuimte": 4141,
               "mediaan": 0.39,
               "p90": 0.98,
               "maximum": 11.81
             },
             "gereserveerd": {
-              "hexagonen": 4147,
+              "hexagonen": 4145,
               "metRuimte": 0,
               "mediaan": 0,
               "p90": 0,
@@ -413,9 +409,9 @@
             "naam": "GSB (Gelderse Stikstof Bank)",
             "beschikbaar": {
               "hexagonen": 181,
-              "metRuimte": 77,
+              "metRuimte": 54,
               "mediaan": 0.04,
-              "p90": 0.25,
+              "p90": 0.26,
               "maximum": 0.27
             },
             "gereserveerd": {
@@ -460,23 +456,23 @@
       {
         "id": "veluwe",
         "naam": "Veluwe",
-        "hexagonen": 93148,
+        "hexagonen": 93140,
         "banken": [
           {
             "naam": "GSB (Gelderse Stikstof Bank)",
             "beschikbaar": {
-              "hexagonen": 89114,
-              "metRuimte": 89045,
+              "hexagonen": 89117,
+              "metRuimte": 88996,
               "mediaan": 0.68,
               "p90": 2.43,
               "maximum": 157.41
             },
             "gereserveerd": {
-              "hexagonen": 89114,
-              "metRuimte": 501,
+              "hexagonen": 89117,
+              "metRuimte": 496,
               "mediaan": 0.01,
               "p90": 0.06,
-              "maximum": 0.36
+              "maximum": 0.37
             }
           },
           {
@@ -515,7 +511,6 @@
       {
         "id": "broekvelden-vettenbroek-polder-stein",
         "naam": "Broekvelden, Vettenbroek & Polder Stein",
-        "peildatum": "2026-12-01",
         "omgeving": [
           "kaag-en-braassem"
         ]

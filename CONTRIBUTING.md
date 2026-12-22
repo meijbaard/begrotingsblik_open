@@ -66,6 +66,8 @@ welke bron het leest en welke opties er zijn.
 | Script in `scripts/` | Schrijft |
 |---|---|
 | `fetch_iv3_gemeenten.py` | `data/iv3/`: lasten en baten per taakveld (CBS) |
+| `fetch_iv3_gemeenten.py --alles`, dan `maak_landelijk.py` | Hetzelfde voor heel Nederland, en `data/landelijk/`. De eerste keer duurt dit enkele uren; daarna leest het uit de cache |
+| `fetch_wapens.py` | `assets/wapens/` en `data/landelijk/wapens.json` (Wikimedia Commons; vraagt een contactadres in `WAPENS_CONTACT`) |
 | `fetch_iv3_data.py` | `data/benchmark_iv3.js`: gemiddelden per grootteklasse (CBS) |
 | `fetch_gf_clusters.py`, `fetch_au_reeks.py`, `fetch_iu_participatie.py` | `data/gf/`: verdeling van het gemeentefonds (BZK) |
 | `fetch_buig_budgetten.py --jaar 2025` | `data/buig/`: rijksbudget bijstand (SZW) |

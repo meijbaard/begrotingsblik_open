@@ -29,7 +29,7 @@
    "sha256": "d856347949b13fdc0a7f0e49f61ca16455a27749161f514eba15be49a2d2035f"
   },
   "zoek_api": "https://open.overheid.nl/overheid/openbaarmakingen/api/v0/zoek",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-22",
   "eenheid": "euro",
   "toelichting": "Definitief budget gebundelde uitkering (BUIG: bijstand, IOAW, IOAZ, Bbz-levensonderhoud en loonkostensubsidie) per gemeente, zoals SZW het vaststelde. Bedragen afgerond op hele euro's, zoals in de pdf; totaal_exact is het onafgeronde totaal uit de specificatie.",
   "script": "scripts/fetch_buig_budgetten.py"

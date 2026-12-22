@@ -1,7 +1,7 @@
 {
   "schema": "excretie/1",
   "metadata": {
-    "gegenereerd_op": "2026-12-01",
+    "gegenereerd_op": "2026-12-22",
     "bron": "CBS StatLine 83982NED — dierlijke mest; productie en mineralenuitscheiding, diercategorie, regio; en 80781ned — landbouwtelling",
     "toelichting": "Twee blokken die naast elkaar horen te staan en niet met elkaar verrekend mogen worden. De uitscheiding komt letterlijk uit 83982NED en gaat over de PROVINCIE: CBS publiceert deze cijfers niet per gemeente. Het aandeel komt uit de landbouwtelling 80781ned en is een exacte verhouding binnen die ene tabel: het deel van de provinciale veestapel dat in deze gemeente staat.",
     "let_op": "Vermenigvuldig deze twee blokken niet. Een gemeentelijke uitscheiding uitrekenen door het aandeel op het provinciecijfer los te laten, veronderstelt dat elk dier in de provincie evenveel uitscheidt. Dat is nagerekend en het klopt niet: de teruggerekende uitscheiding per dier verschilt tussen provincies van 5% (melkkoeien, 2023) tot 113% (kalkoenen, 2021). Wat er binnen een provincie tussen gemeenten aan verschil zit, weten we niet — en bij minder bedrijven is dat eerder groter dan kleiner.",

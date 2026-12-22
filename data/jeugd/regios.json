@@ -1,7 +1,7 @@
 {
  "schema": "jeugd-regios/1",
  "metadata": {
-  "gegenereerd_op": "2026-12-01",
+  "gegenereerd_op": "2026-12-22",
   "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
   "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
   "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",

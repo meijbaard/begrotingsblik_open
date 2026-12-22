@@ -8,7 +8,9 @@
   "uitkeringsjaar": 2026,
   "circulaire_pagina": "https://www.rijksoverheid.nl/documenten/2026/09/15/septembercirculaire-gemeentefonds-2026",
   "overzicht": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/financien-gemeenten-en-provincies/gemeentefonds/circulaires-gemeentefonds",
-  "overgeslagen": [],
+  "overgeslagen": [
+   "decembercirculaire-2026"
+  ],
   "pagina": "https://www.rijksoverheid.nl/documenten/2026/09/15/rekenmodel-septembercirculaire-2026",
   "titel": "Rekenmodel septembercirculaire 2026 – uitkeringsjaar 2026 en verder (versie 23-9-2026)",
   "versie": "23-9-2026",
@@ -17,7 +19,7 @@
   "bestand_lokaal": false,
   "sha256": "444ded98e1521a80f3fd12061dfd5e8365376e81c5690a8138b13da7182553cb",
   "blad": "AU per cluster 2026",
-  "opgehaald": "2026-12-01",
+  "opgehaald": "2026-12-22",
   "eenheid": "euro",
   "toelichting": "Algemene uitkering per cluster per gemeente volgens het rekenmodel van BZK bij de laatste circulaire met rekenmodel. Een rekenkundige verdeelsleutel, geen geoormerkt budget.",
   "script": "scripts/fetch_gf_clusters.py"
