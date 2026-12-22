@@ -2,7 +2,7 @@
  "schema": "structureel-register/1",
  "gemeente": "woudenberg",
  "bijgewerkt": "2026-12-09",
- "peildatum": "jaarstukken 2019–2025, begroting 2027-2030, najaarsnota 2025",
+ "peildatum": "jaarstukken 2019–2025, begroting 2027-2030, najaarsnota 2026",
  "toelichting": "Met de hand overgenomen uit de openbare P&C-stukken van de gemeente. Elk getal noemt het stuk waar het uit komt. Bedragen × € 1.000, + = voordelig. Iv3 levert de primitieve begroting en de jaarrekening per jaar; dit register levert wat alleen in de stukken staat.",
  "iv3_vanaf": "2019",
  "bronnen": {
@@ -16,7 +16,7 @@
    "titel": "Kadernota's 2020-2023, 2024-2027, 2025-2028 en 2026-2029; Kaderbrief 2027-2030 via de begroting 2027"
   },
   "rapportages": {
-   "titel": "Voorjaars- en najaarsrapportages 2020–2025, voorjaarsrapportage 2026"
+   "titel": "Voorjaars- en najaarsrapportages 2020–2026"
   }
  },
  "begrotingNW": {
@@ -60,6 +60,12 @@
    "saldo": 3277,
    "bron": {
     "doc": "Najaarsnota 2025"
+   }
+  },
+  "2026": {
+   "saldo": 1440,
+   "bron": {
+    "doc": "Najaarsnota 2026"
    }
   }
  },
@@ -317,6 +323,17 @@
    "berekend": true,
    "bron": {
     "doc": "Najaarsnota 2025"
+   }
+  },
+  {
+   "jaar": "2026",
+   "titel": "Najaarsnota 2026",
+   "saldo": 1440,
+   "oekraine": 1674,
+   "zonder_oekraine": -234,
+   "berekend": true,
+   "bron": {
+    "doc": "Najaarsnota 2026"
    }
   }
  ],

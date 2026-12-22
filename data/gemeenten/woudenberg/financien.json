@@ -3179,7 +3179,7 @@
   "duiding": {
    "wat": "Of de begroting structureel sluit: de saldi van kaderbrief, begroting, begroting na wijziging en jaarrekening naast elkaar, het structurele saldo zoals de gemeente het rapporteert, en per taakveld en kostensoort wat de primitieve begroting jaar na jaar te laag of te hoog raamt.",
    "hoe": "Saldi en structureel saldo met de hand overgenomen uit de openbare P&C-stukken (per getal bestand en regel). Taakvelden en kostensoorten afgeleid uit de Iv3-levering aan het CBS door scripts/genereer_structureel.mjs. Een patroon heet structureel als minstens 70% van de jaren dezelfde kant op afwijkt, boven € 75.000 en boven 3% van de netto lasten.",
-   "peildatum": "jaarstukken 2019–2025, begroting 2027-2030, najaarsnota 2025",
+   "peildatum": "jaarstukken 2019–2025, begroting 2027-2030, najaarsnota 2026",
    "bron": "pc-stukken en cbs_iv3_gemeenten",
    "eenheid": "× € 1.000",
    "let_op": "De Iv3-begroting is de primitieve begroting, vóór alle wijzigingen in het jaar. Een afwijking tegen de primitieve begroting is dus niet hetzelfde als een overschrijding: een deel is in het jaar zelf al bijgeraamd. Het gaat hier om de vraag wat de begroting bij de start structureel mist."
@@ -3196,7 +3196,7 @@
      "titel": "Kadernota's 2020-2023, 2024-2027, 2025-2028 en 2026-2029; Kaderbrief 2027-2030 via de begroting 2027"
     },
     "rapportages": {
-     "titel": "Voorjaars- en najaarsrapportages 2020–2025, voorjaarsrapportage 2026"
+     "titel": "Voorjaars- en najaarsrapportages 2020–2026"
     }
    },
    "iv3": {
@@ -3337,6 +3337,12 @@
     "saldo": 3277,
     "bron": {
      "doc": "Najaarsnota 2025"
+    }
+   },
+   "2026": {
+    "saldo": 1440,
+    "bron": {
+     "doc": "Najaarsnota 2026"
     }
    }
   },
@@ -3515,6 +3521,17 @@
     "berekend": true,
     "bron": {
      "doc": "Najaarsnota 2025"
+    }
+   },
+   {
+    "jaar": "2026",
+    "titel": "Najaarsnota 2026",
+    "saldo": 1440,
+    "oekraine": 1674,
+    "zonder_oekraine": -234,
+    "berekend": true,
+    "bron": {
+     "doc": "Najaarsnota 2026"
     }
    }
   ],
