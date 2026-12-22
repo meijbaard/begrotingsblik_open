@@ -1,0 +1,125 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "België",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48000,
+    "avg_agri": 0.9,
+    "avg_indu": 0.15,
+    "avg_road": 0.25,
+    "avg_othe": 0.2,
+    "avg_deposition_all": 1.5,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "België",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48001,
+    "avg_agri": 0.99,
+    "avg_indu": 0.165,
+    "avg_road": 0.275,
+    "avg_othe": 0.22,
+    "avg_deposition_all": 1.65,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "België",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48002,
+    "avg_agri": 1.08,
+    "avg_indu": 0.18,
+    "avg_road": 0.3,
+    "avg_othe": 0.24,
+    "avg_deposition_all": 1.8,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "België",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48003,
+    "avg_agri": 1.17,
+    "avg_indu": 0.195,
+    "avg_road": 0.325,
+    "avg_othe": 0.26,
+    "avg_deposition_all": 1.95,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "Duitsland",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48000,
+    "avg_agri": 0.9,
+    "avg_indu": 0.15,
+    "avg_road": 0.25,
+    "avg_othe": 0.2,
+    "avg_deposition_all": 1.5,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "Duitsland",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48001,
+    "avg_agri": 0.99,
+    "avg_indu": 0.165,
+    "avg_road": 0.275,
+    "avg_othe": 0.22,
+    "avg_deposition_all": 1.65,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "land": "Duitsland",
+    "natura2000_area_id": 901,
+    "natura2000_name": "Binnenveld",
+    "location_id": 48002,
+    "avg_agri": 1.08,
+    "avg_indu": 0.18,
+    "avg_road": 0.3,
+    "avg_othe": 0.24,
+    "avg_deposition_all": 1.8,
+    "sum_agri": 999,
+    "surface_area": "1000260.97"
+   }
+  }
+ ]
+}

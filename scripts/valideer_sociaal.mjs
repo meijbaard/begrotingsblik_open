@@ -21,7 +21,7 @@
 //   - de basisscholen per gemeente staan in haar eigen map, met haar eigen
 //     code, en de scholen tellen op tot het totaal;
 //   - geen bestand in data/sociaal/ heeft een gemeenteslug in zijn naam (H5:
-//     wat over één gemeente gaat, hoort achter de gemeentecheck).
+//     wat over één gemeente gaat, hoort in de map van die gemeente).
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -124,7 +124,7 @@ else {
 
 // H5: niets per gemeente in data/sociaal/.
 for (const naam of readdirSync(DIR)) {
-  if (slugs.some((s) => naam.includes(s))) meld(naam, 'bestandsnaam', 'een bestand over één gemeente hoort in data/gemeenten/<slug>/, achter de gemeentecheck');
+  if (slugs.some((s) => naam.includes(s))) meld(naam, 'bestandsnaam', 'een bestand over één gemeente hoort in data/gemeenten/<slug>/');
   if (!/^(wmo|afval|inclusie|gezondheid|onderwijs|vrijetijd|wonen|buitenruimte|gemeenten|bronnen|begrippen)\.json$/.test(naam)) meld(naam, 'bestandsnaam', 'onverwacht bestand in data/sociaal/');
 }
 
@@ -140,7 +140,7 @@ for (const slug of slugs) {
     const p = f.properties ?? {};
     if (!f.geometry) meld(bestand, p.code, 'buurt zonder geometrie');
     // Een buurt van een andere gemeente in dit bestand zou haar cijfers achter
-    // de verkeerde gemeentecheck zetten.
+    // de verkeerde gemeente zetten.
     if (!String(p.code).startsWith(`BU${nr}`)) meld(bestand, p.code, 'buurt hoort niet bij deze gemeente');
     for (const k of Object.keys(p.w ?? {})) if (!b.metadata.velden[k]) meld(bestand, `${p.code}.${k}`, 'geen veld in metadata.velden');
   }

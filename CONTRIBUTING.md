@@ -56,6 +56,45 @@ de brongegevens en draai daarna het script:
 Draai de laatste ook na elke wijziging in de cijfers van een gemeente. De toetsen
 falen als een van deze onderdelen achterloopt.
 
+### Open data verversen
+
+De bestanden met open data maak je opnieuw met een script. Ze vragen Python 3.12
+of nieuwer en geen extra pakketten; alleen de scripts die een PDF lezen, hebben
+`pdftotext` nodig (pakket `poppler-utils`). Boven in elk script staat wat het doet,
+welke bron het leest en welke opties er zijn.
+
+| Script in `scripts/` | Schrijft |
+|---|---|
+| `fetch_iv3_gemeenten.py` | `data/iv3/`: lasten en baten per taakveld (CBS) |
+| `fetch_iv3_data.py` | `data/benchmark_iv3.js`: gemiddelden per grootteklasse (CBS) |
+| `fetch_gf_clusters.py`, `fetch_au_reeks.py`, `fetch_iu_participatie.py` | `data/gf/`: verdeling van het gemeentefonds (BZK) |
+| `fetch_buig_budgetten.py --jaar 2025` | `data/buig/`: rijksbudget bijstand (SZW) |
+| `fetch_sociaal.py`, `fetch_domeinen.py` | `data/sociaal/` en de buurt- en schoolbestanden per gemeente (CBS, RIVM/GGD, DUO) |
+| `fetch_jeugd_cbs.py`, `fetch_jeugd_signalen.py` | `data/jeugd/` (CBS, DUO) |
+| `fetch_uwv_arbeidsmarkt.py` | `data/uwv_arbeidsmarkt.js` (CBS) |
+| `fetch_cbs_woudenberg.py --gemeente <slug>` | De buurtcijfers van één gemeente (CBS); standaard Woudenberg |
+| `fetch_opvang_spreiding.py`, `lees_verdeelbesluit.py`, `fetch_opvang_huisvesting.py`, `fetch_opvang_oekraine.py` | `data/opvang/` (JenV, BZK, CBS) |
+| `fetch_stikstof_aerius.py`, dan `fetch_stikstof_zichtjaren.py`, `fetch_stikstof_herkomst.py` en `koppel_n2000_gemeenten.py` | `data/stikstof/depositie.json` en `gebieden.geojson` (AERIUS, RIVM) |
+| `fetch_stikstof_ruimte.py`, `fetch_stikstof_landbouw.py`, `fetch_stikstof_excretie.py` | `data/stikstof/`: ontwikkelruimte, landbouwtelling, mestproductie |
+| `fetch_landbouw_percelen.py`, `fetch_uplg_kaarten.py`, `fetch_natuurdoelen.py`, daarna `analyseer_kansgebieden.py` | De kaartlagen per gemeente (PDOK en de provincies) |
+| `haal_krw.py`, `importeer_krw.py`, `importeer_krw_geometrie.py`, `krw_aanvullen.py` | `data/stikstof/waterbodem.json` en `waterlichamen.geojson` (Waterkwaliteitsportaal) |
+
+Zo ga je te werk:
+
+1. Draai het script en bekijk met `git diff` wat er verandert. Meestal is dat
+   alleen de datum en een enkel bijgesteld cijfer.
+2. Raakt het een afgeleid cijfer, draai dan ook het script uit de tabel hierboven.
+3. Draai `bash scripts/test.sh`.
+4. Heb je het script zelf gewijzigd, draai dan ook `bash scripts/zelftest.sh`.
+
+Gebruik `--offline` nooit om `data/` te vullen: dan komen er voorbeeldcijfers in
+te staan, en die zijn soms verzonnen. `--toon` laat bij de meeste scripts alleen
+zien wat er zou veranderen, maar de scripts voor opvang en jeugd schrijven dan ook.
+
+De scripts laten bewust een paar dingen weg: cijfers van buurten met minder dan
+200 inwoners, en kansgebieden die zo klein zijn dat ze over één of twee bedrijven
+kunnen gaan. Houd dat zo.
+
 ## Wat er niet in hoort
 
 Alles in deze repo is openbaar en blijft in de geschiedenis staan. Neem daarom

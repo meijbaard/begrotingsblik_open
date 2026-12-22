@@ -1,0 +1,546 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100001,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100001,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100002,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100002,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100003,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100003,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100004,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100004,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100005,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100005,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100006,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100006,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100007,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100007,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100008,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100008,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100009,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100009,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100010,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100010,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100011,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100011,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100012,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Blauwgraslanden",
+    "critical_deposition": 1400,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100012,
+    "zoom_level": 1,
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1800,
+    "surface": 5000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100013,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100014,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100015,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100016,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100017,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100018,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100019,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100020,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100021,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100022,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100023,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 100024,
+    "zoom_level": 1,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "habitat_type_name": "H0000",
+    "habitat_type_description": "Vochtige alluviale bossen",
+    "critical_deposition": 1429,
+    "surface": 10000.0,
+    "coverage": 1
+   }
+  }
+ ]
+}

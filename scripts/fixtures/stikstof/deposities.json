@@ -1,0 +1,486 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100001,
+    "zoom_level": 1,
+    "total_deposition": 1650
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100001,
+    "zoom_level": 1,
+    "total_deposition": 1740
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100002,
+    "zoom_level": 1,
+    "total_deposition": 1675
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100002,
+    "zoom_level": 1,
+    "total_deposition": 1765
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100003,
+    "zoom_level": 1,
+    "total_deposition": 1700
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100003,
+    "zoom_level": 1,
+    "total_deposition": 1790
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100004,
+    "zoom_level": 1,
+    "total_deposition": 1725
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100004,
+    "zoom_level": 1,
+    "total_deposition": 1815
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100005,
+    "zoom_level": 1,
+    "total_deposition": 1750
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100005,
+    "zoom_level": 1,
+    "total_deposition": 1840
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100006,
+    "zoom_level": 1,
+    "total_deposition": 1775
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100006,
+    "zoom_level": 1,
+    "total_deposition": 1865
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100007,
+    "zoom_level": 1,
+    "total_deposition": 1800
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100007,
+    "zoom_level": 1,
+    "total_deposition": 1890
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100008,
+    "zoom_level": 1,
+    "total_deposition": 1825
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100008,
+    "zoom_level": 1,
+    "total_deposition": 1915
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100009,
+    "zoom_level": 1,
+    "total_deposition": 1850
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100009,
+    "zoom_level": 1,
+    "total_deposition": 1940
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100010,
+    "zoom_level": 1,
+    "total_deposition": 1875
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100010,
+    "zoom_level": 1,
+    "total_deposition": 1965
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100011,
+    "zoom_level": 1,
+    "total_deposition": 1900
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100011,
+    "zoom_level": 1,
+    "total_deposition": 1990
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100012,
+    "zoom_level": 1,
+    "total_deposition": 1925
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100012,
+    "zoom_level": 1,
+    "total_deposition": 2015
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100013,
+    "zoom_level": 1,
+    "total_deposition": 1100
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100013,
+    "zoom_level": 1,
+    "total_deposition": 1190
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100014,
+    "zoom_level": 1,
+    "total_deposition": 1125
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100014,
+    "zoom_level": 1,
+    "total_deposition": 1215
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100015,
+    "zoom_level": 1,
+    "total_deposition": 1150
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100015,
+    "zoom_level": 1,
+    "total_deposition": 1240
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100016,
+    "zoom_level": 1,
+    "total_deposition": 1175
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100016,
+    "zoom_level": 1,
+    "total_deposition": 1265
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100017,
+    "zoom_level": 1,
+    "total_deposition": 1200
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100017,
+    "zoom_level": 1,
+    "total_deposition": 1290
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100018,
+    "zoom_level": 1,
+    "total_deposition": 1225
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100018,
+    "zoom_level": 1,
+    "total_deposition": 1315
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100019,
+    "zoom_level": 1,
+    "total_deposition": 1250
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100019,
+    "zoom_level": 1,
+    "total_deposition": 1340
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100020,
+    "zoom_level": 1,
+    "total_deposition": 1275
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100020,
+    "zoom_level": 1,
+    "total_deposition": 1365
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100021,
+    "zoom_level": 1,
+    "total_deposition": 1300
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100021,
+    "zoom_level": 1,
+    "total_deposition": 1390
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100022,
+    "zoom_level": 1,
+    "total_deposition": 1325
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100022,
+    "zoom_level": 1,
+    "total_deposition": 1415
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100023,
+    "zoom_level": 1,
+    "total_deposition": 1350
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100023,
+    "zoom_level": 1,
+    "total_deposition": 1440
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2023,
+    "receptor_id": 100024,
+    "zoom_level": 1,
+    "total_deposition": 1375
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "year": 2022,
+    "receptor_id": 100024,
+    "zoom_level": 1,
+    "total_deposition": 1465
+   }
+  }
+ ]
+}

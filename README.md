@@ -45,6 +45,9 @@ De eerste regel is eenmalig. Dit draait de rekenkernen, de somcontroles over de 
 site nergens een server-kant of een vreemde host aanroept. Alleen het kaartbeeld
 komt van buiten, van PDOK.
 
+De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.sh`
+(Python 3.12 of nieuwer, geen extra pakketten).
+
 ## Hoe het in elkaar zit
 
 | Map | Wat |
@@ -52,6 +55,8 @@ komt van buiten, van PDOK.
 | `app/` | De site: Vue 3, Vite en TypeScript. Het rekenwerk staat in `app/src/lib/`. |
 | `data/gemeenten/<slug>/` | De cijfers per gemeente uit begrotingen, jaarstukken en rapportages. |
 | `data/iv3`, `sociaal`, `jeugd`, `opvang`, `stikstof`, … | Open data per onderwerp, met een `bronnen.json` als er meer bronnen zijn. |
+| `scripts/*.py` | Halen de open data op bij de bron en schrijven die naar `data/`. |
+| `scripts/fixtures/` | Kleine voorbeeldbestanden waarmee de zelftests van die scripts werken. Een deel is verzonnen; het zijn geen cijfers om te gebruiken. |
 | `scripts/genereer_*.mjs` | Berekenen de afgeleide cijfers uit de brongegevens. |
 | `scripts/valideer_*.mjs` | De somcontroles en de controle op bronvermelding. |
 | `deploy/` | Het Dockerfile en de nginx-instellingen. |
@@ -81,8 +86,9 @@ Wat je moet weten voordat je ze gebruikt:
   bedragen in de rapportages zijn daarbij niet veranderd.
 - Vier somverschillen zijn bekend. Ze staan met hun verklaring in
   `scripts/lib/valideer.mjs`.
-- De scripts die de open data ophalen (`fetch_*.py`, genoemd in de metadata van
-  sommige bestanden) staan nog niet in deze repo.
+- Open data verandert ook met terugwerkende kracht: het CBS stelt cijfers bij. Hoe
+  je de bestanden ververst, staat in
+  [CONTRIBUTING.md](CONTRIBUTING.md#open-data-verversen).
 
 ### Bronnen
 

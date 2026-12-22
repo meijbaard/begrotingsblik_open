@@ -1,0 +1,666 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500001,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 18.64,
+    "reserved_space": 13.99
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500002,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 23.11
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500003,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 11.64
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500004,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 20.81,
+    "reserved_space": 14.68
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500005,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 4.62
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500006,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 12.8
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500007,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 25.57,
+    "reserved_space": 19.82
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500008,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 2.35
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500009,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 7.59
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500010,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 4.54,
+    "reserved_space": 20.24
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500011,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 17.34
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500012,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 1.05
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500013,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 39.31,
+    "reserved_space": 24.12
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500014,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 16.35
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500015,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 15.39
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500016,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 7.14,
+    "reserved_space": 0.38
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500017,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 13.21
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500018,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 1.49
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500019,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 8.42,
+    "reserved_space": 6.05
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500020,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 0.75
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500021,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 11.6
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500022,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 18.18,
+    "reserved_space": 21.06
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500023,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 12.98
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500024,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 16.01
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500025,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 20.49,
+    "reserved_space": 16.56
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500026,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 11.43
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500027,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 6.95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500028,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 39.91,
+    "reserved_space": 24.89
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500029,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 21.01
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500030,
+    "bank": "Landelijke stikstofbank",
+    "natura2000_area_name": "Binnenveld",
+    "available_space": 0,
+    "reserved_space": 17.7
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500031,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 13.3,
+    "reserved_space": 5.74
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500032,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 7.23
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500033,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 1.76
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500034,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 30.89,
+    "reserved_space": 10.01
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500035,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 21.16
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500036,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 9.66
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500037,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 38.36,
+    "reserved_space": 21.18
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500038,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 0.01
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500039,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 5.24
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500040,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 36.5,
+    "reserved_space": 11.75
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500041,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 24.51
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500042,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 9.94
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500043,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 3.85,
+    "reserved_space": 15.74
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500044,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 19.46
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500045,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 6.74
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500046,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 4.4,
+    "reserved_space": 8.31
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500047,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 24.1
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500048,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 18.95
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500049,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 5.6,
+    "reserved_space": 6.16
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500050,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 2.53
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500051,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 1.5
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500052,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 32.08,
+    "reserved_space": 4.44
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500053,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 13.98
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500054,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 11.19
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500055,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 8.44,
+    "reserved_space": 18.3
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500056,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 3.27
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500057,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 16.09
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500058,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 5.54,
+    "reserved_space": 10.52
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500059,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 5.32
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "receptor_id": 500060,
+    "bank": "Provinciale stikstofbank Utrecht",
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "available_space": 0,
+    "reserved_space": 6.74
+   }
+  }
+ ]
+}

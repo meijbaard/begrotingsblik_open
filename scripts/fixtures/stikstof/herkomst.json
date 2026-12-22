@@ -1,0 +1,96 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 900,
+    "landbouw": 885.1,
+    "buitenland": 354.0,
+    "wegverkeer": 193.1,
+    "industrie": 80.5,
+    "overig": 96.6,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 901,
+    "landbouw": 983.4,
+    "buitenland": 393.4,
+    "wegverkeer": 214.6,
+    "industrie": 89.4,
+    "overig": 107.3,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Binnenveld",
+    "natura2000_area_id": 902,
+    "landbouw": 1081.7,
+    "buitenland": 432.7,
+    "wegverkeer": 236.0,
+    "industrie": 98.3,
+    "overig": 118.0,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 900,
+    "landbouw": 612.8,
+    "buitenland": 245.1,
+    "wegverkeer": 133.7,
+    "industrie": 55.7,
+    "overig": 66.9,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 901,
+    "landbouw": 680.9,
+    "buitenland": 272.4,
+    "wegverkeer": 148.6,
+    "industrie": 61.9,
+    "overig": 74.3,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "natura2000_area_id": 902,
+    "landbouw": 749.0,
+    "buitenland": 299.6,
+    "wegverkeer": 163.4,
+    "industrie": 68.1,
+    "overig": 81.7,
+    "opmerking": "fictief",
+    "onbekende_sector": 12345
+   }
+  }
+ ]
+}

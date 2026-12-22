@@ -27,6 +27,8 @@ jobs:
         working-directory: app
       - name: Toetsen en somcontroles
         run: bash scripts/test.sh
+      - name: Zelftests van de ophaalscripts
+        run: bash scripts/zelftest.sh
       - name: Bouwen
         run: npm run build
         working-directory: app

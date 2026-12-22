@@ -1,0 +1,28 @@
+{
+ "type": "FeatureCollection",
+ "_let_op": "FICTIEVE TESTDATA voor --offline",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_id": 901,
+    "natura2000_area_name": "Binnenveld",
+    "authority_id": 26,
+    "authority_name": "Provincie Utrecht",
+    "contains_sensitive_nature": "yes"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "natura2000_area_id": 902,
+    "natura2000_area_name": "Kolland & Overlangbroek",
+    "authority_id": 26,
+    "authority_name": "Provincie Utrecht",
+    "contains_sensitive_nature": "yes"
+   }
+  }
+ ]
+}
