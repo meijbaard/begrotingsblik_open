@@ -236,7 +236,14 @@ export interface OekraineCel {
   huisvesting: { voorheen_onbewoond: number; voorheen_bewoond: number };
 }
 
-export interface OekraineGemeente extends OekraineCel {
+/** Eén gemeente. Grovere groepen dan landelijk, en null waar anders een groep
+ *  van 1 tot en met 4 personen overbleef (scripts/fetch_opvang_oekraine.py). */
+export interface OekraineGemeente {
+  totaal: number;
+  leeftijd: Record<string, number> | null;
+  /** 'overig' is hier inclusief wie inwoont bij andere Oekraïners. */
+  adresbewoning: { zelfstandig: number; overig: number } | null;
+  huisvesting: { voorheen_onbewoond: number; voorheen_bewoond: number } | null;
   naam: string;
   gemeentecode: string;
   inwoners: number;
@@ -439,24 +446,6 @@ export function cumulatief(rij: HuisvestingRij): Array<{ maand: string; aantal: 
     tot += aantal;
     return { maand, aantal, tot };
   });
-}
-
-const GROEPEN: Array<{ label: string; leden: string[] }> = [
-  { label: 'tot 18 jaar', leden: ['0 tot 4 jaar', '4 tot 12 jaar', '12 tot 18 jaar'] },
-  { label: '18 tot 65 jaar', leden: ['18 tot 25 jaar', '25 tot 45 jaar', '45 tot 65 jaar'] },
-  { label: '65 jaar en ouder', leden: ['65 jaar of ouder'] },
-];
-
-/** De zeven CBS-leeftijdsgroepen samengevoegd tot drie. Zeven groepen naast
- *  elkaar op een kaart zeggen minder dan drie: de vraag achter dit cijfer is
- *  hoeveel schoolgaande kinderen en hoeveel werkende leeftijd. De som blijft
- *  gelijk aan het totaal, en een groep die de bron niet levert wordt nul en
- *  verdwijnt niet. */
-export function leeftijdsgroepen(cel: OekraineCel): Array<{ label: string; aantal: number }> {
-  return GROEPEN.map(({ label, leden }) => ({
-    label,
-    aantal: leden.reduce((som, k) => som + (cel.leeftijd[k] ?? 0), 0),
-  }));
 }
 
 /** Mag er een uitsplitsing van deze gemeente in beeld?

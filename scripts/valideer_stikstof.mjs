@@ -187,6 +187,25 @@ if (existsSync(`${DIR}natuur/`)) {
 // ── Kansrijke gebieden ────────────────────────────────────────────────────
 // Een eigen analyse: de uitvoer moet zeggen dat het een rekenregel is, en er
 // mag niets in staan dat naar een bedrijf of eigenaar leidt.
+/** Aaneengesloten rastercellen met drie of meer opgaven, met hun hectares. Cellen
+ *  grenzen aan elkaar als hun middens hooguit anderhalve cel uit elkaar liggen. */
+function rasterGebieden(features) {
+  const over = features.filter((f) => f.properties?.laag === 'samenloop' && f.properties.opgaven >= 3).map((f) => {
+    const [a, , c] = f.geometry.coordinates[0];
+    return { x: (a[0] + c[0]) / 2 * 68300, y: (a[1] + c[1]) / 2 * 111250, ha: f.properties.ha };
+  });
+  const uit = [];
+  while (over.length) {
+    const groep = [over.pop()];
+    for (const p of groep) {
+      for (let i = over.length - 1; i >= 0; i--) {
+        if (Math.abs(over[i].x - p.x) < 750 && Math.abs(over[i].y - p.y) < 750) groep.push(...over.splice(i, 1));
+      }
+    }
+    uit.push({ ha: groep.reduce((t, p) => t + p.ha, 0) });
+  }
+  return uit;
+}
 const KANS_VELDEN = new Set(['laag', 'opgaven', 'ha', 'id', 'naam']);
 if (existsSync(`${DIR}kansgebieden/`)) {
   for (const naam of readdirSync(`${DIR}kansgebieden/`)) {
@@ -197,6 +216,11 @@ if (existsSync(`${DIR}kansgebieden/`)) {
       const vreemd = new Set();
       for (const f of d.features ?? []) for (const k of Object.keys(f.properties ?? {})) if (!KANS_VELDEN.has(k)) vreemd.add(k);
       if (vreemd.size) meld(bestand, 'properties', `velden buiten de witte lijst: ${[...vreemd].join(', ')}`);
+      // Een gebied onder de 40 ha staat niet in het bestand, en is ook niet uit
+      // het raster na te tekenen.
+      for (const g of rasterGebieden(d.features ?? [])) {
+        if (g.ha < 40) meld(bestand, 'samenloop', `een gebied van ${g.ha.toFixed(1)} ha is uit het raster af te leiden`);
+      }
     } else {
       if (!/geen beleid/.test(d.metadata?.let_op ?? '')) meld(bestand, 'metadata', "let_op moet zeggen dat dit een rekenregel is, geen beleid");
       if (!d.methode?.cel_m || !d.methode?.min_opgaven) meld(bestand, 'methode', 'drempels ontbreken');

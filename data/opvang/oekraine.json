@@ -1340,18 +1340,13 @@
     "amersfoort": {
      "totaal": 648,
      "leeftijd": {
-      "0 tot 4 jaar": 5,
-      "4 tot 12 jaar": 45,
-      "12 tot 18 jaar": 101,
-      "18 tot 25 jaar": 80,
-      "25 tot 45 jaar": 251,
-      "45 tot 65 jaar": 114,
-      "65 jaar of ouder": 52
+      "tot 18 jaar": 151,
+      "18 tot 65 jaar": 445,
+      "65 jaar en ouder": 52
      },
      "adresbewoning": {
       "zelfstandig": 89,
-      "inwonend": 16,
-      "overig": 543
+      "overig": 559
      },
      "huisvesting": {
       "voorheen_onbewoond": 467,
@@ -1365,18 +1360,13 @@
     "baarn": {
      "totaal": 119,
      "leeftijd": {
-      "0 tot 4 jaar": 0,
-      "4 tot 12 jaar": 13,
-      "12 tot 18 jaar": 10,
-      "18 tot 25 jaar": 12,
-      "25 tot 45 jaar": 34,
-      "45 tot 65 jaar": 32,
-      "65 jaar of ouder": 18
+      "tot 18 jaar": 23,
+      "18 tot 65 jaar": 78,
+      "65 jaar en ouder": 18
      },
      "adresbewoning": {
       "zelfstandig": 40,
-      "inwonend": 3,
-      "overig": 76
+      "overig": 79
      },
      "huisvesting": {
       "voorheen_onbewoond": 39,
@@ -1390,18 +1380,13 @@
     "de-bilt": {
      "totaal": 202,
      "leeftijd": {
-      "0 tot 4 jaar": 2,
-      "4 tot 12 jaar": 26,
-      "12 tot 18 jaar": 21,
-      "18 tot 25 jaar": 34,
-      "25 tot 45 jaar": 67,
-      "45 tot 65 jaar": 38,
-      "65 jaar of ouder": 14
+      "tot 18 jaar": 49,
+      "18 tot 65 jaar": 139,
+      "65 jaar en ouder": 14
      },
      "adresbewoning": {
       "zelfstandig": 67,
-      "inwonend": 1,
-      "overig": 134
+      "overig": 135
      },
      "huisvesting": {
       "voorheen_onbewoond": 166,
@@ -1415,23 +1400,14 @@
     "bunnik": {
      "totaal": 92,
      "leeftijd": {
-      "0 tot 4 jaar": 3,
-      "4 tot 12 jaar": 15,
-      "12 tot 18 jaar": 4,
-      "18 tot 25 jaar": 15,
-      "25 tot 45 jaar": 36,
-      "45 tot 65 jaar": 15,
-      "65 jaar of ouder": 4
+      "tot 18 jaar": 22,
+      "18 jaar en ouder": 70
      },
      "adresbewoning": {
       "zelfstandig": 42,
-      "inwonend": 0,
       "overig": 50
      },
-     "huisvesting": {
-      "voorheen_onbewoond": 4,
-      "voorheen_bewoond": 88
-     },
+     "huisvesting": null,
      "naam": "Bunnik",
      "gemeentecode": "GM0312",
      "inwoners": 16407,
@@ -1440,17 +1416,12 @@
     "bunschoten": {
      "totaal": 90,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 16,
-      "12 tot 18 jaar": 11,
-      "18 tot 25 jaar": 9,
-      "25 tot 45 jaar": 33,
-      "45 tot 65 jaar": 15,
-      "65 jaar of ouder": 5
+      "tot 18 jaar": 28,
+      "18 tot 65 jaar": 57,
+      "65 jaar en ouder": 5
      },
      "adresbewoning": {
       "zelfstandig": 14,
-      "inwonend": 0,
       "overig": 76
      },
      "huisvesting": {
@@ -1465,17 +1436,12 @@
     "eemnes": {
      "totaal": 94,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 15,
-      "12 tot 18 jaar": 17,
-      "18 tot 25 jaar": 4,
-      "25 tot 45 jaar": 35,
-      "45 tot 65 jaar": 17,
-      "65 jaar of ouder": 5
+      "tot 18 jaar": 33,
+      "18 tot 65 jaar": 56,
+      "65 jaar en ouder": 5
      },
      "adresbewoning": {
       "zelfstandig": 79,
-      "inwonend": 0,
       "overig": 15
      },
      "huisvesting": {
@@ -1490,17 +1456,12 @@
     "leusden": {
      "totaal": 264,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 27,
-      "12 tot 18 jaar": 25,
-      "18 tot 25 jaar": 33,
-      "25 tot 45 jaar": 101,
-      "45 tot 65 jaar": 67,
-      "65 jaar of ouder": 10
+      "tot 18 jaar": 53,
+      "18 tot 65 jaar": 201,
+      "65 jaar en ouder": 10
      },
      "adresbewoning": {
       "zelfstandig": 24,
-      "inwonend": 0,
       "overig": 240
      },
      "huisvesting": {
@@ -1515,18 +1476,13 @@
     "soest": {
      "totaal": 216,
      "leeftijd": {
-      "0 tot 4 jaar": 4,
-      "4 tot 12 jaar": 28,
-      "12 tot 18 jaar": 24,
-      "18 tot 25 jaar": 19,
-      "25 tot 45 jaar": 73,
-      "45 tot 65 jaar": 43,
-      "65 jaar of ouder": 25
+      "tot 18 jaar": 56,
+      "18 tot 65 jaar": 135,
+      "65 jaar en ouder": 25
      },
      "adresbewoning": {
       "zelfstandig": 157,
-      "inwonend": 1,
-      "overig": 58
+      "overig": 59
      },
      "huisvesting": {
       "voorheen_onbewoond": 106,
@@ -1540,17 +1496,12 @@
     "woudenberg": {
      "totaal": 241,
      "leeftijd": {
-      "0 tot 4 jaar": 8,
-      "4 tot 12 jaar": 32,
-      "12 tot 18 jaar": 36,
-      "18 tot 25 jaar": 28,
-      "25 tot 45 jaar": 79,
-      "45 tot 65 jaar": 45,
-      "65 jaar of ouder": 13
+      "tot 18 jaar": 76,
+      "18 tot 65 jaar": 152,
+      "65 jaar en ouder": 13
      },
      "adresbewoning": {
       "zelfstandig": 37,
-      "inwonend": 0,
       "overig": 204
      },
      "huisvesting": {
@@ -1565,18 +1516,13 @@
     "woerden": {
      "totaal": 258,
      "leeftijd": {
-      "0 tot 4 jaar": 3,
-      "4 tot 12 jaar": 33,
-      "12 tot 18 jaar": 38,
-      "18 tot 25 jaar": 29,
-      "25 tot 45 jaar": 87,
-      "45 tot 65 jaar": 39,
-      "65 jaar of ouder": 29
+      "tot 18 jaar": 74,
+      "18 tot 65 jaar": 155,
+      "65 jaar en ouder": 29
      },
      "adresbewoning": {
       "zelfstandig": 81,
-      "inwonend": 1,
-      "overig": 176
+      "overig": 177
      },
      "huisvesting": {
       "voorheen_onbewoond": 208,
@@ -1590,18 +1536,13 @@
     "kaag-en-braassem": {
      "totaal": 234,
      "leeftijd": {
-      "0 tot 4 jaar": 0,
-      "4 tot 12 jaar": 17,
-      "12 tot 18 jaar": 14,
-      "18 tot 25 jaar": 34,
-      "25 tot 45 jaar": 100,
-      "45 tot 65 jaar": 55,
-      "65 jaar of ouder": 14
+      "tot 18 jaar": 31,
+      "18 tot 65 jaar": 189,
+      "65 jaar en ouder": 14
      },
      "adresbewoning": {
       "zelfstandig": 132,
-      "inwonend": 1,
-      "overig": 101
+      "overig": 102
      },
      "huisvesting": {
       "voorheen_onbewoond": 204,
@@ -1647,18 +1588,13 @@
     "amersfoort": {
      "totaal": 668,
      "leeftijd": {
-      "0 tot 4 jaar": 5,
-      "4 tot 12 jaar": 42,
-      "12 tot 18 jaar": 99,
-      "18 tot 25 jaar": 87,
-      "25 tot 45 jaar": 253,
-      "45 tot 65 jaar": 128,
-      "65 jaar of ouder": 54
+      "tot 18 jaar": 146,
+      "18 tot 65 jaar": 468,
+      "65 jaar en ouder": 54
      },
      "adresbewoning": {
       "zelfstandig": 96,
-      "inwonend": 18,
-      "overig": 554
+      "overig": 572
      },
      "huisvesting": {
       "voorheen_onbewoond": 471,
@@ -1672,18 +1608,13 @@
     "baarn": {
      "totaal": 129,
      "leeftijd": {
-      "0 tot 4 jaar": 0,
-      "4 tot 12 jaar": 15,
-      "12 tot 18 jaar": 13,
-      "18 tot 25 jaar": 11,
-      "25 tot 45 jaar": 38,
-      "45 tot 65 jaar": 33,
-      "65 jaar of ouder": 19
+      "tot 18 jaar": 28,
+      "18 tot 65 jaar": 82,
+      "65 jaar en ouder": 19
      },
      "adresbewoning": {
       "zelfstandig": 51,
-      "inwonend": 3,
-      "overig": 75
+      "overig": 78
      },
      "huisvesting": {
       "voorheen_onbewoond": 41,
@@ -1697,18 +1628,13 @@
     "de-bilt": {
      "totaal": 206,
      "leeftijd": {
-      "0 tot 4 jaar": 2,
-      "4 tot 12 jaar": 25,
-      "12 tot 18 jaar": 22,
-      "18 tot 25 jaar": 34,
-      "25 tot 45 jaar": 70,
-      "45 tot 65 jaar": 38,
-      "65 jaar of ouder": 15
+      "tot 18 jaar": 49,
+      "18 tot 65 jaar": 142,
+      "65 jaar en ouder": 15
      },
      "adresbewoning": {
       "zelfstandig": 76,
-      "inwonend": 1,
-      "overig": 129
+      "overig": 130
      },
      "huisvesting": {
       "voorheen_onbewoond": 160,
@@ -1722,17 +1648,11 @@
     "bunnik": {
      "totaal": 87,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 15,
-      "12 tot 18 jaar": 4,
-      "18 tot 25 jaar": 13,
-      "25 tot 45 jaar": 36,
-      "45 tot 65 jaar": 14,
-      "65 jaar of ouder": 4
+      "tot 18 jaar": 20,
+      "18 jaar en ouder": 67
      },
      "adresbewoning": {
       "zelfstandig": 32,
-      "inwonend": 0,
       "overig": 55
      },
      "huisvesting": {
@@ -1747,17 +1667,12 @@
     "bunschoten": {
      "totaal": 88,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 15,
-      "12 tot 18 jaar": 11,
-      "18 tot 25 jaar": 9,
-      "25 tot 45 jaar": 33,
-      "45 tot 65 jaar": 14,
-      "65 jaar of ouder": 5
+      "tot 18 jaar": 27,
+      "18 tot 65 jaar": 56,
+      "65 jaar en ouder": 5
      },
      "adresbewoning": {
       "zelfstandig": 10,
-      "inwonend": 0,
       "overig": 78
      },
      "huisvesting": {
@@ -1772,17 +1687,12 @@
     "eemnes": {
      "totaal": 98,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 16,
-      "12 tot 18 jaar": 18,
-      "18 tot 25 jaar": 5,
-      "25 tot 45 jaar": 35,
-      "45 tot 65 jaar": 18,
-      "65 jaar of ouder": 5
+      "tot 18 jaar": 35,
+      "18 tot 65 jaar": 58,
+      "65 jaar en ouder": 5
      },
      "adresbewoning": {
       "zelfstandig": 83,
-      "inwonend": 0,
       "overig": 15
      },
      "huisvesting": {
@@ -1797,17 +1707,12 @@
     "leusden": {
      "totaal": 268,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 29,
-      "12 tot 18 jaar": 24,
-      "18 tot 25 jaar": 33,
-      "25 tot 45 jaar": 98,
-      "45 tot 65 jaar": 69,
-      "65 jaar of ouder": 14
+      "tot 18 jaar": 54,
+      "18 tot 65 jaar": 200,
+      "65 jaar en ouder": 14
      },
      "adresbewoning": {
       "zelfstandig": 28,
-      "inwonend": 0,
       "overig": 240
      },
      "huisvesting": {
@@ -1822,17 +1727,12 @@
     "soest": {
      "totaal": 215,
      "leeftijd": {
-      "0 tot 4 jaar": 1,
-      "4 tot 12 jaar": 28,
-      "12 tot 18 jaar": 25,
-      "18 tot 25 jaar": 21,
-      "25 tot 45 jaar": 69,
-      "45 tot 65 jaar": 46,
-      "65 jaar of ouder": 25
+      "tot 18 jaar": 54,
+      "18 tot 65 jaar": 136,
+      "65 jaar en ouder": 25
      },
      "adresbewoning": {
       "zelfstandig": 169,
-      "inwonend": 0,
       "overig": 46
      },
      "huisvesting": {
@@ -1847,17 +1747,12 @@
     "woudenberg": {
      "totaal": 246,
      "leeftijd": {
-      "0 tot 4 jaar": 10,
-      "4 tot 12 jaar": 32,
-      "12 tot 18 jaar": 32,
-      "18 tot 25 jaar": 37,
-      "25 tot 45 jaar": 79,
-      "45 tot 65 jaar": 44,
-      "65 jaar of ouder": 12
+      "tot 18 jaar": 74,
+      "18 tot 65 jaar": 160,
+      "65 jaar en ouder": 12
      },
      "adresbewoning": {
       "zelfstandig": 52,
-      "inwonend": 0,
       "overig": 194
      },
      "huisvesting": {
@@ -1872,18 +1767,13 @@
     "woerden": {
      "totaal": 261,
      "leeftijd": {
-      "0 tot 4 jaar": 4,
-      "4 tot 12 jaar": 29,
-      "12 tot 18 jaar": 41,
-      "18 tot 25 jaar": 32,
-      "25 tot 45 jaar": 85,
-      "45 tot 65 jaar": 41,
-      "65 jaar of ouder": 29
+      "tot 18 jaar": 74,
+      "18 tot 65 jaar": 158,
+      "65 jaar en ouder": 29
      },
      "adresbewoning": {
       "zelfstandig": 86,
-      "inwonend": 1,
-      "overig": 174
+      "overig": 175
      },
      "huisvesting": {
       "voorheen_onbewoond": 207,
@@ -1897,18 +1787,13 @@
     "kaag-en-braassem": {
      "totaal": 257,
      "leeftijd": {
-      "0 tot 4 jaar": 0,
-      "4 tot 12 jaar": 16,
-      "12 tot 18 jaar": 16,
-      "18 tot 25 jaar": 40,
-      "25 tot 45 jaar": 112,
-      "45 tot 65 jaar": 58,
-      "65 jaar of ouder": 15
+      "tot 18 jaar": 32,
+      "18 tot 65 jaar": 210,
+      "65 jaar en ouder": 15
      },
      "adresbewoning": {
       "zelfstandig": 145,
-      "inwonend": 1,
-      "overig": 111
+      "overig": 112
      },
      "huisvesting": {
       "voorheen_onbewoond": 213,

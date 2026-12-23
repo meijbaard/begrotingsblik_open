@@ -8,7 +8,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  huisvestingsOordeel, realisatiePct, cumulatief, leeftijdsgroepen,
+  huisvestingsOordeel, realisatiePct, cumulatief,
   magUitsplitsen, perDuizend, laatstePeiling, laatstePunt, beleidVoor,
   provincieRegel, gemeentenInProvincie, verdeelbesluitVoor, UITSLUITING,
   type SpreidingData, type HuisvestingRij, type HuisvestingData, type Peiling, type OekraineCel, type BeleidData, type BeleidItem,
@@ -176,20 +176,6 @@ const CEL: OekraineCel = {
   adresbewoning: { zelfstandig: 37, inwonend: 0, overig: 204 },
   huisvesting: { voorheen_onbewoond: 129, voorheen_bewoond: 112 },
 };
-
-test('de zeven leeftijdsgroepen worden drie, zonder personen te verliezen', () => {
-  const g = leeftijdsgroepen(CEL);
-  assert.equal(g.length, 3);
-  assert.deepEqual(g.map((x) => x.label), ['tot 18 jaar', '18 tot 65 jaar', '65 jaar en ouder']);
-  assert.deepEqual(g.map((x) => x.aantal), [76, 152, 13]);
-  assert.equal(g.reduce((s, x) => s + x.aantal, 0), CEL.totaal);
-});
-
-test('een ontbrekende leeftijdsgroep wordt nul en geen gat', () => {
-  const kaal: OekraineCel = { ...CEL, totaal: 8, leeftijd: { '25 tot 45 jaar': 8 } };
-  const g = leeftijdsgroepen(kaal);
-  assert.deepEqual(g.map((x) => x.aantal), [0, 8, 0]);
-});
 
 test('kleine aantallen worden niet uitgesplitst', () => {
   assert.equal(magUitsplitsen(CEL), true);

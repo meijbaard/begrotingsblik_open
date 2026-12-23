@@ -169,7 +169,7 @@ const groepen = computed(() => {
       ] });
       if (kansGeo.value) uit.push({ kop: 'Analyse', opties: [
         { sleutel: 'kansgebied', label: 'Kansrijke gebieden', token: '--text', rand: true, uitleg: 'Waar drie of meer opgaven samenvallen op landbouwgrond' },
-        { sleutel: 'samenloop', label: 'Samenloop van opgaven (raster 500 m)', token: '--serie-5', uitleg: 'Hoe donkerder, hoe meer opgaven in de cel' },
+        { sleutel: 'samenloop', label: 'Samenloop van opgaven (raster 500 m)', token: '--serie-5', uitleg: 'Hoe donkerder, hoe meer opgaven in de cel. Een klein gebied waar veel samenkomt, is weggelaten: dat kan over een enkel bedrijf gaan' },
       ] });
     }
     if (g === 'natuur') {

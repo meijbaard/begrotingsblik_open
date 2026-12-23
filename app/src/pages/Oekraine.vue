@@ -21,7 +21,7 @@ import { gebruikGrafieken } from '@/lib/grafiek';
 import { useGemeente } from '@/stores/gemeente';
 import {
 
-  laadOekraine, laatstePeiling, laatstePunt, leeftijdsgroepen, magUitsplitsen,
+  laadOekraine, laatstePeiling, laatstePunt, magUitsplitsen,
   OntbrekendeData, type OekraineData, type OekraineGemeente,
 } from '@/lib/opvang';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
@@ -58,13 +58,13 @@ const getal = (v: number) => v.toLocaleString('nl-NL');
 const eenDecimaal = (v: number) =>
   v.toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-const groepen = computed(() => (eigen.value ? leeftijdsgroepen(eigen.value) : []));
+const groepen = computed(() => Object.entries(eigen.value?.leeftijd ?? {}).map(([label, aantal]) => ({ label, aantal })));
 
 /** Het aandeel dat op een voorheen onbewoond adres woont. Zegt of de opvang
  *  in leegstaande panden zit of tussen bestaande bewoners. */
 const onbewoondDeel = computed(() => {
   const e = eigen.value;
-  if (!e || !e.totaal) return null;
+  if (!e?.huisvesting || !e.totaal) return null;
   return (e.huisvesting.voorheen_onbewoond / e.totaal) * 100;
 });
 
@@ -89,7 +89,7 @@ const vergelijking = computed(() => {
         eigen: g.slug === gemeente.actief,
         totaal: c.totaal,
         per_1000: c.per_1000,
-        zelfstandig: c.totaal ? (c.adresbewoning.zelfstandig / c.totaal) * 100 : null,
+        zelfstandig: c.totaal && c.adresbewoning ? (c.adresbewoning.zelfstandig / c.totaal) * 100 : null,
       };
     })
     .sort((a, b) => b.per_1000 - a.per_1000);
@@ -209,15 +209,15 @@ watch([data, canvas], () => tekenGrafiek());
                 landelijk {{ eenDecimaal(nederland.per_1000) }}
               </span>
             </div>
-            <div v-if="uitsplitsen" class="kpi">
+            <div v-if="uitsplitsen && eigen.adresbewoning" class="kpi">
               <span class="kpi-label">Zelfstandig wonend</span>
               <span class="kpi-waarde">{{ getal(eigen.adresbewoning.zelfstandig) }}</span>
               <span class="kpi-noot">
-                de overige {{ getal(eigen.adresbewoning.overig + eigen.adresbewoning.inwonend) }}
+                de overige {{ getal(eigen.adresbewoning.overig) }}
                 wonen op een ander soort adres
               </span>
             </div>
-            <div v-if="uitsplitsen && onbewoondDeel !== null" class="kpi">
+            <div v-if="uitsplitsen && eigen.huisvesting && onbewoondDeel !== null" class="kpi">
               <span class="kpi-label">Op een voorheen leeg adres</span>
               <span class="kpi-waarde">{{ Math.round(onbewoondDeel) }}%</span>
               <span class="kpi-noot">
@@ -227,7 +227,7 @@ watch([data, canvas], () => tekenGrafiek());
           </div>
 
           <div v-if="uitsplitsen" class="naast-elkaar">
-            <div>
+            <div v-if="groepen.length">
               <h4>Naar leeftijd</h4>
               <div class="tabel-wrap">
                 <table class="tabel">
@@ -244,10 +244,11 @@ watch([data, canvas], () => tekenGrafiek());
                 </table>
               </div>
               <p class="voet">
-                Het CBS publiceert zeven leeftijdsgroepen; die zijn hier tot drie samengevoegd.
+                Het CBS publiceert zeven leeftijdsgroepen; die zijn hier samengevoegd, zodat er geen groep van
+                een paar mensen in beeld komt.
               </p>
             </div>
-            <div>
+            <div v-if="eigen.adresbewoning">
               <h4>Naar type adres</h4>
               <div class="tabel-wrap">
                 <table class="tabel">
@@ -260,10 +261,6 @@ watch([data, canvas], () => tekenGrafiek());
                       <td class="num">{{ getal(eigen.adresbewoning.zelfstandig) }}</td>
                     </tr>
                     <tr>
-                      <td>Inwonend bij Oekraïners</td>
-                      <td class="num">{{ getal(eigen.adresbewoning.inwonend) }}</td>
-                    </tr>
-                    <tr>
                       <td>Overig</td>
                       <td class="num">{{ getal(eigen.adresbewoning.overig) }}</td>
                     </tr>
@@ -272,7 +269,7 @@ watch([data, canvas], () => tekenGrafiek());
               </div>
               <p class="voet">
                 "Overig" is geen synoniem voor gemeentelijke opvang: het bevat elk adres dat niet
-                zelfstandig bewoond is en niet inwoning bij andere Oekraïners.
+                zelfstandig bewoond is, en ook wie inwoont bij andere Oekraïners.
               </p>
             </div>
           </div>
@@ -403,7 +400,8 @@ watch([data, canvas], () => tekenGrafiek());
           </p>
           <p>
             Om diezelfde reden verdwijnt de uitsplitsing naar leeftijd en woonsituatie onder
-            {{ klein }} ingeschrevenen. Het totaal blijft staan; dat is een gemeentekenmerk.
+            {{ klein }} ingeschrevenen, en ook daarboven als er anders een groep van minder dan vijf
+            mensen in beeld komt. Het totaal blijft staan; dat is een gemeentekenmerk.
           </p>
         </Toelichting>
 

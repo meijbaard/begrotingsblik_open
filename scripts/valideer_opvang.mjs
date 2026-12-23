@@ -514,20 +514,29 @@ const OPGAVE_BAND = [40000, 150000];
 }
 
 // ── Oekraïense ontheemden ─────────────────────────────────────────────────
-const controleerCel = (bestand, waar, c) => {
+// Per gemeente mag een uitsplitsing ontbreken (null): dan bleef er een groep van
+// 1 tot en met 4 personen over. Zo'n groep hoort nergens in het bestand.
+const controleerCel = (bestand, waar, c, { gemeente = false } = {}) => {
   if (typeof c.totaal !== 'number') {
     meld(bestand, waar, 'geen totaal');
     return;
   }
-  const leeftijd = som(c.leeftijd);
+  if (gemeente) {
+    for (const soort of ['leeftijd', 'adresbewoning', 'huisvesting']) {
+      for (const [k, v] of Object.entries(c[soort] ?? {})) {
+        if (v > 0 && v < 5) meld(bestand, waar, `${soort} '${k}' telt ${v} personen; onder de vijf hoort niet in dit bestand`);
+      }
+    }
+  }
+  const leeftijd = c.leeftijd === null && gemeente ? c.totaal : som(c.leeftijd);
   if (leeftijd !== c.totaal) {
     meld(bestand, waar, `de leeftijdsgroepen tellen op tot ${leeftijd}, het totaal zegt ${c.totaal}`);
   }
-  const adres = som(c.adresbewoning);
+  const adres = c.adresbewoning === null && gemeente ? c.totaal : som(c.adresbewoning);
   if (adres !== c.totaal) {
     meld(bestand, waar, `de typen adresbewoning tellen op tot ${adres}, het totaal zegt ${c.totaal}`);
   }
-  const huis = som(c.huisvesting);
+  const huis = c.huisvesting === null && gemeente ? c.totaal : som(c.huisvesting);
   if (huis !== c.totaal) {
     meld(bestand, waar, `voorheen onbewoond plus bewoond is ${huis}, het totaal zegt ${c.totaal}`);
   }
@@ -553,7 +562,7 @@ const controleerCel = (bestand, waar, c) => {
       if (p.nederland) controleerCel(bestand, `${waar} · nederland`, p.nederland);
       else meld(bestand, waar, 'geen landelijke rij');
       for (const [slug, g] of Object.entries(p.gemeenten ?? {})) {
-        controleerCel(bestand, `${waar} · ${slug}`, g);
+        controleerCel(bestand, `${waar} · ${slug}`, g, { gemeente: true });
         const verwacht = g.inwoners > 0 ? (g.totaal / g.inwoners) * 1000 : null;
         if (verwacht === null) {
           meld(bestand, `${waar} · ${slug}`, `inwonertal is ${g.inwoners}`);

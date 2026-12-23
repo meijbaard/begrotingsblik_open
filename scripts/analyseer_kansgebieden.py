@@ -411,9 +411,13 @@ def verwerk(slug: str, naam: str) -> None:
             g["naam"] += f" ({g.pop('_richting')})"
         del g["_midden"]
 
+    # De cellen van een te klein gebied staan ook niet in het raster: daaruit
+    # was het gebied anders alsnog na te tekenen. Een lege cel kan net zo goed
+    # te weinig landbouwgrond hebben.
+    verborgen = {k for g in groepen if sum(cellen[k]["ha"] for k in g) < MIN_DEELBAAR_HA for k in g}
     features = []
     for (i, j), c in cellen.items():
-        if c["opgaven"]:
+        if c["opgaven"] and (i, j) not in verborgen:
             features.append({"type": "Feature",
                              "properties": {"laag": "samenloop", "opgaven": len(c["opgaven"]), "ha": round(c["ha"], 1)},
                              "geometry": {"type": "Polygon", "coordinates": [vierkant(i, j)]}})

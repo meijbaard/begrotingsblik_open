@@ -33,10 +33,11 @@ EN ZEKER GEEN ASIEL
 
 KLEINE AANTALLEN
     Het CBS publiceert deze tabel zonder onderdrukking, dus er staan cellen
-    met 1 of 2 personen in. Dit dashboard neemt ze over zoals ze zijn, maar
-    toont géén uitsplitsing voor een gemeente met minder dan tien
-    ingeschrevenen, en dit script stopt dan zonder iets te schrijven: bij die aantallen wordt een leeftijdsverdeling een
-    beschrijving van een gezin.
+    met 1 of 2 personen in. Die komen niet in ons bestand: per gemeente staan er
+    alleen grove groepen, en een uitsplitsing waarin nog een groep van 1 tot en
+    met 4 personen zou overblijven, vervalt helemaal (zie `bescherm`). Eén vakje
+    leeglaten helpt niet, want dat is terug te rekenen uit het totaal. Bij
+    minder dan tien ingeschrevenen stopt dit script zonder iets te schrijven.
 
 Alleen de standaardbibliotheek.
 """
@@ -67,6 +68,10 @@ REL = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 # Onder dit aantal ingeschrevenen toont de pagina geen uitsplitsing. Zie de
 # kop; het getal staat hier zodat de app en de validator het kunnen lezen.
 KLEIN = 10
+
+# De kleinste groep die per gemeente in het bestand mag staan. Nul mag wel: dat
+# gaat over niemand.
+MIN_GROEP = 5
 
 # De kolommen per tabblad, op hun letter. Positioneel lezen kan niet: lege
 # cellen worden in het xlsx-formaat overgeslagen, dus de derde cel in een rij
@@ -265,6 +270,29 @@ def cel(naam: str, leeftijd: dict, adres: dict, huis: dict) -> dict:
     }
 
 
+def bescherm(blok: dict) -> dict:
+    """De uitsplitsingen van één gemeente zonder groepen van 1 tot en met 4.
+
+    Leeftijd in drie groepen, of in twee als een van de drie te klein is. Inwonend
+    telt mee bij overig: dat zijn bijna overal hooguit een paar mensen. Blijft er
+    dan nog een te kleine groep over, dan is de uitsplitsing None."""
+    def som(d: dict, *k: str) -> int:
+        return sum(d[x] for x in k)
+
+    def eerste(*keuzes: dict) -> dict | None:
+        return next((k for k in keuzes if all(v == 0 or v >= MIN_GROEP for v in k.values())), None)
+
+    lft, adr, huis = blok["leeftijd"], blok["adresbewoning"], blok["huisvesting"]
+    jong, midden, oud = som(lft, *LEEFTIJDEN[:3]), som(lft, *LEEFTIJDEN[3:6]), lft[LEEFTIJDEN[6]]
+    return {
+        **blok,
+        "leeftijd": eerste({"tot 18 jaar": jong, "18 tot 65 jaar": midden, "65 jaar en ouder": oud},
+                           {"tot 18 jaar": jong, "18 jaar en ouder": midden + oud}),
+        "adresbewoning": eerste({"zelfstandig": adr["zelfstandig"], "overig": som(adr, "inwonend", "overig")}),
+        "huisvesting": eerste(huis),
+    }
+
+
 def lees_xlsx(rauw: bytes, peildatum: str) -> dict:
     z = zipfile.ZipFile(io.BytesIO(rauw))
     leeftijd = lees_tabel(z, "Tabel 3")
@@ -314,7 +342,7 @@ def lees_xlsx(rauw: bytes, peildatum: str) -> dict:
             raise SystemExit(
                 f"{naam}: {blok['totaal']} op {blok['inwoners']} inwoners is "
                 f"{verwacht:.1f} per 1000, de tabel zegt {blok['per_1000']}.")
-        gemeenten[slug] = blok
+        gemeenten[slug] = bescherm(blok)
 
     ontbreekt = [s for s in wil if s not in gemeenten]
     if ontbreekt and len(namen) >= 300:
@@ -569,9 +597,17 @@ def zelftest() -> None:
     assert w["totaal"] == 241, w
     assert w["per_1000"] == 16.0, w
     assert w["gemeentecode"] == "GM0351", w
-    assert w["adresbewoning"] == {"zelfstandig": 37, "inwonend": 0, "overig": 204}, w
+    assert w["adresbewoning"] == {"zelfstandig": 37, "overig": 204}, w
     assert w["huisvesting"] == {"voorheen_onbewoond": 129, "voorheen_bewoond": 112}, w
-    assert sum(w["leeftijd"].values()) == 241, w["leeftijd"]
+    assert w["leeftijd"] == {"tot 18 jaar": 76, "18 tot 65 jaar": 152, "65 jaar en ouder": 13}, w["leeftijd"]
+
+    # Kleine groepen, met verzonnen aantallen: samenvoegen, en anders weglaten.
+    klein = bescherm({"totaal": 60, "leeftijd": dict(zip(LEEFTIJDEN, [1, 9, 10, 10, 20, 7, 3])),
+                      "adresbewoning": {"zelfstandig": 40, "inwonend": 2, "overig": 18},
+                      "huisvesting": {"voorheen_onbewoond": 4, "voorheen_bewoond": 56}})
+    assert klein["leeftijd"] == {"tot 18 jaar": 20, "18 jaar en ouder": 40}, klein
+    assert klein["adresbewoning"] == {"zelfstandig": 40, "overig": 20}, klein
+    assert klein["huisvesting"] is None, klein
     # De naam komt uit het gemeenteregister van het dashboard, niet uit de
     # CBS-tabel: die schrijft grote steden als 'Utrecht (gemeente)'.
     assert w["naam"] == "Woudenberg"
