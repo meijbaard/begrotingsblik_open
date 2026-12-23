@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-08-25",
-    "monitorversie": "M25",
+    "gegenereerd_op": "2026-12-23",
+    "monitorversie": "opendata-2026-12",
     "bron": "RIVM/AERIUS open data (depositie en habitatvlakken) en PDOK (gebiedsgrenzen)",
     "toelichting": "Depositie per Natura 2000-gebied, samengevat uit de AERIUS-hexagonen en de habitatvlakken daarbinnen. De KDW is die van het meest gevoelige habitattype in het gebied; het aandeel overbelast areaal legt elk habitatvlak tegen zijn eigen KDW.",
     "let_op": "Cijfers uit verschillende AERIUS-versies horen niet in één reeks: een nieuwe versie herrekent ook de historie. Voeg een jaar dus toe met de versie erbij, en overschrijf een bestaande reeks niet met een nieuwe jaargang.",
+    "buitenland_bron": "RIVM stikstofdashboard via https://data.rivm.nl/geo/wfs",
+    "buitenland_peiljaar": "2026",
     "zichtjaren_bron": "RIVM stikstofdashboard (dash:nitro)",
     "zichtjaren_scenarios": [
       "20",
       "22"
-    ],
-    "buitenland_bron": "RIVM stikstofdashboard via https://data.rivm.nl/geo/wfs",
-    "buitenland_peiljaar": "2026"
+    ]
   },
   "gebieden": [
     {
@@ -40,6 +40,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1245,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1307,
           "versie": "dashboard-s22",
@@ -65,16 +70,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.8466,
+        "waarde": 0.8,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 58 habitatvlakken in 42 hexagonen, samen 13.2 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 58 habitatvlakken in 42 hexagonen, samen 13.2 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Utrecht",
       "buitenland": {
         "totaal": 96.13,
@@ -96,19 +113,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "botshol",
@@ -136,6 +141,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1131,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1130,
           "versie": "dashboard-s22",
@@ -161,16 +171,29 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.6375,
+        "waarde": 0.6374,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 295 habitatvlakken in 198 hexagonen, samen 63.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 295 habitatvlakken in 198 hexagonen, samen 63.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "kaag-en-braassem",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Utrecht",
       "buitenland": {
         "totaal": 60.45,
@@ -192,20 +215,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "kaag-en-braassem",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "broekvelden-vettenbroek-polder-stein",
@@ -460,6 +470,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1581,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1549,
           "versie": "dashboard-s22",
@@ -485,16 +500,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.1223,
+        "waarde": 0.0791,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 121 habitatvlakken in 121 hexagonen, samen 51.6 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 121 habitatvlakken in 121 hexagonen, samen 51.6 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Utrecht",
       "buitenland": {
         "totaal": 104.55,
@@ -516,19 +543,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "meijendel-berkheide",
@@ -643,6 +658,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1186,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1202,
           "versie": "dashboard-s22",
@@ -668,16 +688,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.181,
+        "waarde": 0.1194,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 1482 habitatvlakken in 636 hexagonen, samen 496.2 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 1312 habitatvlakken in 658 hexagonen, samen 326.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Noord-Holland",
       "buitenland": {
         "totaal": 68.27,
@@ -699,19 +731,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "nieuwkoopse-plassen-de-haeck",
@@ -830,6 +850,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1045,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1108,
           "versie": "dashboard-s22",
@@ -855,16 +880,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.0585,
+        "waarde": 0.0392,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 6491 habitatvlakken in 3724 hexagonen, samen 1710.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 6490 habitatvlakken in 3724 hexagonen, samen 1710.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Noord-Holland",
       "buitenland": {
         "totaal": 68.02,
@@ -886,19 +923,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "rijntakken",
@@ -926,6 +951,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1095,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1169,
           "versie": "dashboard-s22",
@@ -951,16 +981,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.033,
+        "waarde": 0.0205,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 547 habitatvlakken in 451 hexagonen, samen 176.1 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 547 habitatvlakken in 451 hexagonen, samen 176.1 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Gelderland",
       "buitenland": {
         "totaal": 144.89,
@@ -982,19 +1024,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "uiterwaarden-lek",
@@ -1022,6 +1052,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1124,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1212,
           "versie": "dashboard-s22",
@@ -1047,16 +1082,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.0181,
+        "waarde": 0.0147,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 99 habitatvlakken in 63 hexagonen, samen 25.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 99 habitatvlakken in 63 hexagonen, samen 25.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Utrecht",
       "buitenland": {
         "totaal": 84.31,
@@ -1078,19 +1125,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "veluwe",
@@ -1118,6 +1153,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1746,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1635,
           "versie": "dashboard-s22",
@@ -1143,16 +1183,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.9982,
+        "waarde": 0.9975,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 30475 habitatvlakken in 18243 hexagonen, samen 15643.4 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 30666 habitatvlakken in 18243 hexagonen, samen 15647.7 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Gelderland",
       "buitenland": {
         "totaal": 139.72,
@@ -1174,19 +1226,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     },
     {
       "id": "zouweboezem",
@@ -1214,6 +1254,11 @@
           "versie": "dashboard-s20"
         },
         {
+          "jaar": 2024,
+          "waarde": 1319,
+          "versie": "opendata-2026-12"
+        },
+        {
           "jaar": 2025,
           "waarde": 1360,
           "versie": "dashboard-s22",
@@ -1239,16 +1284,28 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.1517,
+        "waarde": 0.1372,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (M25): 61 habitatvlakken in 59 hexagonen, samen 21.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
-          "peildatum": "2023",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 61 habitatvlakken in 59 hexagonen, samen 21.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
           "let_op": "Een hexagoon kan meerdere habitattypen dragen met verschillende KDW's; het gevoeligste type bepaalt waar de overschrijding zit. Areaal buiten stikstofgevoelige natuur telt niet mee."
         }
       },
+      "omgeving": [
+        "amersfoort",
+        "baarn",
+        "bunnik",
+        "bunschoten",
+        "de-bilt",
+        "eemnes",
+        "leusden",
+        "soest",
+        "woerden",
+        "woudenberg"
+      ],
       "bevoegd_gezag": "Provincie Utrecht",
       "buitenland": {
         "totaal": 95.59,
@@ -1270,19 +1327,7 @@
           "eenheid": "mol N/ha/jaar",
           "let_op": "Dit is uitsluitend het buitenlandse deel. De binnenlandse bijdrage is niet per sector beschikbaar in deze bron, en het verschil met de totale depositie is hier niet uitgerekend: die twee cijfers komen uit verschillende aggregaties."
         }
-      },
-      "omgeving": [
-        "amersfoort",
-        "baarn",
-        "bunnik",
-        "bunschoten",
-        "de-bilt",
-        "eemnes",
-        "leusden",
-        "soest",
-        "woerden",
-        "woudenberg"
-      ]
+      }
     }
   ]
 }

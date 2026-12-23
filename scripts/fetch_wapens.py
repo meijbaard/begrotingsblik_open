@@ -39,8 +39,9 @@ CONTACT = os.environ.get("WAPENS_CONTACT", "").strip()
 UA = {"User-Agent": f"begrotingsblik/1.0 (wapens{'; ' + CONTACT if CONTACT else ''})"}
 WIKIDATA = "https://query.wikidata.org/sparql"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
-# Commons noemt soms een andere host voor verkleinde plaatjes; het pad is gelijk.
-PLAATJES = "https://upload.wikimedia.org/"
+# De host voor verkleinde plaatjes die Commons zelf opgeeft; upload.wikimedia.org
+# weigert ze aan scripts.
+PLAATJES = ("https://thumb.wikimedia.org/", "https://upload.wikimedia.org/")
 BREEDTE = 120  # een standaardmaat van Commons
 MAX_BYTES = 200_000
 PNG = b"\x89PNG\r\n\x1a\n"
@@ -49,7 +50,7 @@ TOEGESTAAN = re.compile(r"^(public domain|pd\b.*|cc0.*|cc by(-sa)? \d\.\d.*|no r
 QUERY = """SELECT ?code ?wapen WHERE { ?g wdt:P31/wdt:P279* wd:Q2039348 ; p:P382/ps:P382 ?code ; wdt:P94 ?wapen . }"""
 
 
-def haal(url: str, soort: str = "application/json", pogingen: int = 40) -> bytes:
+def haal(url: str, soort: str = "application/json", pogingen: int = 10) -> bytes:
     for n in range(pogingen):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={**UA, "Accept": soort}), timeout=60) as r:
@@ -58,7 +59,8 @@ def haal(url: str, soort: str = "application/json", pogingen: int = 40) -> bytes
             if e.code not in (429, 500, 502, 503) or n == pogingen - 1:
                 raise
             wacht = e.headers.get("Retry-After") or ""
-            time.sleep(min(int(wacht) + n if wacht.isdigit() else 5 * 2 ** min(n, 5), 120))
+            # Vraagt de bron een pauze, dan krijgt ze die helemaal.
+            time.sleep(int(wacht) + 1 if wacht.isdigit() else 5 * 2 ** min(n, 5))
         except urllib.error.URLError:
             if n == pogingen - 1:
                 raise
@@ -90,7 +92,7 @@ def ontleed_commons(data: dict) -> dict[str, dict]:
             continue
         m = info["extmetadata"]
         uit[p["title"].removeprefix("File:")] = {
-            "url": info["thumburl"].split("?")[0].replace("https://thumb.wikimedia.org/", PLAATJES),
+            "url": info["thumburl"].split("?")[0],
             "pagina": info["descriptionurl"],
             "maker": tekst(m.get("Artist", {}).get("value", "")),
             "licentie": tekst(m.get("LicenseShortName", {}).get("value", "")),
@@ -127,7 +129,11 @@ def main() -> int:
         raise SystemExit("Zet WAPENS_CONTACT op een contactadres; zonder weigert Wikimedia Commons de plaatjes.")
     lijst = json.loads(LIJST.read_text(encoding="utf-8"))["gemeenten"]
     vraag = urllib.parse.urlencode({"query": QUERY, "format": "json"})
-    wapens = ontleed_wikidata(json.loads(haal(f"{WIKIDATA}?{vraag}", "application/sparql-results+json")))
+    CACHE.mkdir(parents=True, exist_ok=True)
+    koppeling = CACHE / f"{date.today().isoformat()}-wikidata.json"
+    if not koppeling.exists():
+        koppeling.write_bytes(haal(f"{WIKIDATA}?{vraag}", "application/sparql-results+json"))
+    wapens = ontleed_wikidata(json.loads(koppeling.read_text(encoding="utf-8")))
     namen = sorted({wapens[g["code"]] for g in lijst if g["code"] in wapens})
     print(f"{len(namen)} wapens gekoppeld aan {len(lijst)} gemeenten")
     info: dict[str, dict] = {}
@@ -140,7 +146,6 @@ def main() -> int:
             antwoord = haal(f"{COMMONS}?{q}")
             if "query" not in json.loads(antwoord):
                 raise SystemExit(f"Commons gaf geen antwoord: {antwoord[:200]!r}")
-            CACHE.mkdir(parents=True, exist_ok=True)
             bewaard.write_bytes(antwoord)
             time.sleep(10)
         info |= ontleed_commons(json.loads(bewaard.read_text(encoding="utf-8")))

@@ -133,8 +133,8 @@ bron bij de cijfers.
 - **Gegevens** in `data/`: hiervoor gelden de voorwaarden van de bron, vaak
   CC BY 4.0. Houd de bronvermelding in stand als je ze hergebruikt. De EUPL geeft
   je geen rechten op gegevens van anderen.
-- **Gemeentewapens** in `assets/wapens/` (als ze zijn opgehaald): van Wikimedia Commons, elk met een eigen
-  licentie. Die staat, met de maker waar dat nodig is, in
+- **Gemeentewapens** in `assets/wapens/`: van Wikimedia Commons, bij de laatste verversing
+  allemaal rechtenvrij (publiek domein). De herkomst per wapen staat in
   [`data/landelijk/wapens.json`](data/landelijk/wapens.json) en op de site.
 - **Leaflet** in `vendor/leaflet/`: [BSD-2-Clause](vendor/leaflet/LICENSE).
 - **Naam en logo**: de naam Begrotingsblik en de bestanden in `assets/logo/`
