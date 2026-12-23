@@ -1,38 +1,86 @@
-# Begrotingsblik (open)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/merk-licht.svg">
+    <img src="assets/logo/merk.svg" width="150" alt="Logo van Begrotingsblik">
+  </picture>
+</p>
 
-Gemeentefinanciën in één blik: waar het geld van een gemeente vandaan komt, waar
-het naartoe gaat en hoe de gemeente ervoor staat, naast andere gemeenten en naast
-open data over onder meer jeugd, Wmo, afval, opvang en stikstof.
+<h1 align="center">Begrotingsblik</h1>
 
-Deze repo bevat de **openbare variant**: een statische site met alleen openbare
-cijfers. Er is geen server-kant, geen database, geen login en geen AI. Een
-webserver die bestanden uitlevert is genoeg. Er staan geen namen van bestuurders,
-raadsleden of medewerkers in.
+<p align="center"><strong>Grip op gemeentelijke financiën.</strong><br>
+<a href="https://begrotingsblik.nl">begrotingsblik.nl</a> ·
+<a href="https://begrotingsblik.nl/over">het verhaal</a> ·
+<a href="CONTRIBUTING.md">meedoen</a></p>
 
-Er zijn twee niveaus:
+<p align="center">
+  <a href="https://begrotingsblik.nl">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/beeld/voorpagina-donker.png">
+      <img src=".github/beeld/voorpagina.png" width="820" alt="De voorpagina: een zoekveld voor je gemeente, met daaronder de begroting van Woudenberg als ring">
+    </picture>
+  </a>
+</p>
 
-- **Alle gemeenten van Nederland**: waar het geld naartoe gaat, waar de rekening
-  boven de begroting uitkomt en hoe dat is naast vergelijkbare gemeenten. Dit
-  rust op de cijfers die elke gemeente aan het CBS levert (Iv3).
-- **Elf gemeenten met alle pagina's**, omdat ook hun begrotingen en jaarstukken
-  zijn verwerkt: Amersfoort, Baarn, Bunnik, Bunschoten, De Bilt, Eemnes, Kaag en
-  Braassem, Leusden, Soest, Woerden en Woudenberg.
+Woudenberg begroot voor 2026 € 44,9 miljoen aan lasten. Ruim de helft daarvan gaat naar het programma Samenleving.
 
-Kies een gemeente op de site, of geef haar mee in het adres: `/?gemeente=soest`.
-Op een eigen domein kan elke gemeente ook een eigen adres krijgen, zoals
-`soest.begrotingsblik.nl`; zie [Op een eigen server](deploy/vps/README.md).
+Dat staat in de begroting, voor iedereen te lezen. Je moet alleen weten waar je moet kijken. En wil je weten hoe een andere
+gemeente het doet, dan begin je opnieuw.
 
-### Vergelijken
+Begrotingsblik zet die cijfers naast elkaar, zodat je ze ook zonder financiële achtergrond kunt volgen. Niet om het beter te
+weten, maar om het goede gesprek te voeren.
 
-De site vergelijkt standaard met de 15 gemeenten die qua inwonertal het dichtst
-bij liggen en net zo stedelijk zijn. Zijn dat er te weinig, dan wordt de groep
-ruimer en staat dat erbij. Je kunt ook kiezen voor je regio, je provincie, heel
-Nederland of hooguit vijf gemeenten naar keuze. De keuze geldt voor de hele site en
-staat in het adres. Er is geen ranglijst: je ziet het verschil met de middenwaarde
-en hoeveel gemeenten in de groep lager zitten. De regels staan in
-`app/src/lib/vergelijkgroep.ts` en `app/src/lib/buren.ts`.
+## 🔍 Wat je kunt zien
 
-## Draaien
+- 💶 **Waar het geld naartoe gaat**, in totaal en per inwoner.
+- 📊 **Hoe andere gemeenten het doen**, naast vergelijkbare gemeenten of een groep die je zelf kiest.
+- 🚨 **Waar het telkens afwijkt**: waar de rekening elk jaar boven de begroting uitkomt, en waar steeds geld overblijft.
+- 🧮 **De structurele ruimte**: is er elk jaar geld over of een tekort?
+- 🧩 **Wat er speelt in tien domeinen**: werk, jeugd, Wmo, gezondheid, opvang, onderwijs, vrije tijd, wonen, buitenruimte en
+  landelijk gebied.
+
+Bij de cijfers staat de bron. Zo kun je het nagaan.
+
+<p align="center"><img src=".github/beeld/vergelijken.png" width="820" alt="De vergelijkingspagina van Soest"></p>
+
+## 🏘 Voor welke gemeenten
+
+**Alle 341 gemeenten** staan erin, met de cijfers die ze zelf aan het CBS leveren (Iv3). Daarmee zie je waar het geld naartoe
+gaat, waar het afwijkt en hoe dat is naast andere gemeenten.
+
+Van **elf gemeenten** zijn ook de eigen begrotingen en jaarstukken verwerkt. Die hebben alle pagina's:
+
+<table>
+  <tr>
+    <td align="center"><a href="https://amersfoort.begrotingsblik.nl"><img src="assets/wapens/GM0307.png" height="56" alt=""><br>Amersfoort</a></td>
+    <td align="center"><a href="https://baarn.begrotingsblik.nl"><img src="assets/wapens/GM0308.png" height="56" alt=""><br>Baarn</a></td>
+    <td align="center"><a href="https://bunnik.begrotingsblik.nl"><img src="assets/wapens/GM0312.png" height="56" alt=""><br>Bunnik</a></td>
+    <td align="center"><a href="https://bunschoten.begrotingsblik.nl"><img src="assets/wapens/GM0313.png" height="56" alt=""><br>Bunschoten</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://de-bilt.begrotingsblik.nl"><img src="assets/wapens/GM0310.png" height="56" alt=""><br>De Bilt</a></td>
+    <td align="center"><a href="https://eemnes.begrotingsblik.nl"><img src="assets/wapens/GM0317.png" height="56" alt=""><br>Eemnes</a></td>
+    <td align="center"><a href="https://kaag-en-braassem.begrotingsblik.nl"><img src="assets/wapens/GM1884.png" height="56" alt=""><br>Kaag en Braassem</a></td>
+    <td align="center"><a href="https://leusden.begrotingsblik.nl"><img src="assets/wapens/GM0327.png" height="56" alt=""><br>Leusden</a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://soest.begrotingsblik.nl"><img src="assets/wapens/GM0342.png" height="56" alt=""><br>Soest</a></td>
+    <td align="center"><a href="https://woerden.begrotingsblik.nl"><img src="assets/wapens/GM0632.png" height="56" alt=""><br>Woerden</a></td>
+    <td align="center"><a href="https://woudenberg.begrotingsblik.nl"><img src="assets/wapens/GM0351.png" height="56" alt=""><br>Woudenberg</a></td>
+  </tr>
+</table>
+
+Elke gemeente heeft een eigen adres, zoals [soest.begrotingsblik.nl](https://soest.begrotingsblik.nl).
+
+## 🔒 Alleen openbare cijfers
+
+Deze repo is de open versie van Begrotingsblik. Een statische site: geen database, geen accounts, geen cookies en geen AI in de
+site. Er staan geen namen van bestuurders, raadsleden of medewerkers in. De code is wel met AI geschreven; hoe dat ging, lees je
+in [het verhaal](https://begrotingsblik.nl/over).
+
+Aantallen die over een paar mensen of één bedrijf kunnen gaan, laten we zo veel mogelijk weg. Ook als de bron ze wel publiceert.
+Zie je er toch een, [meld het dan](SECURITY.md).
+
+## 🚀 Zelf draaien
 
 Met Docker:
 
@@ -40,7 +88,8 @@ Met Docker:
 docker compose up -d --build
 ```
 
-De site staat dan op <http://localhost:8080>.
+De site staat dan op <http://localhost:8080>. Kies daar een gemeente, of geef haar mee in het adres:
+`/?gemeente=soest`.
 
 Zonder Docker, voor ontwikkeling (Node 22.18 of nieuwer):
 
@@ -54,7 +103,7 @@ ernaast. `deploy/nginx.conf` en `deploy/headers.conf` zijn een werkend voorbeeld
 Zet voor een openbare site een reverse proxy met een certificaat voor de webserver,
 of volg [Op een eigen server](deploy/vps/README.md).
 
-## Toetsen
+## 🧪 Toetsen
 
 ```bash
 (cd app && npm ci)
@@ -68,7 +117,7 @@ komt van buiten, van PDOK.
 De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.sh`
 (Python 3.12 of nieuwer, geen extra pakketten).
 
-## Hoe het in elkaar zit
+## 🧱 Hoe het in elkaar zit
 
 | Map | Wat |
 |---|---|
@@ -83,7 +132,17 @@ De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.
 | `deploy/` | Het Dockerfile en de nginx-instellingen; in `deploy/vps/` die voor een eigen server met https. |
 | `vendor/leaflet/` | De kaartbibliotheek, versie 1.9.4. |
 
-## De cijfers
+### Hoe de vergelijking werkt
+
+De site vergelijkt standaard met de 15 gemeenten die qua inwonertal het dichtst
+bij liggen en net zo stedelijk zijn. Zijn dat er te weinig, dan wordt de groep
+ruimer en staat dat erbij. Je kunt ook kiezen voor je regio, je provincie, heel
+Nederland of hooguit vijf gemeenten naar keuze. Je keuze staat in het
+adres, zodat je haar kunt delen. Je ziet het verschil met de middenwaarde
+en hoeveel gemeenten in de groep lager zitten. De regels staan in
+`app/src/lib/vergelijkgroep.ts` en `app/src/lib/buren.ts`.
+
+## 📌 Goed om te weten over de cijfers
 
 De cijfers per gemeente zijn overgenomen uit openbare stukken: de begroting, de
 jaarstukken en de tussentijdse rapportages. Elk bestand noemt zijn bron. Zie je
@@ -111,7 +170,7 @@ Wat je moet weten voordat je ze gebruikt:
   je de bestanden ververst, staat in
   [CONTRIBUTING.md](CONTRIBUTING.md#open-data-verversen).
 
-### Bronnen
+## 📚 Bronnen
 
 Onder meer CBS (StatLine en de Iv3-leveringen), PDOK en het Kadaster, RIVM en
 AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK en SZW, Findo, BIJ12 en
@@ -127,7 +186,15 @@ bron, staat in:
 De overige bestanden noemen hun bron in het bestand zelf. Op de site staat de
 bron bij de cijfers.
 
-## Licentie
+## 🤝 Meedoen
+
+Klopt een bedrag niet, of mis je iets? Meld het in een [issue](https://github.com/meijbaard/begrotingsblik_open/issues) of doe
+zelf een voorstel. In [CONTRIBUTING.md](CONTRIBUTING.md) staat hoe dat gaat. Je hoeft er niet voor te kunnen programmeren: een
+link naar het juiste stuk en het paginanummer helpen al.
+
+Een kwetsbaarheid gevonden? Meld die niet in een openbaar issue, maar volgens [SECURITY.md](SECURITY.md).
+
+## 📜 Licentie
 
 - **Code**: [EUPL-1.2](LICENSE) ([Nederlandse tekst](LICENSE.nl.txt)).
 - **Gegevens** in `data/`: hiervoor gelden de voorwaarden van de bron, vaak
@@ -141,8 +208,3 @@ bron bij de cijfers.
   vallen niet onder de EUPL. Je mag de code gebruiken en aanpassen, maar breng
   een eigen versie uit onder een eigen naam en met een eigen logo. Naar
   Begrotingsblik verwijzen als herkomst mag altijd.
-
-## Beveiliging
-
-Een kwetsbaarheid gevonden? Meld die niet in een openbaar issue, maar volgens
-[SECURITY.md](SECURITY.md).
