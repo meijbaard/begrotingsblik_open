@@ -57,7 +57,7 @@ const BLOKKEN: { icoon: IcoonNaam; kop: string; tekst: string }[] = [
       <h2 id="kop-welke">Voor elke gemeente.</h2>
       <p class="tekst">
         Van alle {{ gemeente.alle.length }} gemeenten zie je de cijfers die ze zelf aan het CBS leveren: waar het geld naartoe
-        gaat, de vergelijking en de afwijkingen. Van {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en
+        gaat, de vergelijking en de afwijkingen. Ook de cijfers per buurt zijn er voor elke gemeente. Van {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en
         jaarstukken verwerkt. Die hebben alle pagina's:
       </p>
       <ul class="namen">

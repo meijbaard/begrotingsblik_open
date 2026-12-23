@@ -1,0 +1,408 @@
+{
+ "schema": "buurten/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-23",
+  "indeling": 2024,
+  "min_inwoners": 200,
+  "bron": "CBS: Kerncijfers wijken en buurten (83765NED, 84286NED, 84583NED, 84799NED, 85039NED, 85318NED, 85618NED, 85984NED, 86165NED, 86358NED), Nabijheid voorzieningen 2024 (86134NED); RIVM: Gezondheid per wijk en buurt 2024 (50150NED); PDOK: CBS gebiedsindelingen 2024",
+  "toelichting": "Openbare cijfers per buurt voor alle gemeenten, buurtindeling 2024. Een reeks stopt waar het CBS een andere grens of code voor de buurt meldt.",
+  "velden": {
+   "wmo_relatief": {
+    "label": "Wmo-cliënten per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "wmo",
+    "duiding": {
+     "wat": "Inwoners met een Wmo-maatwerkvoorziening, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "pct_65plus": {
+    "label": "Inwoners van 65 jaar of ouder",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "wmo",
+    "duiding": {
+     "wat": "Aandeel inwoners van 65 jaar of ouder.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "%",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "pct_eenpersoons": {
+    "label": "Eenpersoonshuishoudens",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel eenpersoonshuishoudens van alle huishoudens.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "%",
+     "let_op": "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul."
+    }
+   },
+   "bijstand_relatief": {
+    "label": "Bijstand per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een bijstandsuitkering, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "ww_relatief": {
+    "label": "WW per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een WW-uitkering, per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "ao_relatief": {
+    "label": "Arbeidsongeschiktheid per 1.000 inwoners",
+    "eenheid": "per 1.000",
+    "richting": null,
+    "domein": "arbeid",
+    "duiding": {
+     "wat": "Inwoners met een arbeidsongeschiktheidsuitkering (WIA, WAO, Wajong), per 1.000 inwoners van de buurt.",
+     "hoe": "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+     "peildatum": "2024",
+     "bron": "cbs_kwb",
+     "eenheid": "per 1.000",
+     "let_op": "Het CBS rondt het aantal personen met een uitkering af op tientallen; het cijfer per 1.000 inwoners is daaruit berekend en dus grof bij kleine buurten. Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul. Het gaat om uitkeringen, niet om werkloosheid: wie geen recht heeft op een uitkering, telt niet mee."
+    }
+   },
+   "eenzaam": {
+    "label": "Eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "beide",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich matig of sterk eenzaam voelt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sterk_eenzaam": {
+    "label": "Sterk eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich sterk eenzaam voelt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "langdurig_beperkt": {
+    "label": "Langdurig beperkt door gezondheid",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "beide",
+    "duiding": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "moeite_rondkomen": {
+    "label": "Moeite met rondkomen",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat moeite heeft om rond te komen van het huishoudinkomen.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "mantelzorger": {
+    "label": "Geeft mantelzorg",
+    "eenheid": "%",
+    "richting": null,
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen twaalf maanden mantelzorg gaf.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "vrijwilligerswerk": {
+    "label": "Doet vrijwilligerswerk",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ dat vrijwilligerswerk doet.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "regie": {
+    "label": "Regie over het eigen leven",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "inclusie",
+    "duiding": {
+     "wat": "Aandeel 18+ met matig tot veel regie over het eigen leven.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "goed_ervaren": {
+    "label": "Ervaart gezondheid als (zeer) goed",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de eigen gezondheid goed of zeer goed noemt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "angst_depressie": {
+    "label": "Hoog risico op angststoornis of depressie",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ met een hoog risico op een angststoornis of depressie (Kessler-10).",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "overgewicht": {
+    "label": "Overgewicht",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ met een BMI van 25 of hoger.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "roken": {
+    "label": "Rookt",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat rookt.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beweegrichtlijn": {
+    "label": "Voldoet aan de beweegrichtlijn",
+    "eenheid": "%",
+    "richting": "hoger",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat voldoet aan de Beweegrichtlijnen 2017 van de Gezondheidsraad.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "stress": {
+    "label": "(Heel) veel stress",
+    "eenheid": "%",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen vier weken (heel) veel stress ervoer.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "afstand_huisarts": {
+    "label": "Afstand tot huisartsenpraktijk",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpraktijk.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_hap": {
+    "label": "Afstand tot huisartsenpost",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpost.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_apotheek": {
+    "label": "Afstand tot apotheek",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde apotheek.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   },
+   "afstand_ziekenhuis": {
+    "label": "Afstand tot ziekenhuis (excl. buitenpolikliniek)",
+    "eenheid": "km",
+    "richting": "lager",
+    "domein": "gezondheid",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde ziekenhuis (excl. buitenpolikliniek).",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2024",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    }
+   }
+  }
+ },
+ "jaren": [
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "indicatoren": {
+  "aantal_inwoners": {
+   "label": "Aantal inwoners",
+   "eenheid": "personen",
+   "hoog_is_slecht": false
+  },
+  "huishoudens_laag_inkomen": {
+   "label": "% Huishoudens met laag inkomen",
+   "eenheid": "%",
+   "hoog_is_slecht": true
+  },
+  "huishoudens_sociaal_minimum": {
+   "label": "% Huishoudens nabij sociaal minimum",
+   "eenheid": "%",
+   "hoog_is_slecht": true
+  },
+  "gem_inkomen_huishoudens": {
+   "label": "Gem. gestandaardiseerd inkomen",
+   "eenheid": "x€1.000",
+   "hoog_is_slecht": false
+  },
+  "bijstandsontvangers": {
+   "label": "Bijstandsontvangers",
+   "eenheid": "personen",
+   "hoog_is_slecht": true
+  },
+  "ww_ontvangers": {
+   "label": "WW-ontvangers",
+   "eenheid": "personen",
+   "hoog_is_slecht": true
+  },
+  "ao_ontvangers": {
+   "label": "Arbeidsongeschiktheidsontvangers",
+   "eenheid": "personen",
+   "hoog_is_slecht": true
+  },
+  "arbeidsparticipatie": {
+   "label": "Netto arbeidsparticipatie",
+   "eenheid": "%",
+   "hoog_is_slecht": false
+  },
+  "jongeren_jeugdzorg": {
+   "label": "% Jongeren met jeugdzorg",
+   "eenheid": "%",
+   "hoog_is_slecht": true
+  },
+  "opleiding_laag": {
+   "label": "Laag opgeleid (personen)",
+   "eenheid": "personen",
+   "hoog_is_slecht": true
+  },
+  "opleiding_hoog": {
+   "label": "Hoog opgeleid (personen)",
+   "eenheid": "personen",
+   "hoog_is_slecht": false
+  },
+  "personen_65plus": {
+   "label": "65-plussers",
+   "eenheid": "personen",
+   "hoog_is_slecht": false
+  }
+ }
+}

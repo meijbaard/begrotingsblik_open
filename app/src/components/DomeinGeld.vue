@@ -22,7 +22,7 @@ const s = ref<Structureel | null>(null);
 async function laad() {
   s.value = null;
   const slug = gemeente.actief;
-  if (!slug || !props.domein) return;
+  if (!slug || !props.domein || gemeente.landelijk) return;
   try {
     const d = await laadFinData(slug);
     if (slug !== gemeente.actief) return;

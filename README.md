@@ -45,7 +45,8 @@ Bij de cijfers staat de bron. Zo kun je het nagaan.
 ## 🏘 Voor welke gemeenten
 
 **Alle 341 gemeenten** staan erin, met de cijfers die ze zelf aan het CBS leveren (Iv3). Daarmee zie je waar het geld naartoe
-gaat, waar het afwijkt en hoe dat is naast andere gemeenten.
+gaat, waar het afwijkt en hoe dat is naast andere gemeenten. Ook de cijfers per buurt van CBS en RIVM zijn er voor elke
+gemeente.
 
 Van **elf gemeenten** zijn ook de eigen begrotingen en jaarstukken verwerkt. Die hebben alle pagina's:
 
@@ -124,6 +125,7 @@ De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.
 | `app/` | De site: Vue 3, Vite en TypeScript. Het rekenwerk staat in `app/src/lib/`. |
 | `data/gemeenten/<slug>/` | De cijfers per gemeente uit begrotingen, jaarstukken en rapportages. |
 | `data/iv3`, `sociaal`, `jeugd`, `opvang`, `stikstof`, … | Open data per onderwerp, met een `bronnen.json` als er meer bronnen zijn. |
+| `data/buurten/` | De cijfers en grenzen van alle buurten in Nederland, een bestand per gemeente. |
 | `data/landelijk/` | De lijst van alle gemeenten, hun netto lasten per taakveld en de herkomst van de wapens. |
 | `scripts/*.py` | Halen de open data op bij de bron en schrijven die naar `data/`. |
 | `scripts/fixtures/` | Kleine voorbeeldbestanden waarmee de zelftests van die scripts werken. Een deel is verzonnen; het zijn geen cijfers om te gebruiken. |

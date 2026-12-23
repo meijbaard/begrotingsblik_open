@@ -92,6 +92,9 @@ const LANDELIJK: Record<string, Component> = {
   start: defineAsyncComponent(() => import('@/pages/landelijk/Start.vue')),
   analyse: defineAsyncComponent(() => import('@/pages/landelijk/Afwijkingen.vue')),
   benchmark: defineAsyncComponent(() => import('@/pages/landelijk/Vergelijken.vue')),
+  buurten: defineAsyncComponent(() => import('@/pages/Buurten.vue')),
+  gezondheidwijk: defineAsyncComponent(() => import('@/pages/DomeinDelen.vue')),
+  zorgnabij: defineAsyncComponent(() => import('@/pages/landelijk/Zorgnabij.vue')),
 } satisfies Record<(typeof LANDELIJKE_PAGINAS)[number], Component>;
 
 const gemeente = useGemeente();

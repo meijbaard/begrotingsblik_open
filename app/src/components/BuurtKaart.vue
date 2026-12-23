@@ -4,7 +4,7 @@
 // naast het gemeentecijfer.
 //
 // WAAR DE DATA VANDAAN KOMT
-//   data/gemeenten/<slug>/buurtcijfers.json, de map van de gekozen gemeente.
+//   data/buurten/kaart/<code>.json, voor elke gemeente (scripts/fetch_buurten.py).
 //
 // WAT DE KLEUR ZEGT
 //   Zoals op de regiokaart: donkerder is meer, niet beter, en de klassen zijn
@@ -21,7 +21,7 @@ import Terugval from '@/components/Terugval.vue';
 import Cijferuitleg from '@/components/Cijferuitleg.vue';
 
 const props = withDefaults(defineProps<{
-  /** Sleutels uit metadata.velden van buurtcijfers.json; de eerste staat aan. */
+  /** Sleutels uit metadata.velden van data/buurten/index.json; de eerste staat aan. */
   velden: string[];
   hoogte?: number;
 }>(), { hoogte: 480 });
@@ -103,11 +103,11 @@ function teken(L: any) {
 async function bouw() {
   ruimKaartOp();
   data.value = null; ontbreekt.value = false; fout.value = ''; gekozen.value = null;
-  const slug = gemeente.actief;
-  if (!slug) return;
+  const code = gemeente.huidige?.code;
+  if (!code) return;
   try {
-    const [d, L] = await Promise.all([laadBuurten(slug), laadLeaflet()]);
-    if (slug !== gemeente.actief) return;
+    const [d, L] = await Promise.all([laadBuurten(code), laadLeaflet()]);
+    if (code !== gemeente.huidige?.code) return;
     if (!d) { ontbreekt.value = true; return; }
     data.value = d;
     if (!beschikbaar.value.includes(indicator.value)) indicator.value = beschikbaar.value[0] ?? indicator.value;
@@ -126,7 +126,7 @@ async function bouw() {
     fout.value = e instanceof Error ? e.message : String(e);
   }
 }
-watch(() => gemeente.actief, bouw, { immediate: true });
+watch(() => gemeente.huidige?.code, bouw, { immediate: true });
 watch([indicator, gekozen], async () => { if (kaart) teken(await laadLeaflet()); });
 onBeforeUnmount(ruimKaartOp);
 </script>

@@ -9,7 +9,7 @@
 // dat staat in de pagina's zelf.
 //
 // Zonder Vue: alles hier draait onder node --test (sociaal.test.ts).
-import { laadOpenData, type Duiding } from './opendata.ts';
+import { laadOpenData, OntbrekendeData, type Duiding } from './opendata.ts';
 
 export { OntbrekendeData } from './opendata.ts';
 
@@ -125,24 +125,33 @@ export const laadSociaal = (d: Domein) => laadOpenData<SociaalData>('sociaal', D
 export const laadGrenzen = (): Promise<GrenzenData> => laadOpenData<GrenzenData>('sociaal', 'gemeenten.json');
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const buurtCache = new Map<string, Promise<BuurtData | null>>();
+const GM = /^GM\d{4}$/;
 
-/** De buurtcijfers van één gemeente. null als het
- *  bestand er (nog) niet is; de slug wordt eerst getoetst, zodat een pad nooit
- *  uit ongecontroleerde tekst ontstaat. */
-export function laadBuurten(slug: string): Promise<BuurtData | null> {
-  if (!SLUG.test(slug)) return Promise.reject(new Error(`'${slug}' is geen gemeente`));
-  if (!buurtCache.has(slug)) {
-    const p = (async () => {
-      const r = await fetch(`/data/gemeenten/${slug}/buurtcijfers.json`, { cache: 'no-cache' });
-      if (r.status === 404) return null;
-      if (!r.ok) throw new Error(`buurtcijfers konden niet worden geladen (${r.status})`);
-      return r.json() as Promise<BuurtData>;
-    })();
-    buurtCache.set(slug, p);
-    p.catch(() => buurtCache.delete(slug));
-  }
-  return buurtCache.get(slug)!;
+/** data/buurten/index.json: wat de buurtcijfers van alle gemeenten betekenen. */
+export interface BuurtIndex {
+  metadata: BuurtData['metadata'];
+  jaren: number[];
+  indicatoren: Record<string, { label: string; eenheid: string; hoog_is_slecht: boolean }>;
+}
+/** Per indicator een waarde per jaar, in de volgorde van BuurtIndex.jaren. */
+export type Reeks = Record<string, (number | null)[]>;
+export interface BuurtReeks { gemeente: { code: string; reeks: Reeks }; buurten: Record<string, Reeks> }
+
+const buurtbestand = async <T>(soort: 'kaart' | 'reeks', code: string): Promise<T | null> => {
+  // De code eerst toetsen: een pad ontstaat nooit uit ongecontroleerde tekst.
+  if (!GM.test(code)) throw new Error(`'${code}' is geen gemeentecode`);
+  try { return await laadOpenData<T>('buurten', `${soort}/${code}.json`); }
+  catch (e) { if (e instanceof OntbrekendeData) return null; throw e; }
+};
+export const laadBuurtIndex = () => laadOpenData<BuurtIndex>('buurten', 'index.json');
+export const laadBuurtReeks = (code: string) => buurtbestand<BuurtReeks>('reeks', code);
+
+/** De buurtgrenzen met de laatste cijfers van één gemeente. null als het bestand
+ *  er (nog) niet is. */
+export async function laadBuurten(code: string): Promise<BuurtData | null> {
+  const [kaart, index] = await Promise.all([
+    buurtbestand<Omit<BuurtData, 'metadata'>>('kaart', code), laadBuurtIndex()]);
+  return kaart && { ...kaart, metadata: index.metadata };
 }
 
 const scholenCache = new Map<string, Promise<BasisscholenData | null>>();

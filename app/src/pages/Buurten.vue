@@ -3,32 +3,26 @@
 // vendor/leaflet/, runtime geladen. Kleur = één tint van
 // licht (laagste buurt) naar donker (hoogste buurt) binnen de gemeente.
 // Klik op een buurt voor de tijdreeks naast het gemeentegemiddelde.
-import { computed, onBeforeUnmount, ref, watch } from 'vue';
-import { laadJsData } from '@/lib/jsdata';
+import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { gebruikGrafieken } from '@/lib/grafiek';
 import { useGemeente } from '@/stores/gemeente';
-import { laadFinData, heeft, type Manifest } from '@/lib/findata';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
 import DomeinNav from '@/components/DomeinNav.vue';
 import Terugval from '@/components/Terugval.vue';
-import { buurtSpreiding, buurtZin } from '@/lib/sociaal';
-import { esc, schaalKleuren } from '@/lib/leaflet';
+import BronVermelding from '@/components/BronVermelding.vue';
+import { buurtSpreiding, buurtZin, laadBuurten, laadBuurtIndex, laadBuurtReeks, type BuurtData, type BuurtIndex, type BuurtReeks, type Reeks } from '@/lib/sociaal';
+import { ACHTERGROND, esc, laadLeaflet, schaalKleuren } from '@/lib/leaflet';
 
 // De levenscyclus van de grafieken zit in gebruikGrafieken(); zie lib/grafiek.ts.
 const { maak, wis } = gebruikGrafieken();
 
 
-interface Indicator { label: string; eenheid: string; hoog_is_slecht: boolean }
-interface Cbs {
-  metadata: { indicatoren: Record<string, Indicator> };
-  gemeente: { naam: string; tijdreeksen: Record<string, Record<string, number>> };
-  buurten: Record<string, { naam: string; tijdreeksen: Record<string, Record<string, number>> }>;
-}
-
 const gemeente = useGemeente();
 const fout = ref('');
-const cbs = ref<Cbs | null>(null);
-const geo = ref<GeoJSON.FeatureCollection | null>(null);
+const ontbreekt = ref(false);
+const index = ref<BuurtIndex | null>(null);
+const cbs = ref<BuurtReeks | null>(null);
+const geo = ref<BuurtData | null>(null);
 const indicator = ref('aantal_inwoners');
 const jaar = ref('');
 const gekozenBuurt = ref<{ code: string; naam: string } | null>(null);
@@ -52,36 +46,23 @@ function ruimKaartOp() {
 }
 let laag: any = null;
 
-// Capability in plaats van een hardcoded slug: krijgt een tweede gemeente
-// ooit buurtdata, dan is dat één regel in haar manifest — en de zijbalk dimt
-// het menu-item op dezelfde vlag.
-const manifest = ref<Manifest | null>(null);
-watch(() => gemeente.actief, async (slug) => {
-  manifest.value = null;
-  if (!slug) return;
-  try { manifest.value = (await laadFinData(slug)).manifest; } catch { /* terugvalkaart */ }
-}, { immediate: true });
-const eigen = computed(() => !!manifest.value && heeft(manifest.value, 'buurten'));
-const indicatoren = computed(() => cbs.value?.metadata.indicatoren ?? {});
+// Alleen indicatoren waarvoor deze gemeente minstens één buurtcijfer heeft.
+const indicatoren = computed(() => Object.fromEntries(Object.entries(index.value?.indicatoren ?? {})
+  .filter(([k]) => Object.values(cbs.value?.buurten ?? {}).some((b) => b[k]))));
+/** De waarde van een indicator in een jaar. */
+const uit = (reeks: Reeks | undefined, j: string) =>
+  reeks?.[indicator.value]?.[index.value?.jaren.indexOf(Number(j)) ?? -1] ?? null;
 const meta = computed(() => indicatoren.value[indicator.value]);
 // Alleen jaren waarin minstens één buurt écht een cijfer heeft. CBS levert
 // de nieuwste jaargangen vaak als lege plekken mee (arbeidsparticipatie en
 // inkomen lopen twee jaar achter); die stonden bovenaan in de keuzelijst en
 // werden dus standaard gekozen — een kaart zonder enig cijfer.
-const jaren = computed(() => {
-  const per = new Set<string>();
-  for (const b of Object.values(cbs.value?.buurten ?? {})) {
-    for (const [j, w] of Object.entries(b.tijdreeksen[indicator.value] ?? {})) {
-      if (w != null) per.add(j);
-    }
-  }
-  return [...per].sort().reverse();
-});
-const gemeenteWaarde = computed(() =>
-  cbs.value?.gemeente.tijdreeksen[indicator.value]?.[jaar.value]);
+const jaren = computed(() => (index.value?.jaren ?? []).map(String)
+  .filter((j) => Object.values(cbs.value?.buurten ?? {}).some((b) => uit(b, j) != null)).reverse());
+const gemeenteWaarde = computed(() => uit(cbs.value?.gemeente.reeks, jaar.value));
 
 function waardeVan(code: string) {
-  return cbs.value?.buurten[code]?.tijdreeksen[indicator.value]?.[jaar.value];
+  return uit(cbs.value?.buurten[code], jaar.value);
 }
 
 // De kleurschaal loopt over de spreiding van de buurten zélf. Afzetten tegen
@@ -120,31 +101,11 @@ const verloop = computed(() => `linear-gradient(to right, ${kleuren.value.join('
 
 // Het antwoord boven de kaart: waar het hoogst en laagst is.
 const kernzin = computed(() => {
-  // De namen staan in de buurtgrenzen; in de CBS-cijfers is de naam de code.
-  const namen = new Map((geo.value?.features ?? []).map((f) => [f.properties?.buurtcode, f.properties?.buurtnaam]));
-  const feats = Object.entries(cbs.value?.buurten ?? {}).map(([code, x]) => ({ type: 'Feature' as const, geometry: null,
-    properties: { code, naam: String(namen.get(code) ?? x.naam), inwoners: null, w: { v: x.tijdreeksen[indicator.value]?.[jaar.value] ?? null } } }));
+  const feats = (geo.value?.features ?? []).map((f) => ({ type: 'Feature' as const, geometry: null,
+    properties: { code: f.properties.code, naam: f.properties.naam, inwoners: null, w: { v: waardeVan(f.properties.code) } } }));
   const label = meta.value ? `${meta.value.label} (${jaar.value}${meta.value.eenheid ? `, ${meta.value.eenheid}` : ''})` : '';
   return buurtZin(label, '', buurtSpreiding(feats, 'v'), gemeenteWaarde.value ?? null);
 });
-
-async function laadLeaflet(): Promise<any> {
-  const w = window as any;
-  if (w.L) return w.L;
-  if (!document.querySelector('link[href*="leaflet.css"]')) {
-    const css = document.createElement('link');
-    css.rel = 'stylesheet'; css.href = '/vendor/leaflet/leaflet.css';
-    document.head.appendChild(css);
-  }
-  await new Promise<void>((klaar, faal) => {
-    const s = document.createElement('script');
-    s.src = '/vendor/leaflet/leaflet.js';
-    s.onload = () => klaar();
-    s.onerror = () => faal(new Error('Leaflet niet gevonden'));
-    document.head.appendChild(s);
-  });
-  return w.L;
-}
 
 function tekenKaart() {
   if (!kaart || !geo.value) return;
@@ -153,13 +114,13 @@ function tekenKaart() {
   if (laag) laag.remove();
   laag = L.geoJSON(geo.value, {
     style: (f: any) => ({
-      color: '#475569', weight: 1, fillColor: kleurVoor(f.properties.buurtcode), fillOpacity: 0.65,
+      color: '#475569', weight: 1, fillColor: kleurVoor(f.properties.code), fillOpacity: 0.65,
     }),
     onEachFeature: (f: any, l: any) => {
-      const w = waardeVan(f.properties.buurtcode);
-      l.bindTooltip(`${esc(f.properties.buurtnaam)}: ${w != null ? w.toLocaleString('nl-NL') : '–'} ${esc(meta.value?.eenheid)}`);
+      const w = waardeVan(f.properties.code);
+      l.bindTooltip(`${esc(f.properties.naam)}: ${w != null ? w.toLocaleString('nl-NL') : '–'} ${esc(meta.value?.eenheid)}`);
       l.on('click', () => {
-        gekozenBuurt.value = { code: f.properties.buurtcode, naam: f.properties.buurtnaam };
+        gekozenBuurt.value = { code: f.properties.code, naam: f.properties.naam };
         requestAnimationFrame(tekenReeks);
       });
     },
@@ -169,46 +130,40 @@ function tekenKaart() {
 function tekenReeks() {
   wis();
   if (!reeksCanvas.value || !gekozenBuurt.value || !cbs.value) return;
-  const buurt = cbs.value.buurten[gekozenBuurt.value.code]?.tijdreeksen[indicator.value] ?? {};
-  const gem = cbs.value.gemeente.tijdreeksen[indicator.value] ?? {};
-  const labels = [...new Set([...Object.keys(buurt), ...Object.keys(gem)])].sort();
+  const buurt = cbs.value.buurten[gekozenBuurt.value.code];
+  const gem = cbs.value.gemeente.reeks;
+  const labels = (index.value?.jaren ?? []).map(String).filter((j) => uit(buurt, j) != null || uit(gem, j) != null);
   const kleur = (n: string) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   maak(reeksCanvas.value, {
     type: 'line',
     data: { labels, datasets: [
-      { label: gekozenBuurt.value.naam, data: labels.map((j) => buurt[j] ?? null), borderColor: kleur('--serie-1'), tension: 0.2, spanGaps: true },
-      { label: 'Gemeente', data: labels.map((j) => gem[j] ?? null), borderColor: kleur('--text-muted'), borderDash: [5, 4], tension: 0.2, spanGaps: true },
+      { label: gekozenBuurt.value.naam, data: labels.map((j) => uit(buurt, j)), borderColor: kleur('--serie-1'), tension: 0.2, spanGaps: true },
+      { label: 'Gemeente', data: labels.map((j) => uit(gem, j)), borderColor: kleur('--text-muted'), borderDash: [5, 4], tension: 0.2, spanGaps: true },
     ] },
     options: { responsive: true, maintainAspectRatio: false, elements: { point: { radius: 2 } } },
   });
 }
 
-// Een `window.NAAM = …`-databestand als gegevens lezen, zonder het uit te
-// voeren (lib/jsdata.ts; geen 'unsafe-eval' in de CSP nodig).
-const laadGlobal = laadJsData;
-
-// Niet aan onMounted hangen: het manifest (en dus `eigen`) komt async binnen,
-// en bij mount is die nog false — de kaart kwam er dan nooit. De watch vuurt
-// zodra de capability bevestigd is; de gestartVlag voorkomt een tweede
-// initialisatie als de gebruiker heen en weer wisselt.
-let gestart = false;
-watch(eigen, async (ja) => {
-  if (!ja || gestart) return;
-  gestart = true;
-  // De buurtbestanden staan in de map van de gemeente zelf. De globale namen (BUURTEN_WB, CBS_WB) zijn
-  // historisch en tellen hier niet, laadJsData leest ze alleen uit.
-  const slug = gemeente.actief;
+async function bouw() {
+  ruimKaartOp();
+  wis();
+  fout.value = ''; ontbreekt.value = false; gekozenBuurt.value = null; geo.value = null; cbs.value = null;
+  const code = gemeente.huidige?.code;
+  if (!code) return;
   try {
-    const [g, c, L] = await Promise.all([
-      laadGlobal<GeoJSON.FeatureCollection>(`/data/gemeenten/${slug}/${slug}_buurten.js`, 'BUURTEN_WB'),
-      laadGlobal<Cbs>(`/data/gemeenten/${slug}/${slug}_cbs.js`, 'CBS_WB'),
-      laadLeaflet(),
-    ]);
+    const [g, c, i, L] = await Promise.all([laadBuurten(code), laadBuurtReeks(code), laadBuurtIndex(), laadLeaflet()]);
+    if (code !== gemeente.huidige?.code) return;
+    if (!g || !c) { ontbreekt.value = true; return; }
+    index.value = i;
     geo.value = g;
     cbs.value = c;
+    // Eerst de indicator van de vorige gemeente, als die hier ook cijfers heeft.
+    if (!indicatoren.value[indicator.value]) indicator.value = 'aantal_inwoners';
+    await nextTick();
+    if (!kaartEl.value) return;
     jaar.value = jaren.value[0] ?? '';
     kaart = L.map(kaartEl.value, { scrollWheelZoom: false });
-    L.tileLayer('https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/grijs/EPSG:3857/{z}/{x}/{y}.png', {
+    L.tileLayer(ACHTERGROND, {
       attribution: 'Kaart: PDOK · Cijfers: CBS', maxZoom: 18,
     }).addTo(kaart);
     tekenKaart();
@@ -224,7 +179,8 @@ watch(eigen, async (ja) => {
     waarnemer = new ResizeObserver(() => kaart?.invalidateSize());
     waarnemer.observe(kaartEl.value!);
   } catch (e) { fout.value = e instanceof Error ? e.message : String(e); }
-});
+}
+watch(() => gemeente.huidige?.code, bouw, { immediate: true });
 watch([indicator, jaar], () => {
   if (!jaren.value.includes(jaar.value)) jaar.value = jaren.value[0] ?? '';
   tekenKaart();
@@ -239,7 +195,7 @@ onBeforeUnmount(ruimKaartOp);
     <h1 class="section-title">Wijken &amp; buurten — {{ gemeente.huidige?.naam }}</h1>
     <p class="section-sub">CBS-kerncijfers per buurt · donkerder is hoger, binnen de gemeente</p>
 
-    <PaginaUitleg v-if="eigen && !fout">
+    <PaginaUitleg v-if="!ontbreekt && !fout">
       Op de kaart staan de CBS-kerncijfers per buurt: kies een indicator en een jaar, en klik op een
       buurt voor de tijdreeks naast het gemeentegemiddelde. De <strong>kleur</strong> is puur relatief —
       de schaal loopt van de laagste tot de hoogste buurtwaarde binnen {{ gemeente.huidige?.naam }} in
@@ -249,11 +205,11 @@ onBeforeUnmount(ruimKaartOp);
       enkele jaren achter op nu. Een grijze buurt heeft geen cijfer: het CBS publiceerde het niet, of
       de buurt had dat jaar minder dan 200 inwoners. Dan tonen we behalve het inwonertal niets, ook als het
       CBS het wel publiceert, want bij zo weinig inwoners gaat een telling over herkenbare mensen. Grijs
-      betekent onbekend, niet nul.
+      betekent onbekend, niet nul. De buurten zijn die van 2024. Veranderde een buurt van grens, dan begint of
+      stopt haar tijdreeks daar: het is dan een ander gebied.
     </PaginaUitleg>
 
-    <div v-if="!eigen" class="card"><span class="badge badge-orange">Niet beschikbaar</span>
-      <p class="tekst">De buurtkaart is er alleen voor gemeenten met ingelezen CBS-buurtdata (nu Woudenberg).</p></div>
+    <Terugval v-if="ontbreekt" soort="ontbreekt">Voor {{ gemeente.huidige?.naam }} zijn er geen buurtcijfers.</Terugval>
     <Terugval v-else-if="fout" soort="fout">{{ fout }}</Terugval>
 
     <template v-else>
@@ -286,6 +242,7 @@ onBeforeUnmount(ruimKaartOp);
         <div class="grafiek"><canvas ref="reeksCanvas"></canvas></div>
       </div>
       <p v-else class="tekst">Klik op een buurt voor de tijdreeks naast het gemeentegemiddelde.</p>
+      <BronVermelding map="sociaal" :sleutels="['cbs_kwb', 'pdok_buurten']" />
     </template>
   </div>
 </template>

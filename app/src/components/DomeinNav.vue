@@ -10,7 +10,7 @@
 //   ziet zodra je binnenkomt en waar ze wegscrollen zodra je leest.
 //
 // DEZELFDE FILTER ALS DE KOP, NIET EEN EIGEN
-//   Eerst de regel "geen data" (toonInMenu), en wat overblijft maar voor deze
+//   Eerst wat er voor deze gemeente is (menuVoor), en wat overblijft maar voor deze
 //   gemeente leeg is staat gedimd (beschikbaar).
 //   Wijkt dit af van NavKop, dan toont de kop een domein met vier pagina's en
 //   de pagina zelf er drie. Daarom precies dezelfde functies uit lib/paginas,
@@ -26,7 +26,7 @@ import { computed, ref, watch, nextTick, onMounted, onBeforeUnmount, inject } fr
 import { DEEL } from '@/lib/deel';
 import { useRoute } from 'vue-router';
 import {
-  PAGINAS, DOMEINEN, toonInMenu, beschikbaar,
+  PAGINAS, DOMEINEN, menuVoor, beschikbaar,
   type Pagina, type ManifestLite,
 } from '@/lib/paginas';
 import { icoonVan } from '@/lib/iconen';
@@ -46,7 +46,7 @@ const inDeel = inject(DEEL, null) !== null && !props.hoofd;
 const manifest = ref<ManifestLite | null>(null);
 watch(() => gemeente.actief, async (slug) => {
   manifest.value = null;
-  if (!slug) return;
+  if (!slug || gemeente.landelijk) return;
   try { manifest.value = (await laadFinData(slug)).manifest; }
   catch { manifest.value = null; }
 }, { immediate: true });
@@ -60,7 +60,7 @@ const domein = computed(() => DOMEINEN.find((d) => d.naam === hier.value?.domein
 const paginas = computed(() => {
   const d = domein.value;
   if (!d) return [];
-  return PAGINAS.filter((p) => p.domein === d.naam && toonInMenu(p, manifest.value));
+  return menuVoor(gemeente.landelijk, manifest.value).filter((p) => p.domein === d.naam);
 });
 
 // Eén pagina is geen keuze: dan staat er een balk met één tab die nergens heen
@@ -69,7 +69,7 @@ const paginas = computed(() => {
 const tonen = computed(() => !inDeel && paginas.value.length > 1);
 
 const label = (p: Pagina) => p.tab ?? p.titel;
-const gedimd = (p: Pagina) => !beschikbaar(p.id, manifest.value);
+const gedimd = (p: Pagina) => !gemeente.landelijk && !beschikbaar(p.id, manifest.value);
 const dofUitleg = computed(() => `nog geen gegevens voor ${gemeente.huidige?.naam ?? 'deze gemeente'}`);
 
 // DE VERVAAGDE RAND, ZOALS IN DE KOP

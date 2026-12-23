@@ -43,7 +43,6 @@ const VEREIST: Record<string, (m: ManifestLite) => boolean> = {
   gemeentefonds: (m) => m.capabilities.includes('gf'),
   spuks: (m) => m.capabilities.includes('spuk'),
   grip: (m) => m.capabilities.includes('keten'),
-  buurten: (m) => m.capabilities.includes('buurten'),
   // Eigen taakvelden (tv_data), of dezelfde taakvelden uit de Iv3-levering.
   participatie: (m) => m.capabilities.includes('tv_data') || m.capabilities.includes('werk_iv3'),
   arbeidsmarkt: (m) => m.capabilities.includes('arbeidsmarkt'),
@@ -67,11 +66,11 @@ export function beschikbaar(paginaId: string, manifest: ManifestLite | null | un
   return eis ? eis(manifest) : true;
 }
 
-/** De pagina's die er voor elke gemeente van Nederland zijn. Ze rusten alleen op
- *  de Iv3-leveringen aan het CBS; de andere pagina's hebben cijfers nodig die per
+/** De pagina's die er voor elke gemeente van Nederland zijn. Ze rusten op
+ *  de Iv3-leveringen aan het CBS en op de buurtcijfers van CBS en RIVM; de andere pagina's hebben cijfers nodig die per
  *  gemeente zijn opgehaald of uit de jaarstukken zijn overgenomen. App.vue heeft
  *  voor elk van deze pagina's een landelijke versie. */
-export const LANDELIJKE_PAGINAS = ['start', 'analyse', 'benchmark'] as const;
+export const LANDELIJKE_PAGINAS = ['start', 'analyse', 'benchmark', 'buurten', 'gezondheidwijk', 'zorgnabij'] as const;
 export const isLandelijk = (id: string): boolean => (LANDELIJKE_PAGINAS as readonly string[]).includes(id);
 
 /** De pagina's in het menu van een gemeente. */

@@ -870,6 +870,27 @@ BUURT_GGD = ["eenzaam", "sterk_eenzaam", "langdurig_beperkt", "moeite_rondkomen"
              "roken", "beweegrichtlijn", "stress"]
 
 
+def buurtvelden():
+    """Label, eenheid en verantwoording per buurtcijfer; ook voor fetch_buurten.py."""
+    velden = {k: {"label": v[0], "eenheid": v[1], "richting": v[2], "domein": v[3],
+                  "duiding": duiding(v[6], "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
+                                     v[1], v[5], v[4],
+                                     UITKERING_LET_OP if v[3] == "arbeid" else
+                                     "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul.")}
+              for k, v in BUURT_VELDEN.items()}
+    for k in BUURT_GGD:
+        _, _, label, richting, wat = GGD_INCLUSIE.get(k) or GGD_GEZONDHEID[k]
+        dom = "inclusie" if k in GGD_INCLUSIE and k not in ("langdurig_beperkt",) else "gezondheid"
+        if k in ("langdurig_beperkt", "eenzaam"):
+            dom = "beide"
+        velden[k] = {"label": label, "eenheid": "%", "richting": richting, "domein": dom,
+                     "duiding": duiding(wat, RIVM_HOE, "% van de inwoners van 18+", "2024", "rivm_buurt", RIVM_LET_OP)}
+    for k, v in NABIJ.items():
+        velden[k] = {"label": f"Afstand tot {v[2].lower()}", "eenheid": "km", "richting": "lager",
+                     "domein": "gezondheid", "duiding": nabij_duiding(v[2], "2024")}
+    return velden
+
+
 def buurtcijfers(slug, code):
     print(f"Buurten: {slug} ({code})")
     # Ongecodeerd: get_json codeert de hele URL zelf.
@@ -927,22 +948,7 @@ def buurtcijfers(slug, code):
         for k, c_ in kol.items():
             zet(x["WijkenEnBuurten"].strip(), k, x[c_])
 
-    velden = {k: {"label": v[0], "eenheid": v[1], "richting": v[2], "domein": v[3],
-                  "duiding": duiding(v[6], "Geteld door het CBS (Kerncijfers wijken en buurten 2024, 85984NED).",
-                                     v[1], v[5], v[4],
-                                     UITKERING_LET_OP if v[3] == "arbeid" else
-                                     "Kleine buurten krijgen geen cijfer: grijs betekent onbekend, niet nul.")}
-              for k, v in BUURT_VELDEN.items()}
-    for k in BUURT_GGD:
-        _, _, label, richting, wat = GGD_INCLUSIE.get(k) or GGD_GEZONDHEID[k]
-        dom = "inclusie" if k in GGD_INCLUSIE and k not in ("langdurig_beperkt",) else "gezondheid"
-        if k in ("langdurig_beperkt", "eenzaam"):
-            dom = "beide"
-        velden[k] = {"label": label, "eenheid": "%", "richting": richting, "domein": dom,
-                     "duiding": duiding(wat, RIVM_HOE, "% van de inwoners van 18+", "2024", "rivm_buurt", RIVM_LET_OP)}
-    for k, v in NABIJ.items():
-        velden[k] = {"label": f"Afstand tot {v[2].lower()}", "eenheid": "km", "richting": "lager",
-                     "domein": "gezondheid", "duiding": nabij_duiding(v[2], "2024")}
+    velden = buurtvelden()
     # Kleine buurten: geen cijfers.
     # Het CBS en het RIVM publiceren ze, maar bij minder dan MIN_INWONERS
     # inwoners zegt "80 per 1.000" iets over een handvol herkenbare mensen.

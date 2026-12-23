@@ -73,6 +73,7 @@ welke bron het leest en welke opties er zijn.
 | `fetch_buig_budgetten.py --jaar 2025` | `data/buig/`: rijksbudget bijstand (SZW) |
 | `fetch_sociaal.py`, `fetch_domeinen.py` | `data/sociaal/` en de buurt- en schoolbestanden per gemeente (CBS, RIVM/GGD, DUO) |
 | `fetch_jeugd_cbs.py`, `fetch_jeugd_signalen.py` | `data/jeugd/` (CBS, DUO) |
+| `fetch_buurten.py` | `data/buurten/`: de buurtcijfers van alle gemeenten (CBS, RIVM, PDOK); duurt anderhalve minuut |
 | `fetch_uwv_arbeidsmarkt.py` | `data/uwv_arbeidsmarkt.js` (CBS) |
 | `fetch_cbs_woudenberg.py --gemeente <slug>` | De buurtcijfers van één gemeente (CBS); standaard Woudenberg |
 | `fetch_opvang_spreiding.py`, `lees_verdeelbesluit.py`, `fetch_opvang_huisvesting.py`, `fetch_opvang_oekraine.py` | `data/opvang/` (JenV, BZK, CBS) |

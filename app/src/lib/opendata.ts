@@ -18,7 +18,7 @@
 /** De mappen onder data/ die dit contract volgen. Bewust een gesloten lijst:
  *  de loader zet er een pad mee samen, en een tikfout hoort een compilerfout
  *  te zijn en geen 404 in de browser. */
-export type DataMap = 'stikstof' | 'opvang' | 'iv3' | 'jeugd' | 'sociaal' | 'landelijk';
+export type DataMap = 'stikstof' | 'opvang' | 'iv3' | 'jeugd' | 'sociaal' | 'landelijk' | 'buurten';
 
 // ── Het duidingscontract ──────────────────────────────────────────────────
 

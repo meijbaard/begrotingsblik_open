@@ -78,13 +78,13 @@
   },
   {
    "sleutel": "cbs_kwb",
-   "naam": "Kerncijfers wijken en buurten 2024",
+   "naam": "Kerncijfers wijken en buurten",
    "instantie": "Centraal Bureau voor de Statistiek",
    "url": "https://www.cbs.nl/nl-nl/cijfers/detail/85984NED",
    "wijze": "odata",
    "licentie": "CC BY 4.0",
    "bijgewerkt": "2026-11-30",
-   "toelichting": "Per buurt: inwoners naar leeftijd, huishoudens en Wmo-cliënten per 1.000 inwoners. Kleine buurten krijgen geen cijfer."
+   "toelichting": "Per buurt: inwoners naar leeftijd, huishoudens, inkomen, uitkeringen en Wmo-cliënten. De kaarten tonen 2024; Wijken & buurten gebruikt ook de andere jaargangen vanaf 2017. Kleine buurten krijgen geen cijfer."
   },
   {
    "sleutel": "pdok_gemeenten",
@@ -98,7 +98,7 @@
   },
   {
    "sleutel": "pdok_buurten",
-   "naam": "CBS Wijken en Buurten 2024",
+   "naam": "CBS-buurtgrenzen 2024",
    "instantie": "PDOK / CBS",
    "url": "https://www.pdok.nl/introductie/-/article/cbs-wijken-en-buurten",
    "wijze": "wfs",

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { PAGINAS, SECTIES, DOMEINEN, DOMEIN_CLUSTERS, FINANCIEN_GROEPEN, beschikbaar, toonInMenu, zichtbareDomeinen, delenVan, type Pagina } from './paginas.ts';
+import { LANDELIJKE_PAGINAS, menuVoor, PAGINAS, SECTIES, DOMEINEN, DOMEIN_CLUSTERS, FINANCIEN_GROEPEN, beschikbaar, toonInMenu, zichtbareDomeinen, delenVan, type Pagina } from './paginas.ts';
 
 const pagina = (id: string) => PAGINAS.find((p) => p.id === id)!;
 const manifest = (...caps: string[]) => ({ capabilities: caps });
@@ -58,9 +58,13 @@ test('een nog niet geladen manifest verbergt de sectie, en dimt hem niet', () =>
 
 test('gewone pagina\'s blijven staan, ook zonder manifest', () => {
   assert.equal(toonInMenu(pagina('financien'), null), true);
-  // Buurten dimt wél, maar verdwijnt niet: die hoort bij elke gemeente te bestaan.
-  assert.equal(toonInMenu(pagina('buurten'), manifest('basefin')), true);
-  assert.equal(beschikbaar('buurten', manifest('basefin')), false);
+  // Arbeidsmarkt dimt wél, maar verdwijnt niet: die hoort bij elke gemeente te bestaan.
+  assert.equal(toonInMenu(pagina('arbeidsmarkt'), manifest('basefin')), true);
+  assert.equal(beschikbaar('arbeidsmarkt', manifest('basefin')), false);
+  // De buurtcijfers zijn er voor heel Nederland.
+  assert.equal(beschikbaar('buurten', manifest('basefin')), true);
+  assert.deepEqual(menuVoor(true, null).map((p) => p.id), [...LANDELIJKE_PAGINAS].sort((a, b) =>
+    PAGINAS.findIndex((p) => p.id === a) - PAGINAS.findIndex((p) => p.id === b)));
 });
 
 test('elke pagina-id is uniek', () => {
