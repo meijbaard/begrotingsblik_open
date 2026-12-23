@@ -63,6 +63,8 @@ export const router = createRouter({
     { path: '/gezondheidwijk', name: 'gezondheidwijk', component: DomeinDelen },
     { path: '/zorgnabij', name: 'zorgnabij', component: () => import('@/pages/Zorgnabij.vue') },
     { path: '/buurten', name: 'buurten', component: () => import('@/pages/Buurten.vue') },
+    // App.vue toont deze pagina, ook als er nog geen gemeente gekozen is.
+    { path: '/over', name: 'over', component: () => import('@/pages/Over.vue') },
     { path: '/:rest(.*)', name: 'nietgevonden', component: () => import('@/pages/NietGevonden.vue') },
   ],
   // De inhoud is een eigen scrollgebied (zie App.vue); de router kan dat niet

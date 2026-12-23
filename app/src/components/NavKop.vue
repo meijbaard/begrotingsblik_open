@@ -339,7 +339,11 @@ onBeforeUnmount(() => {
   <header ref="kop" class="kop">
     <div class="rij bovenrij">
       <RouterLink class="merkblok" :to="{ name: 'start' }">
-        <img class="merk" :src="wapen ? `/assets/wapens/${wapen.bestand}` : '/assets/logo/merk.svg'" alt="" width="26" height="26">
+        <img v-if="wapen" class="merk" :src="`/assets/wapens/${wapen.bestand}`" alt="" width="26" height="26">
+        <picture v-else class="merkbeeld">
+          <source :srcset="'/assets/logo/merk-licht.svg'" media="(prefers-color-scheme: dark)">
+          <img class="merk" :src="'/assets/logo/merk.svg'" alt="" width="26" height="26">
+        </picture>
         <span class="merknaam">{{ gemeente.huidige?.naam ?? 'Begrotingsblik' }}</span>
       </RouterLink>
 
@@ -658,4 +662,5 @@ onBeforeUnmount(() => {
   .paneel-zoek { border: 1px solid var(--border); margin-bottom: 8px; color: var(--text-muted); }
   .paneel-kiezer :deep(select) { font-size: 15px; padding: 8px; margin: 4px 0 6px; }
 }
+.merkbeeld { display: contents; }
 </style>

@@ -10,6 +10,8 @@
         <h1>De gegevens zijn niet bereikbaar</h1>
         <p>{{ gemeente.fout }}</p>
       </div>
+      <Over v-else-if="route.name === 'over'" />
+      <Voorpagina v-else-if="gemeente.moetKiezen && route.name === 'start'" />
       <!-- Zonder gemeente zou een pagina met een lege naam laden: eerst kiezen. -->
       <div v-else-if="gemeente.moetKiezen" class="card kiezen">
         <h1>Kies een gemeente</h1>
@@ -58,6 +60,8 @@
         Een fout gezien?
         <a href="https://github.com/meijbaard/begrotingsblik_open/issues" rel="noopener">Meld het op GitHub</a>.
         Er zijn geen accounts en geen cookies; je keuze van gemeente blijft op je eigen apparaat.
+        <RouterLink :to="{ name: 'over' }">Over Begrotingsblik</RouterLink>.
+        <template v-if="gemeente.huidige && voorpagina"><a :href="voorpagina">Naar de voorpagina</a>. </template>
         <template v-if="gemeente.huidige">Dit is geen site van de gemeente {{ gemeente.huidige.naam }}.</template>
         <template v-if="wapen"> Wapen: <template v-if="wapen.maker">{{ wapen.maker }}, </template>{{ wapen.licentie }}
           (<a :href="wapen.pagina" rel="noopener">Wikimedia Commons</a>).</template>
@@ -74,9 +78,14 @@ import { useGemeente } from '@/stores/gemeente';
 import { zetTitel } from '@/lib/titel';
 import { laadfout } from '@/lib/laadfout';
 import { laadWapens, type Wapen } from '@/lib/wapens';
+import { voorpaginaAdres } from '@/lib/adres';
 import type { LANDELIJKE_PAGINAS } from '@/lib/paginas';
 import NavKop from '@/components/NavKop.vue';
 import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
+
+const Voorpagina = defineAsyncComponent(() => import('@/pages/Voorpagina.vue'));
+const Over = defineAsyncComponent(() => import('@/pages/Over.vue'));
+const voorpagina = voorpaginaAdres(window.location.href, import.meta.env.VITE_BASISDOMEIN ?? '');
 
 // Elke pagina uit LANDELIJKE_PAGINAS heeft hier haar landelijke versie.
 const LANDELIJK: Record<string, Component> = {

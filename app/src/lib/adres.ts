@@ -29,3 +29,13 @@ export function adresVoor(slug: string, hier: string, basis: string): string {
   u.searchParams.delete('gemeente');
   return u.href;
 }
+
+/** Het adres van de voorpagina, waar je een gemeente kiest. Leeg als de site geen
+ *  subdomeinen heeft: dan is er maar één adres. */
+export function voorpaginaAdres(hier: string, basis: string): string {
+  const u = new URL(hier);
+  const b = basis.toLowerCase();
+  if (!opBasis(u.hostname, b)) return '';
+  u.hostname = b;
+  return `${u.origin}/`;
+}

@@ -47,7 +47,7 @@ test('de schil laadt niets van een andere host', () => {
 
 const router = zonderCommentaar(lees('app/src/router/index.ts'));
 const routes = [...router.matchAll(/\{ path: '([^']+)', name: '([a-z]+)'/g)].map(([, pad, naam]) => ({ pad, naam }));
-const EXTRA = new Set(['dashboard', 'nietgevonden']); // oud adres van Vandaag, en de 404
+const EXTRA = new Set(['dashboard', 'over', 'nietgevonden']); // oud adres van Vandaag, het verhaal, en de 404
 
 test('elke route is een pagina uit het register, en elke pagina heeft een route', () => {
   assert.ok(routes.length > 40, `maar ${routes.length} routes gelezen`);

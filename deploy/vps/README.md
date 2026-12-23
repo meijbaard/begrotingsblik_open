@@ -11,7 +11,7 @@ gefuseerde gemeente vraagt niets extra's.
 
 ## 1. De server
 
-Neem een VPS met Ubuntu 24.04 en minstens **2 GB geheugen**: het bouwen van de site
+Neem een VPS met Ubuntu 24.04 of 26.04 en minstens **2 GB geheugen**: het bouwen van de site
 gebruikt ongeveer 650 MB. Laat alleen de poorten 22, 80 en 443 open en log in met
 een SSH-sleutel. Installeer Docker met de compose-plugin volgens
 <https://docs.docker.com/engine/install/ubuntu/>.

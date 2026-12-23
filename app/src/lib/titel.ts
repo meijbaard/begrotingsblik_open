@@ -8,6 +8,9 @@ import { PAGINAS } from '@/lib/paginas';
 export const PRODUCT = 'Begrotingsblik';
 
 export function zetTitel(routeNaam: unknown, gemeenteNaam?: string | null) {
+  // De voorpagina heet gewoon Begrotingsblik; Over hoort bij geen gemeente.
+  if (routeNaam === 'over') { document.title = `Over — ${PRODUCT}`; return; }
+  if (routeNaam === 'start' && !gemeenteNaam) { document.title = `${PRODUCT} — grip op gemeentelijke financiën`; return; }
   const pagina = PAGINAS.find((p) => p.id === routeNaam)?.titel;
   const merk = gemeenteNaam ? `${PRODUCT} ${gemeenteNaam}` : PRODUCT;
   document.title = pagina ? `${pagina} — ${merk}` : merk;

@@ -1,0 +1,92 @@
+<script setup lang="ts">
+// Het verhaal achter de site: waarom ze er is, wat ze doet, waar de cijfers
+// vandaan komen en wat er met je gegevens gebeurt.
+import { useGemeente } from '@/stores/gemeente';
+
+const gemeente = useGemeente();
+</script>
+
+<template>
+  <article class="over">
+    <h1>Over Begrotingsblik</h1>
+
+    <h2>Waarom het bestaat</h2>
+    <p>
+      Gemeentefinanciën komen in een paar vaste momenten per jaar: de begroting, de jaarrekening, soms een voorjaars-,
+      najaars- of perspectiefnota. Daartussen is het beeld onoverzichtelijk en weinig transparant. Daardoor is het moeilijk om
+      te sturen op de problemen die er nu zijn, en op wat je in de volgende begroting wilt oplossen.
+    </p>
+    <p>
+      Vooral de <strong>structurele ruimte</strong> is slecht te zien. Een gemeente werkt ook anders dan een bedrijf: ze maakt
+      geen winst, maar eindigt elk jaar op nul. Wat binnenkomt, gaat er ook weer uit.
+    </p>
+
+    <h2>Wat het doet</h2>
+    <p>
+      Begrotingsblik haalt de cijfers uit openbare bronnen en zet ze naast elkaar, op een manier die je zonder financiële
+      achtergrond kunt volgen. Het helpt bij vragen als:
+    </p>
+    <ul>
+      <li>Is er structureel ruimte of een tekort, en waar zit het?</li>
+      <li>Waar overschrijden we elk jaar, en waar houden we elk jaar over?</li>
+      <li>Wat krijgen we van het Rijk, en waar is dat geld voor bedoeld?</li>
+      <li>Hoe doen vergelijkbare gemeenten het?</li>
+      <li>Hoe staat het ervoor in een beleidsdomein, en wat kost het?</li>
+    </ul>
+    <p>
+      Het doel is <strong>het goede gesprek</strong>. Niet om het beter te weten, maar om te toetsen of je hetzelfde ziet.
+    </p>
+
+    <h2>Welke gemeenten</h2>
+    <p>
+      Alle {{ gemeente.alle.length }} gemeenten staan erin, met de cijfers die ze zelf aan het CBS leveren. Van
+      {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer pagina's.
+      Elke gemeente heeft een eigen adres, dat je kunt delen.
+    </p>
+
+    <h2>Waar de cijfers vandaan komen</h2>
+    <p>
+      Uit de openbare begrotingen en jaarstukken van gemeenten, en uit open gegevens van onder meer het CBS, het RIVM, de
+      GGD'en, DUO, het UWV, het Kadaster (PDOK), de ministeries en de provincies. Elke pagina noemt haar bron en de datum
+      van de cijfers.
+    </p>
+    <p>
+      Er staan alleen openbare gegevens in, en geen namen van personen. Bij de cijfers over Oekraïense
+      ontheemden laten we groepen van minder dan vijf mensen weg, ook al publiceert de bron ze wel. Begrotingsblik is geen site van een gemeente. Zie je een fout, dan horen we dat graag.
+    </p>
+
+    <h2>Gebouwd met AI</h2>
+    <p>
+      Deze site is gebouwd met Claude Code, het AI-programmeergereedschap van Anthropic. Er is geen ontwikkelteam: de
+      initiatiefnemer beschrijft wat er moet gebeuren, beoordeelt het resultaat en bepaalt de koers; de AI schrijft de code.
+      Bij het inlezen van begrotingen en jaarstukken helpt een model met het uitlezen van de tabellen, met een controle door
+      een mens voordat de cijfers op de site komen. In de site zelf zit geen AI.
+    </p>
+    <p>
+      De code en de gegevens zijn openbaar:
+      <a href="https://github.com/meijbaard/begrotingsblik_open" rel="noopener">begrotingsblik_open op GitHub</a>.
+    </p>
+
+    <h2>Privacy</h2>
+    <p>
+      Er zijn geen accounts, geen cookies en geen bezoekstatistieken. Voorkeuren, zoals een ingeklapt menu, blijven op je
+      eigen apparaat. De webserver houdt een kort logboek bij met IP-adressen, om storingen en misbruik te herkennen; oude
+      regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Vragen of opmerkingen: <a href="mailto:beheer@begrotingsblik.nl">beheer@begrotingsblik.nl</a>. Een fout in de cijfers
+      kun je ook <a href="https://github.com/meijbaard/begrotingsblik_open/issues" rel="noopener">op GitHub melden</a>.
+    </p>
+  </article>
+</template>
+
+<style scoped>
+.over { max-width: 70ch; margin: 0 auto; }
+h1 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); margin: 0 0 8px; }
+h2 { font-size: 19px; margin: 28px 0 6px; }
+p, li { font-size: 15.5px; line-height: var(--regel-ruim); text-wrap: pretty; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 20px; }
+</style>
