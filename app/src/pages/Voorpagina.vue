@@ -1,30 +1,37 @@
 <script setup lang="ts">
-// De voorpagina van het domein zelf, als er nog geen gemeente gekozen is: wat dit
-// is, voor wie, en hoe je bij je eigen gemeente komt.
-import { computed } from 'vue';
+// De voorpagina van het domein zelf, als er nog geen gemeente gekozen is. Ze vertelt
+// waarom Begrotingsblik er is en wat je ermee ziet. Wat er per gemeente wel en niet
+// in zit, hoort op Over: hier leidt het af.
 import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
 import VoorpaginaLens from '@/components/VoorpaginaLens.vue';
+import VoorpaginaVerhaal from '@/components/VoorpaginaVerhaal.vue';
+import { VOORBEELD } from '@/lib/verhaal';
 import { icoonVan, type IcoonNaam } from '@/lib/iconen';
 import { useGemeente } from '@/stores/gemeente';
+import dashLicht from '@/assets/voorpagina/dashboard-licht.webp';
+import dashDonker from '@/assets/voorpagina/dashboard-donker.webp';
+import wijkLicht from '@/assets/voorpagina/wijken-licht.webp';
+import wijkDonker from '@/assets/voorpagina/wijken-donker.webp';
+import natuurLicht from '@/assets/voorpagina/natuur-licht.webp';
+import natuurDonker from '@/assets/voorpagina/natuur-donker.webp';
 
 const gemeente = useGemeente();
-const VOORBEELD = 'woudenberg';
-const heeftVoorbeeld = computed(() => gemeente.lijst.some((g) => g.slug === VOORBEELD));
 
-const BLOKKEN: { icoon: IcoonNaam; kop: string; tekst: string }[] = [
-  { icoon: 'Euro', kop: 'Waar het geld naartoe gaat',
-    tekst: 'Lasten en baten per onderwerp, uit de begroting en de jaarrekening. In totaal en per inwoner, van 2017 tot nu.' },
-  { icoon: 'ChartColumn', kop: 'Vergelijken',
-    tekst: 'Zet je gemeente naast gemeenten die op haar lijken, naast de provincie of naast een groep die je zelf kiest.' },
-  { icoon: 'Siren', kop: 'Waar het telkens afwijkt',
-    tekst: 'Waar komt de rekening elk jaar boven de begroting uit, en waar blijft steeds geld over?' },
-  { icoon: 'Banknote', kop: 'Structurele ruimte',
-    tekst: 'Is er elk jaar geld over of een tekort, wat komt er van het Rijk, en hoe staan de reserves ervoor?' },
-  { icoon: 'LayoutGrid', kop: 'Tien beleidsdomeinen',
-    tekst: 'Van jeugd, Wmo en opvang tot wonen, afval en het landelijk gebied: wat het kost en wat er speelt.' },
-  { icoon: 'ReceiptText', kop: 'Tot op de bron',
-    tekst: 'Bij elk cijfer staat waar het vandaan komt en van welk moment het is, zodat je het kunt nagaan.' },
+const DOMEINEN: { icoon: IcoonNaam; naam: string; vraag: string }[] = [
+  { icoon: 'Baby', naam: 'Jeugd', vraag: 'Hoeveel jongeren krijgen hulp, en wie verwees ze door?' },
+  { icoon: 'Accessibility', naam: 'Wmo', vraag: 'Wie krijgt er hulp thuis, en in welke wijken?' },
+  { icoon: 'Activity', naam: 'Gezondheid', vraag: 'Hoe voelen inwoners zich, en wie is er eenzaam?' },
+  { icoon: 'HandHelping', naam: 'Werk en inkomen', vraag: 'Hoeveel mensen hebben een uitkering?' },
+  { icoon: 'Globe', naam: 'Opvang', vraag: 'Hebben statushouders al een huis?' },
+  { icoon: 'GraduationCap', naam: 'Onderwijs', vraag: 'Hoeveel kinderen zitten er straks nog op school?' },
+  { icoon: 'Volleyball', naam: 'Vrije tijd', vraag: 'Wat geven we uit aan sport, cultuur en de bibliotheek?' },
+  { icoon: 'Key', naam: 'Wonen', vraag: 'Hoeveel huizen komen erbij?' },
+  { icoon: 'TreeDeciduous', naam: 'Buitenruimte', vraag: 'Wat kosten de wegen, het groen en het afval?' },
+  { icoon: 'Sprout', naam: 'Landelijk gebied', vraag: 'Hoe staat het met de natuur, het water en de boeren?' },
 ];
+// De wapens zijn rechtenvrij (data/landelijk/wapens.json).
+const WAPENS = ['woudenberg', 'groningen', 'harlingen', 'zwolle', 'texel', 'amersfoort', 'rotterdam', 'ede', 'middelburg', 'maastricht'];
+const wapens = WAPENS.flatMap((s) => gemeente.alle.find((g) => g.slug === s) ?? []);
 </script>
 
 <template>
@@ -32,69 +39,126 @@ const BLOKKEN: { icoon: IcoonNaam; kop: string; tekst: string }[] = [
     <section class="held">
       <h1>Grip op gemeentelijke financiën.</h1>
       <p class="inleiding">
-        Waar gaat het geld van je gemeente naartoe, waar zit ruimte of een tekort, en hoe doen andere gemeenten het?
-        Uit openbare cijfers, zonder account.
+        Een paar keer per jaar gaat het in de gemeenteraad over geld. Dan ligt er een begroting of een jaarrekening op
+        tafel. Begrotingsblik laat je ook in de maanden ertussen zien waar ruimte zit, waar het knelt en waar het steeds
+        anders loopt dan gedacht.
       </p>
       <p v-if="gemeente.onbekend" class="onbekend" role="status">
         <strong>{{ gemeente.onbekend }}</strong> is geen gemeente die we kennen. Zoek haar hieronder op.
       </p>
       <div class="zoek"><GemeenteKiezer groot /></div>
-      <VoorpaginaLens v-if="heeftVoorbeeld" :slug="VOORBEELD" />
+      <VoorpaginaLens :slug="VOORBEELD.slug" />
     </section>
 
-    <section aria-labelledby="kop-wat">
-      <h2 id="kop-wat">Eén blik, het hele huishoudboekje.</h2>
-      <ul class="blokken">
-        <li v-for="b in BLOKKEN" :key="b.kop" class="card">
-          <component :is="icoonVan(b.icoon)" class="icoon" :size="24" :stroke-width="1.75" aria-hidden="true" />
-          <h3>{{ b.kop }}</h3>
-          <p>{{ b.tekst }}</p>
+    <section class="waarom">
+      <h2>Waarom we dit doen.</h2>
+      <p>
+        Alles wat je hier ziet, was al openbaar. Het staat in begrotingen, jaarstukken en cijfers van het Rijk. Je moet alleen
+        weten waar je moet kijken, en dan nog kunnen lezen wat er staat.
+      </p>
+      <p>
+        Dat is lastig, ook voor de mensen die erover beslissen. Veel raadsleden en wethouders komen niet uit de financiën. En
+        kom je uit het bedrijfsleven, dan is het wennen: een gemeente maakt geen winst. Wat binnenkomt, gaat er ook weer uit.
+      </p>
+      <p>
+        Begrotingsblik zet die cijfers bij elkaar, zodat je ze zonder financiële achtergrond kunt volgen. Dan kun je met elkaar
+        het goede gesprek voeren. Hoe dat werkt, laten we zien aan de hand van Woudenberg.
+      </p>
+    </section>
+
+    <VoorpaginaVerhaal />
+
+    <section class="breed">
+      <h2>En wat merk je daarvan?</h2>
+      <p class="tekst">
+        Achter elk bedrag zitten mensen en plekken. Een jongere die hulp krijgt, een gezin dat een huis zoekt, een boer naast een
+        natuurgebied. Daarom vind je naast het geld ook tien onderwerpen waar een gemeente over gaat, vaak tot in de wijk.
+      </p>
+      <div class="platen">
+        <figure>
+          <picture><source media="(prefers-color-scheme: dark)" :srcset="wijkDonker"><img
+            :src="wijkLicht" width="1200" height="800" loading="lazy" alt="Kaart van Amersfoort, elke buurt gekleurd naar het aantal inwoners"></picture>
+          <figcaption>Amersfoort: het aantal inwoners per buurt. Kaart: PDOK.</figcaption>
+        </figure>
+        <figure>
+          <picture><source media="(prefers-color-scheme: dark)" :srcset="natuurDonker"><img
+            :src="natuurLicht" width="1200" height="800" loading="lazy" alt="Kaart met de natuurgebieden bij Ede, gekleurd naar de hoeveelheid stikstof"></picture>
+          <figcaption>De natuurgebieden rond Ede, en waar te veel stikstof op valt. Kaart: PDOK.</figcaption>
+        </figure>
+      </div>
+      <ul class="domeinen">
+        <li v-for="d in DOMEINEN" :key="d.naam">
+          <component :is="icoonVan(d.icoon)" class="icoon" :size="24" :stroke-width="1.75" aria-hidden="true" />
+          <div><h3>{{ d.naam }}</h3><p>{{ d.vraag }}</p></div>
         </li>
       </ul>
     </section>
 
-    <section aria-labelledby="kop-welke">
-      <h2 id="kop-welke">Voor elke gemeente.</h2>
+    <section class="breed">
+      <h2>Zo ziet het eruit.</h2>
       <p class="tekst">
-        Van alle {{ gemeente.alle.length }} gemeenten zie je waar het geld naartoe gaat, hoe dat is naast andere gemeenten en
-        waar het afwijkt. Ook jeugd, Wmo, gezondheid, werk, opvang, wonen, afval, onderwijs, het landelijk gebied en de
-        buurten zijn er voor elke gemeente. Van {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en
-        jaarstukken verwerkt. Die hebben alle pagina's:
+        Elke gemeente begint met één zin over hoe ze ervoor staat. Daaronder staat per onderwerp de kern, en vanaf daar klik je
+        door. Bij elk cijfer lees je waar het vandaan komt, zodat je het zelf kunt nagaan.
       </p>
-      <ul class="namen">
-        <li v-for="g in gemeente.lijst" :key="g.slug">
-          <button type="button" class="btn" @click="gemeente.kies(g.slug)">{{ g.naam }}</button>
-        </li>
-      </ul>
+      <figure class="scherm">
+        <picture><source media="(prefers-color-scheme: dark)" :srcset="dashDonker"><img
+          :src="dashLicht" width="1600" height="1000" loading="lazy" alt="De eerste pagina van Woudenberg, met de financiële stand en een kaart per onderwerp"></picture>
+      </figure>
+      <button type="button" class="btn" @click="gemeente.kies(VOORBEELD.slug)">Kijk rond in Woudenberg</button>
     </section>
 
-    <section aria-labelledby="kop-over">
-      <h2 id="kop-over">Over Begrotingsblik.</h2>
+    <section class="slot">
+      <h2>En hoe zit het bij jou?</h2>
+      <p class="tekst">Zoek je eigen gemeente op, of begin bij een van deze.</p>
+      <div class="zoek"><GemeenteKiezer groot /></div>
+      <ul class="wapens">
+        <li v-for="g in wapens" :key="g.slug">
+          <button type="button" @click="gemeente.kies(g.slug)">
+            <img :src="`/assets/wapens/${g.code}.png`" alt="" height="56" loading="lazy">{{ g.naam }}
+          </button>
+        </li>
+      </ul>
       <p class="tekst">
-        Gemeentefinanciën komen in een paar vaste momenten per jaar, en daartussen is het beeld onoverzichtelijk. Vooral de
-        structurele ruimte is slecht te zien. Begrotingsblik geeft daar grip op, ook zonder financiële achtergrond. Niet om
-        het beter te weten, maar om het goede gesprek te voeren.
+        Meer weten over hoe dit gemaakt is? <RouterLink :to="{ name: 'over' }">Lees het hele verhaal</RouterLink>. Zie je iets
+        wat niet klopt, <a href="mailto:beheer@begrotingsblik.nl">laat het ons weten</a>.
       </p>
-      <p class="tekst"><RouterLink :to="{ name: 'over' }">Lees het hele verhaal</RouterLink></p>
     </section>
   </div>
 </template>
 
 <style scoped>
-.voor, .voor .inleiding, .voor .tekst { text-align: center; hyphens: manual; }
-section { max-width: 1000px; margin: 0 auto; padding: 44px 0; }
+.voor, .voor p { hyphens: manual; }
+.voor .inleiding, .breed .tekst, .slot .tekst { text-align: center; }
+.waarom p, .domeinen p { text-align: left; }
+.held, .breed, .slot { text-align: center; }
+section { max-width: 1040px; margin: 0 auto; padding: 44px 0; }
 .held { padding-top: 24px; }
 h1 { font-size: clamp(32px, 5.5vw, 58px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); text-wrap: balance; margin: 0 0 14px; }
-h2 { font-size: clamp(23px, 3.2vw, 34px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); margin: 0 0 12px; }
-.inleiding { font-size: clamp(16px, 1.8vw, 19px); color: var(--text-muted); max-width: 62ch; margin: 0 auto 24px; line-height: var(--regel-ruim); text-wrap: pretty; }
+h2 { font-size: clamp(23px, 3.2vw, 34px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); margin: 0 0 14px; }
+.inleiding { font-size: clamp(16px, 1.8vw, 19px); color: var(--text-muted); max-width: 64ch; margin: 0 auto 24px; line-height: var(--regel-ruim); text-wrap: pretty; }
 .onbekend { margin: 0 0 12px; }
 .zoek { max-width: 520px; margin: 0 auto 36px; }
-.blokken { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 16px; text-align: left;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
-.blokken li { padding: 22px; }
-.icoon { color: var(--text-muted); }
-h3 { font-size: 16px; margin: 10px 0 4px; }
-.blokken p { font-size: 14px; color: var(--text-muted); margin: 0; line-height: var(--regel-ruim); }
-.tekst { font-size: 16px; color: var(--text-muted); max-width: 66ch; margin: 0 auto 14px; line-height: var(--regel-ruim); text-wrap: pretty; }
-.namen { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.waarom { max-width: 680px; }
+.waarom p { font-size: 17.5px; line-height: var(--regel-ruim); margin: 0 0 14px; text-wrap: pretty; }
+.tekst { font-size: 16.5px; color: var(--text-muted); max-width: 66ch; margin: 0 auto 24px; line-height: var(--regel-ruim); text-wrap: pretty; }
+figure { margin: 0; }
+img { display: block; max-width: 100%; }
+.platen { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.platen img, .scherm img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
+figcaption { font-size: 13.5px; color: var(--text-muted); margin-top: 8px; }
+.domeinen { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 20px 40px; text-align: left; grid-template-columns: 1fr 1fr; }
+.domeinen li { display: flex; gap: 14px; }
+.icoon { color: #ca8a04; flex: none; margin-top: 2px; }
+h3 { font-size: 16px; margin: 0 0 2px; }
+.domeinen p { font-size: 15px; color: var(--text-muted); margin: 0; line-height: var(--regel-ruim); }
+.scherm { margin-bottom: 24px; }
+.wapens { list-style: none; margin: 0 0 34px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.wapens button { display: grid; justify-items: center; gap: 8px; width: 112px; padding: 12px 6px; font: inherit; font-size: 14px; color: var(--text);
+  background: none; border: 1px solid transparent; border-radius: 10px; cursor: pointer; }
+.wapens button:hover { background: var(--surface); border-color: var(--border-sterk); }
+.wapens img { height: 56px; width: auto; }
+@media (max-width: 760px) {
+  section { padding: 30px 0; }
+  .platen, .domeinen { grid-template-columns: 1fr; }
+}
 </style>

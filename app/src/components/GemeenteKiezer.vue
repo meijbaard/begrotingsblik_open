@@ -65,12 +65,12 @@ function escape(e: KeyboardEvent) {
     >
     <!-- mousedown.prevent: anders verliest het veld de focus vóór de klik. -->
     <div v-show="open" class="paneel" @mousedown.prevent>
-      <p v-if="!vraag" class="tip">Typ om te zoeken in {{ gemeente.alle.length }} gemeenten. Met alle pagina's:</p>
+      <p v-if="!vraag" class="tip">Typ om te zoeken in {{ gemeente.alle.length }} gemeenten, of kies er een:</p>
       <ul :id="`${id}-lijst`" ref="lijst" role="listbox" aria-label="Gemeenten">
         <li v-for="(g, i) in treffers" :id="`${id}-${i}`" :key="g.slug" role="option" :aria-selected="i === wijst"
             class="regel" :class="{ wijst: i === wijst }" @click="kies(i)" @mousemove="wijst = i">
           <span>{{ g.naam }}<template v-if="g.ook"> ({{ g.ook }})</template></span>
-          <span class="bij">{{ g.provincie }}<template v-if="vraag && g.volledig"> · alle pagina's</template></span>
+          <span class="bij">{{ g.provincie }}</span>
         </li>
       </ul>
       <p v-if="!treffers.length" class="tip" role="status">Geen gemeente gevonden met deze naam.</p>

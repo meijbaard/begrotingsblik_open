@@ -49,7 +49,8 @@ gaat, waar het afwijkt en hoe dat is naast andere gemeenten. Ook jeugd, Wmo, gez
 onderwijs, het landelijk gebied en de buurten zijn er voor elke gemeente. Die cijfers komen van onder meer het CBS, het
 RIVM, DUO en het Waterkwaliteitsportaal.
 
-Van **elf gemeenten** zijn ook de eigen begrotingen en jaarstukken verwerkt. Die hebben alle pagina's:
+In de eigen stukken van een gemeente staat meer: de verwachting voor de komende jaren, de reserves en de uitleg bij de
+verschillen. Die lezen we per gemeente in. Dat is nu gedaan voor deze **elf gemeenten**:
 
 <table>
   <tr>
@@ -79,8 +80,8 @@ Deze repo is de open versie van Begrotingsblik. Een statische site: geen databas
 site. Er staan geen namen van bestuurders, raadsleden of medewerkers in. De code is wel met AI geschreven; hoe dat ging, lees je
 in [het verhaal](https://begrotingsblik.nl/over).
 
-Aantallen die over een paar mensen of één bedrijf kunnen gaan, laten we zo veel mogelijk weg. Ook als de bron ze wel publiceert.
-Zie je er toch een, [meld het dan](SECURITY.md).
+We nemen over wat de overheid zelf publiceert. Bij Oekraïense ontheemden voegen we heel kleine groepen samen. Zie je iets wat
+over één persoon gaat, [meld het dan](SECURITY.md).
 
 ## 🚀 Zelf draaien
 

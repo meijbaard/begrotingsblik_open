@@ -1,9 +1,11 @@
 <script setup lang="ts">
 // Het verhaal achter de site: waarom ze er is, wat ze doet, waar de cijfers
 // vandaan komen en wat er met je gegevens gebeurt.
+import { computed } from 'vue';
 import { useGemeente } from '@/stores/gemeente';
 
 const gemeente = useGemeente();
+const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map((g) => g.naam)));
 </script>
 
 <template>
@@ -39,12 +41,16 @@ const gemeente = useGemeente();
 
     <h2>Welke gemeenten</h2>
     <p>
-      Alle {{ gemeente.alle.length }} gemeenten staan erin, met de cijfers die ze zelf aan het CBS leveren en met
-      landelijke cijfers over jeugd, Wmo, gezondheid, werk, opvang, wonen, afval, onderwijs, het landelijk gebied en de
-      buurten. Van
-      {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer pagina's over geld.
-      Elke gemeente heeft een eigen adres, dat je kunt delen.
+      Alle {{ gemeente.alle.length }} gemeenten staan erin. Elke gemeente stuurt haar begroting en jaarrekening naar het CBS,
+      in een vaste indeling. Daarmee zie je waar het geld naartoe gaat en waar het afwijkt, en kun je gemeenten met elkaar
+      vergelijken. De cijfers over onderwerpen als jeugd, zorg, wonen en natuur komen van het Rijk en zijn er ook voor elke
+      gemeente.
     </p>
+    <p>
+      In de eigen stukken van een gemeente staat meer: de verwachting voor de komende jaren, de reserves en de uitleg bij de
+      verschillen. Die stukken lezen we per gemeente in. Dat is nu gedaan voor {{ namen }}.
+    </p>
+    <p>Elke gemeente heeft een eigen adres, dat je kunt delen.</p>
 
     <h2>Waar de cijfers vandaan komen</h2>
     <p>
