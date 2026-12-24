@@ -89,8 +89,7 @@ test('elke gemeente uit het register heeft cijfers, met een bronvermelding', () 
 /** Bestanden die per gemeente mogen bestaan. Een nieuw soort bestand is een
  *  bewuste keuze: alleen openbare cijfers, en geen namen van personen. */
 const TOEGESTAAN = [/^manifest\.json$/, /^financien\.json$/, /^reserves\.json$/, /^rapportages\.json$/,
-  /^wijzigingen\.json$/, /^buurtcijfers\.json$/, /^basisscholen\.json$/, /^opvang_beleid\.json$/,
-  /^[a-z-]+_cbs\.js$/, /^[a-z-]+_buurten\.js$/];
+  /^wijzigingen\.json$/, /^basisscholen\.json$/, /^opvang_beleid\.json$/];
 
 test('per gemeente staan er alleen bekende soorten cijferbestanden', () => {
   const vreemd = [];

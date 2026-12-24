@@ -33,7 +33,6 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from fetch_cbs_woudenberg import INDICATOREN, los_kolommen_op  # noqa: E402
 from fetch_jeugd_cbs import alle_rijen, get_json, schoon  # noqa: E402
 from fetch_sociaal import (BUURT_GGD, DERDEN, GGD_GEZONDHEID, GGD_INCLUSIE, MIN_INWONERS, NABIJ,  # noqa: E402
                            ODATA, VANDAAG, buurtvelden, deel)
@@ -56,8 +55,114 @@ KAARTKOLOMMEN = ["AantalInwoners_5", "k_65JaarOfOuder_12", "HuishoudensTotaal_29
                  "WmoClientenRelatief_94", "PersonenPerSoortUitkeringBijstand_87", "PersonenPerSoortUitkeringAO_88",
                  "PersonenPerSoortUitkeringWW_89"]
 
+# De kerncijfers per jaar. De kolomnaam verschilt per jaartabel; titel_zoek vindt
+# haar in de titels van het CBS.
+INDICATOREN = {
+    "aantal_inwoners": {
+        "titel_zoek": "aantal inwoners",
+        "label": "Aantal inwoners", "eenheid": "personen",
+        "categorie": "bevolking", "hoog_is_slecht": False,
+        "thema": None,
+    },
+    "huishoudens_laag_inkomen": {
+        "titel_zoek": "huishoudens met een laag inkomen",
+        "label": "% Huishoudens met laag inkomen", "eenheid": "%",
+        "categorie": "armoede", "hoog_is_slecht": True,
+        "thema": "participatie",
+    },
+    "huishoudens_sociaal_minimum": {
+        "titel_zoek": "huish. onder of rond sociaal minimum",
+        "label": "% Huishoudens nabij sociaal minimum", "eenheid": "%",
+        "categorie": "armoede", "hoog_is_slecht": True,
+        "thema": "participatie",
+    },
+    "gem_inkomen_huishoudens": {
+        "titel_zoek": "gem. gestandaardiseerd inkomen",
+        "label": "Gem. gestandaardiseerd inkomen", "eenheid": "x€1.000",
+        "categorie": "inkomen", "hoog_is_slecht": False,
+        "thema": None,
+    },
+    "bijstandsontvangers": {
+        "titel_zoek": "personen per soort uitkering; bijstand",
+        "label": "Bijstandsontvangers", "eenheid": "personen",
+        "categorie": "uitkeringen", "hoog_is_slecht": True,
+        "thema": "participatie",
+    },
+    # Arbeidsmarkt op buurtniveau: de UWV-reeks is gemeentedekkend,
+    # maar de CBS-kerncijfers leveren WW en AO wél per buurt.
+    "ww_ontvangers": {
+        "titel_zoek": "personen per soort uitkering; ww",
+        "label": "WW-ontvangers", "eenheid": "personen",
+        "categorie": "uitkeringen", "hoog_is_slecht": True,
+        "thema": "participatie",
+    },
+    "ao_ontvangers": {
+        "titel_zoek": "personen per soort uitkering; ao",
+        "label": "Arbeidsongeschiktheidsontvangers", "eenheid": "personen",
+        "categorie": "uitkeringen", "hoog_is_slecht": True,
+        "thema": "participatie",
+    },
+    "arbeidsparticipatie": {
+        "titel_zoek": "nettoarbeidsparticipatie",
+        "label": "Netto arbeidsparticipatie", "eenheid": "%",
+        "categorie": "werk", "hoog_is_slecht": False,
+        "thema": "participatie",
+    },
+    "jongeren_jeugdzorg": {
+        "titel_zoek": "percentage jongeren met jeugdzorg",
+        "label": "% Jongeren met jeugdzorg", "eenheid": "%",
+        "categorie": "jeugd", "hoog_is_slecht": True,
+        "thema": "jeugd",
+    },
+    # De drie hieronder zijn AANTALLEN PERSONEN, geen percentages: het CBS
+    # levert in deze tabellen het aantal inwoners per opleidingsniveau en het
+    # aantal 65-plussers (Woudenberg 2024: 2420 laag opgeleid). Met eenheid
+    # '%' toonde Wijken & buurten '2420 %'. Een aandeel
+    # vraagt een deling door de bevolking per buurt; dat doet dit script niet.
+    "opleiding_laag": {
+        "titel_zoek": "basisonderwijs, vmbo, mbo1",
+        "label": "Laag opgeleid (personen)", "eenheid": "personen",
+        "categorie": "onderwijs", "hoog_is_slecht": True,
+        "thema": "onderwijs",
+    },
+    "opleiding_hoog": {
+        "titel_zoek": "hbo, wo",
+        "label": "Hoog opgeleid (personen)", "eenheid": "personen",
+        "categorie": "onderwijs", "hoog_is_slecht": False,
+        "thema": "onderwijs",
+    },
+    "personen_65plus": {
+        "titel_zoek": "65 jaar of ouder",
+        "label": "65-plussers", "eenheid": "personen",
+        "categorie": "bevolking", "hoog_is_slecht": False,
+        "thema": "wmo",
+    },
+}
+
 
 # ── Halen ────────────────────────────────────────────────────────────────────
+
+def los_kolommen_op(tabel_id: str) -> dict[str, str]:
+    url = f"{ODATA}/{tabel_id}/DataProperties"
+    data = get_json(f"{url}?$format=json")
+    titel_naar_col = {}
+    for item in data.get("value", []):
+        key, titel = item.get("Key", ""), item.get("Title", "").strip().lower()
+        if key and titel:
+            titel_naar_col[titel] = key
+    mapping = {}
+    for ind_key, ind_def in INDICATOREN.items():
+        zoek = ind_def["titel_zoek"].lower()
+        gevonden = titel_naar_col.get(zoek)
+        if not gevonden:
+            for titel, col in titel_naar_col.items():
+                if titel.startswith(zoek) or zoek in titel:
+                    gevonden = col
+                    break
+        if gevonden:
+            mapping[ind_key] = gevonden
+    return mapping
+
 
 def tabel(basis: str, naam: str, kolommen: list[str], extra: str = "") -> dict[str, dict]:
     uit = {}

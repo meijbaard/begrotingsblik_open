@@ -128,23 +128,10 @@ for (const naam of readdirSync(DIR)) {
   if (!/^(wmo|afval|inclusie|gezondheid|onderwijs|vrijetijd|wonen|buitenruimte|gemeenten|bronnen|begrippen)\.json$/.test(naam)) meld(naam, 'bestandsnaam', 'onverwacht bestand in data/sociaal/');
 }
 
-for (const slug of slugs) {
-  const bestand = `gemeenten/${slug}/buurtcijfers.json`;
-  const b = lees(`${WORTEL}data/${bestand}`);
-  if (!b) { let_op(bestand, 'bestand', 'geen buurtcijfers: de buurtkaarten tonen een terugvalkaart'); continue; }
-  if (b.schema !== 'buurtcijfers/1') meld(bestand, 'schema', `onbekend schema '${b.schema}'`);
-  if (b.gemeente?.code !== codeVan[slug]) meld(bestand, 'gemeente', `code ${b.gemeente?.code} hoort ${codeVan[slug]} te zijn`);
-  for (const [k, v] of Object.entries(b.metadata?.velden ?? {})) duidingOk(bestand, `veld ${k}`, v.duiding);
-  const nr = codeVan[slug]?.slice(2);
-  for (const f of b.features ?? []) {
-    const p = f.properties ?? {};
-    if (!f.geometry) meld(bestand, p.code, 'buurt zonder geometrie');
-    // Een buurt van een andere gemeente in dit bestand zou haar cijfers achter
-    // de verkeerde gemeente zetten.
-    if (!String(p.code).startsWith(`BU${nr}`)) meld(bestand, p.code, 'buurt hoort niet bij deze gemeente');
-    for (const k of Object.keys(p.w ?? {})) if (!b.metadata.velden[k]) meld(bestand, `${p.code}.${k}`, 'geen veld in metadata.velden');
-  }
-}
+// De verantwoording bij de buurtcijfers; de cijfers zelf toetst buurtgrens.test.mjs.
+const buurten = lees(`${WORTEL}data/buurten/index.json`);
+if (!buurten) meld('buurten/index.json', 'bestand', 'ontbreekt');
+else for (const [k, x] of Object.entries(buurten.metadata.velden)) duidingOk('buurten/index.json', `veld ${k}`, x.duiding);
 
 // De basisscholen per gemeente (DUO, fetch_domeinen.py --alleen basisscholen):
 // in de eigen map, met de eigen code, en het totaal is de som van de scholen.

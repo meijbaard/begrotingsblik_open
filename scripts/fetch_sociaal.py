@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-ETL: vier sociale domeinen uit open data → data/sociaal/ en de buurtbestanden
+ETL: vier sociale domeinen uit open data → data/sociaal/
 
 Wmo, afval, inclusie en gezondheid, allemaal uit openbare bronnen die elke
 Nederlandse gemeente dekken. Hetzelfde contract als de jeugdcijfers: per
@@ -10,7 +10,6 @@ peildatum, bron, eenheid, let_op), en een lege CBS-cel blijft null.
     python3 scripts/fetch_sociaal.py             alles ophalen en schrijven
     python3 scripts/fetch_sociaal.py --toon      ophalen, niets schrijven
     python3 scripts/fetch_sociaal.py --alleen wmo,afval
-    python3 scripts/fetch_sociaal.py --alleen buurten --gemeente kaag-en-braassem
     python3 scripts/fetch_sociaal.py --zelftest  de rekenregels, zonder netwerk
 
 WAT ER UITKOMT
@@ -27,16 +26,9 @@ WAT ER UITKOMT
   data/sociaal/gemeenten.json   de grenzen van de vergelijkingsgemeenten
                                 (PDOK, CBS-gebiedsindelingen 2025,
                                 gegeneraliseerd) voor de regiokaart
-  data/gemeenten/<slug>/buurtcijfers.json
-                                per dashboardgemeente de buurten (PDOK,
-                                wijk- en buurtkaart 2024) met KWB 2024
-                                (85984NED), Gezondheid per buurt 2024
-                                (50150NED) en Nabijheid 2024 (86134NED)
 
-WAAROM DE BUURTBESTANDEN IN DE MAP VAN DE GEMEENTE STAAN
-  Alles wat over één gemeente gaat, staat onder data/gemeenten/<slug>/.
-  data/sociaal/ bevat alleen
-  bestanden over álle vergelijkingsgemeenten tegelijk, net als data/jeugd/.
+De buurtkaarten maakt fetch_buurten.py; wat elk buurtcijfer betekent staat hier
+(buurtvelden), naast dezelfde indicatoren per gemeente.
 
 TWEE GGD-BRONNEN, NIET DOOR ELKAAR
   50142NED is de enquête zelf (2024, met 95%-interval, ook per GGD-regio).
@@ -67,7 +59,6 @@ from fetch_jeugd_cbs import alle_rijen, get_json, iv3_gemeenten, naar_tekst, sch
 
 WORTEL = Path(__file__).parent.parent
 UIT = WORTEL / "data" / "sociaal"
-GEMEENTEN_DIR = WORTEL / "data" / "gemeenten"
 SIGNALEN = WORTEL / "data" / "jeugd" / "signalen.json"
 
 ODATA = "https://opendata.cbs.nl/ODataApi/odata"
@@ -75,9 +66,6 @@ DERDEN = "https://dataderden.cbs.nl/ODataApi/odata"
 PDOK_GEMEENTEN = ("https://service.pdok.nl/cbs/gebiedsindelingen/2025/wfs/v1_0?request=GetFeature"
                   "&service=WFS&version=2.0.0&typeNames=gebiedsindelingen:gemeente_gegeneraliseerd"
                   "&outputFormat=application/json&srsName=EPSG:4326")
-PDOK_BUURTEN = ("https://service.pdok.nl/cbs/wijkenbuurten/2024/wfs/v1_0?request=GetFeature"
-                "&service=WFS&version=2.0.0&typeNames=wijkenbuurten:buurten"
-                "&outputFormat=application/json&srsName=EPSG:4326&filter=")
 
 NL = "NL01"
 PROVINCIES = {"Utrecht": "PV26", "Gelderland": "PV25", "Zuid-Holland": "PV28", "Noord-Holland": "PV27"}
@@ -835,9 +823,9 @@ def gemeentegrenzen():
             "type": "FeatureCollection", "features": sorted(feats, key=lambda f: f["properties"]["code"])}
 
 
-# ── Buurtcijfers per dashboardgemeente ───────────────────────────────────────
+# ── Wat elk buurtcijfer betekent ───────────────────────────────────────
 
-# Onder dit aantal inwoners toont de buurtkaart geen cijfers (zie buurtcijfers()).
+# Onder dit aantal inwoners toont de buurtkaart geen cijfers (fetch_buurten.py).
 MIN_INWONERS = 200
 
 BUURT_VELDEN = {
@@ -891,90 +879,6 @@ def buurtvelden():
     return velden
 
 
-def buurtcijfers(slug, code):
-    print(f"Buurten: {slug} ({code})")
-    # Ongecodeerd: get_json codeert de hele URL zelf.
-    flt = (f"<Filter><PropertyIsEqualTo><PropertyName>gemeentecode</PropertyName>"
-           f"<Literal>{code}</Literal></PropertyIsEqualTo></Filter>")
-    geo = get_json(PDOK_BUURTEN + flt)
-    buurten = {}
-    for f in geo["features"]:
-        p = f["properties"]
-        if p.get("water") == "JA":
-            continue
-        buurten[p["buurtcode"]] = {"type": "Feature", "geometry": vereenvoudig_geo(f["geometry"], 0.00012, 5),
-                                   "properties": {"code": p["buurtcode"], "naam": p["buurtnaam"],
-                                                  "inwoners": p.get("aantalInwoners") if (p.get("aantalInwoners") or 0) >= 0 else None,
-                                                  "w": {}}}
-    nr = code[2:]
-    alle = [*buurten, code]
-
-    def binnen(rijen, veld_):
-        """Alleen rijen van deze gemeente: substringof vangt ook BU1926‘0351’."""
-        return [r for r in rijen if r[veld_].strip() == code or r[veld_].strip() in buurten]
-
-    gemeente = {}
-
-    def zet(c, k, v):
-        if c == code:
-            gemeente[k] = v
-        elif c in buurten:
-            buurten[c]["properties"]["w"][k] = v
-
-    r = binnen(haal(ODATA, "85984NED", f"substringof('{nr}',WijkenEnBuurten)",
-                    ["WijkenEnBuurten", "AantalInwoners_5", "k_65JaarOfOuder_12", "HuishoudensTotaal_29",
-                     "Eenpersoonshuishoudens_30", "WmoClientenRelatief_94",
-                     "PersonenPerSoortUitkeringBijstand_87", "PersonenPerSoortUitkeringAO_88",
-                     "PersonenPerSoortUitkeringWW_89"]), "WijkenEnBuurten")
-    for x in r:
-        c = x["WijkenEnBuurten"].strip()
-        zet(c, "wmo_relatief", x["WmoClientenRelatief_94"])
-        zet(c, "pct_65plus", deel(x["k_65JaarOfOuder_12"], x["AantalInwoners_5"], 100, 0))
-        zet(c, "pct_eenpersoons", deel(x["Eenpersoonshuishoudens_30"], x["HuishoudensTotaal_29"], 100, 0))
-        zet(c, "bijstand_relatief", deel(x["PersonenPerSoortUitkeringBijstand_87"], x["AantalInwoners_5"], 1000, 0))
-        zet(c, "ww_relatief", deel(x["PersonenPerSoortUitkeringWW_89"], x["AantalInwoners_5"], 1000, 0))
-        zet(c, "ao_relatief", deel(x["PersonenPerSoortUitkeringAO_88"], x["AantalInwoners_5"], 1000, 0))
-    kol = {k: (GGD_INCLUSIE.get(k) or GGD_GEZONDHEID[k])[1] for k in BUURT_GGD}
-    r = binnen(haal(DERDEN, "50150NED", f"substringof('{nr}',WijkenEnBuurten) and Leeftijd eq '20300' "
-                    "and Marges eq 'MW00000' and Perioden eq '2024JJ00'", ["WijkenEnBuurten", *kol.values()]),
-               "WijkenEnBuurten")
-    for x in r:
-        for k, c_ in kol.items():
-            zet(x["WijkenEnBuurten"].strip(), k, x[c_])
-    kol = {k: v[1] for k, v in NABIJ.items()}
-    r = binnen(haal(ODATA, "86134NED", f"substringof('{nr}',WijkenEnBuurten)", ["WijkenEnBuurten", *kol.values()]),
-               "WijkenEnBuurten")
-    for x in r:
-        for k, c_ in kol.items():
-            zet(x["WijkenEnBuurten"].strip(), k, x[c_])
-
-    velden = buurtvelden()
-    # Kleine buurten: geen cijfers.
-    # Het CBS en het RIVM publiceren ze, maar bij minder dan MIN_INWONERS
-    # inwoners zegt "80 per 1.000" iets over een handvol herkenbare mensen.
-    # De buurt blijft op de kaart staan, grijs, met de reden in de legenda.
-    klein = 0
-    for b in buurten.values():
-        n = b["properties"].get("inwoners")
-        if n is not None and n < MIN_INWONERS:
-            b["properties"]["w"] = {}
-            b["properties"]["klein"] = True
-            klein += 1
-    # Een buurt zonder geometrie (water, opgeheven) of zonder één cijfer valt
-    # weg, behalve een kleine buurt: die blijft als grijs vlak zichtbaar.
-    feats = [b for b in buurten.values()
-             if b["properties"].get("klein") or any(v is not None for v in b["properties"]["w"].values())]
-    return {"schema": "buurtcijfers/1",
-            "metadata": {"gegenereerd_op": VANDAAG, "indeling": 2024, "min_inwoners": MIN_INWONERS,
-                         "bron": "CBS: Kerncijfers wijken en buurten 2024 (85984NED), Nabijheid voorzieningen 2024 "
-                                 "(86134NED); RIVM: Gezondheid per wijk en buurt 2024 (50150NED); "
-                                 "PDOK: CBS wijk- en buurtkaart 2024",
-                         "toelichting": "Openbare cijfers per buurt, buurtindeling 2024.",
-                         "velden": velden},
-            "gemeente": {"code": code, "waarden": gemeente},
-            "type": "FeatureCollection", "features": sorted(feats, key=lambda f: f["properties"]["code"])}
-
-
 # ── Schrijven ────────────────────────────────────────────────────────────────
 
 DOMEINEN = {"wmo": wmo, "afval": afval, "inclusie": inclusie, "gezondheid": gezondheid}
@@ -992,35 +896,18 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--toon", action="store_true", help="niets schrijven, alleen tonen")
     ap.add_argument("--zelftest", action="store_true")
-    ap.add_argument("--alleen", default="", help="komma-lijst: wmo,afval,inclusie,gezondheid,kaart,buurten")
-    ap.add_argument("--gemeente", action="append", metavar="SLUG",
-                    help="buurten alleen voor deze dashboardgemeente(n); de andere buurtbestanden blijven staan")
+    ap.add_argument("--alleen", default="", help="komma-lijst: wmo,afval,inclusie,gezondheid,kaart")
     a = ap.parse_args()
     if a.zelftest:
         zelftest()
         return
-    keuze = set(filter(None, a.alleen.split(","))) or {*DOMEINEN, "kaart", "buurten"}
+    keuze = set(filter(None, a.alleen.split(","))) or {*DOMEINEN, "kaart"}
     bestanden = {}
     for naam, maak in DOMEINEN.items():
         if naam in keuze:
             bestanden[UIT / f"{naam}.json"] = naar_tekst(maak())
     if "kaart" in keuze:
         bestanden[UIT / "gemeenten.json"] = compact(gemeentegrenzen())
-    if "buurten" in keuze:
-        index = json.loads((GEMEENTEN_DIR / "index.json").read_text(encoding="utf-8"))
-        codes = {g.get("slug"): g["code"] for g in iv3_gemeenten() if g.get("slug")}
-        gekozen = set(a.gemeente or [])
-        onbekend = gekozen - {g["slug"] for g in index["gemeenten"]}
-        if onbekend:
-            raise SystemExit(f"--gemeente: {sorted(onbekend)} niet in data/gemeenten/index.json")
-        for g in index["gemeenten"]:
-            if gekozen and g["slug"] not in gekozen:
-                continue
-            code = codes.get(g["slug"])
-            if not code:
-                print(f"  [waarschuwing] geen CBS-code voor {g['slug']}; buurten overgeslagen")
-                continue
-            bestanden[GEMEENTEN_DIR / g["slug"] / "buurtcijfers.json"] = compact(buurtcijfers(g["slug"], code))
     for pad, tekst in bestanden.items():
         kb = len(tekst.encode()) / 1024
         if a.toon:

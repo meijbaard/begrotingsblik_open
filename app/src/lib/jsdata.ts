@@ -1,7 +1,7 @@
 // DATABESTANDEN IN DE VORM `window.NAAM = …;` LEZEN, ZONDER ZE UIT TE VOEREN
 //
 // Een deel van data/ bestaat uit bestanden die een globale variabele zetten
-// (benchmark_iv3.js, <slug>_cbs.js, …). Uitvoeren met new Function() vraagt om
+// (benchmark_iv3.js, uwv_beroepen.js, …). Uitvoeren met new Function() vraagt om
 // 'unsafe-eval' in de Content-Security-Policy. Deze functie leest ze als
 // gegevens: alleen letterlijke waarden (objecten, lijsten, tekst, getallen,
 // true/false/null), plus commentaar, enkele aanhalingstekens, sleutels zonder
