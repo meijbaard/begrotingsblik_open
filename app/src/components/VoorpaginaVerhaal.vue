@@ -1,39 +1,27 @@
 <script setup lang="ts">
-// Het verhaal op de voorpagina: vier vragen, met Woudenberg als voorbeeld en bij elke
-// vraag een beeld uit de echte cijfers. De bedragen in de tekst staan er met de hand;
-// scripts/voorpagina.test.mjs faalt zodra ze niet meer bij de data passen.
-import { computed, ref } from 'vue';
-import { laadFinData, type Financien } from '@/lib/findata';
-import { laadIv3Gemeente, laadLandelijk, type Iv3Gemeente } from '@/lib/iv3';
-import { laadOpenData } from '@/lib/opendata';
-import type { Netto } from '@/lib/buren';
-import { BUREN, VOORBEELD, begrootEnWerkelijk, sociaalPerInwoner, vanHonderd, type Buur } from '@/lib/verhaal';
+// Het verhaal op de voorpagina: vier vragen, met bij elke vraag een beeld. Het voorbeeld
+// is Lindehoeve, een verzonnen gemeente (lib/verhaal.ts), zodat het nooit over een echte
+// gemeente gaat. De bedragen in de tekst staan er met de hand; scripts/voorpagina.test.mjs
+// faalt zodra ze niet meer bij de beelden passen.
+import { computed } from 'vue';
+import { VOORBEELD, vanHonderd } from '@/lib/verhaal';
 
-const fin = ref<Financien | null>(null);
-const iv3 = ref<Iv3Gemeente | null>(null);
-const buren = ref<Buur[]>([]);
-// Komt een bestand niet, dan ontbreekt alleen dat beeld; de tekst staat er.
-const stil = () => { /* geen beeld */ };
-laadFinData(VOORBEELD.slug).then((d) => { fin.value = d.fin; }).catch(stil);
-laadIv3Gemeente(VOORBEELD.code).then((d) => { iv3.value = d; }).catch(stil);
-Promise.all([laadOpenData<Netto>('landelijk', 'netto.json'), laadLandelijk()])
-  .then(([n, i]) => { buren.value = sociaalPerInwoner(n, i, BUREN, '2025'); }).catch(stil);
-
-const delen = computed(() => (fin.value ? vanHonderd(fin.value, '2026') : []));
+const { fin, buren } = VOORBEELD;
+const delen = vanHonderd(fin, '2026');
 const mln = (k: number) => (k / 1000).toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const saldi = computed(() => {
-  const s = fin.value?.BASE_FIN.saldo ?? {};
-  const laatste = Object.keys(fin.value?.BASE_FIN.jaarrekening ?? {}).sort().at(-1) ?? '';
+  const s = fin.BASE_FIN.saldo ?? {};
+  const laatste = Object.keys(fin.BASE_FIN.jaarrekening ?? {}).sort().at(-1) ?? '';
   const jaren = Object.keys(s).filter((j) => j >= '2022' && j <= '2029').sort();
   const top = Math.max(1, ...jaren.map((j) => Math.abs(s[j])));
   return jaren.map((j) => ({ jaar: j, saldo: s[j], raming: j > laatste, hoog: Math.max(2, (100 * Math.abs(s[j])) / top) }));
 });
 const wonen = computed(() => {
-  const r = iv3.value ? begrootEnWerkelijk(iv3.value, '8.3') : [];
+  const r = VOORBEELD.wonen;
   const top = Math.max(1, ...r.map((x) => Math.max(x.begroot, x.werkelijk)));
   return r.map((x) => ({ ...x, hB: (100 * x.begroot) / top, hW: (100 * x.werkelijk) / top }));
 });
-const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)));
+const topBuur = Math.max(1, ...buren.map((b) => b.bedrag));
 </script>
 
 <template>
@@ -42,13 +30,13 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
       <div class="tekst">
         <h2>Waar gaat het geld naartoe?</h2>
         <p>
-          Woudenberg begroot voor 2026 bijna 45 miljoen euro aan uitgaven. Zo'n bedrag zegt weinig. Maak er 100 euro van en
+          Lindehoeve begroot voor 2026 zo'n 43 miljoen euro aan uitgaven. Dat bedrag zegt weinig. Maak er 100 euro van en
           het wordt te volgen: 52 euro gaat naar Samenleving. Daar zitten de jeugdhulp en de Wmo in.
         </p>
         <p>Naar de straten, het groen en het afval gaat samen 14 euro.</p>
       </div>
-      <figure v-if="delen.length" class="card">
-        <figcaption>Van elke 100 euro · Woudenberg, begroting 2026</figcaption>
+      <figure class="card">
+        <figcaption>Van elke 100 euro · Lindehoeve, begroting 2026</figcaption>
         <ul class="balken">
           <li v-for="(d, i) in delen" :key="d.naam">
             <span>{{ d.naam }}</span><b>€ {{ Math.round(d.euro) }}</b>
@@ -62,7 +50,7 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
       <div class="tekst">
         <h2>Houden we geld over?</h2>
         <p>
-          Vier jaar op rij hield Woudenberg meer dan 3 miljoen euro over. Kijk je naar de jaren die komen, dan is daar bijna
+          Vier jaar op rij hield Lindehoeve meer dan 3 miljoen euro over. Kijk je naar de jaren die komen, dan is daar bijna
           niets van terug te zien. In 2028 en 2029 staat er zelfs een klein tekort.
         </p>
         <p>
@@ -70,8 +58,8 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
           dat later alsnog betaald moet worden?
         </p>
       </div>
-      <figure v-if="saldi.length" class="card">
-        <figcaption>Wat er overblijft, in miljoenen euro's · Woudenberg</figcaption>
+      <figure class="card">
+        <figcaption>Wat er overblijft, in miljoenen euro's · Lindehoeve</figcaption>
         <ol class="staven saldo">
           <li v-for="s in saldi" :key="s.jaar">
             <span class="vak">
@@ -89,7 +77,7 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
       <div class="tekst">
         <h2>Waar loopt het steeds anders?</h2>
         <p>
-          Een keer een tegenvaller hoort erbij. Aan wonen en bouwen gaf Woudenberg elk jaar sinds 2017 meer uit dan in de
+          Een keer een tegenvaller hoort erbij. Aan wonen en bouwen gaf Lindehoeve elk jaar sinds 2017 meer uit dan in de
           begroting stond. Negen jaar achter elkaar.
         </p>
         <p>
@@ -98,8 +86,8 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
           elkaar legt.
         </p>
       </div>
-      <figure v-if="wonen.length" class="card">
-        <figcaption>Uitgaven aan wonen en bouwen, in duizenden euro's · Woudenberg</figcaption>
+      <figure class="card">
+        <figcaption>Uitgaven aan wonen en bouwen, in duizenden euro's · Lindehoeve</figcaption>
         <ol class="staven paar">
           <li v-for="w in wonen" :key="w.jaar" :title="`${w.jaar}: begroot ${w.begroot}, uitgegeven ${w.werkelijk}`">
             <span class="vak"><i class="begroot" :style="{ height: `${w.hB}%` }" /><i :style="{ height: `${w.hW}%` }" /></span>
@@ -115,20 +103,20 @@ const topBuur = computed(() => Math.max(1, ...buren.value.map((b) => b.bedrag)))
       <div class="tekst">
         <h2>Hoe doen de buren het?</h2>
         <p>
-          Aan zorg, jeugd en inkomen gaf Woudenberg in 2025 per inwoner 823 euro uit, na aftrek van wat er voor binnenkwam. In
-          Zeist was dat 1.253 euro.
+          Aan zorg, jeugd en inkomen gaf Lindehoeve in 2025 per inwoner 764 euro uit, na aftrek van wat er voor binnenkwam. In
+          Heuvelburg, de stad in de buurt, was dat 1.503 euro.
         </p>
         <p>
-          Dat maakt de een niet beter dan de ander. In Zeist wonen andere mensen, met andere vragen. Maar zie je een gemeente
+          Dat maakt de een niet beter dan de ander. In een stad wonen andere mensen, met andere vragen. Maar zie je een gemeente
           die op de jouwe lijkt en het met minder doet, dan weet je wie je kunt bellen.
         </p>
       </div>
-      <figure v-if="buren.length" class="card">
-        <figcaption>Sociaal domein, netto euro's per inwoner · 2025</figcaption>
+      <figure class="card">
+        <figcaption>Sociaal domein, netto euro's per inwoner · 2025, verzonnen gemeenten</figcaption>
         <ul class="balken">
           <li v-for="b in buren" :key="b.naam">
             <span>{{ b.naam }}</span><b>€ {{ b.bedrag.toLocaleString('nl-NL') }}</b>
-            <i :class="{ eigen: b.naam === 'Woudenberg' }" :style="{ width: `${(100 * b.bedrag) / topBuur}%` }" />
+            <i :class="{ eigen: b.naam === 'Lindehoeve' }" :style="{ width: `${(100 * b.bedrag) / topBuur}%` }" />
           </li>
         </ul>
       </figure>

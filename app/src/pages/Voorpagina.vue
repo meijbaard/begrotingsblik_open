@@ -5,7 +5,6 @@
 import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
 import VoorpaginaLens from '@/components/VoorpaginaLens.vue';
 import VoorpaginaVerhaal from '@/components/VoorpaginaVerhaal.vue';
-import { VOORBEELD } from '@/lib/verhaal';
 import { icoonVan, type IcoonNaam } from '@/lib/iconen';
 import { useGemeente } from '@/stores/gemeente';
 import dashLicht from '@/assets/voorpagina/dashboard-licht.webp';
@@ -47,14 +46,14 @@ const wapens = WAPENS.flatMap((s) => gemeente.alle.find((g) => g.slug === s) ?? 
         <strong>{{ gemeente.onbekend }}</strong> is geen gemeente die we kennen. Zoek haar hieronder op.
       </p>
       <div class="zoek"><GemeenteKiezer groot /></div>
-      <VoorpaginaLens :slug="VOORBEELD.slug" />
+      <VoorpaginaLens />
     </section>
 
     <section class="waarom">
       <h2>Waarom we dit doen.</h2>
       <p>
-        Alles wat je hier ziet, was al openbaar. Het staat in begrotingen, jaarstukken en cijfers van het Rijk. Je moet alleen
-        weten waar je moet kijken, en dan nog kunnen lezen wat er staat.
+        De cijfers van je gemeente zijn openbaar. Ze staan in de begroting, in de jaarstukken en in de lijsten van het Rijk. Je
+        moet alleen weten waar je moet kijken, en dan nog kunnen lezen wat er staat.
       </p>
       <p>
         Dat is lastig, ook voor de mensen die erover beslissen. Veel raadsleden en wethouders komen niet uit de financiën. En
@@ -62,7 +61,11 @@ const wapens = WAPENS.flatMap((s) => gemeente.alle.find((g) => g.slug === s) ?? 
       </p>
       <p>
         Begrotingsblik zet die cijfers bij elkaar, zodat je ze zonder financiële achtergrond kunt volgen. Dan kun je met elkaar
-        het goede gesprek voeren. Hoe dat werkt, laten we zien aan de hand van Woudenberg.
+        het goede gesprek voeren. 
+      </p>
+      <p>
+        We laten het zien aan de hand van Lindehoeve, een gemeente met ruim 15.000 inwoners. Lindehoeve bestaat niet en de cijfers
+        zijn verzonnen, maar ze zien eruit als die van een echte begroting. Straks kijk je naar je eigen gemeente.
       </p>
     </section>
 
@@ -102,9 +105,9 @@ const wapens = WAPENS.flatMap((s) => gemeente.alle.find((g) => g.slug === s) ?? 
       </p>
       <figure class="scherm">
         <picture><source media="(prefers-color-scheme: dark)" :srcset="dashDonker"><img
-          :src="dashLicht" width="1600" height="1000" loading="lazy" alt="De eerste pagina van Woudenberg, met de financiële stand en een kaart per onderwerp"></picture>
+          :src="dashLicht" width="1600" height="1000" loading="lazy" alt="De eerste pagina van de verzonnen gemeente Lindehoeve, met de financiële stand en een kaart per onderwerp"></picture>
+        <figcaption>De verzonnen gemeente Lindehoeve.</figcaption>
       </figure>
-      <button type="button" class="btn" @click="gemeente.kies(VOORBEELD.slug)">Kijk rond in Woudenberg</button>
     </section>
 
     <section class="slot">

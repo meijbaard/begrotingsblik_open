@@ -16,41 +16,59 @@
   <a href="https://begrotingsblik.nl">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset=".github/beeld/voorpagina-donker.png">
-      <img src=".github/beeld/voorpagina.png" width="820" alt="De voorpagina: een zoekveld voor je gemeente, met daaronder de begroting van Woudenberg als ring">
+      <img src=".github/beeld/voorpagina.png" width="820" alt="De voorpagina: een zoekveld voor je gemeente, met daaronder de begroting van een verzonnen gemeente als ring">
     </picture>
   </a>
 </p>
 
-Woudenberg begroot voor 2026 € 44,9 miljoen aan lasten. Ruim de helft daarvan gaat naar het programma Samenleving.
+Neem Lindehoeve, een verzonnen gemeente met ruim 15.000 inwoners. Vier jaar op rij hield ze meer dan 3 miljoen euro over.
+Kijk je naar de jaren die komen, dan is daar bijna niets van terug te zien. In 2028 en 2029 staat er zelfs een klein tekort.
 
-Dat staat in de begroting, voor iedereen te lezen. Je moet alleen weten waar je moet kijken. En wil je weten hoe een andere
-gemeente het doet, dan begin je opnieuw.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/beeld/overhouden-donker.png">
+    <img src=".github/beeld/overhouden.png" width="480" alt="Wat Lindehoeve overhield van 2022 tot en met 2025, en de raming tot en met 2029">
+  </picture>
+</p>
 
-Begrotingsblik zet die cijfers naast elkaar, zodat je ze ook zonder financiële achtergrond kunt volgen. Niet om het beter te
-weten, maar om het goede gesprek te voeren.
+Lindehoeve bestaat niet, maar de cijfers zien eruit als die van een echte begroting. En het gesprek is er niet minder om.
+Hebben we elk jaar ruimte die we niet zien aankomen? Of was het geld bedoeld voor iets dat later alsnog betaald moet worden?
 
-## 🔍 Wat je kunt zien
+Alles wat je nodig hebt om die vraag in je eigen gemeente te stellen, is openbaar. Het staat in begrotingen, jaarstukken en cijfers van het Rijk.
+Je moet alleen weten waar je moet kijken, en dan nog kunnen lezen wat er staat. Dat is lastig, ook voor de raadsleden en
+wethouders die erover beslissen. Velen van hen komen niet uit de financiën.
 
-- 💶 **Waar het geld naartoe gaat**, in totaal en per inwoner.
-- 📊 **Hoe andere gemeenten het doen**, naast vergelijkbare gemeenten of een groep die je zelf kiest.
-- 🚨 **Waar het telkens afwijkt**: waar de rekening elk jaar boven de begroting uitkomt, en waar steeds geld overblijft.
-- 🧮 **De structurele ruimte**: is er elk jaar geld over of een tekort?
-- 🧩 **Wat er speelt in tien domeinen**: werk, jeugd, Wmo, gezondheid, opvang, onderwijs, vrije tijd, wonen, buitenruimte en
-  landelijk gebied.
+Daarom is er Begrotingsblik. Het zet die cijfers bij elkaar, zodat je ze zonder financiële achtergrond kunt volgen. Dan kun
+je met elkaar het goede gesprek voeren.
 
-Bij de cijfers staat de bron. Zo kun je het nagaan.
+## 🔍 Wat je ermee ziet
 
-<p align="center"><img src=".github/beeld/vergelijken.png" width="820" alt="De vergelijkingspagina van Soest"></p>
+De meeste vragen over geld komen op hetzelfde neer.
 
-## 🏘 Voor welke gemeenten
+- 💶 **Waar gaat het geld naartoe?** Van elke 100 euro in Lindehoeve gaat er 52 naar Samenleving. Daar zitten de jeugdhulp en
+  de Wmo in.
+- 🧮 **Houden we geld over?** En is dat elk jaar zo, of was het een keer geluk?
+- 🚨 **Waar loopt het steeds anders?** Een tegenvaller hoort erbij. Negen jaar achter elkaar meer uitgeven dan begroot is iets
+  anders.
+- 📊 **Hoe doen de buren het?** Zie je een gemeente die op de jouwe lijkt en het met minder doet, dan weet je wie je kunt
+  bellen.
 
-**Alle 341 gemeenten** staan erin, met de cijfers die ze zelf aan het CBS leveren (Iv3). Daarmee zie je waar het geld naartoe
-gaat, waar het afwijkt en hoe dat is naast andere gemeenten. Ook jeugd, Wmo, gezondheid, werk, opvang, wonen, afval,
-onderwijs, het landelijk gebied en de buurten zijn er voor elke gemeente. Die cijfers komen van onder meer het CBS, het
-RIVM, DUO en het Waterkwaliteitsportaal.
+Achter elk bedrag zitten mensen en plekken. Een jongere die hulp krijgt, een gezin dat een huis zoekt, een boer naast een
+natuurgebied. Daarom vind je naast het geld ook tien onderwerpen waar een gemeente over gaat, van jeugd en zorg tot wonen en
+het landelijk gebied. 🧩
+
+<p align="center">
+  <img src="app/src/assets/voorpagina/wijken-licht.webp" width="400" alt="Kaart van Amersfoort met het aantal inwoners per buurt">
+  <img src="app/src/assets/voorpagina/natuur-licht.webp" width="400" alt="Kaart van de natuurgebieden rond Ede, en waar te veel stikstof op valt">
+</p>
+
+## 🏘 Jouw gemeente staat erin
+
+Alle 341 gemeenten staan erin. Elke gemeente stuurt haar begroting en jaarrekening naar het CBS, in een vaste indeling.
+Daardoor kun je ze naast elkaar leggen.
 
 In de eigen stukken van een gemeente staat meer: de verwachting voor de komende jaren, de reserves en de uitleg bij de
-verschillen. Die lezen we per gemeente in. Dat is nu gedaan voor deze **elf gemeenten**:
+verschillen. Die stukken lezen we per gemeente in. Dat is nu gedaan voor deze elf:
 
 <table>
   <tr>
@@ -72,16 +90,56 @@ verschillen. Die lezen we per gemeente in. Dat is nu gedaan voor deze **elf geme
   </tr>
 </table>
 
-Elke gemeente heeft een eigen adres, zoals [soest.begrotingsblik.nl](https://soest.begrotingsblik.nl).
+Elke gemeente heeft een eigen adres, zoals [soest.begrotingsblik.nl](https://soest.begrotingsblik.nl). Dat kun je delen.
 
-## 🔒 Alleen openbare cijfers
+## 🔒 Alleen wat al openbaar was
 
-Deze repo is de open versie van Begrotingsblik. Een statische site: geen database, geen accounts, geen cookies en geen AI in de
-site. Er staan geen namen van bestuurders, raadsleden of medewerkers in. De code is wel met AI geschreven; hoe dat ging, lees je
-in [het verhaal](https://begrotingsblik.nl/over).
+Je hoeft niet in te loggen en we houden niet bij wie er kijkt. Er staan geen namen van bestuurders, raadsleden of medewerkers
+in. De code is met AI geschreven, in de site zelf zit geen AI. Hoe dat ging, lees je in
+[het verhaal](https://begrotingsblik.nl/over).
 
-We nemen over wat de overheid zelf publiceert. Bij Oekraïense ontheemden voegen we heel kleine groepen samen. Zie je iets wat
-over één persoon gaat, [meld het dan](SECURITY.md).
+We nemen over wat de overheid zelf publiceert. Alleen bij Oekraïense ontheemden voegen we heel kleine groepen samen. Zie je
+toch iets wat over één persoon gaat, [meld het dan](SECURITY.md).
+
+## 🤝 Help mee
+
+Klopt een bedrag niet, of mis je iets? Meld het in een [issue](https://github.com/meijbaard/begrotingsblik_open/issues). Je
+hoeft er niet voor te kunnen programmeren: een link naar het juiste stuk en het paginanummer helpen al. Wil je zelf iets
+aanpassen, dan staat in [CONTRIBUTING.md](CONTRIBUTING.md) hoe dat gaat.
+
+Een lek in de beveiliging gevonden? Meld dat niet in een openbaar issue, maar volgens [SECURITY.md](SECURITY.md).
+
+## 📌 Voordat je de cijfers gebruikt
+
+Dit is geen officiële publicatie van een gemeente. Zit er verschil tussen de site en het stuk dat de raad heeft vastgesteld,
+dan geldt het stuk.
+
+- **Het is een momentopname.** Op 22 december 2026 zijn de cijfers uit de stukken van de elf gemeenten vergeleken met de
+  database waar ze uit komen. De bedragen zijn gelijk. Dat bewijst dat het overzetten goed ging, niet dat elk bedrag
+  foutloos uit het stuk is overgenomen.
+- **Wat er niet is, blijft leeg.** Niet elke gemeente heeft evenveel gegevens. Is iets geschat, dan staat dat erbij.
+- **Sommige toelichtingen zijn ingekort.** Dat is gedaan waar je één persoon zou herkennen, bijvoorbeeld bij een functie die
+  maar één iemand heeft. Een paar bedragen zijn om die reden weggelaten, net als eigen berekeningen bovenop de jaarstukken.
+  De bedragen in de rapportages zijn niet veranderd.
+- **Vier optellingen kloppen niet helemaal.** Die kennen we. De verklaring staat in `scripts/lib/valideer.mjs`.
+- **Ook oude cijfers veranderen nog.** Het CBS stelt ze soms later bij. Hoe je de bestanden ververst, staat in
+  [CONTRIBUTING.md](CONTRIBUTING.md#open-data-verversen).
+
+## 📚 Bronnen
+
+Onder meer CBS (StatLine en de Iv3-leveringen), PDOK en het Kadaster, RIVM en
+AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK en SZW, Findo, BIJ12 en
+de provincies Utrecht en Zuid-Holland. De volledige lijst, met de voorwaarden per
+bron, staat in:
+
+- [`data/iv3/bronnen.json`](data/iv3/bronnen.json)
+- [`data/jeugd/bronnen.json`](data/jeugd/bronnen.json)
+- [`data/opvang/bronnen.json`](data/opvang/bronnen.json)
+- [`data/sociaal/bronnen.json`](data/sociaal/bronnen.json)
+- [`data/stikstof/bronnen.json`](data/stikstof/bronnen.json)
+
+De overige bestanden noemen hun bron in het bestand zelf. Op de site staat de
+bron bij de cijfers.
 
 ## 🚀 Zelf draaien
 
@@ -138,65 +196,12 @@ De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.
 
 ### Hoe de vergelijking werkt
 
-De site vergelijkt standaard met de 15 gemeenten die qua inwonertal het dichtst
-bij liggen en net zo stedelijk zijn. Zijn dat er te weinig, dan wordt de groep
-ruimer en staat dat erbij. Je kunt ook kiezen voor je regio, je provincie, heel
+De site vergelijkt je gemeente met 15 andere, die ongeveer even groot zijn en net zo
+stedelijk. Zijn dat er te weinig, dan wordt de groep ruimer en staat dat erbij. Je kunt ook kiezen voor je regio, je provincie, heel
 Nederland of hooguit vijf gemeenten naar keuze. Je keuze staat in het
 adres, zodat je haar kunt delen. Je ziet het verschil met de middenwaarde
 en hoeveel gemeenten in de groep lager zitten. De regels staan in
 `app/src/lib/vergelijkgroep.ts` en `app/src/lib/buren.ts`.
-
-## 📌 Goed om te weten over de cijfers
-
-De cijfers per gemeente zijn overgenomen uit openbare stukken: de begroting, de
-jaarstukken en de tussentijdse rapportages. Elk bestand noemt zijn bron. Zie je
-een fout, meld die dan of stel een verbetering voor: [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Wat je moet weten voordat je ze gebruikt:
-
-- Dit is **geen officiële publicatie** van een gemeente. Bij verschil geldt het
-  vastgestelde stuk van de gemeente.
-- De cijfers zijn een momentopname. Op 22 december 2026 zijn de begrotings-,
-  jaarrekening-, reserve- en rapportagecijfers van alle elf gemeenten
-  vergeleken met de database waaruit ze komen: de bedragen zijn gelijk. Bewust
-  weggelaten zijn enkele bedragen waarbij personen herkenbaar konden zijn, en
-  eigen berekeningen bovenop de jaarstukken. De vergelijking bewijst dat het
-  overzetten goed ging, niet dat elk bedrag foutloos uit het bronstuk is
-  overgenomen.
-- Niet elke gemeente heeft evenveel gegevens. Wat ontbreekt, blijft leeg of
-  krijgt een melding; er wordt niets geschat zonder dat het erbij staat.
-- Toelichtingen zijn ingekort waar één persoon herkenbaar zou zijn, zoals bij
-  kleine aantallen in de zorg of een functie die maar één iemand heeft. De
-  bedragen in de rapportages zijn daarbij niet veranderd.
-- Vier somverschillen zijn bekend. Ze staan met hun verklaring in
-  `scripts/lib/valideer.mjs`.
-- Open data verandert ook met terugwerkende kracht: het CBS stelt cijfers bij. Hoe
-  je de bestanden ververst, staat in
-  [CONTRIBUTING.md](CONTRIBUTING.md#open-data-verversen).
-
-## 📚 Bronnen
-
-Onder meer CBS (StatLine en de Iv3-leveringen), PDOK en het Kadaster, RIVM en
-AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK en SZW, Findo, BIJ12 en
-de provincies Utrecht en Zuid-Holland. De volledige lijst, met de voorwaarden per
-bron, staat in:
-
-- [`data/iv3/bronnen.json`](data/iv3/bronnen.json)
-- [`data/jeugd/bronnen.json`](data/jeugd/bronnen.json)
-- [`data/opvang/bronnen.json`](data/opvang/bronnen.json)
-- [`data/sociaal/bronnen.json`](data/sociaal/bronnen.json)
-- [`data/stikstof/bronnen.json`](data/stikstof/bronnen.json)
-
-De overige bestanden noemen hun bron in het bestand zelf. Op de site staat de
-bron bij de cijfers.
-
-## 🤝 Meedoen
-
-Klopt een bedrag niet, of mis je iets? Meld het in een [issue](https://github.com/meijbaard/begrotingsblik_open/issues) of doe
-zelf een voorstel. In [CONTRIBUTING.md](CONTRIBUTING.md) staat hoe dat gaat. Je hoeft er niet voor te kunnen programmeren: een
-link naar het juiste stuk en het paginanummer helpen al.
-
-Een kwetsbaarheid gevonden? Meld die niet in een openbaar issue, maar volgens [SECURITY.md](SECURITY.md).
 
 ## 📜 Licentie
 

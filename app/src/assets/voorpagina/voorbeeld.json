@@ -1,0 +1,191 @@
+{
+ "let_op": "Verzonnen cijfers van de voorbeeldgemeente Lindehoeve. Geen bestaande gemeente.",
+ "naam": "Lindehoeve",
+ "fin": {
+  "PROGRAMMAS": [
+   {
+    "id": "p1",
+    "naam": "Samenleving",
+    "short": "Samenleving"
+   },
+   {
+    "id": "p2",
+    "naam": "Leefomgeving",
+    "short": "Leefomgeving"
+   },
+   {
+    "id": "p3",
+    "naam": "Veiligheid",
+    "short": "Veiligheid"
+   },
+   {
+    "id": "p4",
+    "naam": "Ontwikkeling",
+    "short": "Ontwikkeling"
+   },
+   {
+    "id": "p5",
+    "naam": "Bestuur & Dienstverlening",
+    "short": "Bestuur"
+   },
+   {
+    "id": "ovh",
+    "naam": "Overhead",
+    "short": "Overhead"
+   },
+   {
+    "id": "adm",
+    "naam": "Alg. dekkingsmiddelen",
+    "short": "Alg. dekking"
+   }
+  ],
+  "BASE_FIN": {
+   "begroting": {
+    "2026": {
+     "p1": {
+      "l": 22396,
+      "b": 7216
+     },
+     "p2": {
+      "l": 6158,
+      "b": 3686
+     },
+     "p3": {
+      "l": 1344,
+      "b": 0
+     },
+     "p4": {
+      "l": 4560,
+      "b": 3623
+     },
+     "p5": {
+      "l": 2671,
+      "b": 825
+     },
+     "ovh": {
+      "l": 5896,
+      "b": 37
+     },
+     "adm": {
+      "l": 8,
+      "b": 29230
+     }
+    }
+   },
+   "jaarrekening": {
+    "2021": {},
+    "2022": {},
+    "2023": {},
+    "2024": {},
+    "2025": {}
+   },
+   "saldo": {
+    "2021": 457,
+    "2022": 3116,
+    "2023": 3993,
+    "2024": 3498,
+    "2025": 3475,
+    "2026": 264,
+    "2027": 106,
+    "2028": -56,
+    "2029": -108,
+    "2030": 147
+   }
+  }
+ },
+ "wonen": [
+  {
+   "jaar": "2017",
+   "begroot": 193,
+   "werkelijk": 679,
+   "batenBegroot": 272,
+   "batenWerkelijk": 419
+  },
+  {
+   "jaar": "2018",
+   "begroot": 530,
+   "werkelijk": 838,
+   "batenBegroot": 272,
+   "batenWerkelijk": 376
+  },
+  {
+   "jaar": "2019",
+   "begroot": 595,
+   "werkelijk": 901,
+   "batenBegroot": 249,
+   "batenWerkelijk": 558
+  },
+  {
+   "jaar": "2020",
+   "begroot": 700,
+   "werkelijk": 1011,
+   "batenBegroot": 263,
+   "batenWerkelijk": 579
+  },
+  {
+   "jaar": "2021",
+   "begroot": 785,
+   "werkelijk": 1125,
+   "batenBegroot": 310,
+   "batenWerkelijk": 809
+  },
+  {
+   "jaar": "2022",
+   "begroot": 841,
+   "werkelijk": 1331,
+   "batenBegroot": 314,
+   "batenWerkelijk": 587
+  },
+  {
+   "jaar": "2023",
+   "begroot": 925,
+   "werkelijk": 1520,
+   "batenBegroot": 314,
+   "batenWerkelijk": 1092
+  },
+  {
+   "jaar": "2024",
+   "begroot": 1220,
+   "werkelijk": 1653,
+   "batenBegroot": 559,
+   "batenWerkelijk": 924
+  },
+  {
+   "jaar": "2025",
+   "begroot": 1121,
+   "werkelijk": 1757,
+   "batenBegroot": 708,
+   "batenWerkelijk": 1586
+  }
+ ],
+ "buren": [
+  {
+   "naam": "Beekdal",
+   "bedrag": 747
+  },
+  {
+   "naam": "Zandwijk",
+   "bedrag": 761
+  },
+  {
+   "naam": "Lindehoeve",
+   "bedrag": 764
+  },
+  {
+   "naam": "Eikenrode",
+   "bedrag": 1026
+  },
+  {
+   "naam": "Hoogmeer",
+   "bedrag": 1030
+  },
+  {
+   "naam": "Vennebroek",
+   "bedrag": 1051
+  },
+  {
+   "naam": "Heuvelburg",
+   "bedrag": 1503
+  }
+ ]
+}
