@@ -13,6 +13,14 @@ import {
 } from '@/lib/iv3';
 
 const gemeente = useGemeente();
+const domeinen = [
+  { naam: 'jeugdlokaal', titel: 'Jeugd', tekst: 'Hoeveel jongeren krijgen hulp, en welke?' },
+  { naam: 'wmogebruik', titel: 'Wmo', tekst: 'Wie krijgt hulp thuis, en hoe is dat in de wijken?' },
+  { naam: 'gezondheid', titel: 'Gezondheid', tekst: 'Hoe gaat het met de inwoners?' },
+  { naam: 'participatie', titel: 'Werk en inkomen', tekst: 'Uitkeringen, werk en wat het kost.' },
+  { naam: 'wonen', titel: 'Wonen', tekst: 'Huizen, bouw en huur.' },
+  { naam: 'stikstof', titel: 'Landelijk gebied', tekst: 'Natuur, water en landbouw.' },
+];
 const status = ref<'laden' | 'klaar' | 'ontbreekt' | 'fout'>('laden');
 const fout = ref('');
 const g = ref<Iv3Gemeente | null>(null);
@@ -128,10 +136,14 @@ laad();
         <RouterLink class="card verder-kaart" :to="{ name: 'analyse' }">
           <strong>Over- &amp; onderschrijding</strong><span>Waar komt de rekening elk jaar boven de begroting uit?</span>
         </RouterLink>
+        <RouterLink v-for="d in domeinen" :key="d.naam" class="card verder-kaart" :to="{ name: d.naam }">
+          <strong>{{ d.titel }}</strong><span>{{ d.tekst }}</span>
+        </RouterLink>
       </div>
       <p class="tekst">
-        Voor {{ gemeente.huidige?.naam }} staan hier de cijfers die elke gemeente aan het CBS levert. Voor
-        {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer pagina's.
+        De cijfers van {{ gemeente.huidige?.naam }} komen uit landelijke bronnen, zoals het CBS, het RIVM en DUO. Voor
+        {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer
+        pagina's over geld.
       </p>
     </template>
   </div>

@@ -26,7 +26,9 @@ export function gebruikJeugdKeuze() {
   const code = computed(() => codeVanSlug(regios.value, gemeente.actief));
   const eigen = computed(() => (code.value ? regios.value?.gemeenten[code.value] ?? null : null));
   const groepen = computed<Groep[]>(() =>
-    regios.value && code.value ? vergelijkingsgroepen(regios.value, code.value, samenwerking.value) : []);
+    (regios.value && code.value ? vergelijkingsgroepen(regios.value, code.value, samenwerking.value) : [])
+      // Het bestand van een landelijke gemeente gaat over haar provincie.
+      .map((g) => (gemeente.landelijk && g.soort === 'omvang' ? { ...g, naam: `${g.naam} in en rond ${gemeente.huidige?.provincie}` } : g)));
   const soort = ref<GroepSoort>('jeugdregio');
   const groep = computed(() => groepen.value.find((g) => g.soort === soort.value) ?? groepen.value[0] ?? null);
   // Bij een andere gemeente terug naar de standaard.

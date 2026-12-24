@@ -73,7 +73,7 @@ const vergelijking = computed(() => {
   if (!p) return [];
   const mij = gemeente.huidige;
   const regios = new Set(mij?.regios ?? []);
-  return gemeente.lijst
+  return gemeente.vergelijkers
     .filter((g) => {
       if (g.slug === gemeente.actief) return true;
       if (!p.gemeenten[g.slug]) return false;

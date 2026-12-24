@@ -275,9 +275,11 @@ def main():
                                                 if a["code"] == c)) for c in am_codes}
 
     print(f"{UITKERINGEN_TABEL}: uitkeringsontvangers per regio ophalen...")
-    filt = " or ".join(f"RegioS eq '{k}'" for k in regio_sleutels)
-    url = (f"{STATLINE}/{UITKERINGEN_TABEL}/TypedDataSet?$filter=" + urllib.parse.quote(filt))
-    rijen = fetch_alle_rijen(url)
+    rijen = []
+    sleutels = list(regio_sleutels)
+    for i in range(0, len(sleutels), 20):   # in porties: een te lange url weigert het CBS
+        filt = " or ".join(f"RegioS eq '{k}'" for k in sleutels[i:i + 20])
+        rijen += fetch_alle_rijen(f"{STATLINE}/{UITKERINGEN_TABEL}/TypedDataSet?$filter=" + urllib.parse.quote(filt))
     print(f"  {len(rijen)} rijen")
 
     uitkeringen = {alias: {} for alias in regio_sleutels.values()}

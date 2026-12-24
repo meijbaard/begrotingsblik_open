@@ -659,7 +659,7 @@
         },
         {
           "jaar": 2024,
-          "waarde": 1186,
+          "waarde": 1189,
           "versie": "opendata-2026-12"
         },
         {
@@ -688,10 +688,10 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.1194,
+        "waarde": 0.1228,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (opendata-2026-12): 1312 habitatvlakken in 658 hexagonen, samen 326.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 1424 habitatvlakken in 705 hexagonen, samen 349.3 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
           "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
@@ -743,7 +743,7 @@
         "woerden"
       ],
       "kdw": 500,
-      "kdw_habitattype": "Vochtige heiden (laagveengebied)",
+      "kdw_habitattype": "Overgangs- en trilvenen (veenmosrietlanden)",
       "depositie": [
         {
           "jaar": 2020,
@@ -932,8 +932,8 @@
         "Utrecht"
       ],
       "gemeenten": [],
-      "kdw": 1286,
-      "kdw_habitattype": "Dotterbloemgrasland van veen en klei",
+      "kdw": 1071,
+      "kdw_habitattype": "Beuken-eikenbossen met hulst",
       "depositie": [
         {
           "jaar": 2020,
@@ -952,7 +952,7 @@
         },
         {
           "jaar": 2024,
-          "waarde": 1095,
+          "waarde": 1104,
           "versie": "opendata-2026-12"
         },
         {
@@ -981,10 +981,10 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.0205,
+        "waarde": 0.0189,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (opendata-2026-12): 547 habitatvlakken in 451 hexagonen, samen 176.1 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 7278 habitatvlakken in 5866 hexagonen, samen 1922.5 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
           "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
@@ -1053,7 +1053,7 @@
         },
         {
           "jaar": 2024,
-          "waarde": 1124,
+          "waarde": 1126,
           "versie": "opendata-2026-12"
         },
         {
@@ -1082,10 +1082,10 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.0147,
+        "waarde": 0.0086,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (opendata-2026-12): 99 habitatvlakken in 63 hexagonen, samen 25.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 160 habitatvlakken in 102 hexagonen, samen 44.5 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
           "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",
@@ -1154,7 +1154,7 @@
         },
         {
           "jaar": 2024,
-          "waarde": 1746,
+          "waarde": 1580,
           "versie": "opendata-2026-12"
         },
         {
@@ -1183,10 +1183,10 @@
         }
       ],
       "overbelast_pct": {
-        "waarde": 0.9975,
+        "waarde": 0.9922,
         "duiding": {
           "wat": "Aandeel van het stikstofgevoelige areaal in dit gebied waar de depositie boven de kritische depositiewaarde van het aanwezige habitattype ligt.",
-          "hoe": "Berekend met AERIUS (opendata-2026-12): 30666 habitatvlakken in 18243 hexagonen, samen 15647.7 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
+          "hoe": "Berekend met AERIUS (opendata-2026-12): 166335 habitatvlakken in 93140 hexagonen, samen 84166.9 ha, op oppervlakte gewogen. Elk habitatvlak is tegen zijn eigen KDW gelegd. Gemodelleerd, geen meting.",
           "peildatum": "2024",
           "bron": "aerius_depositie",
           "eenheid": "aandeel (0–1)",

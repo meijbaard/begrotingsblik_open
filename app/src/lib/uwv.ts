@@ -2,6 +2,8 @@
 // data/uwv_arbeidsmarkt.js; de schil parseert de JSON achter het vaste
 // voorvoegsel.
 
+import { landelijkeProvincie } from './landelijk';
+
 export interface UwvData {
   metadata: {
     gegenereerd_op: string;
@@ -22,19 +24,23 @@ export interface UwvData {
 }
 
 const VOORVOEGSEL = 'window.UWV_DATA = ';
-let cache: Promise<UwvData> | null = null;
+const cache = new Map<string, Promise<UwvData>>();
 
 export function laadUwv(): Promise<UwvData> {
-  if (!cache) {
-    cache = (async () => {
-      const r = await fetch('/data/uwv_arbeidsmarkt.js', { cache: 'no-cache' });
+  const pv = landelijkeProvincie();
+  const pad = pv ? `/data/landelijk/provincie/${pv}/uwv.json` : '/data/uwv_arbeidsmarkt.js';
+  if (!cache.has(pad)) {
+    const belofte = (async () => {
+      const r = await fetch(pad, { cache: 'no-cache' });
       if (!r.ok) throw new Error('Arbeidsmarktdata niet gevonden');
+      if (pv) return r.json() as Promise<UwvData>;
       const tekst = await r.text();
       const start = tekst.indexOf(VOORVOEGSEL);
       if (start < 0) throw new Error('Onverwacht formaat van uwv_arbeidsmarkt.js');
       return JSON.parse(tekst.slice(start + VOORVOEGSEL.length).trim().replace(/;$/, ''));
     })();
-    cache.catch(() => { cache = null; });
+    cache.set(pad, belofte);
+    belofte.catch(() => cache.delete(pad));
   }
-  return cache;
+  return cache.get(pad)!;
 }

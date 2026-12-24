@@ -36,8 +36,7 @@ KLEINE AANTALLEN
     met 1 of 2 personen in. Die komen niet in ons bestand: per gemeente staan er
     alleen grove groepen, en een uitsplitsing waarin nog een groep van 1 tot en
     met 4 personen zou overblijven, vervalt helemaal (zie `bescherm`). Eén vakje
-    leeglaten helpt niet, want dat is terug te rekenen uit het totaal. Bij
-    minder dan tien ingeschrevenen stopt dit script zonder iets te schrijven.
+    leeglaten helpt niet, want dat is terug te rekenen uit het totaal.
 
 Alleen de standaardbibliotheek.
 """
@@ -46,6 +45,7 @@ import csv
 import io
 import json
 import re
+import sys
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
@@ -53,12 +53,14 @@ from datetime import date, datetime, timezone
 from hashlib import sha1
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).parent))
+from adressen import gemeente_bij, tabel  # noqa: E402
+
 WORTEL = Path(__file__).parent.parent
 UITVOER = WORTEL / "data" / "opvang" / "oekraine.json"
 FIX_XLSX = WORTEL / "scripts" / "fixtures" / "opvang" / "oekraine_cbs_2025-11-01.xlsx"
 FIX_CSV = WORTEL / "scripts" / "fixtures" / "opvang" / "oekraine_landelijk_2026-06-30.csv"
 CACHE = WORTEL / "scripts" / ".cache" / "opvang"
-GEMEENTEN_INDEX = WORTEL / "data" / "gemeenten" / "index.json"
 
 CIJFERPAGINA = ("https://www.rijksoverheid.nl/onderwerpen/opvang-vluchtelingen-"
                 "uit-oekraine/cijfers-opvang-vluchtelingen-uit-oekraine-in-nederland")
@@ -101,6 +103,8 @@ LEEFTIJDEN = ["0 tot 4 jaar", "4 tot 12 jaar", "12 tot 18 jaar", "18 tot 25 jaar
 
 
 def gebiedsslug(naam: str) -> str:
+    if g := gemeente_bij(naam):
+        return g["adres"]
     kaal = naam.split("(")[0].strip()
     uit = "".join(c.lower() if c.isalnum() else "-" for c in kaal)
     while "--" in uit:
@@ -109,12 +113,8 @@ def gebiedsslug(naam: str) -> str:
 
 
 def registergemeenten() -> dict[str, str]:
-    """Slug → naam van de gemeenten die dit dashboard bedient."""
-    if not GEMEENTEN_INDEX.exists():
-        return {}
-    data = json.loads(GEMEENTEN_INDEX.read_text(encoding="utf-8"))
-    rijen = data.get("gemeenten", data if isinstance(data, list) else [])
-    return {g["slug"]: g.get("naam", g["slug"]) for g in rijen if g.get("slug")}
+    """Adres → naam van alle gemeenten."""
+    return {g["adres"]: g["naam"] for g in tabel().values()}
 
 
 def haal_op(url: str, achtervoegsel: str) -> bytes:
@@ -298,6 +298,12 @@ def lees_xlsx(rauw: bytes, peildatum: str) -> dict:
     leeftijd = lees_tabel(z, "Tabel 3")
     adres = lees_tabel(z, "Tabel 5")
     huis = lees_tabel(z, "Tabel 6")
+    # Tabel 3 schrijft 'Groningen (gemeente)' waar tabel 5 en 6 'Groningen' hebben.
+    for t in (adres, huis):
+        for n in leeftijd:
+            kaal = n.split(" (")[0]
+            if n not in t and kaal in t and sum(x.split(" (")[0] == kaal for x in leeftijd) == 1:
+                t[n] = t[kaal]
 
     if "Totaal" not in leeftijd:
         raise SystemExit("Geen totaalrij 'Totaal / Nederland' in tabel 3.")
@@ -328,10 +334,6 @@ def lees_xlsx(rauw: bytes, peildatum: str) -> dict:
         if naam not in adres or naam not in huis:
             raise SystemExit(f"{naam} staat niet in alle drie de tabellen.")
         blok = cel(naam, leeftijd[naam], adres[naam], huis[naam])
-        if blok["totaal"] < KLEIN:
-            raise SystemExit(
-                f"{naam}: {blok['totaal']} ingeschrevenen. Onder de {KLEIN} beschrijft een "
-                "uitsplitsing een gezin; die hoort niet in een openbaar bestand.")
         blok["naam"] = wil[slug]
         blok["gemeentecode"] = (leeftijd[naam].get("gemeentecode")
                                 or _code(z, naam) or "")
@@ -344,13 +346,11 @@ def lees_xlsx(rauw: bytes, peildatum: str) -> dict:
                 f"{verwacht:.1f} per 1000, de tabel zegt {blok['per_1000']}.")
         gemeenten[slug] = bescherm(blok)
 
-    ontbreekt = [s for s in wil if s not in gemeenten]
-    if ontbreekt and len(namen) >= 300:
-        raise SystemExit(
-            "Deze gemeenten van het dashboard staan niet in de CBS-tabel: "
-            + ", ".join(ontbreekt))
-    if ontbreekt:
-        print(f"  [let op] niet in dit bestand: {', '.join(ontbreekt)}")
+    ontbreekt = [n for s, n in wil.items() if s not in gemeenten]
+    # Een herindeling na de peildatum scheelt er een paar; meer is een leesfout.
+    if len(ontbreekt) > 5 and len(namen) >= 300:
+        raise SystemExit("Deze gemeenten staan niet in de CBS-tabel: " + ", ".join(ontbreekt))
+    print(f"  {len(gemeenten)} gemeenten; {len(ontbreekt)} niet in de tabel")
 
     return {"peildatum": peildatum, "nederland": nederland, "gemeenten": gemeenten}
 

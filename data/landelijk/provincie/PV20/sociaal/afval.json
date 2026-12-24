@@ -1,0 +1,1335 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "afval",
+  "bron": "CBS: Huishoudelijk afval per gemeente per inwoner (83452NED)",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Ingezameld huishoudelijk afval per inwoner per soort, en het aandeel dat gescheiden is ingezameld, naast de provincie en Nederland.",
+  "let_op": "Gemeenten met veel toerisme, recreatiewoningen of bedrijfsafval dat via de huishoudelijke inzameling loopt, tellen meer kilo per inwoner.",
+  "velden": {
+   "afval_restafval": {
+    "label": "Restafval (fijn en grof)",
+    "eenheid": "kg per inwoner",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Huishoudelijk restafval plus grof restafval, per inwoner: wat niet gescheiden is ingezameld.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner",
+     "let_op": "Het landelijke VANG-streefdoel (100 kg in 2020, 30 kg in 2025) is een ambitie, geen wettelijke norm. Gemeenten met veel toerisme, recreatiewoningen of bedrijfsafval dat via de huishoudelijke inzameling loopt, tellen meer kilo per inwoner."
+    }
+   },
+   "afval_gescheiden": {
+    "label": "Gescheiden ingezameld",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel van het huishoudelijk afval dat niet als (grof) restafval is ingezameld.",
+     "hoe": "Afgeleid: 1 − (restafval + grof restafval) / totaal huishoudelijk afval.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "%",
+     "let_op": "Benadert het scheidingspercentage van Rijkswaterstaat, maar zonder correctie voor nascheiding en voor bouw- en sloopafval. Niet één op één vergelijken met die cijfers."
+    }
+   },
+   "afval_totaal": {
+    "label": "Huishoudelijk afval totaal",
+    "eenheid": "kg per inwoner",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Alle huishoudelijk afval dat de gemeente inzamelde, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner",
+     "let_op": "Gemeenten met veel toerisme, recreatiewoningen of bedrijfsafval dat via de huishoudelijke inzameling loopt, tellen meer kilo per inwoner."
+    }
+   },
+   "afval_rest": {
+    "label": "Fijn restafval",
+    "eenheid": "kg per inwoner",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Huishoudelijk restafval (de grijze container of ondergrondse container), per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner"
+    },
+    "groep": "fractie"
+   },
+   "afval_grofrest": {
+    "label": "Grof restafval",
+    "eenheid": "kg per inwoner",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Grof huishoudelijk restafval (milieustraat, grofvuil), per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner"
+    },
+    "groep": "fractie"
+   },
+   "afval_gft": {
+    "label": "GFT",
+    "eenheid": "kg per inwoner",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Groente-, fruit- en tuinafval, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner",
+     "let_op": "Hoger is beter zolang het uit het restafval komt; een gemeente met veel tuinen haalt vanzelf meer gft op."
+    },
+    "groep": "fractie"
+   },
+   "afval_papier": {
+    "label": "Oud papier en karton",
+    "eenheid": "kg per inwoner",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Gescheiden ingezameld papier en karton, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner"
+    },
+    "groep": "fractie"
+   },
+   "afval_glas": {
+    "label": "Verpakkingsglas",
+    "eenheid": "kg per inwoner",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Gescheiden ingezameld verpakkingsglas, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner"
+    },
+    "groep": "fractie"
+   },
+   "afval_pmd": {
+    "label": "Plastic, metaal en drankenkartons",
+    "eenheid": "kg per inwoner",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Kunststof verpakkingen, blik en drankenkartons, per inwoner.",
+     "hoe": "Opgeteld uit de PMD-fractie en de afzonderlijk ingezamelde soorten, zodat gemeenten met een ander inzamelsysteem vergelijkbaar zijn.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner",
+     "let_op": "Bij nascheiding komt PMD uit het restafval en staat het hier niet apart."
+    },
+    "groep": "fractie"
+   },
+   "afval_textiel": {
+    "label": "Textiel",
+    "eenheid": "kg per inwoner",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Gescheiden ingezameld textiel, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner"
+    },
+    "groep": "fractie"
+   },
+   "iv3_afval_lasten": {
+    "label": "Lasten afval per inwoner",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Lasten op taakveld 7.3 per inwoner, uit de jaarrekening.",
+     "hoe": "Uit de Iv3-jaarrekening die de gemeente aan het CBS leverde (data/iv3/), gedeeld door het aantal inwoners in dat jaar.",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "euro per inwoner",
+     "let_op": "Toerekening verschilt per gemeente: wat de ene op dit taakveld boekt, staat bij de andere onder overhead of een ander taakveld."
+    },
+    "groep": "kosten"
+   },
+   "iv3_afval_baten_pi": {
+    "label": "Baten afval per inwoner",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Baten op taakveld 7.3 per inwoner, uit de jaarrekening.",
+     "hoe": "Uit de Iv3-jaarrekening die de gemeente aan het CBS leverde (data/iv3/), gedeeld door het aantal inwoners in dat jaar.",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "euro per inwoner",
+     "let_op": "Vooral de afvalstoffenheffing en vergoedingen voor ingezamelde grondstoffen."
+    },
+    "groep": "kosten"
+   },
+   "iv3_afval_dekking": {
+    "label": "Kostendekking afval",
+    "eenheid": "% van de lasten",
+    "richting": null,
+    "duiding": {
+     "wat": "Baten als percentage van de lasten op taakveld 7.3.",
+     "hoe": "Uit de Iv3-jaarrekening die de gemeente aan het CBS leverde (data/iv3/).",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "% van de lasten",
+     "let_op": "Boven of onder 100% zegt niet direct of de heffing te hoog of te laag is: overhead, btw en kwijtschelding staan vaak op andere taakvelden. De toets van art. 229b Gemeentewet hoort in de paragraaf lokale heffingen, niet hier."
+    },
+    "groep": "kosten"
+   }
+  },
+  "perioden": {
+   "afval_totaal": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_rest": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_grofrest": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_gft": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_papier": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_glas": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_textiel": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_pmd": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_restafval": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_gescheiden": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_afval_lasten": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_afval_baten_pi": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_afval_dekking": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ]
+  }
+ },
+ "gebieden": {
+ "GM1979": {"naam":"Eemsdelta","soort":"gemeente","provincie":"Groningen","slug":"eemsdelta","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":562.3,"2023JJ00":525.7,"2024JJ00":569.3,"2025JJ00":521.3},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":216.6,"2023JJ00":165.3,"2024JJ00":165.4,"2025JJ00":160.3},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":37.9,"2023JJ00":38.1,"2024JJ00":42.0,"2025JJ00":31.8},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":115.3,"2023JJ00":134.2,"2024JJ00":154.5,"2025JJ00":142.6},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":53.3,"2023JJ00":53.1,"2024JJ00":49.5,"2025JJ00":45.8},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":16.0,"2023JJ00":17.7,"2024JJ00":17.1,"2025JJ00":16.7},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":5.4,"2023JJ00":6.3,"2024JJ00":6.8,"2025JJ00":7.4},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":0.0,"2024JJ00":0.0,"2025JJ00":0.0},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":254.5,"2023JJ00":203.4,"2024JJ00":207.4,"2025JJ00":192.1},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":54.7,"2023JJ00":61.3,"2024JJ00":63.6,"2025JJ00":63.1},"iv3_afval_lasten":{"2021JJ00":123.0,"2022JJ00":120.0,"2023JJ00":118.0,"2024JJ00":127.0,"2025JJ00":142.0},"iv3_afval_baten_pi":{"2021JJ00":145.0,"2022JJ00":144.0,"2023JJ00":150.0,"2024JJ00":159.0,"2025JJ00":174.0},"iv3_afval_dekking":{"2021JJ00":118.5,"2022JJ00":120.8,"2023JJ00":126.6,"2024JJ00":125.4,"2025JJ00":122.8}},"ggdregio":"GG0111"},
+ "GM0014": {"naam":"Groningen","soort":"gemeente","provincie":"Groningen","slug":"groningen","reeks":{"afval_totaal":{"2001JJ00":430.9,"2002JJ00":435.8,"2003JJ00":463.1,"2004JJ00":449.3,"2005JJ00":468.7,"2006JJ00":466.8,"2007JJ00":482.3,"2008JJ00":463.3,"2009JJ00":458.3,"2010JJ00":442.1,"2011JJ00":450.2,"2012JJ00":437.9,"2013JJ00":405,"2014JJ00":391.9,"2015JJ00":386.9,"2016JJ00":392.9,"2017JJ00":407.3,"2018JJ00":396.4,"2019JJ00":398.5,"2020JJ00":418.8,"2021JJ00":423.6,"2022JJ00":393.1,"2023JJ00":365.3,"2024JJ00":365.8,"2025JJ00":363.6},"afval_rest":{"2001JJ00":231.2,"2002JJ00":219.2,"2003JJ00":247,"2004JJ00":233.3,"2005JJ00":244.7,"2006JJ00":248.9,"2007JJ00":249.6,"2008JJ00":234.7,"2009JJ00":230.5,"2010JJ00":225.9,"2011JJ00":235.5,"2012JJ00":226,"2013JJ00":218.8,"2014JJ00":209.2,"2015JJ00":209.3,"2016JJ00":215.6,"2017JJ00":223.9,"2018JJ00":213.9,"2019JJ00":204.1,"2020JJ00":206.4,"2021JJ00":207.6,"2022JJ00":197.6,"2023JJ00":193.9,"2024JJ00":189.4,"2025JJ00":187.2},"afval_grofrest":{"2001JJ00":35.1,"2002JJ00":42.3,"2003JJ00":38.6,"2004JJ00":36.2,"2005JJ00":39.6,"2006JJ00":37.9,"2007JJ00":40.0,"2008JJ00":35.9,"2009JJ00":39.9,"2010JJ00":30.5,"2011JJ00":30.2,"2012JJ00":26.7,"2013JJ00":23.5,"2014JJ00":15.1,"2015JJ00":16.3,"2016JJ00":16.6,"2017JJ00":17.4,"2018JJ00":17.6,"2019JJ00":17.0,"2020JJ00":18.2,"2021JJ00":16.9,"2022JJ00":15.6,"2023JJ00":12.4,"2024JJ00":19.1,"2025JJ00":18.3},"afval_gft":{"2001JJ00":39.8,"2002JJ00":39.3,"2003JJ00":40.6,"2004JJ00":39.9,"2005JJ00":39.9,"2006JJ00":38.7,"2007JJ00":39.4,"2008JJ00":39.7,"2009JJ00":42.5,"2010JJ00":37.9,"2011JJ00":40.9,"2012JJ00":43.7,"2013JJ00":36.0,"2014JJ00":36.7,"2015JJ00":36.0,"2016JJ00":35.0,"2017JJ00":36.0,"2018JJ00":35.1,"2019JJ00":43.0,"2020JJ00":49.0,"2021JJ00":50.4,"2022JJ00":44.5,"2023JJ00":46.3,"2024JJ00":45.5,"2025JJ00":44.0},"afval_papier":{"2001JJ00":55.5,"2002JJ00":51.1,"2003JJ00":49.5,"2004JJ00":48.4,"2005JJ00":49.9,"2006JJ00":49.0,"2007JJ00":57.6,"2008JJ00":59.7,"2009JJ00":55.9,"2010JJ00":58.6,"2011JJ00":52.6,"2012JJ00":52.9,"2013JJ00":45.9,"2014JJ00":41.5,"2015JJ00":37.2,"2016JJ00":35.8,"2017JJ00":35.9,"2018JJ00":33.3,"2019JJ00":38.3,"2020JJ00":42.0,"2021JJ00":43.9,"2022JJ00":41.7,"2023JJ00":33.6,"2024JJ00":32.9,"2025JJ00":30.3},"afval_glas":{"2001JJ00":18.2,"2002JJ00":20.0,"2003JJ00":18.9,"2004JJ00":20.5,"2005JJ00":24.0,"2006JJ00":22.9,"2007JJ00":22.6,"2008JJ00":19.4,"2009JJ00":19.7,"2010JJ00":20.1,"2011JJ00":20.1,"2012JJ00":20.3,"2013JJ00":19.7,"2014JJ00":18.3,"2015JJ00":19.0,"2016JJ00":18.4,"2017JJ00":17.5,"2018JJ00":18.1,"2019JJ00":19.1,"2020JJ00":21.0,"2021JJ00":20.7,"2022JJ00":19.9,"2023JJ00":19.1,"2024JJ00":17.7,"2025JJ00":16.5},"afval_textiel":{"2001JJ00":1.8,"2002JJ00":2.5,"2003JJ00":3.0,"2004JJ00":3.6,"2005JJ00":3.8,"2006JJ00":4.0,"2007JJ00":4.4,"2008JJ00":4.8,"2009JJ00":4.6,"2010JJ00":4.4,"2011JJ00":4.6,"2012JJ00":4.9,"2013JJ00":4.3,"2014JJ00":4.7,"2015JJ00":4.3,"2016JJ00":4.5,"2017JJ00":4.6,"2018JJ00":4.5,"2019JJ00":4.6,"2020JJ00":3.4,"2021JJ00":3.9,"2022JJ00":4.2,"2023JJ00":4.1,"2024JJ00":4.7,"2025JJ00":5.1},"afval_pmd":{"2001JJ00":0.0,"2002JJ00":0.0,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":0.0,"2024JJ00":0.0,"2025JJ00":0.0},"afval_restafval":{"2001JJ00":266.3,"2002JJ00":261.5,"2003JJ00":285.6,"2004JJ00":269.5,"2005JJ00":284.3,"2006JJ00":286.8,"2007JJ00":289.6,"2008JJ00":270.6,"2009JJ00":270.4,"2010JJ00":256.4,"2011JJ00":265.7,"2012JJ00":252.7,"2013JJ00":242.3,"2014JJ00":224.3,"2015JJ00":225.6,"2016JJ00":232.2,"2017JJ00":241.3,"2018JJ00":231.5,"2019JJ00":221.1,"2020JJ00":224.6,"2021JJ00":224.5,"2022JJ00":213.2,"2023JJ00":206.3,"2024JJ00":208.5,"2025JJ00":205.5},"afval_gescheiden":{"2001JJ00":38.2,"2002JJ00":40.0,"2003JJ00":38.3,"2004JJ00":40.0,"2005JJ00":39.3,"2006JJ00":38.6,"2007JJ00":40.0,"2008JJ00":41.6,"2009JJ00":41.0,"2010JJ00":42.0,"2011JJ00":41.0,"2012JJ00":42.3,"2013JJ00":40.2,"2014JJ00":42.8,"2015JJ00":41.7,"2016JJ00":40.9,"2017JJ00":40.8,"2018JJ00":41.6,"2019JJ00":44.5,"2020JJ00":46.4,"2021JJ00":47.0,"2022JJ00":45.8,"2023JJ00":43.5,"2024JJ00":43.0,"2025JJ00":43.5},"iv3_afval_lasten":{"2017JJ00":143.0,"2018JJ00":157.0,"2019JJ00":146.0,"2020JJ00":142.0,"2021JJ00":156.0,"2022JJ00":158.0,"2023JJ00":156.0,"2024JJ00":178.0,"2025JJ00":156.0},"iv3_afval_baten_pi":{"2017JJ00":191.0,"2018JJ00":207.0,"2019JJ00":184.0,"2020JJ00":178.0,"2021JJ00":204.0,"2022JJ00":205.0,"2023JJ00":201.0,"2024JJ00":221.0,"2025JJ00":199.0},"iv3_afval_dekking":{"2017JJ00":133.9,"2018JJ00":132.1,"2019JJ00":126.1,"2020JJ00":125.0,"2021JJ00":130.0,"2022JJ00":129.7,"2023JJ00":129.1,"2024JJ00":124.0,"2025JJ00":128.1}},"ggdregio":"GG0111"},
+ "GM1966": {"naam":"Het Hogeland","soort":"gemeente","provincie":"Groningen","slug":"het-hogeland","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":576.7,"2023JJ00":526,"2024JJ00":498.1,"2025JJ00":499.8},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":127.5,"2023JJ00":125.5,"2024JJ00":129.6,"2025JJ00":135.2},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":33.3,"2023JJ00":30.3,"2024JJ00":25.2,"2025JJ00":27.0},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":188.7,"2023JJ00":186.5,"2024JJ00":152.6,"2025JJ00":156.3},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":63.0,"2023JJ00":61.9,"2024JJ00":58.6,"2025JJ00":58.7},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":22.6,"2023JJ00":21.9,"2024JJ00":21.1,"2025JJ00":19.9},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":5.0,"2023JJ00":5.0,"2024JJ00":5.0,"2025JJ00":4.8},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":0.0,"2024JJ00":0.0,"2025JJ00":0.0},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":160.8,"2023JJ00":155.8,"2024JJ00":154.8,"2025JJ00":162.2},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":72.1,"2023JJ00":70.4,"2024JJ00":68.9,"2025JJ00":67.5},"iv3_afval_lasten":{"2019JJ00":109.0,"2020JJ00":118.0,"2021JJ00":125.0,"2022JJ00":123.0,"2023JJ00":106.0,"2024JJ00":122.0,"2025JJ00":123.0},"iv3_afval_baten_pi":{"2019JJ00":137.0,"2020JJ00":132.0,"2021JJ00":152.0,"2022JJ00":158.0,"2023JJ00":142.0,"2024JJ00":155.0,"2025JJ00":157.0},"iv3_afval_dekking":{"2019JJ00":125.5,"2020JJ00":111.3,"2021JJ00":122.0,"2022JJ00":127.8,"2023JJ00":133.6,"2024JJ00":127.4,"2025JJ00":127.5}},"ggdregio":"GG0111"},
+ "GM1952": {"naam":"Midden-Groningen","soort":"gemeente","provincie":"Groningen","slug":"midden-groningen","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":612.1,"2021JJ00":617.6,"2022JJ00":null,"2023JJ00":null,"2024JJ00":539,"2025JJ00":529.6},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":136.9,"2021JJ00":136.2,"2022JJ00":null,"2023JJ00":null,"2024JJ00":124,"2025JJ00":123.2},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":34.9,"2021JJ00":36.7,"2022JJ00":null,"2023JJ00":null,"2024JJ00":44.2,"2025JJ00":40.6},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":176.3,"2021JJ00":175.5,"2022JJ00":null,"2023JJ00":null,"2024JJ00":162,"2025JJ00":157.8},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":58.7,"2021JJ00":57.9,"2022JJ00":null,"2023JJ00":null,"2024JJ00":48.5,"2025JJ00":47.7},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":20.6,"2021JJ00":19.6,"2022JJ00":null,"2023JJ00":null,"2024JJ00":18.0,"2025JJ00":15.6},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":6.9,"2021JJ00":6.6,"2022JJ00":null,"2023JJ00":null,"2024JJ00":7.0,"2025JJ00":7.4},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":28.4,"2021JJ00":27.6,"2022JJ00":null,"2023JJ00":null,"2024JJ00":25.8,"2025JJ00":23.8},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":171.8,"2021JJ00":172.9,"2022JJ00":null,"2023JJ00":null,"2024JJ00":168.2,"2025JJ00":163.8},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":71.9,"2021JJ00":72.0,"2022JJ00":null,"2023JJ00":null,"2024JJ00":68.8,"2025JJ00":69.1},"iv3_afval_lasten":{"2018JJ00":102.0,"2019JJ00":106.0,"2020JJ00":127.0,"2021JJ00":115.0,"2022JJ00":130.0,"2023JJ00":123.0,"2024JJ00":139.0,"2025JJ00":153.0},"iv3_afval_baten_pi":{"2018JJ00":124.0,"2019JJ00":129.0,"2020JJ00":136.0,"2021JJ00":131.0,"2022JJ00":132.0,"2023JJ00":138.0,"2024JJ00":164.0,"2025JJ00":167.0},"iv3_afval_dekking":{"2018JJ00":121.6,"2019JJ00":121.6,"2020JJ00":107.4,"2021JJ00":114.0,"2022JJ00":101.1,"2023JJ00":112.4,"2024JJ00":118.0,"2025JJ00":109.0}},"ggdregio":"GG0111"},
+ "GM1895": {"naam":"Oldambt","soort":"gemeente","provincie":"Groningen","slug":"oldambt","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":656.5,"2011JJ00":699,"2012JJ00":685.7,"2013JJ00":671.2,"2014JJ00":661.7,"2015JJ00":625.1,"2016JJ00":631.3,"2017JJ00":674.8,"2018JJ00":655.4,"2019JJ00":654.8,"2020JJ00":684.6,"2021JJ00":693.9,"2022JJ00":637,"2023JJ00":601.7,"2024JJ00":606,"2025JJ00":585.8},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":244.2,"2011JJ00":249.1,"2012JJ00":247,"2013JJ00":264.3,"2014JJ00":243,"2015JJ00":136.9,"2016JJ00":145.7,"2017JJ00":143.7,"2018JJ00":115.7,"2019JJ00":116.1,"2020JJ00":130.3,"2021JJ00":129.1,"2022JJ00":117.4,"2023JJ00":111.4,"2024JJ00":122.5,"2025JJ00":126.6},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":33.6,"2011JJ00":37.8,"2012JJ00":37.6,"2013JJ00":32.4,"2014JJ00":34.1,"2015JJ00":42.2,"2016JJ00":32.5,"2017JJ00":36.7,"2018JJ00":36.1,"2019JJ00":41.2,"2020JJ00":44.0,"2021JJ00":51.7,"2022JJ00":49.1,"2023JJ00":43.6,"2024JJ00":44.0,"2025JJ00":41.0},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":157.6,"2011JJ00":167.8,"2012JJ00":165,"2013JJ00":156.3,"2014JJ00":156.4,"2015JJ00":184.9,"2016JJ00":181.5,"2017JJ00":186.7,"2018JJ00":177.7,"2019JJ00":181.8,"2020JJ00":195.9,"2021JJ00":190.6,"2022JJ00":175.1,"2023JJ00":176.6,"2024JJ00":172,"2025JJ00":164.7},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":74.2,"2011JJ00":72.2,"2012JJ00":68.0,"2013JJ00":65.2,"2014JJ00":64.8,"2015JJ00":68.3,"2016JJ00":67.5,"2017JJ00":66.3,"2018JJ00":67.4,"2019JJ00":62.3,"2020JJ00":61.6,"2021JJ00":61.0,"2022JJ00":54.7,"2023JJ00":52.0,"2024JJ00":58.1,"2025JJ00":50.4},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":15.7,"2011JJ00":16.8,"2012JJ00":16.0,"2013JJ00":16.1,"2014JJ00":16.0,"2015JJ00":19.6,"2016JJ00":17.0,"2017JJ00":19.7,"2018JJ00":20.0,"2019JJ00":21.0,"2020JJ00":21.8,"2021JJ00":20.2,"2022JJ00":19.1,"2023JJ00":18.9,"2024JJ00":18.5,"2025JJ00":17.3},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":2.7,"2011JJ00":3.6,"2012JJ00":3.6,"2013JJ00":3.4,"2014JJ00":4.2,"2015JJ00":5.0,"2016JJ00":4.6,"2017JJ00":5.2,"2018JJ00":5.6,"2019JJ00":4.7,"2020JJ00":5.2,"2021JJ00":5.1,"2022JJ00":4.6,"2023JJ00":4.7,"2024JJ00":3.8,"2025JJ00":5.9},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":0.2,"2014JJ00":null,"2015JJ00":23.0,"2016JJ00":22.9,"2017JJ00":23.4,"2018JJ00":32.8,"2019JJ00":34.6,"2020JJ00":37.0,"2021JJ00":36.6,"2022JJ00":34.3,"2023JJ00":34.6,"2024JJ00":33.8,"2025JJ00":29.9},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":277.8,"2011JJ00":286.9,"2012JJ00":284.6,"2013JJ00":296.7,"2014JJ00":277.1,"2015JJ00":179.1,"2016JJ00":178.2,"2017JJ00":180.4,"2018JJ00":151.8,"2019JJ00":157.3,"2020JJ00":174.3,"2021JJ00":180.8,"2022JJ00":166.5,"2023JJ00":155.0,"2024JJ00":166.5,"2025JJ00":167.6},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":57.7,"2011JJ00":59.0,"2012JJ00":58.5,"2013JJ00":55.8,"2014JJ00":58.1,"2015JJ00":71.3,"2016JJ00":71.8,"2017JJ00":73.3,"2018JJ00":76.8,"2019JJ00":76.0,"2020JJ00":74.5,"2021JJ00":73.9,"2022JJ00":73.9,"2023JJ00":74.2,"2024JJ00":72.5,"2025JJ00":71.4},"iv3_afval_lasten":{"2017JJ00":87.0,"2018JJ00":78.0,"2019JJ00":87.0,"2020JJ00":95.0,"2021JJ00":92.0,"2022JJ00":97.0,"2023JJ00":96.0,"2024JJ00":104.0,"2025JJ00":107.0},"iv3_afval_baten_pi":{"2017JJ00":119.0,"2018JJ00":113.0,"2019JJ00":117.0,"2020JJ00":123.0,"2021JJ00":125.0,"2022JJ00":127.0,"2023JJ00":127.0,"2024JJ00":136.0,"2025JJ00":140.0},"iv3_afval_dekking":{"2017JJ00":137.3,"2018JJ00":144.4,"2019JJ00":134.0,"2020JJ00":129.9,"2021JJ00":135.3,"2022JJ00":131.2,"2023JJ00":132.7,"2024JJ00":131.4,"2025JJ00":131.5}},"ggdregio":"GG0111"},
+ "GM0765": {"naam":"Pekela","soort":"gemeente","provincie":"Groningen","slug":"pekela","reeks":{"afval_totaal":{"2001JJ00":737.1,"2002JJ00":693,"2003JJ00":627,"2004JJ00":651.3,"2005JJ00":650.3,"2006JJ00":617.3,"2007JJ00":659.3,"2008JJ00":654.9,"2009JJ00":655.9,"2010JJ00":619,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":674.4,"2016JJ00":708.2,"2017JJ00":632.9,"2018JJ00":619.7,"2019JJ00":643.4,"2020JJ00":736.4,"2021JJ00":713.9,"2022JJ00":null,"2023JJ00":null,"2024JJ00":null,"2025JJ00":null},"afval_rest":{"2001JJ00":290.1,"2002JJ00":284.1,"2003JJ00":278.6,"2004JJ00":281,"2005JJ00":256.5,"2006JJ00":254.9,"2007JJ00":267.5,"2008JJ00":250.1,"2009JJ00":256.4,"2010JJ00":250.2,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":260.5,"2016JJ00":260.2,"2017JJ00":191.4,"2018JJ00":157.9,"2019JJ00":152.2,"2020JJ00":175,"2021JJ00":156.5,"2022JJ00":null,"2023JJ00":null,"2024JJ00":154.5,"2025JJ00":216.5},"afval_grofrest":{"2001JJ00":90.9,"2002JJ00":74.2,"2003JJ00":59.7,"2004JJ00":58.5,"2005JJ00":57.0,"2006JJ00":37.2,"2007JJ00":41.4,"2008JJ00":43.0,"2009JJ00":40.2,"2010JJ00":34.9,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":49.4,"2016JJ00":58.4,"2017JJ00":40.4,"2018JJ00":46.5,"2019JJ00":50.8,"2020JJ00":57.6,"2021JJ00":52.6,"2022JJ00":null,"2023JJ00":null,"2024JJ00":54.5,"2025JJ00":29.6},"afval_gft":{"2001JJ00":184.7,"2002JJ00":178.8,"2003JJ00":171.8,"2004JJ00":186.9,"2005JJ00":187,"2006JJ00":179.5,"2007JJ00":189.7,"2008JJ00":191.6,"2009JJ00":190.4,"2010JJ00":183.3,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":191.7,"2016JJ00":172.9,"2017JJ00":209.7,"2018JJ00":201.1,"2019JJ00":199.5,"2020JJ00":213.7,"2021JJ00":213.5,"2022JJ00":null,"2023JJ00":null,"2024JJ00":108.8,"2025JJ00":null},"afval_papier":{"2001JJ00":41.0,"2002JJ00":38.9,"2003JJ00":43.0,"2004JJ00":45.3,"2005JJ00":59.1,"2006JJ00":52.6,"2007JJ00":60.6,"2008JJ00":66.6,"2009JJ00":65.4,"2010JJ00":60.9,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":25.4,"2016JJ00":27.3,"2017JJ00":34.7,"2018JJ00":37.0,"2019JJ00":40.3,"2020JJ00":48.0,"2021JJ00":49.2,"2022JJ00":null,"2023JJ00":null,"2024JJ00":36.8,"2025JJ00":42.6},"afval_glas":{"2001JJ00":15.8,"2002JJ00":14.4,"2003JJ00":13.4,"2004JJ00":13.6,"2005JJ00":13.4,"2006JJ00":13.6,"2007JJ00":13.1,"2008JJ00":13.3,"2009JJ00":12.9,"2010JJ00":12.9,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":13.0,"2016JJ00":12.4,"2017JJ00":15.4,"2018JJ00":14.2,"2019JJ00":14.7,"2020JJ00":15.7,"2021JJ00":14.7,"2022JJ00":null,"2023JJ00":null,"2024JJ00":12.9,"2025JJ00":11.8},"afval_textiel":{"2001JJ00":3.4,"2002JJ00":3.3,"2003JJ00":3.1,"2004JJ00":3.4,"2005JJ00":3.9,"2006JJ00":4.3,"2007JJ00":3.9,"2008JJ00":4.4,"2009JJ00":3.4,"2010JJ00":3.9,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":3.9,"2016JJ00":4.1,"2017JJ00":4.9,"2018JJ00":4.7,"2019JJ00":4.8,"2020JJ00":4.9,"2021JJ00":5.4,"2022JJ00":null,"2023JJ00":null,"2024JJ00":0.3,"2025JJ00":5.0},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":8.4,"2017JJ00":32.6,"2018JJ00":39.7,"2019JJ00":39.3,"2020JJ00":43.1,"2021JJ00":43.5,"2022JJ00":null,"2023JJ00":0.0,"2024JJ00":28.1,"2025JJ00":0.0},"afval_restafval":{"2001JJ00":381.0,"2002JJ00":358.3,"2003JJ00":338.3,"2004JJ00":339.5,"2005JJ00":313.5,"2006JJ00":292.1,"2007JJ00":308.9,"2008JJ00":293.1,"2009JJ00":296.6,"2010JJ00":285.1,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":309.9,"2016JJ00":318.6,"2017JJ00":231.8,"2018JJ00":204.4,"2019JJ00":203.0,"2020JJ00":232.6,"2021JJ00":209.1,"2022JJ00":null,"2023JJ00":null,"2024JJ00":209.0,"2025JJ00":246.1},"afval_gescheiden":{"2001JJ00":48.3,"2002JJ00":48.3,"2003JJ00":46.0,"2004JJ00":47.9,"2005JJ00":51.8,"2006JJ00":52.7,"2007JJ00":53.1,"2008JJ00":55.2,"2009JJ00":54.8,"2010JJ00":53.9,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":54.0,"2016JJ00":55.0,"2017JJ00":63.4,"2018JJ00":67.0,"2019JJ00":68.4,"2020JJ00":68.4,"2021JJ00":70.7,"2022JJ00":null,"2023JJ00":null,"2024JJ00":null,"2025JJ00":null},"iv3_afval_lasten":{"2017JJ00":89.0,"2018JJ00":92.0,"2019JJ00":97.0,"2020JJ00":113.0,"2021JJ00":112.0,"2022JJ00":116.0,"2023JJ00":126.0,"2024JJ00":137.0,"2025JJ00":126.0},"iv3_afval_baten_pi":{"2017JJ00":115.0,"2018JJ00":119.0,"2019JJ00":129.0,"2020JJ00":148.0,"2021JJ00":143.0,"2022JJ00":156.0,"2023JJ00":138.0,"2024JJ00":148.0,"2025JJ00":171.0},"iv3_afval_dekking":{"2017JJ00":130.0,"2018JJ00":129.2,"2019JJ00":133.3,"2020JJ00":131.1,"2021JJ00":127.7,"2022JJ00":135.1,"2023JJ00":109.6,"2024JJ00":108.1,"2025JJ00":135.8}},"ggdregio":"GG0111"},
+ "GM0037": {"naam":"Stadskanaal","soort":"gemeente","provincie":"Groningen","slug":"stadskanaal","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":699.4,"2011JJ00":746.3,"2012JJ00":709.2,"2013JJ00":723.7,"2014JJ00":611.3,"2015JJ00":604,"2016JJ00":601.8,"2017JJ00":623.5,"2018JJ00":631,"2019JJ00":657.2,"2020JJ00":760.3,"2021JJ00":696,"2022JJ00":575.2,"2023JJ00":544.4,"2024JJ00":557,"2025JJ00":534.1},"afval_rest":{"2001JJ00":241.3,"2002JJ00":251.5,"2003JJ00":233.8,"2004JJ00":233.9,"2005JJ00":208.4,"2006JJ00":205.7,"2007JJ00":207.8,"2008JJ00":197.7,"2009JJ00":190.4,"2010JJ00":191,"2011JJ00":187.2,"2012JJ00":184.7,"2013JJ00":176.9,"2014JJ00":179.8,"2015JJ00":173.9,"2016JJ00":170.1,"2017JJ00":175.6,"2018JJ00":174.2,"2019JJ00":139,"2020JJ00":150.3,"2021JJ00":145.5,"2022JJ00":133.7,"2023JJ00":130.8,"2024JJ00":136.3,"2025JJ00":134.2},"afval_grofrest":{"2001JJ00":77.6,"2002JJ00":83.6,"2003JJ00":87.6,"2004JJ00":91.7,"2005JJ00":84.8,"2006JJ00":83.7,"2007JJ00":74.3,"2008JJ00":80.9,"2009JJ00":null,"2010JJ00":64.8,"2011JJ00":76.9,"2012JJ00":71.8,"2013JJ00":62.6,"2014JJ00":61.6,"2015JJ00":59.4,"2016JJ00":56.2,"2017JJ00":61.0,"2018JJ00":63.3,"2019JJ00":75.5,"2020JJ00":83.1,"2021JJ00":74.5,"2022JJ00":56.0,"2023JJ00":48.9,"2024JJ00":49.3,"2025JJ00":50.2},"afval_gft":{"2001JJ00":145.3,"2002JJ00":134,"2003JJ00":121.2,"2004JJ00":130.5,"2005JJ00":85.9,"2006JJ00":80.0,"2007JJ00":82.7,"2008JJ00":80.1,"2009JJ00":68.0,"2010JJ00":80.0,"2011JJ00":84.1,"2012JJ00":80.9,"2013JJ00":75.2,"2014JJ00":78.1,"2015JJ00":77.8,"2016JJ00":77.5,"2017JJ00":76.3,"2018JJ00":79.9,"2019JJ00":92.3,"2020JJ00":105.9,"2021JJ00":95.6,"2022JJ00":87.3,"2023JJ00":84.8,"2024JJ00":89.9,"2025JJ00":86.2},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":80.6,"2010JJ00":70.8,"2011JJ00":64.8,"2012JJ00":60.2,"2013JJ00":56.8,"2014JJ00":53.7,"2015JJ00":56.2,"2016JJ00":54.8,"2017JJ00":54.1,"2018JJ00":53.7,"2019JJ00":55.6,"2020JJ00":63.5,"2021JJ00":57.8,"2022JJ00":50.8,"2023JJ00":49.7,"2024JJ00":49.5,"2025JJ00":48.0},"afval_glas":{"2001JJ00":17.9,"2002JJ00":16.3,"2003JJ00":19.1,"2004JJ00":19.8,"2005JJ00":21.3,"2006JJ00":21.6,"2007JJ00":21.4,"2008JJ00":21.6,"2009JJ00":31.1,"2010JJ00":30.9,"2011JJ00":32.6,"2012JJ00":34.1,"2013JJ00":34.2,"2014JJ00":23.9,"2015JJ00":20.4,"2016JJ00":19.5,"2017JJ00":18.6,"2018JJ00":19.0,"2019JJ00":20.5,"2020JJ00":20.9,"2021JJ00":20.5,"2022JJ00":19.6,"2023JJ00":18.1,"2024JJ00":18.5,"2025JJ00":20.3},"afval_textiel":{"2001JJ00":4.1,"2002JJ00":4.2,"2003JJ00":null,"2004JJ00":4.6,"2005JJ00":5.1,"2006JJ00":5.7,"2007JJ00":7.0,"2008JJ00":null,"2009JJ00":6.0,"2010JJ00":5.7,"2011JJ00":6.8,"2012JJ00":6.7,"2013JJ00":4.9,"2014JJ00":4.8,"2015JJ00":5.0,"2016JJ00":5.2,"2017JJ00":5.3,"2018JJ00":4.8,"2019JJ00":5.3,"2020JJ00":5.4,"2021JJ00":4.8,"2022JJ00":4.8,"2023JJ00":5.3,"2024JJ00":5.9,"2025JJ00":6.5},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":8.6,"2010JJ00":10.6,"2011JJ00":10.5,"2012JJ00":11.1,"2013JJ00":11.1,"2014JJ00":11.2,"2015JJ00":10.5,"2016JJ00":16.9,"2017JJ00":19.2,"2018JJ00":20.0,"2019JJ00":24.5,"2020JJ00":27.3,"2021JJ00":26.8,"2022JJ00":25.3,"2023JJ00":22.7,"2024JJ00":23.7,"2025JJ00":24.7},"afval_restafval":{"2001JJ00":318.9,"2002JJ00":335.1,"2003JJ00":321.4,"2004JJ00":325.6,"2005JJ00":293.2,"2006JJ00":289.4,"2007JJ00":282.1,"2008JJ00":278.6,"2009JJ00":190.4,"2010JJ00":255.8,"2011JJ00":264.1,"2012JJ00":256.5,"2013JJ00":239.5,"2014JJ00":241.4,"2015JJ00":233.3,"2016JJ00":226.3,"2017JJ00":236.6,"2018JJ00":237.5,"2019JJ00":214.5,"2020JJ00":233.4,"2021JJ00":220.0,"2022JJ00":189.7,"2023JJ00":179.7,"2024JJ00":185.6,"2025JJ00":184.4},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":63.4,"2011JJ00":64.6,"2012JJ00":63.8,"2013JJ00":66.9,"2014JJ00":60.5,"2015JJ00":61.4,"2016JJ00":62.4,"2017JJ00":62.1,"2018JJ00":62.4,"2019JJ00":67.4,"2020JJ00":69.3,"2021JJ00":68.4,"2022JJ00":67.0,"2023JJ00":67.0,"2024JJ00":66.7,"2025JJ00":65.5},"iv3_afval_lasten":{"2017JJ00":76.0,"2018JJ00":82.0,"2019JJ00":77.0,"2020JJ00":98.0,"2021JJ00":82.0,"2022JJ00":77.0,"2023JJ00":86.0,"2024JJ00":94.0,"2025JJ00":123.0},"iv3_afval_baten_pi":{"2017JJ00":97.0,"2018JJ00":95.0,"2019JJ00":93.0,"2020JJ00":109.0,"2021JJ00":109.0,"2022JJ00":111.0,"2023JJ00":117.0,"2024JJ00":124.0,"2025JJ00":138.0},"iv3_afval_dekking":{"2017JJ00":128.5,"2018JJ00":115.7,"2019JJ00":121.4,"2020JJ00":111.0,"2021JJ00":132.6,"2022JJ00":143.5,"2023JJ00":137.0,"2024JJ00":132.3,"2025JJ00":112.4}},"ggdregio":"GG0111"},
+ "GM0047": {"naam":"Veendam","soort":"gemeente","provincie":"Groningen","slug":"veendam","reeks":{"afval_totaal":{"2001JJ00":590.5,"2002JJ00":685.9,"2003JJ00":690.8,"2004JJ00":650.2,"2005JJ00":657.1,"2006JJ00":673,"2007JJ00":null,"2008JJ00":644,"2009JJ00":647.5,"2010JJ00":625.3,"2011JJ00":615.7,"2012JJ00":600.6,"2013JJ00":575.7,"2014JJ00":586.5,"2015JJ00":578,"2016JJ00":588,"2017JJ00":585.2,"2018JJ00":584,"2019JJ00":613.8,"2020JJ00":705.6,"2021JJ00":655.2,"2022JJ00":614.8,"2023JJ00":604.1,"2024JJ00":622.9,"2025JJ00":611.7},"afval_rest":{"2001JJ00":264.3,"2002JJ00":251.1,"2003JJ00":244.8,"2004JJ00":275.1,"2005JJ00":269.9,"2006JJ00":294.4,"2007JJ00":290.5,"2008JJ00":283.2,"2009JJ00":276,"2010JJ00":278.5,"2011JJ00":269.8,"2012JJ00":263.4,"2013JJ00":243.7,"2014JJ00":250.6,"2015JJ00":251.1,"2016JJ00":247.7,"2017JJ00":174,"2018JJ00":167.4,"2019JJ00":174.5,"2020JJ00":188,"2021JJ00":165.5,"2022JJ00":171.7,"2023JJ00":159,"2024JJ00":162.3,"2025JJ00":165.2},"afval_grofrest":{"2001JJ00":32.2,"2002JJ00":35.5,"2003JJ00":39.7,"2004JJ00":28.6,"2005JJ00":30.7,"2006JJ00":29.8,"2007JJ00":30.3,"2008JJ00":32.3,"2009JJ00":31.6,"2010JJ00":29.1,"2011JJ00":29.7,"2012JJ00":27.4,"2013JJ00":25.7,"2014JJ00":26.6,"2015JJ00":25.3,"2016JJ00":30.9,"2017JJ00":31.5,"2018JJ00":38.4,"2019JJ00":40.4,"2020JJ00":47.6,"2021JJ00":41.7,"2022JJ00":42.5,"2023JJ00":48.6,"2024JJ00":48.9,"2025JJ00":52.0},"afval_gft":{"2001JJ00":131.5,"2002JJ00":131.7,"2003JJ00":126.3,"2004JJ00":135.9,"2005JJ00":129.8,"2006JJ00":129.2,"2007JJ00":131,"2008JJ00":127.9,"2009JJ00":138.1,"2010JJ00":122.6,"2011JJ00":128.4,"2012JJ00":130.2,"2013JJ00":139.2,"2014JJ00":144.6,"2015JJ00":139.6,"2016JJ00":139.7,"2017JJ00":162.7,"2018JJ00":151.2,"2019JJ00":157,"2020JJ00":171.6,"2021JJ00":168.5,"2022JJ00":146,"2023JJ00":153.2,"2024JJ00":148,"2025JJ00":146},"afval_papier":{"2001JJ00":31.3,"2002JJ00":55.1,"2003JJ00":55.2,"2004JJ00":57.6,"2005JJ00":58.9,"2006JJ00":50.2,"2007JJ00":null,"2008JJ00":42.5,"2009JJ00":59.3,"2010JJ00":57.0,"2011JJ00":55.9,"2012JJ00":53.3,"2013JJ00":49.6,"2014JJ00":47.7,"2015JJ00":45.6,"2016JJ00":43.4,"2017JJ00":43.0,"2018JJ00":45.8,"2019JJ00":41.5,"2020JJ00":47.1,"2021JJ00":51.0,"2022JJ00":41.9,"2023JJ00":40.5,"2024JJ00":40.7,"2025JJ00":43.4},"afval_glas":{"2001JJ00":16.6,"2002JJ00":17.4,"2003JJ00":17.3,"2004JJ00":17.9,"2005JJ00":16.8,"2006JJ00":16.8,"2007JJ00":16.3,"2008JJ00":18.1,"2009JJ00":15.8,"2010JJ00":15.9,"2011JJ00":16.0,"2012JJ00":16.3,"2013JJ00":15.8,"2014JJ00":15.6,"2015JJ00":15.4,"2016JJ00":15.8,"2017JJ00":17.0,"2018JJ00":16.8,"2019JJ00":16.6,"2020JJ00":17.6,"2021JJ00":18.1,"2022JJ00":16.9,"2023JJ00":16.9,"2024JJ00":16.9,"2025JJ00":15.8},"afval_textiel":{"2001JJ00":2.8,"2002JJ00":null,"2003JJ00":3.4,"2004JJ00":3.7,"2005JJ00":4.6,"2006JJ00":5.2,"2007JJ00":3.9,"2008JJ00":4.7,"2009JJ00":3.3,"2010JJ00":4.1,"2011JJ00":4.1,"2012JJ00":4.4,"2013JJ00":4.3,"2014JJ00":4.4,"2015JJ00":4.5,"2016JJ00":4.9,"2017JJ00":4.8,"2018JJ00":4.9,"2019JJ00":5.2,"2020JJ00":6.0,"2021JJ00":5.6,"2022JJ00":4.6,"2023JJ00":4.9,"2024JJ00":5.8,"2025JJ00":5.9},"afval_pmd":{"2001JJ00":0.6,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":28.8,"2018JJ00":36.6,"2019JJ00":36.5,"2020JJ00":40.0,"2021JJ00":41.4,"2022JJ00":39.3,"2023JJ00":39.3,"2024JJ00":42.0,"2025JJ00":37.1},"afval_restafval":{"2001JJ00":296.5,"2002JJ00":286.6,"2003JJ00":284.5,"2004JJ00":303.7,"2005JJ00":300.6,"2006JJ00":324.2,"2007JJ00":320.8,"2008JJ00":315.5,"2009JJ00":307.6,"2010JJ00":307.6,"2011JJ00":299.5,"2012JJ00":290.8,"2013JJ00":269.4,"2014JJ00":277.2,"2015JJ00":276.4,"2016JJ00":278.6,"2017JJ00":205.5,"2018JJ00":205.8,"2019JJ00":214.9,"2020JJ00":235.6,"2021JJ00":207.2,"2022JJ00":214.2,"2023JJ00":207.6,"2024JJ00":211.2,"2025JJ00":217.2},"afval_gescheiden":{"2001JJ00":49.8,"2002JJ00":58.2,"2003JJ00":58.8,"2004JJ00":53.3,"2005JJ00":54.3,"2006JJ00":51.8,"2007JJ00":null,"2008JJ00":51.0,"2009JJ00":52.5,"2010JJ00":50.8,"2011JJ00":51.4,"2012JJ00":51.6,"2013JJ00":53.2,"2014JJ00":52.7,"2015JJ00":52.2,"2016JJ00":52.6,"2017JJ00":64.9,"2018JJ00":64.8,"2019JJ00":65.0,"2020JJ00":66.6,"2021JJ00":68.4,"2022JJ00":65.2,"2023JJ00":65.6,"2024JJ00":66.1,"2025JJ00":64.5},"iv3_afval_lasten":{"2017JJ00":109.0,"2018JJ00":106.0,"2019JJ00":113.0,"2020JJ00":118.0,"2021JJ00":104.0,"2022JJ00":110.0,"2023JJ00":114.0,"2024JJ00":125.0,"2025JJ00":126.0},"iv3_afval_baten_pi":{"2017JJ00":134.0,"2018JJ00":135.0,"2019JJ00":151.0,"2020JJ00":160.0,"2021JJ00":157.0,"2022JJ00":158.0,"2023JJ00":163.0,"2024JJ00":186.0,"2025JJ00":192.0},"iv3_afval_dekking":{"2017JJ00":122.9,"2018JJ00":128.1,"2019JJ00":133.1,"2020JJ00":135.5,"2021JJ00":151.2,"2022JJ00":144.1,"2023JJ00":143.4,"2024JJ00":148.9,"2025JJ00":151.8}},"ggdregio":"GG0111"},
+ "GM1969": {"naam":"Westerkwartier","soort":"gemeente","provincie":"Groningen","slug":"westerkwartier","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":371.7,"2020JJ00":381,"2021JJ00":377.5,"2022JJ00":341.3,"2023JJ00":363.3,"2024JJ00":389.4,"2025JJ00":419.9},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":110.3,"2020JJ00":111.3,"2021JJ00":111.8,"2022JJ00":107.4,"2023JJ00":106.7,"2024JJ00":110.6,"2025JJ00":null},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.2,"2022JJ00":1.2,"2023JJ00":1.1,"2024JJ00":1.2,"2025JJ00":1.4},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":59.2,"2020JJ00":58.4,"2021JJ00":58.8,"2022JJ00":50.9,"2023JJ00":53.7,"2024JJ00":53.5,"2025JJ00":52.7},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":52.4,"2020JJ00":52.9,"2021JJ00":50.3,"2022JJ00":45.9,"2023JJ00":63.9,"2024JJ00":63.1,"2025JJ00":61.2},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":23.0,"2020JJ00":22.8,"2021JJ00":25.8,"2022JJ00":23.6,"2023JJ00":22.2,"2024JJ00":21.2,"2025JJ00":26.0},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":3.0,"2020JJ00":2.7,"2021JJ00":3.4,"2022JJ00":3.1,"2023JJ00":3.2,"2024JJ00":3.5,"2025JJ00":3.8},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":40.6,"2020JJ00":47.1,"2021JJ00":38.2,"2022JJ00":27.3,"2023JJ00":25.7,"2024JJ00":26.4,"2025JJ00":23.9},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":111.6,"2020JJ00":112.6,"2021JJ00":113.0,"2022JJ00":108.6,"2023JJ00":107.8,"2024JJ00":111.8,"2025JJ00":null},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":70.0,"2020JJ00":70.4,"2021JJ00":70.1,"2022JJ00":68.2,"2023JJ00":70.3,"2024JJ00":71.3,"2025JJ00":null},"iv3_afval_lasten":{"2019JJ00":128.0,"2020JJ00":163.0,"2021JJ00":148.0,"2022JJ00":135.0,"2023JJ00":154.0,"2024JJ00":154.0,"2025JJ00":156.0},"iv3_afval_baten_pi":{"2019JJ00":131.0,"2020JJ00":157.0,"2021JJ00":151.0,"2022JJ00":148.0,"2023JJ00":160.0,"2024JJ00":177.0,"2025JJ00":188.0},"iv3_afval_dekking":{"2019JJ00":102.1,"2020JJ00":96.3,"2021JJ00":102.0,"2022JJ00":109.8,"2023JJ00":104.1,"2024JJ00":114.8,"2025JJ00":120.4}},"ggdregio":"GG0111"},
+ "GM1950": {"naam":"Westerwolde","soort":"gemeente","provincie":"Groningen","slug":"westerwolde","reeks":{"afval_totaal":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":682.3,"2019JJ00":632.5,"2020JJ00":null,"2021JJ00":675.2,"2022JJ00":602.6,"2023JJ00":618.7,"2024JJ00":624.1,"2025JJ00":592.6},"afval_rest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":155.7,"2019JJ00":140.1,"2020JJ00":null,"2021JJ00":214.6,"2022JJ00":176.4,"2023JJ00":175.6,"2024JJ00":181.7,"2025JJ00":175.1},"afval_grofrest":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":54.1,"2019JJ00":52.3,"2020JJ00":null,"2021JJ00":51.4,"2022JJ00":46.8,"2023JJ00":49.5,"2024JJ00":44.6,"2025JJ00":41.0},"afval_gft":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":145.6,"2019JJ00":135.9,"2020JJ00":null,"2021JJ00":163.5,"2022JJ00":156.9,"2023JJ00":166.2,"2024JJ00":165.2,"2025JJ00":151.3},"afval_papier":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":62.2,"2019JJ00":58.1,"2020JJ00":null,"2021JJ00":55.0,"2022JJ00":50.0,"2023JJ00":48.4,"2024JJ00":50.2,"2025JJ00":46.7},"afval_glas":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":19.2,"2019JJ00":19.0,"2020JJ00":null,"2021JJ00":17.7,"2022JJ00":17.3,"2023JJ00":16.5,"2024JJ00":16.2,"2025JJ00":14.9},"afval_textiel":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":4.1,"2019JJ00":4.4,"2020JJ00":null,"2021JJ00":7.2,"2022JJ00":7.0,"2023JJ00":6.9,"2024JJ00":7.6,"2025JJ00":6.2},"afval_pmd":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":35.4,"2019JJ00":33.4,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":0.0,"2024JJ00":0.0,"2025JJ00":0.0},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":209.8,"2019JJ00":192.4,"2020JJ00":null,"2021JJ00":266.0,"2022JJ00":223.2,"2023JJ00":225.1,"2024JJ00":226.3,"2025JJ00":216.1},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":69.3,"2019JJ00":69.6,"2020JJ00":null,"2021JJ00":60.6,"2022JJ00":63.0,"2023JJ00":63.6,"2024JJ00":63.7,"2025JJ00":63.5},"iv3_afval_lasten":{"2018JJ00":88.0,"2019JJ00":98.0,"2020JJ00":114.0,"2021JJ00":133.0,"2022JJ00":129.0,"2023JJ00":128.0,"2024JJ00":138.0,"2025JJ00":133.0},"iv3_afval_baten_pi":{"2018JJ00":103.0,"2019JJ00":111.0,"2020JJ00":125.0,"2021JJ00":150.0,"2022JJ00":160.0,"2023JJ00":163.0,"2024JJ00":174.0,"2025JJ00":175.0},"iv3_afval_dekking":{"2018JJ00":117.1,"2019JJ00":112.9,"2020JJ00":109.0,"2021JJ00":112.3,"2022JJ00":123.7,"2023JJ00":127.1,"2024JJ00":126.5,"2025JJ00":131.9}},"ggdregio":"GG0111"}
+ }
+}

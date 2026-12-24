@@ -40,8 +40,9 @@ const gemeente = useGemeente();
     <h2>Welke gemeenten</h2>
     <p>
       Alle {{ gemeente.alle.length }} gemeenten staan erin, met de cijfers die ze zelf aan het CBS leveren en met
-      cijfers per buurt over onder meer inkomen, werk en gezondheid. Van
-      {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer pagina's.
+      landelijke cijfers over jeugd, Wmo, gezondheid, werk, opvang, wonen, afval, onderwijs, het landelijk gebied en de
+      buurten. Van
+      {{ gemeente.lijst.length }} gemeenten zijn ook de eigen begrotingen en jaarstukken verwerkt; die hebben meer pagina's over geld.
       Elke gemeente heeft een eigen adres, dat je kunt delen.
     </p>
 

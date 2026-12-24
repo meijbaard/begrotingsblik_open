@@ -9,6 +9,7 @@
 //   profiel. Een bestand dat voor een provincie null is, bestaat nog niet;
 //   de pagina laat dat deel dan weg in plaats van het Utrechtse te tonen.
 //   De provincie van de gemeente komt uit het regioregister (lib/regios.ts).
+import { landelijkeProvincie } from './landelijk';
 import { ref, watch } from 'vue';
 import { useGemeente } from '@/stores/gemeente';
 import { laadRegioRegister } from '@/lib/regios';
@@ -32,7 +33,7 @@ function laadProfielen(): Promise<Profielen | null> {
 /** Het profiel van de provincie van deze gemeente (op naam). Zonder register
  *  of profiel: Utrecht, het gedrag van vóór Kaag en Braassem. */
 export async function laadProvincieProfiel(gemeenteNaam: string): Promise<ProvincieProfiel | null> {
-  if (!gemeenteNaam) return null;
+  if (!gemeenteNaam || landelijkeProvincie()) return null;
   const [register, profielen] = await Promise.all([laadRegioRegister(), laadProfielen()]);
   if (!profielen) return null;
   const provincie = register?.gemeenten[gemeenteNaam]?.provincie ?? 'Utrecht';

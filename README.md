@@ -45,8 +45,9 @@ Bij de cijfers staat de bron. Zo kun je het nagaan.
 ## 🏘 Voor welke gemeenten
 
 **Alle 341 gemeenten** staan erin, met de cijfers die ze zelf aan het CBS leveren (Iv3). Daarmee zie je waar het geld naartoe
-gaat, waar het afwijkt en hoe dat is naast andere gemeenten. Ook de cijfers per buurt van CBS en RIVM zijn er voor elke
-gemeente.
+gaat, waar het afwijkt en hoe dat is naast andere gemeenten. Ook jeugd, Wmo, gezondheid, werk, opvang, wonen, afval,
+onderwijs, het landelijk gebied en de buurten zijn er voor elke gemeente. Die cijfers komen van onder meer het CBS, het
+RIVM, DUO en het Waterkwaliteitsportaal.
 
 Van **elf gemeenten** zijn ook de eigen begrotingen en jaarstukken verwerkt. Die hebben alle pagina's:
 
@@ -126,7 +127,7 @@ De ophaalscripts hebben eigen zelftests, zonder netwerk: `bash scripts/zelftest.
 | `data/gemeenten/<slug>/` | De cijfers per gemeente uit begrotingen, jaarstukken en rapportages. |
 | `data/iv3`, `sociaal`, `jeugd`, `opvang`, `stikstof`, … | Open data per onderwerp, met een `bronnen.json` als er meer bronnen zijn. |
 | `data/buurten/` | De cijfers en grenzen van alle buurten in Nederland, een bestand per gemeente. |
-| `data/landelijk/` | De lijst van alle gemeenten, hun netto lasten per taakveld en de herkomst van de wapens. |
+| `data/landelijk/` | De lijst van alle gemeenten, hun netto lasten per taakveld en de herkomst van de wapens. In `provincie/` staat de open data van alle gemeenten, per provincie. |
 | `scripts/*.py` | Halen de open data op bij de bron en schrijven die naar `data/`. |
 | `scripts/fixtures/` | Kleine voorbeeldbestanden waarmee de zelftests van die scripts werken. Een deel is verzonnen; het zijn geen cijfers om te gebruiken. |
 | `scripts/genereer_*.mjs` | Berekenen de afgeleide cijfers uit de brongegevens. |

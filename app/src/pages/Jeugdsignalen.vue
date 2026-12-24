@@ -24,6 +24,7 @@ import {
   signaalOordeel, SIGNAAL_RICHTING,
   type SignalenData, type Signaal, type SignaalOordeel,
 } from '@/lib/jeugd';
+import { PROVINCIE_CODE } from '@/lib/landelijk';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
 import DomeinNav from '@/components/DomeinNav.vue';
 import Terugval from '@/components/Terugval.vue';
@@ -42,7 +43,6 @@ const index = ref<Iv3Index | null>(null);
 // Nederland en de provincie hebben een eigen CBS-cijfer. Voor Regio Amersfoort
 // en voor gemeenten van dezelfde omvang bestaat dat niet: daar tonen we de
 // mediaan van de andere leden, zonder de eigen gemeente.
-const PROVINCIE_CODE: Record<string, string> = { Utrecht: 'PV26' };
 const provincie = computed(() => index.value?.gemeenten.find((g) => g.code === k.code.value)?.provincie ?? null);
 const provincieCode = computed(() => {
   const c = provincie.value ? PROVINCIE_CODE[provincie.value] : undefined;

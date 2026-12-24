@@ -1,0 +1,168 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0654": {
+   "naam": "Borsele",
+   "slug": "borsele",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 23186,
+   "inwoners_jaar": 2026
+  },
+  "GM0664": {
+   "naam": "Goes",
+   "slug": "goes",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 40387,
+   "inwoners_jaar": 2026
+  },
+  "GM0677": {
+   "naam": "Hulst",
+   "slug": "hulst",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 27376,
+   "inwoners_jaar": 2026
+  },
+  "GM0678": {
+   "naam": "Kapelle",
+   "slug": "kapelle",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007397",
+   "inwoners": 13186,
+   "inwoners_jaar": 2026
+  },
+  "GM0687": {
+   "naam": "Middelburg",
+   "slug": "middelburg",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007399",
+   "inwoners": 50439,
+   "inwoners_jaar": 2026
+  },
+  "GM1695": {
+   "naam": "Noord-Beveland",
+   "slug": "noord-beveland",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007397",
+   "inwoners": 8067,
+   "inwoners_jaar": 2026
+  },
+  "GM0703": {
+   "naam": "Reimerswaal",
+   "slug": "reimerswaal",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 23388,
+   "inwoners_jaar": 2026
+  },
+  "GM1676": {
+   "naam": "Schouwen-Duiveland",
+   "slug": "schouwen-duiveland",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 34409,
+   "inwoners_jaar": 2026
+  },
+  "GM1714": {
+   "naam": "Sluis",
+   "slug": "sluis",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 23199,
+   "inwoners_jaar": 2026
+  },
+  "GM0715": {
+   "naam": "Terneuzen",
+   "slug": "terneuzen",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007399",
+   "inwoners": 55955,
+   "inwoners_jaar": 2026
+  },
+  "GM0716": {
+   "naam": "Tholen",
+   "slug": "tholen",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 27031,
+   "inwoners_jaar": 2026
+  },
+  "GM0717": {
+   "naam": "Veere",
+   "slug": "veere",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 22037,
+   "inwoners_jaar": 2026
+  },
+  "GM0718": {
+   "naam": "Vlissingen",
+   "slug": "vlissingen",
+   "jeugdregio": "JZ38",
+   "grootteklasse": "A007398",
+   "inwoners": 45878,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ38": {
+   "naam": "Zeeland",
+   "leden": [
+    "Borsele",
+    "Goes",
+    "Hulst",
+    "Kapelle",
+    "Middelburg (Z.)",
+    "Noord-Beveland",
+    "Reimerswaal",
+    "Schouwen-Duiveland",
+    "Sluis",
+    "Terneuzen",
+    "Tholen",
+    "Veere",
+    "Vlissingen"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

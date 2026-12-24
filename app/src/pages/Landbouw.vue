@@ -114,8 +114,8 @@ const aandeelRijen = computed(() => {
 
 async function laad() {
   try {
-    const m = await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
-    heeftSectie.value = !!m?.capabilities.includes('landelijk_gebied');
+    const m = gemeente.landelijk ? null : await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
+    heeftSectie.value = gemeente.landelijk || !!m?.capabilities.includes('landelijk_gebied');
     if (!heeftSectie.value) return;
     data.value = await laadStikstof<IndicatorData>('landbouw.json');
   } catch (e) {

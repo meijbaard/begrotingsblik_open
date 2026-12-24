@@ -104,6 +104,9 @@ MARGE_KM = 15
 # Ruime bbox rond provincie Utrecht in RD (EPSG:28992). Gebieden die net over
 # de provinciegrens liggen maar wel op Utrechts grondgebied neerslaan (Veluwe,
 # Rijntakken) vallen hier bewust binnen.
+# Let op: een gebied dat over dit kader heen ligt (Veluwe, Rijntakken) telt dan maar voor
+# een deel mee. fetch_buitengebied.py rekent met heel Nederland; landelijk.test.mjs
+# controleert dat beide hetzelfde cijfer geven.
 BBOX_RD = (120000, 440000, 180000, 480000)
 
 # Attribuutnamen, meest waarschijnlijke eerst. Alles loopt via veld(), zodat
@@ -450,6 +453,13 @@ def zelftest() -> int:
     if normaliseer_geometrie(omgedraaid) != graden:
         fouten.append("breedte/lengte werd niet teruggedraaid")
 
+    vlakken: dict = {}
+    vlak = lambda n, x: {"properties": {"gmlId": n}, "geometry": {"type": "Polygon", "coordinates": [[[x, 0], [x, 1], [x + 1, 1], [x, 0]]]}}
+    for f_ in (vlak("a", 0), vlak("b", 5), vlak("a", 0)):
+        voeg_vlak(vlakken, "veluwe", f_)
+    if len(vlakken["veluwe"]["geometry"]["coordinates"]) != 2:
+        fouten.append("een gebied uit twee vlakken verliest er een, of telt er een dubbel")
+
     for f in fouten:
         print("  FOUT:", f)
     # Een --gemeente-run raakt bestaande gebieden niet: alleen 'omgeving'
@@ -549,6 +559,22 @@ def punten_van(geometrie: dict, stap: int = 5):
             yield p[0], p[1]
 
 
+def voeg_vlak(vlakken: dict[str, dict], naam: str, f: dict) -> None:
+    """Zet een vlak bij zijn gebied. PDOK levert een gebied dat deels onder de
+    Vogelrichtlijn en deels onder de Habitatrichtlijn valt als losse vlakken die
+    elkaar niet overlappen; wie alleen het eerste neemt, mist een deel van de
+    Veluwe. Hetzelfde vlak twee keer (twee gemeenten, een gebied) telt een keer."""
+    def delen(g):
+        return [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+    ident = (f.get("properties") or {}).get("gmlId") or id(f)
+    oud = vlakken.get(naam)
+    if oud is None:
+        vlakken[naam] = {**f, "delen": {ident}}
+    elif ident not in oud["delen"] and f.get("geometry"):
+        oud["delen"].add(ident)
+        oud["geometry"] = {"type": "MultiPolygon", "coordinates": delen(oud["geometry"]) + delen(f["geometry"])}
+
+
 def selectie_rond(slugs: list[str], laag_n2000: str, marge_km: float):
     """Per gemeente de Natura 2000-gebieden binnen de marge, en het RD-kader
     waarover de hexagonen gehaald moeten worden: de volle omtrek van die
@@ -569,7 +595,7 @@ def selectie_rond(slugs: list[str], laag_n2000: str, marge_km: float):
             if not naam or not f.get("geometry"):
                 continue
             per_gemeente[s_].add(normaliseer(str(naam)))
-            vlakken.setdefault(normaliseer(str(naam)), f)
+            voeg_vlak(vlakken, normaliseer(str(naam)), f)
         print(f"{namen[s_]}: {len(per_gemeente[s_])} Natura 2000-gebied(en) binnen {marge_km:g} km")
     alle = [p for f in vlakken.values() for p in punten_van(normaliseer_geometrie(f["geometry"]))]
     if not alle:
@@ -712,7 +738,7 @@ def main() -> int:
     for f in gebiedsvlakken:
         naam = veld(f.get("properties", {}), VELD_PDOK_NAAM)
         if naam:
-            vlak_per_naam.setdefault(normaliseer(str(naam)), f)
+            voeg_vlak(vlak_per_naam, normaliseer(str(naam)), f)
 
     filter_namen = {n.lower() for n in args.gebied}
     gekozen = set().union(*per_gemeente.values()) if args.gemeente and not args.offline else None

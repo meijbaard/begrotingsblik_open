@@ -63,7 +63,7 @@ test('gewone pagina\'s blijven staan, ook zonder manifest', () => {
   assert.equal(beschikbaar('arbeidsmarkt', manifest('basefin')), false);
   // De buurtcijfers zijn er voor heel Nederland.
   assert.equal(beschikbaar('buurten', manifest('basefin')), true);
-  assert.deepEqual(menuVoor(true, null).map((p) => p.id), [...LANDELIJKE_PAGINAS].sort((a, b) =>
+  assert.deepEqual(menuVoor(true, null).map((p) => p.id), LANDELIJKE_PAGINAS.filter((id) => !pagina(id).deelVan).sort((a, b) =>
     PAGINAS.findIndex((p) => p.id === a) - PAGINAS.findIndex((p) => p.id === b)));
 });
 

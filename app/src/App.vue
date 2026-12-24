@@ -20,12 +20,13 @@
           het adres, zodat je een link kunt delen.</p>
         <GemeenteKiezer groot />
       </div>
-      <!-- Een gemeente zonder verwerkte jaarstukken: de landelijke pagina's. -->
+      <!-- Een gemeente zonder verwerkte jaarstukken heeft voor deze pagina's een eigen versie. -->
       <component :is="LANDELIJK[paginaId]" v-else-if="gemeente.landelijk && LANDELIJK[paginaId]" :key="`${paginaId}-${gemeente.actief}`" />
-      <div v-else-if="gemeente.landelijk && route.name !== 'nietgevonden'" class="card laadfout">
+      <div v-else-if="gemeente.landelijk && !isLandelijk(paginaId) && route.name !== 'nietgevonden'" class="card laadfout">
         <h1>Deze pagina is er nog niet voor {{ gemeente.huidige?.naam }}</h1>
-        <p>Hiervoor zijn cijfers uit de eigen jaarstukken nodig, en die zijn voor deze gemeente niet verwerkt. Wel zijn er
-          de <RouterLink :to="{ name: 'start' }">cijfers die elke gemeente aan het CBS levert</RouterLink>.</p>
+        <p>Hiervoor zijn de eigen jaarstukken of plannen van de provincie nodig, en die zijn voor deze gemeente niet
+          verwerkt. De cijfers van onder meer CBS, RIVM en UWV zijn er wel: ga
+          <RouterLink :to="{ name: 'start' }">naar de eerste pagina</RouterLink>.</p>
       </div>
       <!-- De pagina kwam niet: zeg wat er misging in plaats van een leeg vlak. -->
       <div v-else-if="laadfout" class="card laadfout" role="alert">
@@ -53,7 +54,9 @@
       <!-- Geen <Transition mode="out-in">: vuurt het einde van de overgang niet,
            dan blijft de inhoud leeg. -->
       <RouterView v-else v-slot="{ Component, route: r }">
-        <component :is="Component" :key="r.path" />
+        <!-- Een pagina houdt haar gegevens vast; bij een andere landelijke gemeente horen
+             andere bestanden, dus dan begint ze opnieuw. -->
+        <component :is="Component" :key="gemeente.landelijk ? `${r.path}-${gemeente.actief}` : r.path" />
       </RouterView>
       <footer v-if="gemeente.geladen" class="voetregel">
         Alleen openbare gegevens, uit begrotingen, jaarstukken en rijksbronnen; de bron staat op elke pagina.
@@ -79,7 +82,7 @@ import { zetTitel } from '@/lib/titel';
 import { laadfout } from '@/lib/laadfout';
 import { laadWapens, type Wapen } from '@/lib/wapens';
 import { voorpaginaAdres } from '@/lib/adres';
-import type { LANDELIJKE_PAGINAS } from '@/lib/paginas';
+import { isLandelijk } from '@/lib/paginas';
 import NavKop from '@/components/NavKop.vue';
 import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
 
@@ -87,15 +90,11 @@ const Voorpagina = defineAsyncComponent(() => import('@/pages/Voorpagina.vue'));
 const Over = defineAsyncComponent(() => import('@/pages/Over.vue'));
 const voorpagina = voorpaginaAdres(window.location.href, import.meta.env.VITE_BASISDOMEIN ?? '');
 
-// Elke pagina uit LANDELIJKE_PAGINAS heeft hier haar landelijke versie.
 const LANDELIJK: Record<string, Component> = {
   start: defineAsyncComponent(() => import('@/pages/landelijk/Start.vue')),
   analyse: defineAsyncComponent(() => import('@/pages/landelijk/Afwijkingen.vue')),
   benchmark: defineAsyncComponent(() => import('@/pages/landelijk/Vergelijken.vue')),
-  buurten: defineAsyncComponent(() => import('@/pages/Buurten.vue')),
-  gezondheidwijk: defineAsyncComponent(() => import('@/pages/DomeinDelen.vue')),
-  zorgnabij: defineAsyncComponent(() => import('@/pages/landelijk/Zorgnabij.vue')),
-} satisfies Record<(typeof LANDELIJKE_PAGINAS)[number], Component>;
+};
 
 const gemeente = useGemeente();
 const route = useRoute();

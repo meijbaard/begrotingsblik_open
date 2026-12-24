@@ -29,6 +29,7 @@ import {
   oordeelTelling, tellingZin,
   type Domein, type SociaalData,
 } from '@/lib/sociaal';
+import { PROVINCIE_CODE } from '@/lib/landelijk';
 import Terugval from '@/components/Terugval.vue';
 import Cijferuitleg from '@/components/Cijferuitleg.vue';
 import RegioKaart from '@/components/RegioKaart.vue';
@@ -59,9 +60,8 @@ const code = computed(() => k.code.value);
 const naam = computed(() => (code.value ? data.value?.gebieden[code.value]?.naam : null) ?? k.gemeente.huidige?.naam ?? '');
 const buiten = computed(() => !!data.value && !!k.regios.value && (!code.value || !data.value.gebieden[code.value]));
 
-const PROVINCIE: Record<string, string> = { Utrecht: 'PV26', Gelderland: 'PV25', 'Zuid-Holland': 'PV28', 'Noord-Holland': 'PV27' };
 const provincie = computed(() => (code.value ? data.value?.gebieden[code.value]?.provincie : undefined) ?? null);
-const provCode = computed(() => (provincie.value && data.value?.gebieden[PROVINCIE[provincie.value]] ? PROVINCIE[provincie.value] : null));
+const provCode = computed(() => (provincie.value && data.value?.gebieden[PROVINCIE_CODE[provincie.value]] ? PROVINCIE_CODE[provincie.value] : null));
 const ggdCode = computed(() => {
   const g = code.value ? data.value?.gebieden[code.value]?.ggdregio : undefined;
   return g && data.value?.gebieden[g] ? g : null;

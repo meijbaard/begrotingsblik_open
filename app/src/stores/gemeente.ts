@@ -1,5 +1,6 @@
 import { defineStore } from 'pinia';
 import { adresVoor, opBasis, voorvoegsel } from '@/lib/adres';
+import { zetProvincie } from '@/lib/landelijk';
 
 // De actieve gemeente: elke pagina leest haar gegevens via deze store.
 //
@@ -114,7 +115,12 @@ export const useGemeente = defineStore('gemeente', {
       } catch {
         this.fout = 'De lijst met gemeenten kon niet worden geladen. Probeer het straks opnieuw.';
       }
+      this.zetBereik();
       this.geladen = true;
+    },
+    /** Waar de loaders lezen: in de map van de provincie, of in de gewone. */
+    zetBereik() {
+      zetProvincie(this.landelijk ? this.huidige?.provincie : null);
     },
     kies(slug: string) {
       if (slug === this.actief || !this.alle.some((g) => g.slug === slug)) return;
@@ -123,6 +129,7 @@ export const useGemeente = defineStore('gemeente', {
         return;
       }
       this.actief = slug;
+      this.zetBereik();
       schrijf(slug);
       zetInAdres(slug);
     },
@@ -131,6 +138,13 @@ export const useGemeente = defineStore('gemeente', {
     huidige: (s) => s.alle.find((g) => g.slug === s.actief) ?? null,
     /** Alleen de landelijke cijfers, geen verwerkte jaarstukken. */
     landelijk: (s) => !!s.actief && !s.lijst.some((g) => g.slug === s.actief),
+    /** De gemeenten waarmee een pagina vergelijkt: die van het dashboard, en voor een
+     *  landelijke gemeente die van haar provincie. */
+    vergelijkers: (s) => {
+      if (!s.actief || s.lijst.some((g) => g.slug === s.actief)) return s.lijst;
+      const provincie = s.alle.find((g) => g.slug === s.actief)?.provincie;
+      return s.alle.filter((g) => g.provincie === provincie).map((g) => ({ ...g, regios: undefined }));
+    },
     moetKiezen: (s) => !s.actief && s.alle.length > 1,
   },
 });

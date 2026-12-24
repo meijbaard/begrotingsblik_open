@@ -15,6 +15,7 @@
 // eigen fouttype op zodat de pagina "nog geen gegevens" kan tonen in plaats
 // van "er ging iets mis".
 
+import { padVoor } from './landelijk.ts';
 /** De mappen onder data/ die dit contract volgen. Bewust een gesloten lijst:
  *  de loader zet er een pad mee samen, en een tikfout hoort een compilerfout
  *  te zijn en geen 404 in de browser. */
@@ -327,7 +328,7 @@ const cache = new Map<string, Promise<unknown>>();
 /** Haalt één databestand uit data/<map>/ op. `bestand` is de naam zonder
  *  pad, bijvoorbeeld 'depositie.json'. */
 export function laadOpenData<T>(map: DataMap, bestand: string): Promise<T> {
-  const sleutel = `${map}/${bestand}`;
+  const sleutel = padVoor(map, bestand);
   if (!cache.has(sleutel)) {
     const belofte = (async () => {
       const r = await fetch(`/data/${sleutel}`, { cache: 'no-cache' });

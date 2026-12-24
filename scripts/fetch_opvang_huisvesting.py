@@ -56,11 +56,15 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import urllib.request
 from datetime import date, datetime, timezone
 from hashlib import sha1
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from adressen import gemeente_bij, tabel  # noqa: E402
 
 WORTEL = Path(__file__).parent.parent
 UITVOER = WORTEL / "data" / "opvang" / "huisvesting.json"
@@ -102,6 +106,8 @@ def gebiedsslug(naam: str) -> str:
 
     BZK kort af waar het CBS dat niet doet: 'Alphen a/d Rijn' is Alphen aan
     den Rijn, en moet dezelfde slug krijgen als in de rest van het dashboard."""
+    if g := gemeente_bij(naam):
+        return g["adres"]
     kaal = naam.split("(")[0].strip()
     kaal = re.sub(r"\ba/d\b", "aan den", kaal)
     uit = "".join(c.lower() if c.isalnum() else "-" for c in kaal)
@@ -124,19 +130,8 @@ def gemeenteslugs() -> list[str]:
 
 
 def gemeenteprovincies() -> list[str]:
-    """De provincies waarin de gemeenten van het dashboard liggen, volgens de
-    CBS-gebiedsindeling in data/iv3/index.json. Zonder die index: Utrecht."""
-    slugs = set(gemeenteslugs())
-    try:
-        iv3 = json.loads(IV3_INDEX.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return [PROVINCIE]
-    per_slug = {g["slug"]: g.get("provincie") for g in iv3.get("gemeenten", []) if g.get("slug")}
-    zonder = sorted(s for s in slugs if not per_slug.get(s))
-    if zonder:
-        raise SystemExit(f"Geen provincie voor {zonder} in data/iv3/index.json. Draai eerst "
-                         "scripts/fetch_iv3_gemeenten.py, of geef --provincie mee.")
-    return sorted({per_slug[s] for s in slugs}) or [PROVINCIE]
+    """Alle provincies, volgens data/landelijk/gemeenten.json."""
+    return sorted({g["provincie"] for g in tabel().values()})
 
 
 def haal_op(url: str) -> bytes:
@@ -427,6 +422,7 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
 
     gemeenten: dict[str, dict] = {}
     provincie: dict | None = None
+    leeg_a = leeg_v = 0
     # Per pagina een eigen kop: de kolommen staan op een vervolgpagina op
     # andere posities, dus ook de grens achterstand/voorsprong.
     regels_met_grens = []
@@ -449,11 +445,11 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
         # Posities meelezen: de laatste twee kolommen sluiten elkaar uit en
         # zijn alleen uit hun plek op de regel te herkennen.
         treffers = [(x.group(), x.end()) for x in getalregel.finditer(regel, m.end())]
-        if len(treffers) < vast + 1:
+        if len(treffers) < vast:
             raise SystemExit(
                 f"Rij '{naam}' heeft {len(treffers)} getallen, verwacht minstens "
-                f"{vast + 1} ({len(VOOR)} vaste + {len(maanden)} maanden + "
-                f"{len(NA_VAST)} + achterstand of voorsprong).\n  {regel.rstrip()}")
+                f"{vast} ({len(VOOR)} vaste + {len(maanden)} maanden + "
+                f"{len(NA_VAST)}).\n  {regel.rstrip()}")
         if len(treffers) > vast + 2:
             raise SystemExit(
                 f"Rij '{naam}' heeft {len(treffers)} getallen, verwacht er hoogstens "
@@ -490,6 +486,15 @@ def ontleed(tekst: str, peildatum_arg: str | None = None, provincie_naam: str = 
             "achterstand": achterstand,
             "voorsprong": voorsprong,
         }
+        if len(treffers) == vast:
+            # De bron laat beide laatste kolommen soms leeg (Altena); het saldo zegt
+            # dan welke het is. De provinciesom hieronder controleert het.
+            rij["achterstand"], rij["voorsprong"] = max(-rij["saldo"], 0), max(rij["saldo"], 0)
+            if not is_totaal:
+                leeg_a, leeg_v = leeg_a + rij["achterstand"], leeg_v + rij["voorsprong"]
+        elif is_totaal and rij["achterstand"] - rij["voorsprong"] != -rij["saldo"]:
+            # De totaalregel van de bron telt zo'n lege cel ook niet mee.
+            rij["achterstand"], rij["voorsprong"] = rij["achterstand"] + leeg_a, rij["voorsprong"] + leeg_v
         controleer_rij(naam, rij, maanden, is_totaal)
         if is_totaal:
             provincie = rij
@@ -730,7 +735,7 @@ def zelftest() -> None:
     assert samen["provincies"]["Utrecht"] == peiling["provincie"]
     assert samen["gemeenten"]["woudenberg"]["provincie"] == "Utrecht"
     assert gebiedsslug("Alphen a/d Rijn") == "alphen-aan-den-rijn"
-    assert gebiedsslug("'s Gravenhage") == "s-gravenhage"
+    assert gebiedsslug("'s Gravenhage") == "den-haag"
 
     # Een provincie die over twee pagina's loopt (Zuid-Holland): de tweede
     # pagina heeft dezelfde kop zonder titel, met de kolommen op andere plekken.
@@ -808,8 +813,7 @@ def main() -> None:
                    help="zoek de publicatie van deze maand op rijksoverheid.nl")
     p.add_argument("--peildatum", help="overschrijft de peildatum uit de kop")
     p.add_argument("--provincie", action="append",
-                   help="provincie(s) om te lezen; standaard die van de gemeenten in "
-                        "data/gemeenten/index.json (via data/iv3/index.json)")
+                   help="provincie(s) om te lezen; standaard alle")
     p.add_argument("--offline", action="store_true",
                    help="lees de fixture in plaats van de bron")
     p.add_argument("--zelftest", action="store_true")

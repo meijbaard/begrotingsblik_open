@@ -1,0 +1,993 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "gezondheid",
+  "bron": "RIVM, GGD'en en CBS: Gezondheidsmonitor Volwassenen en Ouderen 2024 (50142NED), Gezondheid per wijk en buurt 2012–2024 (50150NED); CBS: Nabijheid voorzieningen (80305ned)",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Hoe gezond inwoners zich voelen en leven, en hoe ver de eerste zorg weg is, per gemeente naast GGD-regio en Nederland.",
+  "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil.",
+  "velden": {
+   "goed_ervaren": {
+    "label": "Ervaart gezondheid als (zeer) goed",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de eigen gezondheid goed of zeer goed noemt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat de eigen gezondheid goed of zeer goed noemt. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "aandoening": {
+    "label": "Eén of meer langdurige aandoeningen",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ met minstens één langdurige ziekte of aandoening.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met minstens één langdurige ziekte of aandoening. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "angst_depressie": {
+    "label": "Hoog risico op angststoornis of depressie",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ met een hoog risico op een angststoornis of depressie (Kessler-10).",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een hoog risico op een angststoornis of depressie (Kessler-10). Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "stress": {
+    "label": "(Heel) veel stress",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen vier weken (heel) veel stress ervoer.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat de afgelopen vier weken (heel) veel stress ervoer. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "overgewicht": {
+    "label": "Overgewicht",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ met een BMI van 25 of hoger.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een BMI van 25 of hoger. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "obesitas": {
+    "label": "Ernstig overgewicht (obesitas)",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ met een BMI van 30 of hoger.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een BMI van 30 of hoger. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "roken": {
+    "label": "Rookt",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat rookt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat rookt. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "overmatig_drinken": {
+    "label": "Overmatige drinker",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat per week meer dan 14 (vrouwen) of 21 (mannen) glazen drinkt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat per week meer dan 14 (vrouwen) of 21 (mannen) glazen drinkt. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beweegrichtlijn": {
+    "label": "Voldoet aan de beweegrichtlijn",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ dat voldoet aan de Beweegrichtlijnen 2017 van de Gezondheidsraad.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat voldoet aan de Beweegrichtlijnen 2017 van de Gezondheidsraad. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sporter": {
+    "label": "Sport wekelijks",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ dat minstens wekelijks sport.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat minstens wekelijks sport. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "langdurig_beperkt": {
+    "label": "Langdurig beperkt door gezondheid",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "afstand_huisarts": {
+    "label": "Afstand tot huisartsenpraktijk",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpraktijk.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    },
+    "groep": "nabijheid"
+   },
+   "afstand_hap": {
+    "label": "Afstand tot huisartsenpost",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde huisartsenpost.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    },
+    "groep": "nabijheid"
+   },
+   "afstand_apotheek": {
+    "label": "Afstand tot apotheek",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde apotheek.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    },
+    "groep": "nabijheid"
+   },
+   "afstand_ziekenhuis": {
+    "label": "Afstand tot ziekenhuis (excl. buitenpolikliniek)",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde ziekenhuis (excl. buitenpolikliniek).",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt. Afstand zegt niets over wachttijd of beschikbaarheid."
+    },
+    "groep": "nabijheid"
+   },
+   "iv3_volksgezondheid": {
+    "label": "Lasten volksgezondheid per inwoner",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Lasten op taakveld 7.1 per inwoner, uit de jaarrekening.",
+     "hoe": "Uit de Iv3-jaarrekening die de gemeente aan het CBS leverde (data/iv3/), gedeeld door het aantal inwoners in dat jaar.",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "euro per inwoner",
+     "let_op": "Taakveld 7.1: vooral de bijdrage aan de GGD en de jeugdgezondheidszorg. Zegt weinig over de zorg zelf, die niet via de gemeente loopt."
+    },
+    "groep": "kosten"
+   }
+  },
+  "perioden": {
+   "goed_ervaren": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "aandoening": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "angst_depressie": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "stress": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "overgewicht": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "obesitas": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "roken": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "overmatig_drinken": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "beweegrichtlijn": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sporter": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "langdurig_beperkt": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "afstand_huisarts": [
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afstand_hap": [
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afstand_apotheek": [
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afstand_ziekenhuis": [
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_volksgezondheid": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "goed_ervaren@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "aandoening@trend": [
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "angst_depressie@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "stress@trend": [
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "overgewicht@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "obesitas@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "roken@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "overmatig_drinken@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "beweegrichtlijn@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sporter@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "langdurig_beperkt@trend": [
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ]
+  }
+ },
+ "gebieden": {
+ "GM0888": {"naam":"Beek","soort":"gemeente","provincie":"Limburg","slug":"beek","reeks":{"goed_ervaren":{"2024JJ00":71.6},"aandoening":{"2024JJ00":37.7},"angst_depressie":{"2024JJ00":6.8},"stress":{"2024JJ00":15.8},"overgewicht":{"2024JJ00":49.9},"obesitas":{"2024JJ00":14.1},"roken":{"2024JJ00":11.3},"overmatig_drinken":{"2024JJ00":4.2},"beweegrichtlijn":{"2024JJ00":45.5},"sporter":{"2024JJ00":53.1},"langdurig_beperkt":{"2024JJ00":31.7},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.8,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":8.4,"2008JJ00":8.4,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":7.1,"2013JJ00":6.0,"2014JJ00":6.0,"2015JJ00":6.0,"2016JJ00":6.0,"2017JJ00":null,"2018JJ00":6.7,"2019JJ00":6.8,"2020JJ00":6.8,"2021JJ00":6.8,"2022JJ00":6.8,"2023JJ00":6.8,"2024JJ00":6.8,"2025JJ00":6.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.3,"2009JJ00":1.3,"2010JJ00":1.3,"2011JJ00":1.3,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.4,"2022JJ00":1.4,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.4},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.4,"2008JJ00":8.4,"2009JJ00":8.4,"2010JJ00":7.0,"2011JJ00":6.7,"2012JJ00":6.7,"2013JJ00":6.7,"2014JJ00":6.0,"2015JJ00":6.0,"2016JJ00":6.0,"2017JJ00":6.0,"2018JJ00":6.0,"2019JJ00":6.1,"2020JJ00":6.1,"2021JJ00":6.1,"2022JJ00":6.2,"2023JJ00":6.3,"2024JJ00":6.2,"2025JJ00":6.2},"iv3_volksgezondheid":{"2017JJ00":18.0,"2018JJ00":32.0,"2019JJ00":35.0,"2020JJ00":40.0,"2021JJ00":47.0,"2022JJ00":48.0,"2023JJ00":60.0,"2024JJ00":61.0,"2025JJ00":69.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[68.7,74.5]},"aandoening":{"2024JJ00":[34.6,40.8]},"angst_depressie":{"2024JJ00":[5.0,8.6]},"stress":{"2024JJ00":[13.3,18.3]},"overgewicht":{"2024JJ00":[46.6,53.2]},"obesitas":{"2024JJ00":[11.9,16.4]},"roken":{"2024JJ00":[9.1,13.5]},"overmatig_drinken":{"2024JJ00":[2.9,5.5]},"beweegrichtlijn":{"2024JJ00":[42.2,48.9]},"sporter":{"2024JJ00":[49.7,56.4]},"langdurig_beperkt":{"2024JJ00":[28.7,34.6]}},"trend":{"goed_ervaren":{"2012JJ00":72.9,"2016JJ00":71.3,"2020JJ00":74.0,"2022JJ00":65.9,"2024JJ00":69.5},"aandoening":{"2012JJ00":null,"2016JJ00":37.2,"2020JJ00":36.6,"2022JJ00":37.6,"2024JJ00":38.1},"angst_depressie":{"2012JJ00":5.7,"2016JJ00":6.6,"2020JJ00":6.9,"2022JJ00":9.5,"2024JJ00":7.8},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":17.3,"2022JJ00":18.3,"2024JJ00":17.4},"overgewicht":{"2012JJ00":53.7,"2016JJ00":52.2,"2020JJ00":55.1,"2022JJ00":56.2,"2024JJ00":54.7},"obesitas":{"2012JJ00":17.4,"2016JJ00":15.5,"2020JJ00":16.9,"2022JJ00":18.2,"2024JJ00":17.0},"roken":{"2012JJ00":21.3,"2016JJ00":19.2,"2020JJ00":16.4,"2022JJ00":15.6,"2024JJ00":14.6},"overmatig_drinken":{"2012JJ00":7.6,"2016JJ00":7.0,"2020JJ00":5.6,"2022JJ00":6.0,"2024JJ00":5.0},"beweegrichtlijn":{"2012JJ00":42.1,"2016JJ00":45.2,"2020JJ00":45.3,"2022JJ00":42.0,"2024JJ00":43.3},"sporter":{"2012JJ00":48.6,"2016JJ00":46.1,"2020JJ00":46.3,"2022JJ00":48.7,"2024JJ00":51.5},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.0,"2022JJ00":35.3,"2024JJ00":33.8}}},
+ "GM1954": {"naam":"Beekdaelen","soort":"gemeente","provincie":"Limburg","slug":"beekdaelen","reeks":{"goed_ervaren":{"2024JJ00":69.0},"aandoening":{"2024JJ00":38.2},"angst_depressie":{"2024JJ00":7.5},"stress":{"2024JJ00":16.6},"overgewicht":{"2024JJ00":55.6},"obesitas":{"2024JJ00":17.5},"roken":{"2024JJ00":15.1},"overmatig_drinken":{"2024JJ00":5.3},"beweegrichtlijn":{"2024JJ00":40.3},"sporter":{"2024JJ00":53.3},"langdurig_beperkt":{"2024JJ00":35.1},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":0.8,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":9.4,"2020JJ00":9.4,"2021JJ00":9.4,"2022JJ00":9.5,"2023JJ00":9.5,"2024JJ00":9.5,"2025JJ00":9.5},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":1.7,"2020JJ00":1.8,"2021JJ00":1.8,"2022JJ00":1.8,"2023JJ00":1.8,"2024JJ00":1.8,"2025JJ00":1.8},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":9.1,"2020JJ00":9.1,"2021JJ00":9.1,"2022JJ00":9.2,"2023JJ00":9.2,"2024JJ00":9.2,"2025JJ00":9.2},"iv3_volksgezondheid":{"2019JJ00":39.0,"2020JJ00":40.0,"2021JJ00":40.0,"2022JJ00":47.0,"2023JJ00":55.0,"2024JJ00":63.0,"2025JJ00":81.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[66.8,71.3]},"aandoening":{"2024JJ00":[35.8,40.5]},"angst_depressie":{"2024JJ00":[6.1,9.0]},"stress":{"2024JJ00":[14.7,18.6]},"overgewicht":{"2024JJ00":[53.1,58.2]},"obesitas":{"2024JJ00":[15.6,19.3]},"roken":{"2024JJ00":[13.2,17.0]},"overmatig_drinken":{"2024JJ00":[4.1,6.5]},"beweegrichtlijn":{"2024JJ00":[37.7,42.8]},"sporter":{"2024JJ00":[50.7,55.9]},"langdurig_beperkt":{"2024JJ00":[32.8,37.4]}},"trend":{"goed_ervaren":{"2012JJ00":72.6,"2016JJ00":72.1,"2020JJ00":74.4,"2022JJ00":65.8,"2024JJ00":69.9},"aandoening":{"2012JJ00":null,"2016JJ00":36.9,"2020JJ00":37.4,"2022JJ00":37.0,"2024JJ00":38.1},"angst_depressie":{"2012JJ00":5.2,"2016JJ00":6.4,"2020JJ00":6.6,"2022JJ00":8.7,"2024JJ00":7.3},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.8,"2022JJ00":17.7,"2024JJ00":16.7},"overgewicht":{"2012JJ00":54.6,"2016JJ00":53.9,"2020JJ00":55.4,"2022JJ00":56.7,"2024JJ00":56.1},"obesitas":{"2012JJ00":17.5,"2016JJ00":16.0,"2020JJ00":17.1,"2022JJ00":18.1,"2024JJ00":18.0},"roken":{"2012JJ00":20.7,"2016JJ00":18.6,"2020JJ00":16.6,"2022JJ00":15.6,"2024JJ00":14.5},"overmatig_drinken":{"2012JJ00":7.5,"2016JJ00":6.9,"2020JJ00":5.7,"2022JJ00":6.3,"2024JJ00":5.2},"beweegrichtlijn":{"2012JJ00":36.4,"2016JJ00":42.1,"2020JJ00":43.6,"2022JJ00":38.4,"2024JJ00":40.8},"sporter":{"2012JJ00":48.1,"2016JJ00":45.8,"2020JJ00":44.5,"2022JJ00":47.6,"2024JJ00":51.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":34.9,"2022JJ00":35.8,"2024JJ00":34.7}}},
+ "GM0889": {"naam":"Beesel","soort":"gemeente","provincie":"Limburg","slug":"beesel","reeks":{"goed_ervaren":{"2024JJ00":71.6},"aandoening":{"2024JJ00":35.8},"angst_depressie":{"2024JJ00":4.9},"stress":{"2024JJ00":15.6},"overgewicht":{"2024JJ00":54.6},"obesitas":{"2024JJ00":18.2},"roken":{"2024JJ00":11.1},"overmatig_drinken":{"2024JJ00":4.5},"beweegrichtlijn":{"2024JJ00":45.8},"sporter":{"2024JJ00":52.1},"langdurig_beperkt":{"2024JJ00":32.5},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.0,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.5,"2008JJ00":10.5,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.5,"2012JJ00":10.5,"2013JJ00":10.5,"2014JJ00":10.5,"2015JJ00":10.6,"2016JJ00":10.6,"2017JJ00":null,"2018JJ00":10.6,"2019JJ00":10.6,"2020JJ00":10.6,"2021JJ00":10.6,"2022JJ00":11.1,"2023JJ00":11.1,"2024JJ00":11.1,"2025JJ00":11.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":3.7,"2015JJ00":3.7,"2016JJ00":3.7,"2017JJ00":3.7,"2018JJ00":3.7,"2019JJ00":3.7,"2020JJ00":3.7,"2021JJ00":3.7,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":10.2,"2008JJ00":10.2,"2009JJ00":10.7,"2010JJ00":10.7,"2011JJ00":10.7,"2012JJ00":10.8,"2013JJ00":10.8,"2014JJ00":10.8,"2015JJ00":10.8,"2016JJ00":1.5,"2017JJ00":10.8,"2018JJ00":10.8,"2019JJ00":10.3,"2020JJ00":10.3,"2021JJ00":10.3,"2022JJ00":10.9,"2023JJ00":10.3,"2024JJ00":10.4,"2025JJ00":10.4},"iv3_volksgezondheid":{"2017JJ00":39.0,"2018JJ00":42.0,"2019JJ00":47.0,"2020JJ00":48.0,"2021JJ00":54.0,"2022JJ00":53.0,"2023JJ00":56.0,"2024JJ00":70.0,"2025JJ00":73.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[67.5,75.7]},"aandoening":{"2024JJ00":[31.5,40.2]},"angst_depressie":{"2024JJ00":[2.8,7.0]},"stress":{"2024JJ00":[11.8,19.4]},"overgewicht":{"2024JJ00":[49.8,59.4]},"obesitas":{"2024JJ00":[14.7,21.8]},"roken":{"2024JJ00":[7.9,14.2]},"overmatig_drinken":{"2024JJ00":[2.6,6.4]},"beweegrichtlijn":{"2024JJ00":[41.0,50.6]},"sporter":{"2024JJ00":[47.3,56.9]},"langdurig_beperkt":{"2024JJ00":[28.3,36.6]}},"trend":{"goed_ervaren":{"2012JJ00":74.1,"2016JJ00":72.3,"2020JJ00":75.4,"2022JJ00":66.2,"2024JJ00":70.2},"aandoening":{"2012JJ00":null,"2016JJ00":36.4,"2020JJ00":36.1,"2022JJ00":36.3,"2024JJ00":36.9},"angst_depressie":{"2012JJ00":5.3,"2016JJ00":6.0,"2020JJ00":6.1,"2022JJ00":8.7,"2024JJ00":7.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.1,"2022JJ00":17.6,"2024JJ00":16.3},"overgewicht":{"2012JJ00":53.7,"2016JJ00":53.6,"2020JJ00":55.1,"2022JJ00":55.9,"2024JJ00":56.3},"obesitas":{"2012JJ00":16.6,"2016JJ00":15.6,"2020JJ00":17.7,"2022JJ00":18.2,"2024JJ00":19.0},"roken":{"2012JJ00":21.3,"2016JJ00":18.9,"2020JJ00":17.3,"2022JJ00":16.1,"2024JJ00":15.0},"overmatig_drinken":{"2012JJ00":7.2,"2016JJ00":6.6,"2020JJ00":5.6,"2022JJ00":6.8,"2024JJ00":5.0},"beweegrichtlijn":{"2012JJ00":48.4,"2016JJ00":52.9,"2020JJ00":53.0,"2022JJ00":44.8,"2024JJ00":45.8},"sporter":{"2012JJ00":51.3,"2016JJ00":46.2,"2020JJ00":45.6,"2022JJ00":47.7,"2024JJ00":50.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":34.5,"2022JJ00":35.0,"2024JJ00":33.5}}},
+ "GM1945": {"naam":"Berg en Dal","soort":"gemeente","provincie":"Gelderland","slug":"berg-en-dal","reeks":{"goed_ervaren":{"2024JJ00":72.9},"aandoening":{"2024JJ00":38.0},"angst_depressie":{"2024JJ00":7.0},"stress":{"2024JJ00":16.5},"overgewicht":{"2024JJ00":55.3},"obesitas":{"2024JJ00":16.4},"roken":{"2024JJ00":14.0},"overmatig_drinken":{"2024JJ00":6.2},"beweegrichtlijn":{"2024JJ00":45.3},"sporter":{"2024JJ00":57.8},"langdurig_beperkt":{"2024JJ00":32.1},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":0.9,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":12.5,"2017JJ00":null,"2018JJ00":12.5,"2019JJ00":12.2,"2020JJ00":12.2,"2021JJ00":12.3,"2022JJ00":12.5,"2023JJ00":12.6,"2024JJ00":12.0,"2025JJ00":12.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":2.4,"2017JJ00":2.4,"2018JJ00":2.4,"2019JJ00":2.4,"2020JJ00":2.4,"2021JJ00":2.4,"2022JJ00":2.5,"2023JJ00":2.5,"2024JJ00":2.5,"2025JJ00":2.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":10.3,"2017JJ00":10.3,"2018JJ00":10.3,"2019JJ00":10.2,"2020JJ00":10.2,"2021JJ00":10.2,"2022JJ00":10.3,"2023JJ00":10.3,"2024JJ00":9.6,"2025JJ00":9.6},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":37.0,"2019JJ00":38.0,"2020JJ00":38.0,"2021JJ00":37.0,"2022JJ00":40.0,"2023JJ00":48.0,"2024JJ00":53.0,"2025JJ00":63.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[70.6,75.3]},"aandoening":{"2024JJ00":[35.4,40.7]},"angst_depressie":{"2024JJ00":[5.4,8.7]},"stress":{"2024JJ00":[14.2,18.7]},"overgewicht":{"2024JJ00":[52.5,58.0]},"obesitas":{"2024JJ00":[14.3,18.4]},"roken":{"2024JJ00":[12.0,16.1]},"overmatig_drinken":{"2024JJ00":[4.6,7.8]},"beweegrichtlijn":{"2024JJ00":[42.4,48.1]},"sporter":{"2024JJ00":[54.9,60.6]},"langdurig_beperkt":{"2024JJ00":[29.6,34.6]}},"trend":{"goed_ervaren":{"2012JJ00":74.5,"2016JJ00":74.9,"2020JJ00":75.7,"2022JJ00":69.1,"2024JJ00":71.9},"aandoening":{"2012JJ00":null,"2016JJ00":35.4,"2020JJ00":35.2,"2022JJ00":34.8,"2024JJ00":37.0},"angst_depressie":{"2012JJ00":4.8,"2016JJ00":6.1,"2020JJ00":5.8,"2022JJ00":8.2,"2024JJ00":8.1},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.6,"2022JJ00":17.3,"2024JJ00":16.9},"overgewicht":{"2012JJ00":52.1,"2016JJ00":51.7,"2020JJ00":52.8,"2022JJ00":53.2,"2024JJ00":53.9},"obesitas":{"2012JJ00":16.7,"2016JJ00":14.8,"2020JJ00":16.6,"2022JJ00":17.0,"2024JJ00":17.3},"roken":{"2012JJ00":21.6,"2016JJ00":19.0,"2020JJ00":16.5,"2022JJ00":15.3,"2024JJ00":15.2},"overmatig_drinken":{"2012JJ00":9.0,"2016JJ00":7.3,"2020JJ00":6.7,"2022JJ00":7.4,"2024JJ00":5.7},"beweegrichtlijn":{"2012JJ00":48.6,"2016JJ00":50.6,"2020JJ00":50.0,"2022JJ00":46.5,"2024JJ00":46.3},"sporter":{"2012JJ00":52.8,"2016JJ00":51.6,"2020JJ00":50.1,"2022JJ00":52.1,"2024JJ00":54.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":33.0,"2022JJ00":33.3,"2024JJ00":33.1}}},
+ "GM0893": {"naam":"Bergen (L.)","soort":"gemeente","provincie":"Limburg","slug":"bergen-l","reeks":{"goed_ervaren":{"2024JJ00":69.8},"aandoening":{"2024JJ00":33.6},"angst_depressie":{"2024JJ00":5.3},"stress":{"2024JJ00":14.9},"overgewicht":{"2024JJ00":58.3},"obesitas":{"2024JJ00":20.0},"roken":{"2024JJ00":14.1},"overmatig_drinken":{"2024JJ00":6.3},"beweegrichtlijn":{"2024JJ00":46.8},"sporter":{"2024JJ00":49.9},"langdurig_beperkt":{"2024JJ00":31.3},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":2.2,"2008JJ00":2.2,"2009JJ00":2.2,"2010JJ00":2.2,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":2.2,"2016JJ00":2.2,"2017JJ00":2.2,"2018JJ00":2.2,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.2,"2023JJ00":2.3,"2024JJ00":2.2,"2025JJ00":2.2},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.4,"2008JJ00":10.4,"2009JJ00":null,"2010JJ00":null,"2011JJ00":12.5,"2012JJ00":12.5,"2013JJ00":12.6,"2014JJ00":12.6,"2015JJ00":12.8,"2016JJ00":12.7,"2017JJ00":null,"2018JJ00":13.0,"2019JJ00":12.9,"2020JJ00":12.9,"2021JJ00":13.1,"2022JJ00":15.2,"2023JJ00":15.3,"2024JJ00":13.1,"2025JJ00":15.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.9,"2009JJ00":2.9,"2010JJ00":2.9,"2011JJ00":2.9,"2012JJ00":2.8,"2013JJ00":4.4,"2014JJ00":4.3,"2015JJ00":4.3,"2016JJ00":4.3,"2017JJ00":4.3,"2018JJ00":4.3,"2019JJ00":2.8,"2020JJ00":2.8,"2021JJ00":2.9,"2022JJ00":2.9,"2023JJ00":4.4,"2024JJ00":4.4,"2025JJ00":4.3},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":10.8,"2008JJ00":10.8,"2009JJ00":10.8,"2010JJ00":10.9,"2011JJ00":12.5,"2012JJ00":12.5,"2013JJ00":12.6,"2014JJ00":12.6,"2015JJ00":13.2,"2016JJ00":13.2,"2017JJ00":13.2,"2018JJ00":13.4,"2019JJ00":13.3,"2020JJ00":13.3,"2021JJ00":13.6,"2022JJ00":13.6,"2023JJ00":13.7,"2024JJ00":13.8,"2025JJ00":13.5},"iv3_volksgezondheid":{"2017JJ00":36.0,"2018JJ00":32.0,"2019JJ00":39.0,"2020JJ00":56.0,"2021JJ00":48.0,"2022JJ00":43.0,"2023JJ00":65.0,"2024JJ00":69.0,"2025JJ00":75.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[65.9,73.6]},"aandoening":{"2024JJ00":[29.7,37.5]},"angst_depressie":{"2024JJ00":[3.0,7.6]},"stress":{"2024JJ00":[11.6,18.3]},"overgewicht":{"2024JJ00":[53.8,62.8]},"obesitas":{"2024JJ00":[16.3,23.7]},"roken":{"2024JJ00":[10.7,17.5]},"overmatig_drinken":{"2024JJ00":[3.9,8.8]},"beweegrichtlijn":{"2024JJ00":[42.3,51.4]},"sporter":{"2024JJ00":[45.4,54.4]},"langdurig_beperkt":{"2024JJ00":[27.5,35.0]}},"trend":{"goed_ervaren":{"2012JJ00":74.1,"2016JJ00":74.2,"2020JJ00":76.2,"2022JJ00":68.7,"2024JJ00":71.3},"aandoening":{"2012JJ00":null,"2016JJ00":34.9,"2020JJ00":34.5,"2022JJ00":34.8,"2024JJ00":36.4},"angst_depressie":{"2012JJ00":4.7,"2016JJ00":5.6,"2020JJ00":5.4,"2022JJ00":7.9,"2024JJ00":6.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.0,"2022JJ00":16.4,"2024JJ00":15.5},"overgewicht":{"2012JJ00":54.6,"2016JJ00":54.4,"2020JJ00":55.9,"2022JJ00":56.3,"2024JJ00":58.5},"obesitas":{"2012JJ00":17.6,"2016JJ00":15.5,"2020JJ00":17.5,"2022JJ00":18.3,"2024JJ00":19.6},"roken":{"2012JJ00":21.5,"2016JJ00":19.2,"2020JJ00":16.6,"2022JJ00":15.7,"2024JJ00":15.0},"overmatig_drinken":{"2012JJ00":8.8,"2016JJ00":7.0,"2020JJ00":7.0,"2022JJ00":7.4,"2024JJ00":5.9},"beweegrichtlijn":{"2012JJ00":46.0,"2016JJ00":51.2,"2020JJ00":51.9,"2022JJ00":43.5,"2024JJ00":46.1},"sporter":{"2012JJ00":48.5,"2016JJ00":47.9,"2020JJ00":46.0,"2022JJ00":47.7,"2024JJ00":49.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.8,"2022JJ00":33.6,"2024JJ00":32.4}}},
+ "GM0209": {"naam":"Beuningen","soort":"gemeente","provincie":"Gelderland","slug":"beuningen","reeks":{"goed_ervaren":{"2024JJ00":69.8},"aandoening":{"2024JJ00":37.8},"angst_depressie":{"2024JJ00":8.7},"stress":{"2024JJ00":18.5},"overgewicht":{"2024JJ00":52.5},"obesitas":{"2024JJ00":17.7},"roken":{"2024JJ00":16.4},"overmatig_drinken":{"2024JJ00":5.0},"beweegrichtlijn":{"2024JJ00":44.7},"sporter":{"2024JJ00":57.8},"langdurig_beperkt":{"2024JJ00":34.1},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.8,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.1,"2008JJ00":6.1,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.0,"2012JJ00":8.5,"2013JJ00":8.6,"2014JJ00":8.6,"2015JJ00":8.6,"2016JJ00":8.7,"2017JJ00":null,"2018JJ00":8.7,"2019JJ00":8.5,"2020JJ00":8.5,"2021JJ00":8.6,"2022JJ00":9.1,"2023JJ00":9.1,"2024JJ00":9.0,"2025JJ00":9.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":1.5,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.2,"2020JJ00":1.2,"2021JJ00":1.2,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.5,"2008JJ00":8.5,"2009JJ00":8.5,"2010JJ00":8.6,"2011JJ00":8.6,"2012JJ00":8.6,"2013JJ00":8.6,"2014JJ00":8.7,"2015JJ00":8.7,"2016JJ00":8.8,"2017JJ00":8.8,"2018JJ00":8.8,"2019JJ00":8.6,"2020JJ00":8.6,"2021JJ00":8.6,"2022JJ00":9.1,"2023JJ00":9.1,"2024JJ00":9.1,"2025JJ00":9.1},"iv3_volksgezondheid":{"2017JJ00":31.0,"2018JJ00":34.0,"2019JJ00":37.0,"2020JJ00":46.0,"2021JJ00":59.0,"2022JJ00":52.0,"2023JJ00":54.0,"2024JJ00":60.0,"2025JJ00":68.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[65.0,74.6]},"aandoening":{"2024JJ00":[32.9,42.8]},"angst_depressie":{"2024JJ00":[5.1,12.2]},"stress":{"2024JJ00":[13.9,23.1]},"overgewicht":{"2024JJ00":[47.3,57.8]},"obesitas":{"2024JJ00":[13.8,21.7]},"roken":{"2024JJ00":[12.0,20.8]},"overmatig_drinken":{"2024JJ00":[2.7,7.3]},"beweegrichtlijn":{"2024JJ00":[39.4,49.9]},"sporter":{"2024JJ00":[52.6,62.9]},"langdurig_beperkt":{"2024JJ00":[29.2,39.1]}},"trend":{"goed_ervaren":{"2012JJ00":77.8,"2016JJ00":77.5,"2020JJ00":77.3,"2022JJ00":71.1,"2024JJ00":73.7},"aandoening":{"2012JJ00":null,"2016JJ00":33.3,"2020JJ00":33.6,"2022JJ00":33.2,"2024JJ00":35.1},"angst_depressie":{"2012JJ00":4.8,"2016JJ00":5.6,"2020JJ00":5.6,"2022JJ00":7.8,"2024JJ00":7.8},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.2,"2022JJ00":17.5,"2024JJ00":17.4},"overgewicht":{"2012JJ00":51.7,"2016JJ00":51.6,"2020JJ00":53.1,"2022JJ00":53.1,"2024JJ00":53.7},"obesitas":{"2012JJ00":16.0,"2016JJ00":14.8,"2020JJ00":16.1,"2022JJ00":16.7,"2024JJ00":16.8},"roken":{"2012JJ00":22.6,"2016JJ00":19.4,"2020JJ00":16.1,"2022JJ00":14.9,"2024JJ00":14.9},"overmatig_drinken":{"2012JJ00":8.0,"2016JJ00":7.0,"2020JJ00":6.1,"2022JJ00":6.5,"2024JJ00":5.0},"beweegrichtlijn":{"2012JJ00":49.1,"2016JJ00":50.6,"2020JJ00":50.2,"2022JJ00":46.2,"2024JJ00":46.4},"sporter":{"2012JJ00":55.1,"2016JJ00":53.5,"2020JJ00":52.1,"2022JJ00":54.1,"2024JJ00":56.8},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.3,"2022JJ00":30.6,"2024JJ00":30.8}}},
+ "GM0899": {"naam":"Brunssum","soort":"gemeente","provincie":"Limburg","slug":"brunssum","reeks":{"goed_ervaren":{"2024JJ00":62.6},"aandoening":{"2024JJ00":43.6},"angst_depressie":{"2024JJ00":9.9},"stress":{"2024JJ00":18.1},"overgewicht":{"2024JJ00":60.9},"obesitas":{"2024JJ00":21.8},"roken":{"2024JJ00":16.5},"overmatig_drinken":{"2024JJ00":4.2},"beweegrichtlijn":{"2024JJ00":37.2},"sporter":{"2024JJ00":49.3},"langdurig_beperkt":{"2024JJ00":41.2},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":9.9,"2008JJ00":9.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.0,"2012JJ00":7.1,"2013JJ00":7.1,"2014JJ00":7.2,"2015JJ00":7.2,"2016JJ00":10.0,"2017JJ00":null,"2018JJ00":10.0,"2019JJ00":10.0,"2020JJ00":9.9,"2021JJ00":10.0,"2022JJ00":10.1,"2023JJ00":10.2,"2024JJ00":10.2,"2025JJ00":10.2},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":0.9,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.1,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":0.9,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.2,"2023JJ00":1.2,"2024JJ00":1.2,"2025JJ00":1.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":2.1,"2008JJ00":2.2,"2009JJ00":2.2,"2010JJ00":2.2,"2011JJ00":2.1,"2012JJ00":2.1,"2013JJ00":2.1,"2014JJ00":2.2,"2015JJ00":2.1,"2016JJ00":10.0,"2017JJ00":10.0,"2018JJ00":10.0,"2019JJ00":10.0,"2020JJ00":9.9,"2021JJ00":10.0,"2022JJ00":10.1,"2023JJ00":10.2,"2024JJ00":10.2,"2025JJ00":10.2},"iv3_volksgezondheid":{"2017JJ00":30.0,"2018JJ00":31.0,"2019JJ00":35.0,"2020JJ00":37.0,"2021JJ00":41.0,"2022JJ00":47.0,"2023JJ00":57.0,"2024JJ00":60.0,"2025JJ00":70.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[59.8,65.5]},"aandoening":{"2024JJ00":[40.7,46.5]},"angst_depressie":{"2024JJ00":[8.0,11.8]},"stress":{"2024JJ00":[15.7,20.6]},"overgewicht":{"2024JJ00":[57.9,63.9]},"obesitas":{"2024JJ00":[19.3,24.2]},"roken":{"2024JJ00":[14.2,18.8]},"overmatig_drinken":{"2024JJ00":[2.9,5.5]},"beweegrichtlijn":{"2024JJ00":[34.2,40.3]},"sporter":{"2024JJ00":[46.2,52.4]},"langdurig_beperkt":{"2024JJ00":[38.3,44.1]}},"trend":{"goed_ervaren":{"2012JJ00":66.4,"2016JJ00":65.4,"2020JJ00":69.3,"2022JJ00":59.9,"2024JJ00":63.2},"aandoening":{"2012JJ00":null,"2016JJ00":41.4,"2020JJ00":43.0,"2022JJ00":41.4,"2024JJ00":42.4},"angst_depressie":{"2012JJ00":8.4,"2016JJ00":9.9,"2020JJ00":9.2,"2022JJ00":12.3,"2024JJ00":10.4},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":19.5,"2022JJ00":21.0,"2024JJ00":19.0},"overgewicht":{"2012JJ00":57.6,"2016JJ00":57.3,"2020JJ00":59.6,"2022JJ00":61.4,"2024JJ00":60.9},"obesitas":{"2012JJ00":20.9,"2016JJ00":19.5,"2020JJ00":21.9,"2022JJ00":22.4,"2024JJ00":22.4},"roken":{"2012JJ00":27.3,"2016JJ00":24.2,"2020JJ00":21.9,"2022JJ00":20.3,"2024JJ00":18.8},"overmatig_drinken":{"2012JJ00":6.8,"2016JJ00":6.3,"2020JJ00":5.7,"2022JJ00":5.8,"2024JJ00":4.7},"beweegrichtlijn":{"2012JJ00":34.2,"2016JJ00":38.1,"2020JJ00":39.1,"2022JJ00":36.0,"2024JJ00":36.4},"sporter":{"2012JJ00":44.3,"2016JJ00":39.9,"2020JJ00":38.1,"2022JJ00":42.0,"2024JJ00":45.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":40.5,"2022JJ00":41.2,"2024JJ00":40.4}}},
+ "GM0225": {"naam":"Druten","soort":"gemeente","provincie":"Gelderland","slug":"druten","reeks":{"goed_ervaren":{"2024JJ00":75.3},"aandoening":{"2024JJ00":36.0},"angst_depressie":{"2024JJ00":7.1},"stress":{"2024JJ00":17.5},"overgewicht":{"2024JJ00":51.5},"obesitas":{"2024JJ00":16.2},"roken":{"2024JJ00":13.3},"overmatig_drinken":{"2024JJ00":4.7},"beweegrichtlijn":{"2024JJ00":40.7},"sporter":{"2024JJ00":54.0},"langdurig_beperkt":{"2024JJ00":30.8},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.2,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.2,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.3,"2025JJ00":1.3},"afstand_hap":{"2006JJ00":null,"2007JJ00":13.7,"2008JJ00":13.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":13.9,"2012JJ00":17.0,"2013JJ00":17.5,"2014JJ00":17.1,"2015JJ00":15.9,"2016JJ00":15.9,"2017JJ00":null,"2018JJ00":17.3,"2019JJ00":17.2,"2020JJ00":17.2,"2021JJ00":17.2,"2022JJ00":17.5,"2023JJ00":17.5,"2024JJ00":18.1,"2025JJ00":18.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.6,"2009JJ00":1.6,"2010JJ00":1.6,"2011JJ00":1.6,"2012JJ00":1.6,"2013JJ00":1.6,"2014JJ00":1.7,"2015JJ00":1.7,"2016JJ00":1.7,"2017JJ00":1.7,"2018JJ00":1.7,"2019JJ00":1.7,"2020JJ00":1.7,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":17.0,"2008JJ00":17.0,"2009JJ00":17.0,"2010JJ00":17.0,"2011JJ00":17.0,"2012JJ00":17.0,"2013JJ00":17.6,"2014JJ00":17.1,"2015JJ00":17.9,"2016JJ00":17.9,"2017JJ00":17.9,"2018JJ00":17.9,"2019JJ00":17.8,"2020JJ00":17.8,"2021JJ00":17.8,"2022JJ00":18.1,"2023JJ00":18.1,"2024JJ00":18.1,"2025JJ00":18.1},"iv3_volksgezondheid":{"2017JJ00":31.0,"2018JJ00":35.0,"2019JJ00":35.0,"2020JJ00":40.0,"2021JJ00":40.0,"2022JJ00":43.0,"2023JJ00":52.0,"2024JJ00":56.0,"2025JJ00":65.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[72.3,78.4]},"aandoening":{"2024JJ00":[32.7,39.4]},"angst_depressie":{"2024JJ00":[5.0,9.1]},"stress":{"2024JJ00":[14.5,20.5]},"overgewicht":{"2024JJ00":[47.7,55.2]},"obesitas":{"2024JJ00":[13.5,19.0]},"roken":{"2024JJ00":[10.6,16.0]},"overmatig_drinken":{"2024JJ00":[3.0,6.4]},"beweegrichtlijn":{"2024JJ00":[37.0,44.4]},"sporter":{"2024JJ00":[50.2,57.7]},"langdurig_beperkt":{"2024JJ00":[27.6,34.1]}},"trend":{"goed_ervaren":{"2012JJ00":76.1,"2016JJ00":77.0,"2020JJ00":77.5,"2022JJ00":69.6,"2024JJ00":73.7},"aandoening":{"2012JJ00":null,"2016JJ00":33.2,"2020JJ00":32.9,"2022JJ00":33.1,"2024JJ00":35.1},"angst_depressie":{"2012JJ00":5.1,"2016JJ00":5.9,"2020JJ00":5.9,"2022JJ00":8.2,"2024JJ00":8.2},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.9,"2022JJ00":17.6,"2024JJ00":17.3},"overgewicht":{"2012JJ00":53.2,"2016JJ00":52.8,"2020JJ00":54.8,"2022JJ00":54.8,"2024JJ00":54.6},"obesitas":{"2012JJ00":17.2,"2016JJ00":15.5,"2020JJ00":17.1,"2022JJ00":17.1,"2024JJ00":17.7},"roken":{"2012JJ00":22.9,"2016JJ00":19.9,"2020JJ00":16.8,"2022JJ00":16.2,"2024JJ00":16.3},"overmatig_drinken":{"2012JJ00":8.2,"2016JJ00":6.4,"2020JJ00":5.8,"2022JJ00":6.7,"2024JJ00":5.4},"beweegrichtlijn":{"2012JJ00":48.0,"2016JJ00":48.8,"2020JJ00":46.6,"2022JJ00":44.2,"2024JJ00":43.2},"sporter":{"2012JJ00":50.2,"2016JJ00":48.7,"2020JJ00":47.8,"2022JJ00":50.0,"2024JJ00":52.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.6,"2022JJ00":31.4,"2024JJ00":31.0}}},
+ "GM1711": {"naam":"Echt-Susteren","soort":"gemeente","provincie":"Limburg","slug":"echt-susteren","reeks":{"goed_ervaren":{"2024JJ00":72.8},"aandoening":{"2024JJ00":34.2},"angst_depressie":{"2024JJ00":7.0},"stress":{"2024JJ00":16.0},"overgewicht":{"2024JJ00":55.0},"obesitas":{"2024JJ00":17.6},"roken":{"2024JJ00":12.1},"overmatig_drinken":{"2024JJ00":3.8},"beweegrichtlijn":{"2024JJ00":44.3},"sporter":{"2024JJ00":49.9},"langdurig_beperkt":{"2024JJ00":32.5},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.1,"2008JJ00":1.1,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.2,"2021JJ00":1.2,"2022JJ00":1.6,"2023JJ00":1.6,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.8,"2008JJ00":10.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":12.8,"2012JJ00":12.9,"2013JJ00":12.7,"2014JJ00":12.7,"2015JJ00":12.7,"2016JJ00":12.7,"2017JJ00":null,"2018JJ00":12.7,"2019JJ00":12.7,"2020JJ00":12.8,"2021JJ00":12.8,"2022JJ00":12.8,"2023JJ00":12.8,"2024JJ00":12.8,"2025JJ00":12.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":1.9,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.5,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.4,"2020JJ00":1.6,"2021JJ00":2.1,"2022JJ00":2.1,"2023JJ00":2.1,"2024JJ00":2.1,"2025JJ00":2.1},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":10.8,"2008JJ00":10.8,"2009JJ00":10.7,"2010JJ00":12.8,"2011JJ00":12.6,"2012JJ00":12.6,"2013JJ00":12.6,"2014JJ00":12.6,"2015JJ00":12.6,"2016JJ00":12.6,"2017JJ00":12.6,"2018JJ00":12.6,"2019JJ00":12.6,"2020JJ00":12.6,"2021JJ00":12.6,"2022JJ00":12.7,"2023JJ00":12.7,"2024JJ00":12.8,"2025JJ00":12.7},"iv3_volksgezondheid":{"2017JJ00":31.0,"2018JJ00":33.0,"2019JJ00":35.0,"2020JJ00":36.0,"2021JJ00":40.0,"2022JJ00":43.0,"2023JJ00":52.0,"2024JJ00":56.0,"2025JJ00":61.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[69.9,75.8]},"aandoening":{"2024JJ00":[31.0,37.3]},"angst_depressie":{"2024JJ00":[5.0,9.1]},"stress":{"2024JJ00":[13.2,18.8]},"overgewicht":{"2024JJ00":[51.4,58.7]},"obesitas":{"2024JJ00":[14.9,20.2]},"roken":{"2024JJ00":[9.4,14.8]},"overmatig_drinken":{"2024JJ00":[2.4,5.2]},"beweegrichtlijn":{"2024JJ00":[40.6,48.0]},"sporter":{"2024JJ00":[46.2,53.5]},"langdurig_beperkt":{"2024JJ00":[29.4,35.7]}},"trend":{"goed_ervaren":{"2012JJ00":72.2,"2016JJ00":71.5,"2020JJ00":74.1,"2022JJ00":64.8,"2024JJ00":69.9},"aandoening":{"2012JJ00":null,"2016JJ00":36.6,"2020JJ00":37.6,"2022JJ00":36.8,"2024JJ00":37.3},"angst_depressie":{"2012JJ00":5.6,"2016JJ00":6.7,"2020JJ00":6.3,"2022JJ00":8.7,"2024JJ00":7.7},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.8,"2022JJ00":17.7,"2024JJ00":16.8},"overgewicht":{"2012JJ00":53.4,"2016JJ00":52.6,"2020JJ00":55.0,"2022JJ00":55.2,"2024JJ00":55.8},"obesitas":{"2012JJ00":16.8,"2016JJ00":15.4,"2020JJ00":17.7,"2022JJ00":18.1,"2024JJ00":18.4},"roken":{"2012JJ00":21.2,"2016JJ00":19.0,"2020JJ00":17.2,"2022JJ00":16.1,"2024JJ00":14.8},"overmatig_drinken":{"2012JJ00":7.3,"2016JJ00":6.8,"2020JJ00":6.0,"2022JJ00":6.6,"2024JJ00":4.7},"beweegrichtlijn":{"2012JJ00":41.6,"2016JJ00":47.2,"2020JJ00":47.7,"2022JJ00":41.0,"2024JJ00":43.4},"sporter":{"2012JJ00":47.5,"2016JJ00":44.4,"2020JJ00":44.0,"2022JJ00":46.4,"2024JJ00":49.4},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.4,"2022JJ00":36.2,"2024JJ00":34.0}}},
+ "GM1903": {"naam":"Eijsden-Margraten","soort":"gemeente","provincie":"Limburg","slug":"eijsden-margraten","reeks":{"goed_ervaren":{"2024JJ00":73.8},"aandoening":{"2024JJ00":36.8},"angst_depressie":{"2024JJ00":6.0},"stress":{"2024JJ00":15.2},"overgewicht":{"2024JJ00":54.6},"obesitas":{"2024JJ00":14.0},"roken":{"2024JJ00":12.2},"overmatig_drinken":{"2024JJ00":6.1},"beweegrichtlijn":{"2024JJ00":45.2},"sporter":{"2024JJ00":55.2},"langdurig_beperkt":{"2024JJ00":31.8},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":1.1,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.1,"2015JJ00":1.1,"2016JJ00":1.1,"2017JJ00":1.1,"2018JJ00":1.1,"2019JJ00":1.1,"2020JJ00":1.0,"2021JJ00":1.1,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":7.0,"2013JJ00":6.9,"2014JJ00":6.9,"2015JJ00":6.9,"2016JJ00":6.9,"2017JJ00":null,"2018JJ00":6.9,"2019JJ00":6.9,"2020JJ00":6.9,"2021JJ00":6.9,"2022JJ00":6.9,"2023JJ00":7.0,"2024JJ00":7.0,"2025JJ00":6.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.2,"2017JJ00":1.2,"2018JJ00":1.2,"2019JJ00":1.2,"2020JJ00":1.2,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.9,"2024JJ00":1.9,"2025JJ00":1.9},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":7.0,"2013JJ00":6.9,"2014JJ00":6.9,"2015JJ00":6.9,"2016JJ00":6.9,"2017JJ00":6.9,"2018JJ00":6.9,"2019JJ00":6.9,"2020JJ00":6.9,"2021JJ00":6.9,"2022JJ00":6.9,"2023JJ00":7.0,"2024JJ00":7.0,"2025JJ00":6.9},"iv3_volksgezondheid":{"2017JJ00":36.0,"2018JJ00":35.0,"2019JJ00":43.0,"2020JJ00":52.0,"2021JJ00":55.0,"2022JJ00":54.0,"2023JJ00":66.0,"2024JJ00":75.0,"2025JJ00":85.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[71.4,76.3]},"aandoening":{"2024JJ00":[34.2,39.5]},"angst_depressie":{"2024JJ00":[4.5,7.6]},"stress":{"2024JJ00":[13.0,17.5]},"overgewicht":{"2024JJ00":[51.7,57.5]},"obesitas":{"2024JJ00":[12.0,15.9]},"roken":{"2024JJ00":[10.2,14.3]},"overmatig_drinken":{"2024JJ00":[4.6,7.5]},"beweegrichtlijn":{"2024JJ00":[42.2,48.1]},"sporter":{"2024JJ00":[52.3,58.0]},"langdurig_beperkt":{"2024JJ00":[29.2,34.4]}},"trend":{"goed_ervaren":{"2012JJ00":76.9,"2016JJ00":75.6,"2020JJ00":78.3,"2022JJ00":71.4,"2024JJ00":73.2},"aandoening":{"2012JJ00":null,"2016JJ00":33.1,"2020JJ00":33.0,"2022JJ00":33.1,"2024JJ00":36.0},"angst_depressie":{"2012JJ00":3.6,"2016JJ00":4.4,"2020JJ00":5.5,"2022JJ00":6.6,"2024JJ00":5.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.0,"2022JJ00":16.4,"2024JJ00":15.8},"overgewicht":{"2012JJ00":50.8,"2016JJ00":49.9,"2020JJ00":51.7,"2022JJ00":52.0,"2024JJ00":53.2},"obesitas":{"2012JJ00":14.8,"2016JJ00":13.1,"2020JJ00":14.9,"2022JJ00":14.9,"2024JJ00":14.5},"roken":{"2012JJ00":18.8,"2016JJ00":16.9,"2020JJ00":14.5,"2022JJ00":13.2,"2024JJ00":12.2},"overmatig_drinken":{"2012JJ00":8.6,"2016JJ00":7.8,"2020JJ00":6.8,"2022JJ00":7.9,"2024JJ00":5.8},"beweegrichtlijn":{"2012JJ00":42.0,"2016JJ00":45.0,"2020JJ00":48.1,"2022JJ00":42.6,"2024JJ00":44.8},"sporter":{"2012JJ00":50.7,"2016JJ00":47.2,"2020JJ00":47.2,"2022JJ00":51.7,"2024JJ00":53.8},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.4,"2022JJ00":30.8,"2024JJ00":31.5}}},
+ "GM0907": {"naam":"Gennep","soort":"gemeente","provincie":"Limburg","slug":"gennep","reeks":{"goed_ervaren":{"2024JJ00":72.0},"aandoening":{"2024JJ00":35.1},"angst_depressie":{"2024JJ00":6.5},"stress":{"2024JJ00":15.9},"overgewicht":{"2024JJ00":50.9},"obesitas":{"2024JJ00":17.2},"roken":{"2024JJ00":15.1},"overmatig_drinken":{"2024JJ00":6.4},"beweegrichtlijn":{"2024JJ00":49.5},"sporter":{"2024JJ00":56.3},"langdurig_beperkt":{"2024JJ00":29.4},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.3,"2011JJ00":1.4,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.4},"afstand_hap":{"2006JJ00":null,"2007JJ00":9.7,"2008JJ00":9.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.6,"2012JJ00":7.6,"2013JJ00":7.6,"2014JJ00":7.7,"2015JJ00":7.9,"2016JJ00":7.9,"2017JJ00":null,"2018JJ00":7.9,"2019JJ00":7.8,"2020JJ00":7.8,"2021JJ00":7.8,"2022JJ00":8.0,"2023JJ00":8.0,"2024JJ00":8.0,"2025JJ00":8.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.1,"2009JJ00":2.1,"2010JJ00":2.1,"2011JJ00":2.1,"2012JJ00":2.3,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":2.2,"2016JJ00":2.3,"2017JJ00":2.3,"2018JJ00":2.3,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.1,"2022JJ00":2.2,"2023JJ00":2.2,"2024JJ00":2.2,"2025JJ00":2.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.7,"2008JJ00":9.7,"2009JJ00":9.7,"2010JJ00":9.7,"2011JJ00":7.4,"2012JJ00":7.4,"2013JJ00":7.4,"2014JJ00":7.4,"2015JJ00":7.9,"2016JJ00":7.9,"2017JJ00":7.9,"2018JJ00":7.9,"2019JJ00":7.8,"2020JJ00":7.8,"2021JJ00":7.8,"2022JJ00":8.0,"2023JJ00":8.0,"2024JJ00":8.0,"2025JJ00":8.0},"iv3_volksgezondheid":{"2017JJ00":40.0,"2018JJ00":38.0,"2019JJ00":40.0,"2020JJ00":39.0,"2021JJ00":54.0,"2022JJ00":51.0,"2023JJ00":65.0,"2024JJ00":64.0,"2025JJ00":67.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[68.4,75.6]},"aandoening":{"2024JJ00":[31.4,38.8]},"angst_depressie":{"2024JJ00":[4.1,9.0]},"stress":{"2024JJ00":[12.5,19.2]},"overgewicht":{"2024JJ00":[46.8,55.0]},"obesitas":{"2024JJ00":[14.1,20.2]},"roken":{"2024JJ00":[11.7,18.4]},"overmatig_drinken":{"2024JJ00":[4.1,8.6]},"beweegrichtlijn":{"2024JJ00":[45.4,53.7]},"sporter":{"2024JJ00":[52.3,60.4]},"langdurig_beperkt":{"2024JJ00":[25.8,32.9]}},"trend":{"goed_ervaren":{"2012JJ00":75.9,"2016JJ00":75.8,"2020JJ00":77.0,"2022JJ00":68.8,"2024JJ00":71.9},"aandoening":{"2012JJ00":null,"2016JJ00":34.0,"2020JJ00":34.0,"2022JJ00":34.2,"2024JJ00":36.4},"angst_depressie":{"2012JJ00":4.8,"2016JJ00":5.5,"2020JJ00":6.0,"2022JJ00":8.3,"2024JJ00":7.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.6,"2022JJ00":17.6,"2024JJ00":16.7},"overgewicht":{"2012JJ00":52.4,"2016JJ00":50.9,"2020JJ00":53.7,"2022JJ00":54.0,"2024JJ00":54.3},"obesitas":{"2012JJ00":16.6,"2016JJ00":14.0,"2020JJ00":16.1,"2022JJ00":17.1,"2024JJ00":17.2},"roken":{"2012JJ00":21.4,"2016JJ00":18.8,"2020JJ00":15.9,"2022JJ00":16.2,"2024JJ00":15.6},"overmatig_drinken":{"2012JJ00":8.5,"2016JJ00":6.9,"2020JJ00":6.5,"2022JJ00":7.1,"2024JJ00":5.8},"beweegrichtlijn":{"2012JJ00":48.5,"2016JJ00":53.5,"2020JJ00":52.2,"2022JJ00":45.8,"2024JJ00":47.7},"sporter":{"2012JJ00":51.9,"2016JJ00":51.3,"2020JJ00":49.3,"2022JJ00":51.0,"2024JJ00":53.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.8,"2022JJ00":32.4,"2024JJ00":31.7}}},
+ "GM1729": {"naam":"Gulpen-Wittem","soort":"gemeente","provincie":"Limburg","slug":"gulpen-wittem","reeks":{"goed_ervaren":{"2024JJ00":72.1},"aandoening":{"2024JJ00":37.8},"angst_depressie":{"2024JJ00":5.1},"stress":{"2024JJ00":16.1},"overgewicht":{"2024JJ00":51.2},"obesitas":{"2024JJ00":14.3},"roken":{"2024JJ00":10.8},"overmatig_drinken":{"2024JJ00":7.1},"beweegrichtlijn":{"2024JJ00":39.8},"sporter":{"2024JJ00":49.7},"langdurig_beperkt":{"2024JJ00":35.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.8,"2008JJ00":1.8,"2009JJ00":1.7,"2010JJ00":1.8,"2011JJ00":1.7,"2012JJ00":1.7,"2013JJ00":1.8,"2014JJ00":1.8,"2015JJ00":1.8,"2016JJ00":1.8,"2017JJ00":1.8,"2018JJ00":1.8,"2019JJ00":1.8,"2020JJ00":1.8,"2021JJ00":1.8,"2022JJ00":1.8,"2023JJ00":1.8,"2024JJ00":1.8,"2025JJ00":1.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":9.9,"2008JJ00":9.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":9.9,"2012JJ00":11.8,"2013JJ00":11.8,"2014JJ00":11.8,"2015JJ00":11.8,"2016JJ00":10.0,"2017JJ00":null,"2018JJ00":10.0,"2019JJ00":10.1,"2020JJ00":10.0,"2021JJ00":10.0,"2022JJ00":10.1,"2023JJ00":10.1,"2024JJ00":10.1,"2025JJ00":10.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.2,"2009JJ00":2.1,"2010JJ00":2.2,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":2.2,"2016JJ00":2.2,"2017JJ00":2.2,"2018JJ00":2.2,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.3,"2022JJ00":2.3,"2023JJ00":2.3,"2024JJ00":2.3,"2025JJ00":2.3},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.9,"2008JJ00":9.9,"2009JJ00":9.9,"2010JJ00":9.9,"2011JJ00":9.9,"2012JJ00":9.9,"2013JJ00":9.9,"2014JJ00":10.0,"2015JJ00":10.0,"2016JJ00":10.0,"2017JJ00":10.0,"2018JJ00":10.0,"2019JJ00":10.1,"2020JJ00":10.0,"2021JJ00":10.0,"2022JJ00":10.1,"2023JJ00":10.1,"2024JJ00":10.1,"2025JJ00":10.1},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":37.0,"2019JJ00":42.0,"2020JJ00":44.0,"2021JJ00":46.0,"2022JJ00":51.0,"2023JJ00":10.0,"2024JJ00":10.0,"2025JJ00":9.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[68.4,75.8]},"aandoening":{"2024JJ00":[33.9,41.6]},"angst_depressie":{"2024JJ00":[3.2,7.0]},"stress":{"2024JJ00":[12.8,19.4]},"overgewicht":{"2024JJ00":[47.0,55.4]},"obesitas":{"2024JJ00":[11.5,17.1]},"roken":{"2024JJ00":[7.9,13.6]},"overmatig_drinken":{"2024JJ00":[4.8,9.5]},"beweegrichtlijn":{"2024JJ00":[35.6,44.0]},"sporter":{"2024JJ00":[45.4,53.9]},"langdurig_beperkt":{"2024JJ00":[31.1,38.8]}},"trend":{"goed_ervaren":{"2012JJ00":73.8,"2016JJ00":72.5,"2020JJ00":75.1,"2022JJ00":67.2,"2024JJ00":70.0},"aandoening":{"2012JJ00":null,"2016JJ00":36.3,"2020JJ00":36.1,"2022JJ00":36.5,"2024JJ00":38.4},"angst_depressie":{"2012JJ00":4.6,"2016JJ00":5.6,"2020JJ00":6.2,"2022JJ00":7.9,"2024JJ00":6.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.7,"2022JJ00":16.8,"2024JJ00":15.7},"overgewicht":{"2012JJ00":52.6,"2016JJ00":53.3,"2020JJ00":53.9,"2022JJ00":53.7,"2024JJ00":53.5},"obesitas":{"2012JJ00":16.3,"2016JJ00":15.7,"2020JJ00":16.2,"2022JJ00":16.3,"2024JJ00":16.5},"roken":{"2012JJ00":19.9,"2016JJ00":18.0,"2020JJ00":16.0,"2022JJ00":14.8,"2024JJ00":13.2},"overmatig_drinken":{"2012JJ00":7.7,"2016JJ00":8.0,"2020JJ00":6.6,"2022JJ00":7.5,"2024JJ00":5.6},"beweegrichtlijn":{"2012JJ00":36.2,"2016JJ00":38.2,"2020JJ00":42.6,"2022JJ00":37.6,"2024JJ00":39.5},"sporter":{"2012JJ00":45.9,"2016JJ00":41.9,"2020JJ00":43.5,"2022JJ00":45.6,"2024JJ00":48.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.7,"2022JJ00":35.2,"2024JJ00":35.3}}},
+ "GM0917": {"naam":"Heerlen","soort":"gemeente","provincie":"Limburg","slug":"heerlen","reeks":{"goed_ervaren":{"2024JJ00":61.6},"aandoening":{"2024JJ00":43.1},"angst_depressie":{"2024JJ00":12.7},"stress":{"2024JJ00":21.1},"overgewicht":{"2024JJ00":58.0},"obesitas":{"2024JJ00":20.0},"roken":{"2024JJ00":20.4},"overmatig_drinken":{"2024JJ00":4.4},"beweegrichtlijn":{"2024JJ00":36.4},"sporter":{"2024JJ00":46.3},"langdurig_beperkt":{"2024JJ00":39.6},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.6,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":5.3,"2008JJ00":5.2,"2009JJ00":null,"2010JJ00":null,"2011JJ00":5.2,"2012JJ00":3.5,"2013JJ00":3.5,"2014JJ00":3.5,"2015JJ00":3.5,"2016JJ00":5.2,"2017JJ00":null,"2018JJ00":5.2,"2019JJ00":5.2,"2020JJ00":5.2,"2021JJ00":5.2,"2022JJ00":5.3,"2023JJ00":5.4,"2024JJ00":5.4,"2025JJ00":5.4},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":4.2,"2008JJ00":4.2,"2009JJ00":4.2,"2010JJ00":4.2,"2011JJ00":4.2,"2012JJ00":4.2,"2013JJ00":4.2,"2014JJ00":4.2,"2015JJ00":4.2,"2016JJ00":5.2,"2017JJ00":5.2,"2018JJ00":5.2,"2019JJ00":5.2,"2020JJ00":5.2,"2021JJ00":5.2,"2022JJ00":5.3,"2023JJ00":5.4,"2024JJ00":5.4,"2025JJ00":5.4},"iv3_volksgezondheid":{"2017JJ00":63.0,"2018JJ00":60.0,"2019JJ00":67.0,"2020JJ00":71.0,"2021JJ00":57.0,"2022JJ00":65.0,"2023JJ00":0.0,"2024JJ00":0.0,"2025JJ00":0.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[59.4,63.8]},"aandoening":{"2024JJ00":[40.9,45.3]},"angst_depressie":{"2024JJ00":[11.0,14.3]},"stress":{"2024JJ00":[19.1,23.1]},"overgewicht":{"2024JJ00":[55.7,60.4]},"obesitas":{"2024JJ00":[18.2,21.8]},"roken":{"2024JJ00":[18.4,22.3]},"overmatig_drinken":{"2024JJ00":[3.5,5.2]},"beweegrichtlijn":{"2024JJ00":[34.1,38.7]},"sporter":{"2024JJ00":[43.9,48.6]},"langdurig_beperkt":{"2024JJ00":[37.4,41.8]}},"trend":{"goed_ervaren":{"2012JJ00":65.8,"2016JJ00":64.0,"2020JJ00":67.5,"2022JJ00":58.1,"2024JJ00":61.6},"aandoening":{"2012JJ00":null,"2016JJ00":42.8,"2020JJ00":43.0,"2022JJ00":42.5,"2024JJ00":43.6},"angst_depressie":{"2012JJ00":9.6,"2016JJ00":11.3,"2020JJ00":11.1,"2022JJ00":15.0,"2024JJ00":12.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":21.6,"2022JJ00":23.6,"2024JJ00":21.6},"overgewicht":{"2012JJ00":56.2,"2016JJ00":55.3,"2020JJ00":58.3,"2022JJ00":59.5,"2024JJ00":59.2},"obesitas":{"2012JJ00":20.8,"2016JJ00":18.7,"2020JJ00":21.3,"2022JJ00":22.9,"2024JJ00":21.6},"roken":{"2012JJ00":29.1,"2016JJ00":26.8,"2020JJ00":24.5,"2022JJ00":22.5,"2024JJ00":21.6},"overmatig_drinken":{"2012JJ00":7.3,"2016JJ00":6.8,"2020JJ00":5.7,"2022JJ00":5.8,"2024JJ00":4.5},"beweegrichtlijn":{"2012JJ00":35.0,"2016JJ00":38.9,"2020JJ00":39.8,"2022JJ00":37.0,"2024JJ00":36.4},"sporter":{"2012JJ00":43.0,"2016JJ00":39.0,"2020JJ00":36.4,"2022JJ00":41.5,"2024JJ00":45.4},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":41.8,"2022JJ00":41.6,"2024JJ00":40.3}}},
+ "GM0252": {"naam":"Heumen","soort":"gemeente","provincie":"Gelderland","slug":"heumen","reeks":{"goed_ervaren":{"2024JJ00":78.5},"aandoening":{"2024JJ00":33.7},"angst_depressie":{"2024JJ00":6.5},"stress":{"2024JJ00":16.0},"overgewicht":{"2024JJ00":48.7},"obesitas":{"2024JJ00":12.6},"roken":{"2024JJ00":11.9},"overmatig_drinken":{"2024JJ00":5.9},"beweegrichtlijn":{"2024JJ00":49.5},"sporter":{"2024JJ00":60.3},"langdurig_beperkt":{"2024JJ00":28.8},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.2,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.3,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.7,"2008JJ00":6.4,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.4,"2012JJ00":6.9,"2013JJ00":6.9,"2014JJ00":6.9,"2015JJ00":6.9,"2016JJ00":6.9,"2017JJ00":null,"2018JJ00":6.9,"2019JJ00":6.6,"2020JJ00":6.6,"2021JJ00":6.6,"2022JJ00":6.7,"2023JJ00":6.6,"2024JJ00":6.8,"2025JJ00":6.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.1,"2009JJ00":2.1,"2010JJ00":2.1,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.1,"2014JJ00":2.1,"2015JJ00":2.1,"2016JJ00":2.2,"2017JJ00":2.1,"2018JJ00":2.1,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.2,"2023JJ00":2.2,"2024JJ00":2.2,"2025JJ00":2.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.3,"2008JJ00":6.2,"2009JJ00":6.2,"2010JJ00":6.3,"2011JJ00":6.3,"2012JJ00":6.4,"2013JJ00":6.4,"2014JJ00":6.4,"2015JJ00":6.4,"2016JJ00":6.4,"2017JJ00":6.4,"2018JJ00":6.5,"2019JJ00":6.3,"2020JJ00":6.3,"2021JJ00":6.4,"2022JJ00":6.5,"2023JJ00":6.6,"2024JJ00":6.4,"2025JJ00":6.4},"iv3_volksgezondheid":{"2017JJ00":31.0,"2018JJ00":37.0,"2019JJ00":38.0,"2020JJ00":40.0,"2021JJ00":41.0,"2022JJ00":40.0,"2023JJ00":44.0,"2024JJ00":48.0,"2025JJ00":53.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[75.4,81.6]},"aandoening":{"2024JJ00":[30.1,37.3]},"angst_depressie":{"2024JJ00":[4.3,8.6]},"stress":{"2024JJ00":[12.8,19.1]},"overgewicht":{"2024JJ00":[44.7,52.8]},"obesitas":{"2024JJ00":[9.9,15.2]},"roken":{"2024JJ00":[9.1,14.7]},"overmatig_drinken":{"2024JJ00":[3.8,7.9]},"beweegrichtlijn":{"2024JJ00":[45.5,53.6]},"sporter":{"2024JJ00":[56.3,64.3]},"langdurig_beperkt":{"2024JJ00":[25.3,32.3]}},"trend":{"goed_ervaren":{"2012JJ00":78.4,"2016JJ00":77.6,"2020JJ00":79.4,"2022JJ00":72.5,"2024JJ00":75.2},"aandoening":{"2012JJ00":null,"2016JJ00":33.1,"2020JJ00":33.1,"2022JJ00":32.9,"2024JJ00":35.1},"angst_depressie":{"2012JJ00":3.8,"2016JJ00":4.6,"2020JJ00":5.1,"2022JJ00":6.9,"2024JJ00":6.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.1,"2022JJ00":16.7,"2024JJ00":16.4},"overgewicht":{"2012JJ00":49.5,"2016JJ00":47.1,"2020JJ00":49.1,"2022JJ00":49.6,"2024JJ00":50.2},"obesitas":{"2012JJ00":13.9,"2016JJ00":11.8,"2020JJ00":13.4,"2022JJ00":14.1,"2024JJ00":14.2},"roken":{"2012JJ00":18.0,"2016JJ00":15.9,"2020JJ00":13.4,"2022JJ00":12.7,"2024JJ00":12.5},"overmatig_drinken":{"2012JJ00":8.5,"2016JJ00":6.9,"2020JJ00":6.5,"2022JJ00":7.0,"2024JJ00":5.5},"beweegrichtlijn":{"2012JJ00":51.2,"2016JJ00":54.0,"2020JJ00":52.7,"2022JJ00":49.0,"2024JJ00":50.1},"sporter":{"2012JJ00":59.4,"2016JJ00":57.6,"2020JJ00":56.2,"2022JJ00":57.0,"2024JJ00":60.2},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.7,"2022JJ00":30.2,"2024JJ00":30.4}}},
+ "GM1507": {"naam":"Horst aan de Maas","soort":"gemeente","provincie":"Limburg","slug":"horst-aan-de-maas","reeks":{"goed_ervaren":{"2024JJ00":74.9},"aandoening":{"2024JJ00":32.9},"angst_depressie":{"2024JJ00":3.1},"stress":{"2024JJ00":12.9},"overgewicht":{"2024JJ00":52.8},"obesitas":{"2024JJ00":13.7},"roken":{"2024JJ00":13.1},"overmatig_drinken":{"2024JJ00":4.8},"beweegrichtlijn":{"2024JJ00":50.5},"sporter":{"2024JJ00":59.6},"langdurig_beperkt":{"2024JJ00":28.4},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.5,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.6,"2025JJ00":1.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.3,"2008JJ00":10.3,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.7,"2012JJ00":10.8,"2013JJ00":10.7,"2014JJ00":10.7,"2015JJ00":10.8,"2016JJ00":10.8,"2017JJ00":null,"2018JJ00":10.7,"2019JJ00":10.7,"2020JJ00":10.8,"2021JJ00":10.8,"2022JJ00":14.7,"2023JJ00":14.7,"2024JJ00":10.8,"2025JJ00":14.7},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.8,"2009JJ00":1.8,"2010JJ00":1.7,"2011JJ00":1.8,"2012JJ00":2.0,"2013JJ00":2.6,"2014JJ00":2.0,"2015JJ00":2.2,"2016JJ00":2.2,"2017JJ00":2.2,"2018JJ00":2.0,"2019JJ00":3.5,"2020JJ00":3.6,"2021JJ00":3.6,"2022JJ00":3.6,"2023JJ00":3.6,"2024JJ00":4.0,"2025JJ00":4.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":12.0,"2008JJ00":12.0,"2009JJ00":12.0,"2010JJ00":12.2,"2011JJ00":12.2,"2012JJ00":12.2,"2013JJ00":12.1,"2014JJ00":12.2,"2015JJ00":12.3,"2016JJ00":12.3,"2017JJ00":12.3,"2018JJ00":12.4,"2019JJ00":12.2,"2020JJ00":12.2,"2021JJ00":12.2,"2022JJ00":12.4,"2023JJ00":12.4,"2024JJ00":12.4,"2025JJ00":12.4},"iv3_volksgezondheid":{"2017JJ00":37.0,"2018JJ00":36.0,"2019JJ00":40.0,"2020JJ00":39.0,"2021JJ00":41.0,"2022JJ00":46.0,"2023JJ00":54.0,"2024JJ00":59.0,"2025JJ00":66.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[71.9,77.8]},"aandoening":{"2024JJ00":[29.7,36.1]},"angst_depressie":{"2024JJ00":[2.0,4.1]},"stress":{"2024JJ00":[9.9,16.0]},"overgewicht":{"2024JJ00":[49.1,56.5]},"obesitas":{"2024JJ00":[11.3,16.1]},"roken":{"2024JJ00":[10.5,15.8]},"overmatig_drinken":{"2024JJ00":[3.3,6.4]},"beweegrichtlijn":{"2024JJ00":[46.7,54.3]},"sporter":{"2024JJ00":[56.1,63.2]},"langdurig_beperkt":{"2024JJ00":[25.2,31.6]}},"trend":{"goed_ervaren":{"2012JJ00":77.3,"2016JJ00":77.3,"2020JJ00":79.1,"2022JJ00":71.0,"2024JJ00":73.9},"aandoening":{"2012JJ00":null,"2016JJ00":31.3,"2020JJ00":31.8,"2022JJ00":32.0,"2024JJ00":33.9},"angst_depressie":{"2012JJ00":4.1,"2016JJ00":4.7,"2020JJ00":5.1,"2022JJ00":7.6,"2024JJ00":6.4},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.1,"2022JJ00":16.7,"2024JJ00":16.0},"overgewicht":{"2012JJ00":52.0,"2016JJ00":50.9,"2020JJ00":53.1,"2022JJ00":52.6,"2024JJ00":55.0},"obesitas":{"2012JJ00":15.3,"2016JJ00":13.1,"2020JJ00":15.3,"2022JJ00":15.8,"2024JJ00":16.8},"roken":{"2012JJ00":19.5,"2016JJ00":17.1,"2020JJ00":15.1,"2022JJ00":14.5,"2024JJ00":14.1},"overmatig_drinken":{"2012JJ00":8.8,"2016JJ00":6.9,"2020JJ00":6.7,"2022JJ00":7.2,"2024JJ00":5.6},"beweegrichtlijn":{"2012JJ00":48.1,"2016JJ00":54.3,"2020JJ00":54.0,"2022JJ00":44.6,"2024JJ00":47.9},"sporter":{"2012JJ00":53.8,"2016JJ00":51.6,"2020JJ00":51.8,"2022JJ00":52.1,"2024JJ00":55.2},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.9,"2022JJ00":30.9,"2024JJ00":29.7}}},
+ "GM0928": {"naam":"Kerkrade","soort":"gemeente","provincie":"Limburg","slug":"kerkrade","reeks":{"goed_ervaren":{"2024JJ00":62.8},"aandoening":{"2024JJ00":44.2},"angst_depressie":{"2024JJ00":11.2},"stress":{"2024JJ00":20.8},"overgewicht":{"2024JJ00":61.2},"obesitas":{"2024JJ00":21.7},"roken":{"2024JJ00":20.4},"overmatig_drinken":{"2024JJ00":3.3},"beweegrichtlijn":{"2024JJ00":36.5},"sporter":{"2024JJ00":46.3},"langdurig_beperkt":{"2024JJ00":40.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.1,"2008JJ00":7.1,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.1,"2012JJ00":8.0,"2013JJ00":8.0,"2014JJ00":8.1,"2015JJ00":8.2,"2016JJ00":7.2,"2017JJ00":null,"2018JJ00":7.3,"2019JJ00":7.2,"2020JJ00":7.2,"2021JJ00":7.3,"2022JJ00":7.3,"2023JJ00":7.4,"2024JJ00":7.4,"2025JJ00":7.4},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":1.0,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":2.3,"2008JJ00":2.3,"2009JJ00":2.3,"2010JJ00":2.3,"2011JJ00":2.3,"2012JJ00":2.3,"2013JJ00":2.3,"2014JJ00":2.3,"2015JJ00":2.3,"2016JJ00":7.2,"2017JJ00":7.2,"2018JJ00":7.3,"2019JJ00":7.2,"2020JJ00":7.2,"2021JJ00":7.3,"2022JJ00":7.3,"2023JJ00":7.4,"2024JJ00":7.4,"2025JJ00":7.4},"iv3_volksgezondheid":{"2017JJ00":42.0,"2018JJ00":47.0,"2019JJ00":52.0,"2020JJ00":53.0,"2021JJ00":57.0,"2022JJ00":65.0,"2023JJ00":61.0,"2024JJ00":70.0,"2025JJ00":75.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[60.0,65.6]},"aandoening":{"2024JJ00":[41.4,47.0]},"angst_depressie":{"2024JJ00":[9.2,13.2]},"stress":{"2024JJ00":[18.3,23.3]},"overgewicht":{"2024JJ00":[58.2,64.2]},"obesitas":{"2024JJ00":[19.2,24.2]},"roken":{"2024JJ00":[17.8,23.0]},"overmatig_drinken":{"2024JJ00":[2.3,4.4]},"beweegrichtlijn":{"2024JJ00":[33.5,39.4]},"sporter":{"2024JJ00":[43.2,49.3]},"langdurig_beperkt":{"2024JJ00":[37.2,42.9]}},"trend":{"goed_ervaren":{"2012JJ00":63.7,"2016JJ00":64.2,"2020JJ00":67.9,"2022JJ00":58.8,"2024JJ00":62.1},"aandoening":{"2012JJ00":null,"2016JJ00":43.7,"2020JJ00":41.8,"2022JJ00":43.0,"2024JJ00":44.2},"angst_depressie":{"2012JJ00":9.3,"2016JJ00":10.6,"2020JJ00":10.3,"2022JJ00":12.7,"2024JJ00":12.0},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":20.6,"2022JJ00":21.7,"2024JJ00":21.2},"overgewicht":{"2012JJ00":58.2,"2016JJ00":57.3,"2020JJ00":60.2,"2022JJ00":60.2,"2024JJ00":61.9},"obesitas":{"2012JJ00":21.6,"2016JJ00":19.3,"2020JJ00":22.7,"2022JJ00":22.5,"2024JJ00":22.5},"roken":{"2012JJ00":28.9,"2016JJ00":26.4,"2020JJ00":24.3,"2022JJ00":22.6,"2024JJ00":21.5},"overmatig_drinken":{"2012JJ00":6.5,"2016JJ00":6.1,"2020JJ00":5.2,"2022JJ00":4.9,"2024JJ00":4.2},"beweegrichtlijn":{"2012JJ00":34.2,"2016JJ00":36.3,"2020JJ00":37.1,"2022JJ00":35.3,"2024JJ00":36.1},"sporter":{"2012JJ00":41.2,"2016JJ00":35.5,"2020JJ00":34.7,"2022JJ00":40.3,"2024JJ00":44.0},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":41.8,"2022JJ00":41.6,"2024JJ00":40.9}}},
+ "GM0882": {"naam":"Landgraaf","soort":"gemeente","provincie":"Limburg","slug":"landgraaf","reeks":{"goed_ervaren":{"2024JJ00":68.0},"aandoening":{"2024JJ00":43.2},"angst_depressie":{"2024JJ00":8.6},"stress":{"2024JJ00":18.4},"overgewicht":{"2024JJ00":60.6},"obesitas":{"2024JJ00":20.3},"roken":{"2024JJ00":17.3},"overmatig_drinken":{"2024JJ00":4.9},"beweegrichtlijn":{"2024JJ00":33.9},"sporter":{"2024JJ00":48.4},"langdurig_beperkt":{"2024JJ00":37.5},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.2,"2008JJ00":7.2,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":5.5,"2013JJ00":5.5,"2014JJ00":5.6,"2015JJ00":5.6,"2016JJ00":7.2,"2017JJ00":null,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.1,"2021JJ00":7.1,"2022JJ00":7.2,"2023JJ00":7.3,"2024JJ00":7.3,"2025JJ00":7.3},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":1.4,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":5.8,"2008JJ00":5.8,"2009JJ00":5.8,"2010JJ00":5.8,"2011JJ00":5.8,"2012JJ00":5.8,"2013JJ00":5.8,"2014JJ00":5.8,"2015JJ00":5.9,"2016JJ00":7.2,"2017JJ00":7.2,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.1,"2021JJ00":7.1,"2022JJ00":7.2,"2023JJ00":7.3,"2024JJ00":7.3,"2025JJ00":7.3},"iv3_volksgezondheid":{"2017JJ00":29.0,"2018JJ00":35.0,"2019JJ00":36.0,"2020JJ00":38.0,"2021JJ00":40.0,"2022JJ00":45.0,"2023JJ00":53.0,"2024JJ00":66.0,"2025JJ00":70.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[65.4,70.6]},"aandoening":{"2024JJ00":[40.4,45.9]},"angst_depressie":{"2024JJ00":[6.8,10.4]},"stress":{"2024JJ00":[16.0,20.7]},"overgewicht":{"2024JJ00":[57.7,63.5]},"obesitas":{"2024JJ00":[18.0,22.6]},"roken":{"2024JJ00":[15.0,19.6]},"overmatig_drinken":{"2024JJ00":[3.6,6.1]},"beweegrichtlijn":{"2024JJ00":[31.1,36.7]},"sporter":{"2024JJ00":[45.5,51.4]},"langdurig_beperkt":{"2024JJ00":[34.8,40.2]}},"trend":{"goed_ervaren":{"2012JJ00":67.9,"2016JJ00":67.6,"2020JJ00":69.8,"2022JJ00":61.0,"2024JJ00":65.2},"aandoening":{"2012JJ00":null,"2016JJ00":40.8,"2020JJ00":41.8,"2022JJ00":41.4,"2024JJ00":43.1},"angst_depressie":{"2012JJ00":7.3,"2016JJ00":8.6,"2020JJ00":8.9,"2022JJ00":11.3,"2024JJ00":9.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":19.5,"2022JJ00":20.1,"2024JJ00":18.8},"overgewicht":{"2012JJ00":57.2,"2016JJ00":55.6,"2020JJ00":59.1,"2022JJ00":59.1,"2024JJ00":60.6},"obesitas":{"2012JJ00":20.1,"2016JJ00":18.1,"2020JJ00":20.6,"2022JJ00":21.5,"2024JJ00":21.1},"roken":{"2012JJ00":25.4,"2016JJ00":22.8,"2020JJ00":20.9,"2022JJ00":19.4,"2024JJ00":18.2},"overmatig_drinken":{"2012JJ00":6.7,"2016JJ00":6.0,"2020JJ00":5.4,"2022JJ00":5.3,"2024JJ00":4.9},"beweegrichtlijn":{"2012JJ00":35.5,"2016JJ00":39.6,"2020JJ00":39.9,"2022JJ00":37.4,"2024JJ00":36.4},"sporter":{"2012JJ00":44.7,"2016JJ00":40.5,"2020JJ00":38.6,"2022JJ00":43.1,"2024JJ00":46.4},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":39.8,"2022JJ00":39.9,"2024JJ00":39.2}}},
+ "GM1640": {"naam":"Leudal","soort":"gemeente","provincie":"Limburg","slug":"leudal","reeks":{"goed_ervaren":{"2024JJ00":73.8},"aandoening":{"2024JJ00":36.4},"angst_depressie":{"2024JJ00":6.0},"stress":{"2024JJ00":15.6},"overgewicht":{"2024JJ00":50.6},"obesitas":{"2024JJ00":17.2},"roken":{"2024JJ00":12.5},"overmatig_drinken":{"2024JJ00":5.3},"beweegrichtlijn":{"2024JJ00":43.7},"sporter":{"2024JJ00":53.2},"langdurig_beperkt":{"2024JJ00":32.3},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.0,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.1,"2017JJ00":1.0,"2018JJ00":1.1,"2019JJ00":1.0,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.4,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.4},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.6,"2008JJ00":10.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.6,"2012JJ00":10.7,"2013JJ00":10.7,"2014JJ00":11.1,"2015JJ00":11.1,"2016JJ00":10.9,"2017JJ00":null,"2018JJ00":11.1,"2019JJ00":10.7,"2020JJ00":10.7,"2021JJ00":10.9,"2022JJ00":11.3,"2023JJ00":11.3,"2024JJ00":11.2,"2025JJ00":11.2},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.9,"2009JJ00":1.9,"2010JJ00":2.1,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":1.8,"2016JJ00":1.8,"2017JJ00":1.5,"2018JJ00":1.5,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":2.0,"2023JJ00":1.8,"2024JJ00":1.8,"2025JJ00":2.1},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":10.6,"2008JJ00":10.6,"2009JJ00":10.6,"2010JJ00":10.6,"2011JJ00":10.6,"2012JJ00":10.6,"2013JJ00":10.6,"2014JJ00":11.1,"2015JJ00":11.0,"2016JJ00":10.5,"2017JJ00":10.9,"2018JJ00":10.9,"2019JJ00":10.5,"2020JJ00":10.6,"2021JJ00":10.7,"2022JJ00":11.2,"2023JJ00":11.1,"2024JJ00":11.1,"2025JJ00":11.1},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":33.0,"2019JJ00":36.0,"2020JJ00":39.0,"2021JJ00":40.0,"2022JJ00":38.0,"2023JJ00":47.0,"2024JJ00":51.0,"2025JJ00":52.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[70.9,76.8]},"aandoening":{"2024JJ00":[33.2,39.5]},"angst_depressie":{"2024JJ00":[4.1,7.9]},"stress":{"2024JJ00":[12.7,18.4]},"overgewicht":{"2024JJ00":[47.0,54.2]},"obesitas":{"2024JJ00":[14.6,19.9]},"roken":{"2024JJ00":[9.9,15.0]},"overmatig_drinken":{"2024JJ00":[3.7,7.0]},"beweegrichtlijn":{"2024JJ00":[40.1,47.3]},"sporter":{"2024JJ00":[49.6,56.9]},"langdurig_beperkt":{"2024JJ00":[29.1,35.4]}},"trend":{"goed_ervaren":{"2012JJ00":77.0,"2016JJ00":75.4,"2020JJ00":78.1,"2022JJ00":69.2,"2024JJ00":72.8},"aandoening":{"2012JJ00":null,"2016JJ00":32.6,"2020JJ00":33.4,"2022JJ00":33.6,"2024JJ00":35.7},"angst_depressie":{"2012JJ00":4.1,"2016JJ00":4.8,"2020JJ00":5.1,"2022JJ00":7.4,"2024JJ00":6.6},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.3,"2022JJ00":16.4,"2024JJ00":15.5},"overgewicht":{"2012JJ00":52.8,"2016JJ00":51.3,"2020JJ00":52.9,"2022JJ00":53.2,"2024JJ00":53.8},"obesitas":{"2012JJ00":15.9,"2016JJ00":13.4,"2020JJ00":15.3,"2022JJ00":16.1,"2024JJ00":17.0},"roken":{"2012JJ00":19.3,"2016JJ00":17.3,"2020JJ00":15.6,"2022JJ00":14.3,"2024JJ00":13.5},"overmatig_drinken":{"2012JJ00":8.2,"2016JJ00":7.1,"2020JJ00":6.4,"2022JJ00":6.9,"2024JJ00":5.1},"beweegrichtlijn":{"2012JJ00":46.6,"2016JJ00":51.2,"2020JJ00":51.1,"2022JJ00":42.9,"2024JJ00":45.4},"sporter":{"2012JJ00":51.4,"2016JJ00":47.9,"2020JJ00":47.1,"2022JJ00":49.5,"2024JJ00":52.1},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.5,"2022JJ00":32.5,"2024JJ00":31.7}}},
+ "GM1641": {"naam":"Maasgouw","soort":"gemeente","provincie":"Limburg","slug":"maasgouw","reeks":{"goed_ervaren":{"2024JJ00":74.7},"aandoening":{"2024JJ00":34.5},"angst_depressie":{"2024JJ00":4.4},"stress":{"2024JJ00":14.3},"overgewicht":{"2024JJ00":52.6},"obesitas":{"2024JJ00":16.8},"roken":{"2024JJ00":12.5},"overmatig_drinken":{"2024JJ00":4.1},"beweegrichtlijn":{"2024JJ00":43.7},"sporter":{"2024JJ00":49.7},"langdurig_beperkt":{"2024JJ00":30.6},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":1.1,"2021JJ00":1.1,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.7,"2008JJ00":10.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.6,"2012JJ00":10.7,"2013JJ00":11.0,"2014JJ00":11.2,"2015JJ00":11.2,"2016JJ00":10.7,"2017JJ00":null,"2018JJ00":10.8,"2019JJ00":10.8,"2020JJ00":10.8,"2021JJ00":10.8,"2022JJ00":10.9,"2023JJ00":10.8,"2024JJ00":10.9,"2025JJ00":10.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.2,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":1.2,"2021JJ00":1.2,"2022JJ00":1.2,"2023JJ00":1.2,"2024JJ00":1.2,"2025JJ00":1.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":10.6,"2008JJ00":10.6,"2009JJ00":10.6,"2010JJ00":10.6,"2011JJ00":10.6,"2012JJ00":10.6,"2013JJ00":10.9,"2014JJ00":11.1,"2015JJ00":11.1,"2016JJ00":10.6,"2017JJ00":10.7,"2018JJ00":10.6,"2019JJ00":10.7,"2020JJ00":10.7,"2021JJ00":10.7,"2022JJ00":10.8,"2023JJ00":10.7,"2024JJ00":10.8,"2025JJ00":10.8},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":39.0,"2019JJ00":40.0,"2020JJ00":37.0,"2021JJ00":37.0,"2022JJ00":44.0,"2023JJ00":59.0,"2024JJ00":69.0,"2025JJ00":72.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[71.8,77.5]},"aandoening":{"2024JJ00":[31.3,37.6]},"angst_depressie":{"2024JJ00":[3.0,5.8]},"stress":{"2024JJ00":[11.8,16.9]},"overgewicht":{"2024JJ00":[49.1,56.2]},"obesitas":{"2024JJ00":[14.3,19.3]},"roken":{"2024JJ00":[10.1,15.0]},"overmatig_drinken":{"2024JJ00":[2.7,5.6]},"beweegrichtlijn":{"2024JJ00":[40.1,47.2]},"sporter":{"2024JJ00":[46.1,53.2]},"langdurig_beperkt":{"2024JJ00":[27.6,33.5]}},"trend":{"goed_ervaren":{"2012JJ00":74.8,"2016JJ00":73.6,"2020JJ00":76.6,"2022JJ00":67.9,"2024JJ00":72.0},"aandoening":{"2012JJ00":null,"2016JJ00":34.9,"2020JJ00":35.2,"2022JJ00":34.8,"2024JJ00":36.2},"angst_depressie":{"2012JJ00":4.7,"2016JJ00":5.4,"2020JJ00":5.0,"2022JJ00":7.5,"2024JJ00":6.7},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.4,"2022JJ00":16.6,"2024JJ00":15.6},"overgewicht":{"2012JJ00":53.4,"2016JJ00":52.5,"2020JJ00":54.3,"2022JJ00":53.7,"2024JJ00":54.4},"obesitas":{"2012JJ00":16.6,"2016JJ00":14.2,"2020JJ00":16.1,"2022JJ00":16.6,"2024JJ00":17.7},"roken":{"2012JJ00":19.9,"2016JJ00":17.9,"2020JJ00":17.0,"2022JJ00":15.0,"2024JJ00":14.1},"overmatig_drinken":{"2012JJ00":7.7,"2016JJ00":7.2,"2020JJ00":6.4,"2022JJ00":6.7,"2024JJ00":5.1},"beweegrichtlijn":{"2012JJ00":41.8,"2016JJ00":49.0,"2020JJ00":49.3,"2022JJ00":41.6,"2024JJ00":44.5},"sporter":{"2012JJ00":49.3,"2016JJ00":44.7,"2020JJ00":44.6,"2022JJ00":47.6,"2024JJ00":50.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":33.4,"2022JJ00":33.9,"2024JJ00":32.6}}},
+ "GM0935": {"naam":"Maastricht","soort":"gemeente","provincie":"Limburg","slug":"maastricht","reeks":{"goed_ervaren":{"2024JJ00":72.0},"aandoening":{"2024JJ00":34.0},"angst_depressie":{"2024JJ00":9.7},"stress":{"2024JJ00":24.3},"overgewicht":{"2024JJ00":44.8},"obesitas":{"2024JJ00":14.0},"roken":{"2024JJ00":16.3},"overmatig_drinken":{"2024JJ00":6.0},"beweegrichtlijn":{"2024JJ00":51.6},"sporter":{"2024JJ00":58.5},"langdurig_beperkt":{"2024JJ00":29.8},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.6,"2015JJ00":0.6,"2016JJ00":0.6,"2017JJ00":0.6,"2018JJ00":0.6,"2019JJ00":0.6,"2020JJ00":0.6,"2021JJ00":0.6,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_hap":{"2006JJ00":null,"2007JJ00":3.8,"2008JJ00":3.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":3.7,"2012JJ00":3.7,"2013JJ00":3.6,"2014JJ00":3.7,"2015JJ00":3.7,"2016JJ00":3.7,"2017JJ00":null,"2018JJ00":3.8,"2019JJ00":3.8,"2020JJ00":3.8,"2021JJ00":3.7,"2022JJ00":3.8,"2023JJ00":3.8,"2024JJ00":3.8,"2025JJ00":3.7},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":3.8,"2008JJ00":3.8,"2009JJ00":3.8,"2010JJ00":3.8,"2011JJ00":3.7,"2012JJ00":3.7,"2013JJ00":3.6,"2014JJ00":3.7,"2015JJ00":3.7,"2016JJ00":3.7,"2017JJ00":3.7,"2018JJ00":3.8,"2019JJ00":3.8,"2020JJ00":3.8,"2021JJ00":3.7,"2022JJ00":3.8,"2023JJ00":3.8,"2024JJ00":3.8,"2025JJ00":3.7},"iv3_volksgezondheid":{"2017JJ00":53.0,"2018JJ00":61.0,"2019JJ00":63.0,"2020JJ00":67.0,"2021JJ00":68.0,"2022JJ00":63.0,"2023JJ00":69.0,"2024JJ00":74.0,"2025JJ00":76.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[70.3,73.7]},"aandoening":{"2024JJ00":[32.2,35.8]},"angst_depressie":{"2024JJ00":[8.3,11.0]},"stress":{"2024JJ00":[22.3,26.3]},"overgewicht":{"2024JJ00":[42.7,46.8]},"obesitas":{"2024JJ00":[12.8,15.3]},"roken":{"2024JJ00":[14.7,17.9]},"overmatig_drinken":{"2024JJ00":[5.0,6.9]},"beweegrichtlijn":{"2024JJ00":[49.4,53.7]},"sporter":{"2024JJ00":[56.5,60.5]},"langdurig_beperkt":{"2024JJ00":[28.1,31.6]}},"trend":{"goed_ervaren":{"2012JJ00":72.3,"2016JJ00":71.1,"2020JJ00":74.2,"2022JJ00":65.4,"2024JJ00":70.0},"aandoening":{"2012JJ00":null,"2016JJ00":35.6,"2020JJ00":34.2,"2022JJ00":35.8,"2024JJ00":35.6},"angst_depressie":{"2012JJ00":8.3,"2016JJ00":8.8,"2020JJ00":9.6,"2022JJ00":13.8,"2024JJ00":11.2},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":23.9,"2022JJ00":24.9,"2024JJ00":24.4},"overgewicht":{"2012JJ00":47.6,"2016JJ00":46.4,"2020JJ00":47.2,"2022JJ00":47.7,"2024JJ00":46.5},"obesitas":{"2012JJ00":16.5,"2016JJ00":14.3,"2020JJ00":15.5,"2022JJ00":15.8,"2024JJ00":15.0},"roken":{"2012JJ00":25.9,"2016JJ00":25.2,"2020JJ00":22.2,"2022JJ00":21.1,"2024JJ00":19.3},"overmatig_drinken":{"2012JJ00":10.0,"2016JJ00":9.4,"2020JJ00":7.6,"2022JJ00":9.5,"2024JJ00":6.9},"beweegrichtlijn":{"2012JJ00":46.3,"2016JJ00":50.2,"2020JJ00":50.1,"2022JJ00":46.5,"2024JJ00":50.5},"sporter":{"2012JJ00":48.7,"2016JJ00":48.4,"2020JJ00":48.1,"2022JJ00":52.0,"2024JJ00":55.0},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.2,"2022JJ00":33.4,"2024JJ00":30.5}}},
+ "GM0938": {"naam":"Meerssen","soort":"gemeente","provincie":"Limburg","slug":"meerssen","reeks":{"goed_ervaren":{"2024JJ00":71.9},"aandoening":{"2024JJ00":36.9},"angst_depressie":{"2024JJ00":7.6},"stress":{"2024JJ00":17.6},"overgewicht":{"2024JJ00":53.2},"obesitas":{"2024JJ00":16.4},"roken":{"2024JJ00":13.0},"overmatig_drinken":{"2024JJ00":5.2},"beweegrichtlijn":{"2024JJ00":42.4},"sporter":{"2024JJ00":54.4},"langdurig_beperkt":{"2024JJ00":30.3},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":8.9,"2008JJ00":8.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":8.7,"2012JJ00":8.7,"2013JJ00":8.6,"2014JJ00":8.6,"2015JJ00":8.6,"2016JJ00":8.7,"2017JJ00":null,"2018JJ00":8.8,"2019JJ00":8.9,"2020JJ00":8.9,"2021JJ00":8.8,"2022JJ00":9.0,"2023JJ00":9.0,"2024JJ00":9.0,"2025JJ00":9.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.9,"2008JJ00":8.8,"2009JJ00":8.8,"2010JJ00":8.7,"2011JJ00":8.6,"2012JJ00":8.7,"2013JJ00":8.7,"2014JJ00":8.6,"2015JJ00":8.6,"2016JJ00":8.7,"2017JJ00":8.6,"2018JJ00":8.7,"2019JJ00":8.8,"2020JJ00":8.8,"2021JJ00":8.7,"2022JJ00":8.9,"2023JJ00":8.9,"2024JJ00":8.9,"2025JJ00":8.9},"iv3_volksgezondheid":{"2017JJ00":22.0,"2018JJ00":39.0,"2019JJ00":41.0,"2020JJ00":43.0,"2021JJ00":41.0,"2022JJ00":52.0,"2023JJ00":60.0,"2024JJ00":72.0,"2025JJ00":76.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[69.1,74.6]},"aandoening":{"2024JJ00":[34.0,39.8]},"angst_depressie":{"2024JJ00":[5.7,9.5]},"stress":{"2024JJ00":[15.0,20.2]},"overgewicht":{"2024JJ00":[49.9,56.4]},"obesitas":{"2024JJ00":[14.0,18.7]},"roken":{"2024JJ00":[10.7,15.4]},"overmatig_drinken":{"2024JJ00":[3.8,6.6]},"beweegrichtlijn":{"2024JJ00":[39.2,45.7]},"sporter":{"2024JJ00":[51.2,57.6]},"langdurig_beperkt":{"2024JJ00":[27.5,33.1]}},"trend":{"goed_ervaren":{"2012JJ00":75.7,"2016JJ00":73.1,"2020JJ00":75.8,"2022JJ00":67.9,"2024JJ00":71.7},"aandoening":{"2012JJ00":null,"2016JJ00":36.5,"2020JJ00":35.0,"2022JJ00":35.9,"2024JJ00":36.9},"angst_depressie":{"2012JJ00":4.7,"2016JJ00":5.6,"2020JJ00":6.0,"2022JJ00":8.2,"2024JJ00":6.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.6,"2022JJ00":17.2,"2024JJ00":16.6},"overgewicht":{"2012JJ00":52.2,"2016JJ00":50.9,"2020JJ00":54.0,"2022JJ00":54.7,"2024JJ00":54.0},"obesitas":{"2012JJ00":16.1,"2016JJ00":14.3,"2020JJ00":15.7,"2022JJ00":16.9,"2024JJ00":16.7},"roken":{"2012JJ00":19.6,"2016JJ00":17.5,"2020JJ00":16.0,"2022JJ00":14.8,"2024JJ00":13.7},"overmatig_drinken":{"2012JJ00":8.5,"2016JJ00":7.2,"2020JJ00":5.8,"2022JJ00":6.7,"2024JJ00":5.5},"beweegrichtlijn":{"2012JJ00":43.6,"2016JJ00":47.4,"2020JJ00":46.4,"2022JJ00":42.2,"2024JJ00":43.7},"sporter":{"2012JJ00":50.2,"2016JJ00":48.8,"2020JJ00":47.6,"2022JJ00":49.0,"2024JJ00":53.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":33.7,"2022JJ00":33.5,"2024JJ00":32.1}}},
+ "GM0944": {"naam":"Mook en Middelaar","soort":"gemeente","provincie":"Limburg","slug":"mook-en-middelaar","reeks":{"goed_ervaren":{"2024JJ00":77.3},"aandoening":{"2024JJ00":36.3},"angst_depressie":{"2024JJ00":6.3},"stress":{"2024JJ00":14.4},"overgewicht":{"2024JJ00":44.5},"obesitas":{"2024JJ00":10.8},"roken":{"2024JJ00":8.0},"overmatig_drinken":{"2024JJ00":4.2},"beweegrichtlijn":{"2024JJ00":53.7},"sporter":{"2024JJ00":63.4},"langdurig_beperkt":{"2024JJ00":31.2},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.0,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":8.9,"2008JJ00":8.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":9.3,"2012JJ00":9.5,"2013JJ00":9.5,"2014JJ00":9.6,"2015JJ00":9.6,"2016JJ00":9.6,"2017JJ00":null,"2018JJ00":9.6,"2019JJ00":9.3,"2020JJ00":9.3,"2021JJ00":9.3,"2022JJ00":9.5,"2023JJ00":9.3,"2024JJ00":9.5,"2025JJ00":9.4},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.1,"2009JJ00":1.1,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.9,"2015JJ00":1.8,"2016JJ00":1.8,"2017JJ00":1.8,"2018JJ00":1.8,"2019JJ00":1.8,"2020JJ00":1.8,"2021JJ00":1.8,"2022JJ00":1.8,"2023JJ00":1.8,"2024JJ00":1.9,"2025JJ00":1.8},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.7,"2008JJ00":8.7,"2009JJ00":8.7,"2010JJ00":8.7,"2011JJ00":8.6,"2012JJ00":8.6,"2013JJ00":8.6,"2014JJ00":8.6,"2015JJ00":8.6,"2016JJ00":8.7,"2017JJ00":8.7,"2018JJ00":8.8,"2019JJ00":8.7,"2020JJ00":8.9,"2021JJ00":8.9,"2022JJ00":9.2,"2023JJ00":9.3,"2024JJ00":9.1,"2025JJ00":9.1},"iv3_volksgezondheid":{"2017JJ00":28.0,"2018JJ00":29.0,"2019JJ00":29.0,"2020JJ00":28.0,"2021JJ00":30.0,"2022JJ00":32.0,"2023JJ00":38.0,"2024JJ00":41.0,"2025JJ00":41.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[73.9,80.7]},"aandoening":{"2024JJ00":[32.4,40.2]},"angst_depressie":{"2024JJ00":[4.1,8.6]},"stress":{"2024JJ00":[11.3,17.5]},"overgewicht":{"2024JJ00":[40.4,48.7]},"obesitas":{"2024JJ00":[8.3,13.4]},"roken":{"2024JJ00":[5.5,10.4]},"overmatig_drinken":{"2024JJ00":[2.7,5.8]},"beweegrichtlijn":{"2024JJ00":[49.5,58.0]},"sporter":{"2024JJ00":[59.4,67.3]},"langdurig_beperkt":{"2024JJ00":[27.4,34.9]}},"trend":{"goed_ervaren":{"2012JJ00":77.9,"2016JJ00":77.9,"2020JJ00":80.1,"2022JJ00":71.5,"2024JJ00":75.4},"aandoening":{"2012JJ00":null,"2016JJ00":33.7,"2020JJ00":33.8,"2022JJ00":34.4,"2024JJ00":36.2},"angst_depressie":{"2012JJ00":3.7,"2016JJ00":4.2,"2020JJ00":4.4,"2022JJ00":6.5,"2024JJ00":6.4},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.4,"2022JJ00":16.4,"2024JJ00":15.4},"overgewicht":{"2012JJ00":47.4,"2016JJ00":47.4,"2020JJ00":48.5,"2022JJ00":48.5,"2024JJ00":48.4},"obesitas":{"2012JJ00":14.0,"2016JJ00":11.6,"2020JJ00":12.9,"2022JJ00":13.8,"2024JJ00":13.4},"roken":{"2012JJ00":17.5,"2016JJ00":15.5,"2020JJ00":12.9,"2022JJ00":12.4,"2024JJ00":11.9},"overmatig_drinken":{"2012JJ00":10.0,"2016JJ00":7.5,"2020JJ00":6.8,"2022JJ00":7.2,"2024JJ00":5.4},"beweegrichtlijn":{"2012JJ00":50.5,"2016JJ00":54.3,"2020JJ00":53.9,"2022JJ00":48.2,"2024JJ00":51.1},"sporter":{"2012JJ00":57.6,"2016JJ00":55.2,"2020JJ00":54.3,"2022JJ00":56.7,"2024JJ00":59.8},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.5,"2022JJ00":31.2,"2024JJ00":31.0}}},
+ "GM0946": {"naam":"Nederweert","soort":"gemeente","provincie":"Limburg","slug":"nederweert","reeks":{"goed_ervaren":{"2024JJ00":74.5},"aandoening":{"2024JJ00":32.0},"angst_depressie":{"2024JJ00":6.9},"stress":{"2024JJ00":17.1},"overgewicht":{"2024JJ00":52.2},"obesitas":{"2024JJ00":13.1},"roken":{"2024JJ00":10.7},"overmatig_drinken":{"2024JJ00":2.2},"beweegrichtlijn":{"2024JJ00":46.4},"sporter":{"2024JJ00":53.9},"langdurig_beperkt":{"2024JJ00":31.7},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":2.1,"2021JJ00":2.1,"2022JJ00":2.1,"2023JJ00":2.2,"2024JJ00":2.2,"2025JJ00":2.2},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.0,"2008JJ00":7.0,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":7.0,"2013JJ00":7.1,"2014JJ00":7.1,"2015JJ00":7.1,"2016JJ00":7.1,"2017JJ00":null,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.0,"2021JJ00":7.1,"2022JJ00":7.1,"2023JJ00":7.1,"2024JJ00":7.1,"2025JJ00":7.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.2,"2009JJ00":2.2,"2010JJ00":2.2,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":2.2,"2016JJ00":2.2,"2017JJ00":2.2,"2018JJ00":2.2,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.3,"2023JJ00":2.3,"2024JJ00":2.3,"2025JJ00":2.3},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":7.0,"2008JJ00":7.0,"2009JJ00":7.0,"2010JJ00":7.0,"2011JJ00":7.0,"2012JJ00":7.0,"2013JJ00":7.1,"2014JJ00":7.2,"2015JJ00":7.2,"2016JJ00":7.2,"2017JJ00":7.2,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.0,"2021JJ00":7.1,"2022JJ00":7.1,"2023JJ00":7.1,"2024JJ00":7.1,"2025JJ00":7.1},"iv3_volksgezondheid":{"2017JJ00":37.0,"2018JJ00":35.0,"2019JJ00":39.0,"2020JJ00":41.0,"2021JJ00":43.0,"2022JJ00":47.0,"2023JJ00":59.0,"2024JJ00":68.0,"2025JJ00":73.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[70.4,78.6]},"aandoening":{"2024JJ00":[27.6,36.4]},"angst_depressie":{"2024JJ00":[4.0,9.8]},"stress":{"2024JJ00":[13.0,21.2]},"overgewicht":{"2024JJ00":[47.2,57.3]},"obesitas":{"2024JJ00":[9.9,16.3]},"roken":{"2024JJ00":[7.2,14.1]},"overmatig_drinken":{"2024JJ00":[0.8,3.6]},"beweegrichtlijn":{"2024JJ00":[41.3,51.5]},"sporter":{"2024JJ00":[48.8,59.0]},"langdurig_beperkt":{"2024JJ00":[27.3,36.1]}},"trend":{"goed_ervaren":{"2012JJ00":77.1,"2016JJ00":75.9,"2020JJ00":78.8,"2022JJ00":70.1,"2024JJ00":73.3},"aandoening":{"2012JJ00":null,"2016JJ00":31.4,"2020JJ00":32.0,"2022JJ00":32.0,"2024JJ00":34.5},"angst_depressie":{"2012JJ00":4.1,"2016JJ00":4.8,"2020JJ00":4.9,"2022JJ00":7.1,"2024JJ00":6.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":13.9,"2022JJ00":16.4,"2024JJ00":15.8},"overgewicht":{"2012JJ00":51.8,"2016JJ00":49.8,"2020JJ00":51.5,"2022JJ00":51.5,"2024JJ00":52.4},"obesitas":{"2012JJ00":15.3,"2016JJ00":12.4,"2020JJ00":14.6,"2022JJ00":15.4,"2024JJ00":15.6},"roken":{"2012JJ00":19.0,"2016JJ00":16.9,"2020JJ00":14.6,"2022JJ00":13.8,"2024JJ00":13.3},"overmatig_drinken":{"2012JJ00":7.9,"2016JJ00":6.9,"2020JJ00":6.1,"2022JJ00":6.8,"2024JJ00":4.5},"beweegrichtlijn":{"2012JJ00":46.1,"2016JJ00":50.7,"2020JJ00":51.1,"2022JJ00":43.8,"2024JJ00":46.0},"sporter":{"2012JJ00":51.7,"2016JJ00":49.4,"2020JJ00":48.6,"2022JJ00":50.2,"2024JJ00":53.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.5,"2022JJ00":31.0,"2024JJ00":30.7}}},
+ "GM0268": {"naam":"Nijmegen","soort":"gemeente","provincie":"Gelderland","slug":"nijmegen","reeks":{"goed_ervaren":{"2024JJ00":73.5},"aandoening":{"2024JJ00":33.1},"angst_depressie":{"2024JJ00":10.1},"stress":{"2024JJ00":23.7},"overgewicht":{"2024JJ00":40.3},"obesitas":{"2024JJ00":11.0},"roken":{"2024JJ00":16.3},"overmatig_drinken":{"2024JJ00":7.9},"beweegrichtlijn":{"2024JJ00":54.0},"sporter":{"2024JJ00":65.1},"langdurig_beperkt":{"2024JJ00":28.1},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":3.5,"2008JJ00":3.5,"2009JJ00":null,"2010JJ00":null,"2011JJ00":3.9,"2012JJ00":4.1,"2013JJ00":4.1,"2014JJ00":4.2,"2015JJ00":4.2,"2016JJ00":4.2,"2017JJ00":null,"2018JJ00":4.3,"2019JJ00":4.2,"2020JJ00":4.2,"2021JJ00":4.2,"2022JJ00":4.7,"2023JJ00":4.7,"2024JJ00":4.3,"2025JJ00":4.3},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":1.0,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":2.9,"2008JJ00":2.9,"2009JJ00":2.9,"2010JJ00":3.0,"2011JJ00":3.0,"2012JJ00":3.1,"2013JJ00":3.1,"2014JJ00":3.2,"2015JJ00":3.2,"2016JJ00":3.3,"2017JJ00":3.3,"2018JJ00":3.3,"2019JJ00":3.2,"2020JJ00":3.2,"2021JJ00":3.3,"2022JJ00":3.4,"2023JJ00":3.5,"2024JJ00":3.3,"2025JJ00":3.3},"iv3_volksgezondheid":{"2017JJ00":39.0,"2018JJ00":43.0,"2019JJ00":45.0,"2020JJ00":47.0,"2021JJ00":51.0,"2022JJ00":53.0,"2023JJ00":63.0,"2024JJ00":72.0,"2025JJ00":78.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[71.3,75.7]},"aandoening":{"2024JJ00":[30.8,35.5]},"angst_depressie":{"2024JJ00":[8.5,11.8]},"stress":{"2024JJ00":[21.3,26.1]},"overgewicht":{"2024JJ00":[37.8,42.8]},"obesitas":{"2024JJ00":[9.4,12.6]},"roken":{"2024JJ00":[14.3,18.2]},"overmatig_drinken":{"2024JJ00":[6.2,9.5]},"beweegrichtlijn":{"2024JJ00":[51.4,56.7]},"sporter":{"2024JJ00":[62.7,67.5]},"langdurig_beperkt":{"2024JJ00":[25.8,30.3]}},"trend":{"goed_ervaren":{"2012JJ00":75.0,"2016JJ00":75.9,"2020JJ00":76.4,"2022JJ00":68.5,"2024JJ00":72.9},"aandoening":{"2012JJ00":null,"2016JJ00":33.2,"2020JJ00":32.8,"2022JJ00":33.4,"2024JJ00":33.9},"angst_depressie":{"2012JJ00":7.5,"2016JJ00":8.3,"2020JJ00":8.6,"2022JJ00":12.4,"2024JJ00":11.8},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":22.9,"2022JJ00":25.5,"2024JJ00":24.3},"overgewicht":{"2012JJ00":43.3,"2016JJ00":41.2,"2020JJ00":43.7,"2022JJ00":43.9,"2024JJ00":42.8},"obesitas":{"2012JJ00":14.5,"2016JJ00":11.8,"2020JJ00":13.4,"2022JJ00":13.9,"2024JJ00":13.3},"roken":{"2012JJ00":26.7,"2016JJ00":24.6,"2020JJ00":20.7,"2022JJ00":19.7,"2024JJ00":19.3},"overmatig_drinken":{"2012JJ00":9.3,"2016JJ00":7.8,"2020JJ00":7.4,"2022JJ00":8.7,"2024JJ00":7.0},"beweegrichtlijn":{"2012JJ00":53.9,"2016JJ00":57.4,"2020JJ00":54.8,"2022JJ00":53.6,"2024JJ00":53.3},"sporter":{"2012JJ00":57.3,"2016JJ00":56.3,"2020JJ00":56.0,"2022JJ00":59.1,"2024JJ00":61.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.2,"2022JJ00":30.4,"2024JJ00":29.5}}},
+ "GM1894": {"naam":"Peel en Maas","soort":"gemeente","provincie":"Limburg","slug":"peel-en-maas","reeks":{"goed_ervaren":{"2024JJ00":75.8},"aandoening":{"2024JJ00":33.4},"angst_depressie":{"2024JJ00":5.3},"stress":{"2024JJ00":13.8},"overgewicht":{"2024JJ00":51.6},"obesitas":{"2024JJ00":15.7},"roken":{"2024JJ00":13.0},"overmatig_drinken":{"2024JJ00":6.8},"beweegrichtlijn":{"2024JJ00":49.7},"sporter":{"2024JJ00":55.3},"langdurig_beperkt":{"2024JJ00":29.9},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":1.6,"2011JJ00":1.6,"2012JJ00":1.6,"2013JJ00":1.6,"2014JJ00":1.6,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.6,"2018JJ00":1.6,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.6,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_hap":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":12.7,"2012JJ00":12.8,"2013JJ00":12.8,"2014JJ00":12.8,"2015JJ00":12.8,"2016JJ00":12.8,"2017JJ00":null,"2018JJ00":12.8,"2019JJ00":12.8,"2020JJ00":13.0,"2021JJ00":13.4,"2022JJ00":13.6,"2023JJ00":13.6,"2024JJ00":13.6,"2025JJ00":13.6},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":1.3,"2011JJ00":1.3,"2012JJ00":1.3,"2013JJ00":1.6,"2014JJ00":1.6,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.6,"2018JJ00":1.6,"2019JJ00":1.6,"2020JJ00":1.6,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":13.1,"2011JJ00":13.1,"2012JJ00":12.8,"2013JJ00":12.8,"2014JJ00":13.3,"2015JJ00":13.3,"2016JJ00":10.4,"2017JJ00":13.3,"2018JJ00":13.3,"2019JJ00":12.6,"2020JJ00":12.6,"2021JJ00":13.1,"2022JJ00":13.4,"2023JJ00":12.8,"2024JJ00":12.8,"2025JJ00":12.8},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":35.0,"2019JJ00":35.0,"2020JJ00":37.0,"2021JJ00":39.0,"2022JJ00":39.0,"2023JJ00":44.0,"2024JJ00":46.0,"2025JJ00":48.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[73.1,78.4]},"aandoening":{"2024JJ00":[30.5,36.3]},"angst_depressie":{"2024JJ00":[3.8,6.8]},"stress":{"2024JJ00":[11.4,16.2]},"overgewicht":{"2024JJ00":[48.3,54.9]},"obesitas":{"2024JJ00":[13.4,18.0]},"roken":{"2024JJ00":[10.5,15.5]},"overmatig_drinken":{"2024JJ00":[5.1,8.6]},"beweegrichtlijn":{"2024JJ00":[46.4,53.0]},"sporter":{"2024JJ00":[52.0,58.5]},"langdurig_beperkt":{"2024JJ00":[27.1,32.7]}},"trend":{"goed_ervaren":{"2012JJ00":76.4,"2016JJ00":76.3,"2020JJ00":79.0,"2022JJ00":69.5,"2024JJ00":73.4},"aandoening":{"2012JJ00":null,"2016JJ00":31.7,"2020JJ00":32.0,"2022JJ00":32.6,"2024JJ00":34.5},"angst_depressie":{"2012JJ00":4.2,"2016JJ00":5.1,"2020JJ00":5.2,"2022JJ00":7.8,"2024JJ00":6.9},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":14.1,"2022JJ00":16.7,"2024JJ00":15.8},"overgewicht":{"2012JJ00":51.4,"2016JJ00":50.7,"2020JJ00":51.8,"2022JJ00":52.1,"2024JJ00":53.4},"obesitas":{"2012JJ00":15.6,"2016JJ00":13.3,"2020JJ00":14.9,"2022JJ00":15.6,"2024JJ00":16.6},"roken":{"2012JJ00":19.4,"2016JJ00":17.1,"2020JJ00":15.5,"2022JJ00":14.7,"2024JJ00":14.2},"overmatig_drinken":{"2012JJ00":9.1,"2016JJ00":7.1,"2020JJ00":6.8,"2022JJ00":7.4,"2024JJ00":6.1},"beweegrichtlijn":{"2012JJ00":49.4,"2016JJ00":53.9,"2020JJ00":53.7,"2022JJ00":44.6,"2024JJ00":47.3},"sporter":{"2012JJ00":54.8,"2016JJ00":51.3,"2020JJ00":50.4,"2022JJ00":51.8,"2024JJ00":54.0},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.2,"2022JJ00":31.6,"2024JJ00":30.8}}},
+ "GM1669": {"naam":"Roerdalen","soort":"gemeente","provincie":"Limburg","slug":"roerdalen","reeks":{"goed_ervaren":{"2024JJ00":70.0},"aandoening":{"2024JJ00":39.7},"angst_depressie":{"2024JJ00":6.9},"stress":{"2024JJ00":15.8},"overgewicht":{"2024JJ00":55.6},"obesitas":{"2024JJ00":17.6},"roken":{"2024JJ00":12.0},"overmatig_drinken":{"2024JJ00":5.6},"beweegrichtlijn":{"2024JJ00":47.8},"sporter":{"2024JJ00":52.3},"langdurig_beperkt":{"2024JJ00":34.3},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":8.1,"2008JJ00":8.2,"2009JJ00":null,"2010JJ00":null,"2011JJ00":8.1,"2012JJ00":8.2,"2013JJ00":8.2,"2014JJ00":8.2,"2015JJ00":8.2,"2016JJ00":8.2,"2017JJ00":null,"2018JJ00":7.8,"2019JJ00":7.8,"2020JJ00":7.9,"2021JJ00":7.9,"2022JJ00":8.0,"2023JJ00":8.0,"2024JJ00":8.0,"2025JJ00":7.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.8,"2017JJ00":1.8,"2018JJ00":1.8,"2019JJ00":1.8,"2020JJ00":1.8,"2021JJ00":1.8,"2022JJ00":1.8,"2023JJ00":2.5,"2024JJ00":1.8,"2025JJ00":1.8},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":7.8,"2008JJ00":7.9,"2009JJ00":7.9,"2010JJ00":7.9,"2011JJ00":7.9,"2012JJ00":7.9,"2013JJ00":7.9,"2014JJ00":7.9,"2015JJ00":7.9,"2016JJ00":7.9,"2017JJ00":7.9,"2018JJ00":7.9,"2019JJ00":8.0,"2020JJ00":8.0,"2021JJ00":8.0,"2022JJ00":8.1,"2023JJ00":8.1,"2024JJ00":8.1,"2025JJ00":8.0},"iv3_volksgezondheid":{"2017JJ00":31.0,"2018JJ00":37.0,"2019JJ00":39.0,"2020JJ00":43.0,"2021JJ00":41.0,"2022JJ00":43.0,"2023JJ00":56.0,"2024JJ00":61.0,"2025JJ00":65.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[66.8,73.1]},"aandoening":{"2024JJ00":[36.3,43.1]},"angst_depressie":{"2024JJ00":[4.9,8.8]},"stress":{"2024JJ00":[13.1,18.5]},"overgewicht":{"2024JJ00":[52.0,59.1]},"obesitas":{"2024JJ00":[14.8,20.4]},"roken":{"2024JJ00":[9.5,14.4]},"overmatig_drinken":{"2024JJ00":[3.9,7.2]},"beweegrichtlijn":{"2024JJ00":[44.2,51.4]},"sporter":{"2024JJ00":[48.8,55.8]},"langdurig_beperkt":{"2024JJ00":[31.0,37.5]}},"trend":{"goed_ervaren":{"2012JJ00":73.5,"2016JJ00":72.2,"2020JJ00":74.7,"2022JJ00":64.9,"2024JJ00":69.8},"aandoening":{"2012JJ00":null,"2016JJ00":36.8,"2020JJ00":37.8,"2022JJ00":37.2,"2024JJ00":38.1},"angst_depressie":{"2012JJ00":5.0,"2016JJ00":5.9,"2020JJ00":5.6,"2022JJ00":9.1,"2024JJ00":7.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":15.6,"2022JJ00":17.2,"2024JJ00":15.8},"overgewicht":{"2012JJ00":54.5,"2016JJ00":54.6,"2020JJ00":55.4,"2022JJ00":57.2,"2024JJ00":56.6},"obesitas":{"2012JJ00":17.3,"2016JJ00":15.6,"2020JJ00":17.3,"2022JJ00":18.3,"2024JJ00":18.3},"roken":{"2012JJ00":20.6,"2016JJ00":18.4,"2020JJ00":17.9,"2022JJ00":15.8,"2024JJ00":15.0},"overmatig_drinken":{"2012JJ00":7.5,"2016JJ00":7.0,"2020JJ00":6.4,"2022JJ00":6.6,"2024JJ00":5.3},"beweegrichtlijn":{"2012JJ00":42.3,"2016JJ00":49.4,"2020JJ00":49.5,"2022JJ00":40.1,"2024JJ00":45.1},"sporter":{"2012JJ00":48.6,"2016JJ00":44.3,"2020JJ00":43.7,"2022JJ00":45.7,"2024JJ00":49.0},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.1,"2022JJ00":36.1,"2024JJ00":34.3}}},
+ "GM0957": {"naam":"Roermond","soort":"gemeente","provincie":"Limburg","slug":"roermond","reeks":{"goed_ervaren":{"2024JJ00":70.0},"aandoening":{"2024JJ00":37.9},"angst_depressie":{"2024JJ00":7.8},"stress":{"2024JJ00":19.8},"overgewicht":{"2024JJ00":51.5},"obesitas":{"2024JJ00":14.1},"roken":{"2024JJ00":18.0},"overmatig_drinken":{"2024JJ00":5.3},"beweegrichtlijn":{"2024JJ00":47.3},"sporter":{"2024JJ00":56.2},"langdurig_beperkt":{"2024JJ00":32.6},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":1.0,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":2.6,"2008JJ00":2.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":2.6,"2012JJ00":2.7,"2013JJ00":2.7,"2014JJ00":2.7,"2015JJ00":2.7,"2016JJ00":2.7,"2017JJ00":null,"2018JJ00":2.7,"2019JJ00":2.7,"2020JJ00":2.7,"2021JJ00":2.7,"2022JJ00":2.8,"2023JJ00":2.8,"2024JJ00":2.8,"2025JJ00":2.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.5,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.1,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":2.6,"2008JJ00":2.7,"2009JJ00":2.7,"2010JJ00":2.7,"2011JJ00":2.7,"2012JJ00":2.7,"2013JJ00":2.7,"2014JJ00":2.7,"2015JJ00":2.7,"2016JJ00":2.6,"2017JJ00":2.7,"2018JJ00":2.7,"2019JJ00":2.7,"2020JJ00":2.7,"2021JJ00":2.7,"2022JJ00":2.8,"2023JJ00":2.8,"2024JJ00":2.8,"2025JJ00":2.8},"iv3_volksgezondheid":{"2017JJ00":44.0,"2018JJ00":44.0,"2019JJ00":52.0,"2020JJ00":54.0,"2021JJ00":56.0,"2022JJ00":54.0,"2023JJ00":62.0,"2024JJ00":74.0,"2025JJ00":82.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[67.0,73.0]},"aandoening":{"2024JJ00":[34.8,41.0]},"angst_depressie":{"2024JJ00":[5.9,9.8]},"stress":{"2024JJ00":[16.8,22.7]},"overgewicht":{"2024JJ00":[48.1,55.0]},"obesitas":{"2024JJ00":[12.0,16.3]},"roken":{"2024JJ00":[15.3,20.7]},"overmatig_drinken":{"2024JJ00":[3.7,6.8]},"beweegrichtlijn":{"2024JJ00":[43.8,50.8]},"sporter":{"2024JJ00":[52.8,59.6]},"langdurig_beperkt":{"2024JJ00":[29.6,35.6]}},"trend":{"goed_ervaren":{"2012JJ00":71.0,"2016JJ00":69.6,"2020JJ00":73.2,"2022JJ00":64.0,"2024JJ00":67.8},"aandoening":{"2012JJ00":null,"2016JJ00":37.4,"2020JJ00":38.3,"2022JJ00":37.7,"2024JJ00":38.3},"angst_depressie":{"2012JJ00":8.0,"2016JJ00":8.4,"2020JJ00":8.8,"2022JJ00":12.0,"2024JJ00":10.2},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":20.2,"2022JJ00":21.6,"2024JJ00":20.1},"overgewicht":{"2012JJ00":52.7,"2016JJ00":52.0,"2020JJ00":53.6,"2022JJ00":55.2,"2024JJ00":54.3},"obesitas":{"2012JJ00":18.1,"2016JJ00":15.9,"2020JJ00":17.8,"2022JJ00":18.7,"2024JJ00":18.6},"roken":{"2012JJ00":25.3,"2016JJ00":22.9,"2020JJ00":21.3,"2022JJ00":19.3,"2024JJ00":18.7},"overmatig_drinken":{"2012JJ00":7.4,"2016JJ00":6.5,"2020JJ00":6.0,"2022JJ00":6.3,"2024JJ00":4.8},"beweegrichtlijn":{"2012JJ00":45.5,"2016JJ00":50.1,"2020JJ00":50.3,"2022JJ00":43.6,"2024JJ00":45.5},"sporter":{"2012JJ00":47.6,"2016JJ00":43.8,"2020JJ00":44.9,"2022JJ00":47.1,"2024JJ00":50.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.1,"2022JJ00":35.7,"2024JJ00":34.2}}},
+ "GM0965": {"naam":"Simpelveld","soort":"gemeente","provincie":"Limburg","slug":"simpelveld","reeks":{"goed_ervaren":{"2024JJ00":68.6},"aandoening":{"2024JJ00":36.4},"angst_depressie":{"2024JJ00":6.6},"stress":{"2024JJ00":14.8},"overgewicht":{"2024JJ00":53.7},"obesitas":{"2024JJ00":18.9},"roken":{"2024JJ00":10.7},"overmatig_drinken":{"2024JJ00":4.0},"beweegrichtlijn":{"2024JJ00":35.4},"sporter":{"2024JJ00":47.9},"langdurig_beperkt":{"2024JJ00":36.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.9,"2008JJ00":6.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.9,"2012JJ00":9.1,"2013JJ00":9.1,"2014JJ00":9.1,"2015JJ00":9.1,"2016JJ00":7.0,"2017JJ00":null,"2018JJ00":7.0,"2019JJ00":6.9,"2020JJ00":6.9,"2021JJ00":6.9,"2022JJ00":6.9,"2023JJ00":6.9,"2024JJ00":6.9,"2025JJ00":6.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.9,"2008JJ00":6.9,"2009JJ00":6.9,"2010JJ00":6.9,"2011JJ00":6.9,"2012JJ00":6.9,"2013JJ00":6.9,"2014JJ00":7.0,"2015JJ00":7.0,"2016JJ00":7.0,"2017JJ00":7.0,"2018JJ00":7.0,"2019JJ00":6.9,"2020JJ00":6.9,"2021JJ00":6.9,"2022JJ00":6.9,"2023JJ00":6.9,"2024JJ00":6.9,"2025JJ00":6.9},"iv3_volksgezondheid":{"2017JJ00":28.0,"2018JJ00":30.0,"2019JJ00":33.0,"2020JJ00":37.0,"2021JJ00":38.0,"2022JJ00":45.0,"2023JJ00":66.0,"2024JJ00":91.0,"2025JJ00":78.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[64.5,72.7]},"aandoening":{"2024JJ00":[32.2,40.7]},"angst_depressie":{"2024JJ00":[4.2,9.1]},"stress":{"2024JJ00":[11.3,18.3]},"overgewicht":{"2024JJ00":[49.0,58.3]},"obesitas":{"2024JJ00":[15.3,22.5]},"roken":{"2024JJ00":[7.7,13.7]},"overmatig_drinken":{"2024JJ00":[2.2,5.8]},"beweegrichtlijn":{"2024JJ00":[30.9,39.9]},"sporter":{"2024JJ00":[43.2,52.5]},"langdurig_beperkt":{"2024JJ00":[31.7,40.2]}},"trend":{"goed_ervaren":{"2012JJ00":71.0,"2016JJ00":70.4,"2020JJ00":72.7,"2022JJ00":64.6,"2024JJ00":67.0},"aandoening":{"2012JJ00":null,"2016JJ00":37.3,"2020JJ00":38.4,"2022JJ00":38.7,"2024JJ00":39.2},"angst_depressie":{"2012JJ00":5.5,"2016JJ00":6.9,"2020JJ00":7.2,"2022JJ00":9.2,"2024JJ00":8.1},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":17.3,"2022JJ00":18.4,"2024JJ00":17.2},"overgewicht":{"2012JJ00":57.1,"2016JJ00":54.9,"2020JJ00":56.5,"2022JJ00":57.7,"2024JJ00":56.6},"obesitas":{"2012JJ00":18.8,"2016JJ00":17.0,"2020JJ00":18.7,"2022JJ00":19.7,"2024JJ00":19.3},"roken":{"2012JJ00":22.4,"2016JJ00":19.5,"2020JJ00":18.3,"2022JJ00":17.0,"2024JJ00":14.6},"overmatig_drinken":{"2012JJ00":6.7,"2016JJ00":6.5,"2020JJ00":4.7,"2022JJ00":4.7,"2024JJ00":4.6},"beweegrichtlijn":{"2012JJ00":34.7,"2016JJ00":38.4,"2020JJ00":40.2,"2022JJ00":35.0,"2024JJ00":36.3},"sporter":{"2012JJ00":47.0,"2016JJ00":42.2,"2020JJ00":43.1,"2022JJ00":45.5,"2024JJ00":47.4},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":37.2,"2022JJ00":37.4,"2024JJ00":37.2}}},
+ "GM1883": {"naam":"Sittard-Geleen","soort":"gemeente","provincie":"Limburg","slug":"sittard-geleen","reeks":{"goed_ervaren":{"2024JJ00":68.2},"aandoening":{"2024JJ00":37.5},"angst_depressie":{"2024JJ00":9.7},"stress":{"2024JJ00":19.2},"overgewicht":{"2024JJ00":57.3},"obesitas":{"2024JJ00":19.2},"roken":{"2024JJ00":14.7},"overmatig_drinken":{"2024JJ00":4.6},"beweegrichtlijn":{"2024JJ00":41.9},"sporter":{"2024JJ00":53.0},"langdurig_beperkt":{"2024JJ00":35.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":3.8,"2008JJ00":3.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":4.7,"2012JJ00":4.7,"2013JJ00":4.0,"2014JJ00":4.0,"2015JJ00":4.0,"2016JJ00":4.1,"2017JJ00":null,"2018JJ00":4.3,"2019JJ00":4.4,"2020JJ00":4.4,"2021JJ00":4.4,"2022JJ00":4.7,"2023JJ00":4.4,"2024JJ00":4.4,"2025JJ00":4.4},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":1.1,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":3.8,"2008JJ00":3.8,"2009JJ00":3.8,"2010JJ00":4.7,"2011JJ00":4.4,"2012JJ00":4.4,"2013JJ00":4.3,"2014JJ00":4.0,"2015JJ00":4.0,"2016JJ00":4.1,"2017JJ00":4.0,"2018JJ00":4.1,"2019JJ00":4.0,"2020JJ00":4.0,"2021JJ00":4.0,"2022JJ00":4.2,"2023JJ00":4.1,"2024JJ00":4.1,"2025JJ00":4.1},"iv3_volksgezondheid":{"2017JJ00":26.0,"2018JJ00":29.0,"2019JJ00":41.0,"2020JJ00":50.0,"2021JJ00":51.0,"2022JJ00":58.0,"2023JJ00":56.0,"2024JJ00":64.0,"2025JJ00":65.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[66.0,70.4]},"aandoening":{"2024JJ00":[35.3,39.8]},"angst_depressie":{"2024JJ00":[8.1,11.3]},"stress":{"2024JJ00":[17.2,21.3]},"overgewicht":{"2024JJ00":[54.8,59.8]},"obesitas":{"2024JJ00":[17.2,21.1]},"roken":{"2024JJ00":[12.9,16.4]},"overmatig_drinken":{"2024JJ00":[3.6,5.6]},"beweegrichtlijn":{"2024JJ00":[39.4,44.4]},"sporter":{"2024JJ00":[50.5,55.5]},"langdurig_beperkt":{"2024JJ00":[32.8,37.3]}},"trend":{"goed_ervaren":{"2012JJ00":69.9,"2016JJ00":68.3,"2020JJ00":71.5,"2022JJ00":62.6,"2024JJ00":66.7},"aandoening":{"2012JJ00":null,"2016JJ00":39.3,"2020JJ00":39.5,"2022JJ00":39.4,"2024JJ00":39.5},"angst_depressie":{"2012JJ00":7.7,"2016JJ00":8.7,"2020JJ00":8.5,"2022JJ00":11.9,"2024JJ00":10.2},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":19.3,"2022JJ00":20.8,"2024JJ00":19.7},"overgewicht":{"2012JJ00":54.2,"2016JJ00":52.9,"2020JJ00":56.2,"2022JJ00":57.3,"2024JJ00":57.1},"obesitas":{"2012JJ00":19.3,"2016JJ00":16.9,"2020JJ00":18.8,"2022JJ00":20.0,"2024JJ00":19.7},"roken":{"2012JJ00":24.5,"2016JJ00":22.6,"2020JJ00":19.9,"2022JJ00":18.7,"2024JJ00":17.8},"overmatig_drinken":{"2012JJ00":7.3,"2016JJ00":6.6,"2020JJ00":5.8,"2022JJ00":5.9,"2024JJ00":4.8},"beweegrichtlijn":{"2012JJ00":41.7,"2016JJ00":45.2,"2020JJ00":46.0,"2022JJ00":40.2,"2024JJ00":41.9},"sporter":{"2012JJ00":46.4,"2016JJ00":44.7,"2020JJ00":43.8,"2022JJ00":46.0,"2024JJ00":49.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":37.2,"2022JJ00":38.5,"2024JJ00":35.9}}},
+ "GM0971": {"naam":"Stein","soort":"gemeente","provincie":"Limburg","slug":"stein","reeks":{"goed_ervaren":{"2024JJ00":67.7},"aandoening":{"2024JJ00":39.4},"angst_depressie":{"2024JJ00":7.3},"stress":{"2024JJ00":16.8},"overgewicht":{"2024JJ00":59.8},"obesitas":{"2024JJ00":21.1},"roken":{"2024JJ00":10.6},"overmatig_drinken":{"2024JJ00":3.6},"beweegrichtlijn":{"2024JJ00":41.2},"sporter":{"2024JJ00":52.2},"langdurig_beperkt":{"2024JJ00":36.4},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_hap":{"2006JJ00":null,"2007JJ00":9.3,"2008JJ00":9.3,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.9,"2012JJ00":7.9,"2013JJ00":7.3,"2014JJ00":7.3,"2015JJ00":7.3,"2016JJ00":7.3,"2017JJ00":null,"2018JJ00":7.7,"2019JJ00":7.7,"2020JJ00":7.7,"2021JJ00":7.7,"2022JJ00":7.8,"2023JJ00":7.8,"2024JJ00":7.8,"2025JJ00":7.8},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":2.0,"2014JJ00":1.9,"2015JJ00":1.4,"2016JJ00":1.5,"2017JJ00":1.5,"2018JJ00":1.5,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.3,"2008JJ00":9.3,"2009JJ00":9.3,"2010JJ00":7.9,"2011JJ00":7.6,"2012JJ00":7.6,"2013JJ00":7.6,"2014JJ00":7.3,"2015JJ00":7.3,"2016JJ00":7.3,"2017JJ00":7.3,"2018JJ00":7.5,"2019JJ00":7.6,"2020JJ00":7.5,"2021JJ00":7.6,"2022JJ00":7.8,"2023JJ00":7.8,"2024JJ00":7.7,"2025JJ00":7.7},"iv3_volksgezondheid":{"2017JJ00":19.0,"2018JJ00":18.0,"2019JJ00":22.0,"2020JJ00":38.0,"2021JJ00":40.0,"2022JJ00":46.0,"2023JJ00":59.0,"2024JJ00":68.0,"2025JJ00":68.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[64.6,70.8]},"aandoening":{"2024JJ00":[36.2,42.7]},"angst_depressie":{"2024JJ00":[5.3,9.3]},"stress":{"2024JJ00":[14.0,19.6]},"overgewicht":{"2024JJ00":[56.3,63.3]},"obesitas":{"2024JJ00":[18.3,24.0]},"roken":{"2024JJ00":[8.3,12.9]},"overmatig_drinken":{"2024JJ00":[2.2,5.0]},"beweegrichtlijn":{"2024JJ00":[37.7,44.8]},"sporter":{"2024JJ00":[48.7,55.7]},"langdurig_beperkt":{"2024JJ00":[33.3,39.6]}},"trend":{"goed_ervaren":{"2012JJ00":72.8,"2016JJ00":71.0,"2020JJ00":73.5,"2022JJ00":64.7,"2024JJ00":69.1},"aandoening":{"2012JJ00":null,"2016JJ00":37.3,"2020JJ00":38.0,"2022JJ00":37.7,"2024JJ00":38.5},"angst_depressie":{"2012JJ00":5.5,"2016JJ00":6.5,"2020JJ00":6.5,"2022JJ00":8.7,"2024JJ00":7.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.7,"2022JJ00":17.4,"2024JJ00":16.7},"overgewicht":{"2012JJ00":54.8,"2016JJ00":53.3,"2020JJ00":56.8,"2022JJ00":57.2,"2024JJ00":57.0},"obesitas":{"2012JJ00":18.1,"2016JJ00":16.0,"2020JJ00":17.9,"2022JJ00":18.8,"2024JJ00":18.8},"roken":{"2012JJ00":21.3,"2016JJ00":18.7,"2020JJ00":17.0,"2022JJ00":15.6,"2024JJ00":14.1},"overmatig_drinken":{"2012JJ00":7.4,"2016JJ00":6.7,"2020JJ00":5.7,"2022JJ00":6.0,"2024JJ00":4.8},"beweegrichtlijn":{"2012JJ00":42.5,"2016JJ00":46.5,"2020JJ00":46.4,"2022JJ00":41.5,"2024JJ00":41.9},"sporter":{"2012JJ00":48.1,"2016JJ00":46.1,"2020JJ00":45.0,"2022JJ00":47.7,"2024JJ00":50.1},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":36.3,"2022JJ00":36.4,"2024JJ00":35.2}}},
+ "GM0981": {"naam":"Vaals","soort":"gemeente","provincie":"Limburg","slug":"vaals","reeks":{"goed_ervaren":{"2024JJ00":67.7},"aandoening":{"2024JJ00":37.0},"angst_depressie":{"2024JJ00":8.8},"stress":{"2024JJ00":22.6},"overgewicht":{"2024JJ00":53.0},"obesitas":{"2024JJ00":18.1},"roken":{"2024JJ00":18.0},"overmatig_drinken":{"2024JJ00":3.0},"beweegrichtlijn":{"2024JJ00":40.4},"sporter":{"2024JJ00":50.2},"langdurig_beperkt":{"2024JJ00":30.8},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.5,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.5,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_hap":{"2006JJ00":null,"2007JJ00":14.0,"2008JJ00":14.0,"2009JJ00":null,"2010JJ00":null,"2011JJ00":14.0,"2012JJ00":16.4,"2013JJ00":16.4,"2014JJ00":16.3,"2015JJ00":16.3,"2016JJ00":14.2,"2017JJ00":null,"2018JJ00":14.2,"2019JJ00":14.2,"2020JJ00":14.2,"2021JJ00":14.2,"2022JJ00":14.2,"2023JJ00":14.3,"2024JJ00":14.3,"2025JJ00":14.3},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.5,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":14.0,"2008JJ00":14.0,"2009JJ00":14.0,"2010JJ00":14.0,"2011JJ00":14.0,"2012JJ00":14.0,"2013JJ00":14.0,"2014JJ00":14.1,"2015JJ00":14.1,"2016JJ00":14.2,"2017JJ00":14.2,"2018JJ00":14.2,"2019JJ00":14.2,"2020JJ00":14.2,"2021JJ00":14.2,"2022JJ00":14.2,"2023JJ00":14.3,"2024JJ00":14.3,"2025JJ00":14.3},"iv3_volksgezondheid":{"2017JJ00":30.0,"2018JJ00":32.0,"2019JJ00":29.0,"2020JJ00":37.0,"2021JJ00":43.0,"2022JJ00":49.0,"2023JJ00":69.0,"2024JJ00":70.0,"2025JJ00":69.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[63.2,72.3]},"aandoening":{"2024JJ00":[32.4,41.6]},"angst_depressie":{"2024JJ00":[5.5,12.2]},"stress":{"2024JJ00":[18.0,27.1]},"overgewicht":{"2024JJ00":[47.9,58.2]},"obesitas":{"2024JJ00":[14.2,21.9]},"roken":{"2024JJ00":[13.8,22.2]},"overmatig_drinken":{"2024JJ00":[1.4,4.5]},"beweegrichtlijn":{"2024JJ00":[35.3,45.6]},"sporter":{"2024JJ00":[45.1,55.3]},"langdurig_beperkt":{"2024JJ00":[26.6,35.0]}},"trend":{"goed_ervaren":{"2012JJ00":69.6,"2016JJ00":66.8,"2020JJ00":70.8,"2022JJ00":62.5,"2024JJ00":65.3},"aandoening":{"2012JJ00":null,"2016JJ00":40.1,"2020JJ00":39.2,"2022JJ00":40.7,"2024JJ00":39.6},"angst_depressie":{"2012JJ00":7.5,"2016JJ00":8.1,"2020JJ00":10.1,"2022JJ00":10.6,"2024JJ00":9.6},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":21.0,"2022JJ00":22.7,"2024JJ00":20.9},"overgewicht":{"2012JJ00":53.9,"2016JJ00":54.4,"2020JJ00":53.6,"2022JJ00":51.9,"2024JJ00":53.9},"obesitas":{"2012JJ00":18.9,"2016JJ00":16.4,"2020JJ00":17.6,"2022JJ00":18.4,"2024JJ00":19.0},"roken":{"2012JJ00":25.4,"2016JJ00":23.1,"2020JJ00":21.7,"2022JJ00":19.7,"2024JJ00":19.0},"overmatig_drinken":{"2012JJ00":8.0,"2016JJ00":7.4,"2020JJ00":5.1,"2022JJ00":5.2,"2024JJ00":4.3},"beweegrichtlijn":{"2012JJ00":34.2,"2016JJ00":40.6,"2020JJ00":40.1,"2022JJ00":36.6,"2024JJ00":38.8},"sporter":{"2012JJ00":42.4,"2016JJ00":42.4,"2020JJ00":41.2,"2022JJ00":45.9,"2024JJ00":46.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":37.9,"2022JJ00":39.5,"2024JJ00":34.8}}},
+ "GM0994": {"naam":"Valkenburg aan de Geul","soort":"gemeente","provincie":"Limburg","slug":"valkenburg-aan-de-geul","reeks":{"goed_ervaren":{"2024JJ00":68.9},"aandoening":{"2024JJ00":37.0},"angst_depressie":{"2024JJ00":7.8},"stress":{"2024JJ00":17.0},"overgewicht":{"2024JJ00":52.6},"obesitas":{"2024JJ00":14.3},"roken":{"2024JJ00":12.7},"overmatig_drinken":{"2024JJ00":4.2},"beweegrichtlijn":{"2024JJ00":42.2},"sporter":{"2024JJ00":53.6},"langdurig_beperkt":{"2024JJ00":33.5},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.0,"2008JJ00":1.0,"2009JJ00":1.1,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.2,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.2,"2025JJ00":1.2},"afstand_hap":{"2006JJ00":null,"2007JJ00":9.5,"2008JJ00":9.5,"2009JJ00":null,"2010JJ00":null,"2011JJ00":9.5,"2012JJ00":9.3,"2013JJ00":9.3,"2014JJ00":9.3,"2015JJ00":9.3,"2016JJ00":9.4,"2017JJ00":null,"2018JJ00":9.6,"2019JJ00":9.6,"2020JJ00":9.6,"2021JJ00":9.6,"2022JJ00":9.7,"2023JJ00":9.7,"2024JJ00":9.7,"2025JJ00":9.7},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.1,"2009JJ00":2.1,"2010JJ00":2.1,"2011JJ00":2.1,"2012JJ00":2.1,"2013JJ00":2.1,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.2,"2023JJ00":2.2,"2024JJ00":2.2,"2025JJ00":2.2},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.5,"2008JJ00":9.5,"2009JJ00":9.5,"2010JJ00":9.5,"2011JJ00":9.5,"2012JJ00":9.5,"2013JJ00":9.4,"2014JJ00":9.4,"2015JJ00":9.4,"2016JJ00":9.4,"2017JJ00":9.4,"2018JJ00":9.6,"2019JJ00":9.6,"2020JJ00":9.6,"2021JJ00":9.6,"2022JJ00":9.7,"2023JJ00":9.7,"2024JJ00":9.7,"2025JJ00":9.7},"iv3_volksgezondheid":{"2017JJ00":27.0,"2018JJ00":48.0,"2019JJ00":37.0,"2020JJ00":53.0,"2021JJ00":38.0,"2022JJ00":45.0,"2023JJ00":52.0,"2024JJ00":59.0,"2025JJ00":66.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[65.7,72.2]},"aandoening":{"2024JJ00":[33.6,40.5]},"angst_depressie":{"2024JJ00":[5.6,9.9]},"stress":{"2024JJ00":[14.0,20.0]},"overgewicht":{"2024JJ00":[48.8,56.3]},"obesitas":{"2024JJ00":[11.8,16.8]},"roken":{"2024JJ00":[10.1,15.4]},"overmatig_drinken":{"2024JJ00":[2.7,5.6]},"beweegrichtlijn":{"2024JJ00":[38.5,46.0]},"sporter":{"2024JJ00":[49.9,57.3]},"langdurig_beperkt":{"2024JJ00":[30.3,36.8]}},"trend":{"goed_ervaren":{"2012JJ00":71.9,"2016JJ00":71.3,"2020JJ00":74.0,"2022JJ00":66.2,"2024JJ00":69.3},"aandoening":{"2012JJ00":null,"2016JJ00":37.6,"2020JJ00":36.6,"2022JJ00":37.6,"2024JJ00":38.1},"angst_depressie":{"2012JJ00":5.4,"2016JJ00":6.3,"2020JJ00":6.7,"2022JJ00":9.2,"2024JJ00":7.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.8,"2022JJ00":17.9,"2024JJ00":16.8},"overgewicht":{"2012JJ00":52.2,"2016JJ00":51.9,"2020JJ00":53.8,"2022JJ00":54.4,"2024JJ00":54.0},"obesitas":{"2012JJ00":16.7,"2016JJ00":15.2,"2020JJ00":16.1,"2022JJ00":17.2,"2024JJ00":16.3},"roken":{"2012JJ00":21.5,"2016JJ00":19.0,"2020JJ00":17.9,"2022JJ00":16.0,"2024JJ00":14.4},"overmatig_drinken":{"2012JJ00":8.3,"2016JJ00":7.4,"2020JJ00":6.5,"2022JJ00":7.3,"2024JJ00":5.3},"beweegrichtlijn":{"2012JJ00":38.8,"2016JJ00":42.6,"2020JJ00":44.1,"2022JJ00":39.1,"2024JJ00":41.7},"sporter":{"2012JJ00":45.7,"2016JJ00":43.5,"2020JJ00":43.4,"2022JJ00":46.9,"2024JJ00":50.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":35.6,"2022JJ00":35.9,"2024JJ00":34.5}}},
+ "GM0983": {"naam":"Venlo","soort":"gemeente","provincie":"Limburg","slug":"venlo","reeks":{"goed_ervaren":{"2024JJ00":67.1},"aandoening":{"2024JJ00":38.5},"angst_depressie":{"2024JJ00":8.0},"stress":{"2024JJ00":18.6},"overgewicht":{"2024JJ00":56.8},"obesitas":{"2024JJ00":20.5},"roken":{"2024JJ00":17.0},"overmatig_drinken":{"2024JJ00":6.1},"beweegrichtlijn":{"2024JJ00":44.3},"sporter":{"2024JJ00":51.9},"langdurig_beperkt":{"2024JJ00":34.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":1.0,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":3.2,"2008JJ00":3.2,"2009JJ00":null,"2010JJ00":null,"2011JJ00":3.7,"2012JJ00":3.7,"2013JJ00":3.7,"2014JJ00":3.8,"2015JJ00":3.8,"2016JJ00":3.8,"2017JJ00":null,"2018JJ00":3.8,"2019JJ00":3.7,"2020JJ00":3.8,"2021JJ00":3.8,"2022JJ00":4.1,"2023JJ00":4.1,"2024JJ00":4.1,"2025JJ00":4.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.1,"2009JJ00":1.1,"2010JJ00":1.1,"2011JJ00":1.1,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.4,"2021JJ00":1.5,"2022JJ00":1.6,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.4},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":3.2,"2008JJ00":3.2,"2009JJ00":3.4,"2010JJ00":3.9,"2011JJ00":3.9,"2012JJ00":3.8,"2013JJ00":3.8,"2014JJ00":4.1,"2015JJ00":4.1,"2016JJ00":3.9,"2017JJ00":4.1,"2018JJ00":4.1,"2019JJ00":3.8,"2020JJ00":3.8,"2021JJ00":3.9,"2022JJ00":4.2,"2023JJ00":4.0,"2024JJ00":4.1,"2025JJ00":4.0},"iv3_volksgezondheid":{"2017JJ00":64.0,"2018JJ00":65.0,"2019JJ00":69.0,"2020JJ00":67.0,"2021JJ00":75.0,"2022JJ00":52.0,"2023JJ00":59.0,"2024JJ00":69.0,"2025JJ00":77.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[64.8,69.4]},"aandoening":{"2024JJ00":[36.2,40.8]},"angst_depressie":{"2024JJ00":[6.5,9.5]},"stress":{"2024JJ00":[16.5,20.7]},"overgewicht":{"2024JJ00":[54.3,59.3]},"obesitas":{"2024JJ00":[18.5,22.5]},"roken":{"2024JJ00":[14.9,19.0]},"overmatig_drinken":{"2024JJ00":[4.9,7.3]},"beweegrichtlijn":{"2024JJ00":[41.9,46.8]},"sporter":{"2024JJ00":[49.4,54.4]},"langdurig_beperkt":{"2024JJ00":[31.7,36.3]}},"trend":{"goed_ervaren":{"2012JJ00":71.5,"2016JJ00":70.6,"2020JJ00":73.9,"2022JJ00":65.6,"2024JJ00":68.1},"aandoening":{"2012JJ00":null,"2016JJ00":37.2,"2020JJ00":36.4,"2022JJ00":37.2,"2024JJ00":37.5},"angst_depressie":{"2012JJ00":7.3,"2016JJ00":7.9,"2020JJ00":8.1,"2022JJ00":11.6,"2024JJ00":9.7},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":18.2,"2022JJ00":20.9,"2024JJ00":19.6},"overgewicht":{"2012JJ00":54.1,"2016JJ00":53.0,"2020JJ00":54.9,"2022JJ00":55.7,"2024JJ00":57.1},"obesitas":{"2012JJ00":18.1,"2016JJ00":16.1,"2020JJ00":18.1,"2022JJ00":18.9,"2024JJ00":20.2},"roken":{"2012JJ00":24.9,"2016JJ00":22.7,"2020JJ00":20.5,"2022JJ00":19.9,"2024JJ00":18.4},"overmatig_drinken":{"2012JJ00":8.4,"2016JJ00":6.8,"2020JJ00":6.3,"2022JJ00":6.8,"2024JJ00":5.7},"beweegrichtlijn":{"2012JJ00":47.1,"2016JJ00":52.5,"2020JJ00":51.9,"2022JJ00":44.7,"2024JJ00":46.6},"sporter":{"2012JJ00":49.3,"2016JJ00":46.2,"2020JJ00":45.4,"2022JJ00":47.5,"2024JJ00":51.1},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":34.3,"2022JJ00":35.4,"2024JJ00":33.7}}},
+ "GM0984": {"naam":"Venray","soort":"gemeente","provincie":"Limburg","slug":"venray","reeks":{"goed_ervaren":{"2024JJ00":71.8},"aandoening":{"2024JJ00":35.5},"angst_depressie":{"2024JJ00":8.7},"stress":{"2024JJ00":16.7},"overgewicht":{"2024JJ00":54.2},"obesitas":{"2024JJ00":16.3},"roken":{"2024JJ00":14.6},"overmatig_drinken":{"2024JJ00":5.3},"beweegrichtlijn":{"2024JJ00":47.6},"sporter":{"2024JJ00":57.0},"langdurig_beperkt":{"2024JJ00":30.3},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.6,"2011JJ00":1.6,"2012JJ00":1.6,"2013JJ00":1.6,"2014JJ00":1.6,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.6,"2018JJ00":1.6,"2019JJ00":1.6,"2020JJ00":1.6,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_hap":{"2006JJ00":null,"2007JJ00":2.8,"2008JJ00":2.7,"2009JJ00":null,"2010JJ00":null,"2011JJ00":3.2,"2012JJ00":3.3,"2013JJ00":3.2,"2014JJ00":3.2,"2015JJ00":3.2,"2016JJ00":3.2,"2017JJ00":null,"2018JJ00":3.2,"2019JJ00":3.2,"2020JJ00":3.2,"2021JJ00":3.2,"2022JJ00":20.2,"2023JJ00":20.2,"2024JJ00":3.3,"2025JJ00":20.2},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.6,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":1.9,"2014JJ00":1.9,"2015JJ00":2.1,"2016JJ00":2.1,"2017JJ00":1.8,"2018JJ00":1.8,"2019JJ00":1.7,"2020JJ00":2.0,"2021JJ00":1.9,"2022JJ00":2.0,"2023JJ00":2.0,"2024JJ00":2.0,"2025JJ00":2.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":3.1,"2008JJ00":3.1,"2009JJ00":3.1,"2010JJ00":3.7,"2011JJ00":3.7,"2012JJ00":3.6,"2013JJ00":3.6,"2014JJ00":3.7,"2015JJ00":3.7,"2016JJ00":3.7,"2017JJ00":3.8,"2018JJ00":3.7,"2019JJ00":3.7,"2020JJ00":3.7,"2021JJ00":3.7,"2022JJ00":3.7,"2023JJ00":3.8,"2024JJ00":3.9,"2025JJ00":3.8},"iv3_volksgezondheid":{"2017JJ00":56.0,"2018JJ00":52.0,"2019JJ00":52.0,"2020JJ00":67.0,"2021JJ00":69.0,"2022JJ00":72.0,"2023JJ00":79.0,"2024JJ00":87.0,"2025JJ00":94.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[69.2,74.4]},"aandoening":{"2024JJ00":[32.8,38.2]},"angst_depressie":{"2024JJ00":[6.8,10.6]},"stress":{"2024JJ00":[14.3,19.1]},"overgewicht":{"2024JJ00":[51.3,57.2]},"obesitas":{"2024JJ00":[14.1,18.5]},"roken":{"2024JJ00":[12.3,16.9]},"overmatig_drinken":{"2024JJ00":[3.9,6.7]},"beweegrichtlijn":{"2024JJ00":[44.7,50.6]},"sporter":{"2024JJ00":[54.1,60.0]},"langdurig_beperkt":{"2024JJ00":[27.7,32.8]}},"trend":{"goed_ervaren":{"2012JJ00":74.9,"2016JJ00":74.6,"2020JJ00":76.8,"2022JJ00":68.3,"2024JJ00":71.0},"aandoening":{"2012JJ00":null,"2016JJ00":34.2,"2020JJ00":33.9,"2022JJ00":34.4,"2024JJ00":36.0},"angst_depressie":{"2012JJ00":5.8,"2016JJ00":6.4,"2020JJ00":6.7,"2022JJ00":9.5,"2024JJ00":8.5},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.3,"2022JJ00":18.7,"2024JJ00":17.9},"overgewicht":{"2012JJ00":52.0,"2016JJ00":50.8,"2020JJ00":53.7,"2022JJ00":53.8,"2024JJ00":55.1},"obesitas":{"2012JJ00":16.4,"2016JJ00":14.1,"2020JJ00":16.2,"2022JJ00":17.0,"2024JJ00":17.3},"roken":{"2012JJ00":21.6,"2016JJ00":19.1,"2020JJ00":16.9,"2022JJ00":16.5,"2024JJ00":16.1},"overmatig_drinken":{"2012JJ00":8.0,"2016JJ00":6.5,"2020JJ00":6.3,"2022JJ00":6.8,"2024JJ00":5.4},"beweegrichtlijn":{"2012JJ00":48.7,"2016JJ00":54.2,"2020JJ00":52.7,"2022JJ00":45.2,"2024JJ00":47.8},"sporter":{"2012JJ00":52.9,"2016JJ00":50.9,"2020JJ00":51.2,"2022JJ00":50.6,"2024JJ00":54.3},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.6,"2022JJ00":32.4,"2024JJ00":31.6}}},
+ "GM0986": {"naam":"Voerendaal","soort":"gemeente","provincie":"Limburg","slug":"voerendaal","reeks":{"goed_ervaren":{"2024JJ00":73.5},"aandoening":{"2024JJ00":34.5},"angst_depressie":{"2024JJ00":5.2},"stress":{"2024JJ00":19.0},"overgewicht":{"2024JJ00":48.1},"obesitas":{"2024JJ00":12.9},"roken":{"2024JJ00":10.1},"overmatig_drinken":{"2024JJ00":4.8},"beweegrichtlijn":{"2024JJ00":45.6},"sporter":{"2024JJ00":60.4},"langdurig_beperkt":{"2024JJ00":34.0},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":5.6,"2008JJ00":5.6,"2009JJ00":null,"2010JJ00":null,"2011JJ00":5.7,"2012JJ00":5.0,"2013JJ00":5.0,"2014JJ00":5.0,"2015JJ00":5.0,"2016JJ00":5.7,"2017JJ00":null,"2018JJ00":5.7,"2019JJ00":5.7,"2020JJ00":5.7,"2021JJ00":5.7,"2022JJ00":5.8,"2023JJ00":6.0,"2024JJ00":6.0,"2025JJ00":6.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":2.0,"2009JJ00":2.0,"2010JJ00":2.1,"2011JJ00":2.1,"2012JJ00":1.9,"2013JJ00":1.9,"2014JJ00":1.9,"2015JJ00":2.0,"2016JJ00":2.0,"2017JJ00":2.0,"2018JJ00":2.0,"2019JJ00":2.0,"2020JJ00":2.0,"2021JJ00":2.0,"2022JJ00":2.0,"2023JJ00":2.0,"2024JJ00":2.0,"2025JJ00":2.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":5.6,"2008JJ00":5.6,"2009JJ00":5.6,"2010JJ00":5.7,"2011JJ00":5.7,"2012JJ00":5.7,"2013JJ00":5.7,"2014JJ00":5.7,"2015JJ00":5.7,"2016JJ00":5.7,"2017JJ00":5.7,"2018JJ00":5.7,"2019JJ00":5.7,"2020JJ00":5.7,"2021JJ00":5.7,"2022JJ00":5.8,"2023JJ00":6.0,"2024JJ00":6.0,"2025JJ00":6.0},"iv3_volksgezondheid":{"2017JJ00":32.0,"2018JJ00":32.0,"2019JJ00":36.0,"2020JJ00":35.0,"2021JJ00":40.0,"2022JJ00":47.0,"2023JJ00":53.0,"2024JJ00":70.0,"2025JJ00":72.0}},"ggdregio":"GG6106","interval":{"goed_ervaren":{"2024JJ00":[69.8,77.2]},"aandoening":{"2024JJ00":[30.5,38.5]},"angst_depressie":{"2024JJ00":[2.9,7.5]},"stress":{"2024JJ00":[15.4,22.6]},"overgewicht":{"2024JJ00":[43.7,52.5]},"obesitas":{"2024JJ00":[10.2,15.7]},"roken":{"2024JJ00":[7.2,13.0]},"overmatig_drinken":{"2024JJ00":[2.9,6.7]},"beweegrichtlijn":{"2024JJ00":[41.2,50.0]},"sporter":{"2024JJ00":[56.2,64.6]},"langdurig_beperkt":{"2024JJ00":[30.1,38.0]}},"trend":{"goed_ervaren":{"2012JJ00":74.5,"2016JJ00":72.8,"2020JJ00":75.0,"2022JJ00":67.8,"2024JJ00":70.9},"aandoening":{"2012JJ00":null,"2016JJ00":36.8,"2020JJ00":36.6,"2022JJ00":36.4,"2024JJ00":37.8},"angst_depressie":{"2012JJ00":4.6,"2016JJ00":5.8,"2020JJ00":6.2,"2022JJ00":8.3,"2024JJ00":6.7},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.2,"2022JJ00":17.4,"2024JJ00":16.5},"overgewicht":{"2012JJ00":53.4,"2016JJ00":51.6,"2020JJ00":53.8,"2022JJ00":54.7,"2024JJ00":54.2},"obesitas":{"2012JJ00":16.4,"2016JJ00":14.5,"2020JJ00":15.4,"2022JJ00":16.4,"2024JJ00":16.4},"roken":{"2012JJ00":19.6,"2016JJ00":17.2,"2020JJ00":14.9,"2022JJ00":14.1,"2024JJ00":12.6},"overmatig_drinken":{"2012JJ00":7.7,"2016JJ00":6.8,"2020JJ00":5.6,"2022JJ00":6.3,"2024JJ00":5.0},"beweegrichtlijn":{"2012JJ00":38.4,"2016JJ00":41.7,"2020JJ00":46.0,"2022JJ00":38.9,"2024JJ00":42.1},"sporter":{"2012JJ00":49.6,"2016JJ00":46.4,"2020JJ00":46.7,"2022JJ00":49.5,"2024JJ00":53.3},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":34.7,"2022JJ00":34.9,"2024JJ00":34.5}}},
+ "GM0988": {"naam":"Weert","soort":"gemeente","provincie":"Limburg","slug":"weert","reeks":{"goed_ervaren":{"2024JJ00":72.2},"aandoening":{"2024JJ00":34.8},"angst_depressie":{"2024JJ00":8.1},"stress":{"2024JJ00":17.0},"overgewicht":{"2024JJ00":48.1},"obesitas":{"2024JJ00":14.8},"roken":{"2024JJ00":12.9},"overmatig_drinken":{"2024JJ00":6.0},"beweegrichtlijn":{"2024JJ00":49.2},"sporter":{"2024JJ00":55.4},"langdurig_beperkt":{"2024JJ00":31.1},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.9,"2014JJ00":0.8,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":2.6,"2008JJ00":2.6,"2009JJ00":null,"2010JJ00":null,"2011JJ00":2.6,"2012JJ00":2.6,"2013JJ00":2.6,"2014JJ00":2.7,"2015JJ00":2.6,"2016JJ00":2.6,"2017JJ00":null,"2018JJ00":2.7,"2019JJ00":2.6,"2020JJ00":2.6,"2021JJ00":2.6,"2022JJ00":2.7,"2023JJ00":2.7,"2024JJ00":2.6,"2025JJ00":2.6},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.1,"2009JJ00":1.1,"2010JJ00":1.1,"2011JJ00":1.1,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.8,"2015JJ00":1.8,"2016JJ00":2.1,"2017JJ00":2.1,"2018JJ00":2.2,"2019JJ00":2.2,"2020JJ00":2.1,"2021JJ00":2.1,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":2.6,"2008JJ00":2.6,"2009JJ00":2.6,"2010JJ00":2.6,"2011JJ00":2.6,"2012JJ00":2.6,"2013JJ00":2.6,"2014JJ00":2.7,"2015JJ00":2.6,"2016JJ00":2.6,"2017JJ00":2.6,"2018JJ00":2.7,"2019JJ00":2.6,"2020JJ00":2.6,"2021JJ00":2.6,"2022JJ00":2.7,"2023JJ00":2.7,"2024JJ00":2.6,"2025JJ00":2.6},"iv3_volksgezondheid":{"2017JJ00":26.0,"2018JJ00":35.0,"2019JJ00":34.0,"2020JJ00":39.0,"2021JJ00":47.0,"2022JJ00":47.0,"2023JJ00":49.0,"2024JJ00":56.0,"2025JJ00":59.0}},"ggdregio":"GG6011","interval":{"goed_ervaren":{"2024JJ00":[70.1,74.4]},"aandoening":{"2024JJ00":[32.5,37.2]},"angst_depressie":{"2024JJ00":[6.6,9.6]},"stress":{"2024JJ00":[15.0,19.0]},"overgewicht":{"2024JJ00":[45.6,50.7]},"obesitas":{"2024JJ00":[13.0,16.6]},"roken":{"2024JJ00":[10.9,14.8]},"overmatig_drinken":{"2024JJ00":[4.7,7.3]},"beweegrichtlijn":{"2024JJ00":[46.6,51.9]},"sporter":{"2024JJ00":[52.8,58.0]},"langdurig_beperkt":{"2024JJ00":[28.9,33.3]}},"trend":{"goed_ervaren":{"2012JJ00":74.2,"2016JJ00":72.7,"2020JJ00":76.2,"2022JJ00":67.0,"2024JJ00":71.3},"aandoening":{"2012JJ00":null,"2016JJ00":34.4,"2020JJ00":34.2,"2022JJ00":34.6,"2024JJ00":36.0},"angst_depressie":{"2012JJ00":6.0,"2016JJ00":6.5,"2020JJ00":6.7,"2022JJ00":9.4,"2024JJ00":8.8},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":17.1,"2022JJ00":19.0,"2024JJ00":18.1},"overgewicht":{"2012JJ00":51.2,"2016JJ00":49.9,"2020JJ00":52.0,"2022JJ00":52.2,"2024JJ00":52.3},"obesitas":{"2012JJ00":16.4,"2016JJ00":13.6,"2020JJ00":15.4,"2022JJ00":17.0,"2024JJ00":16.5},"roken":{"2012JJ00":21.1,"2016JJ00":19.2,"2020JJ00":16.9,"2022JJ00":16.7,"2024JJ00":15.1},"overmatig_drinken":{"2012JJ00":7.6,"2016JJ00":6.7,"2020JJ00":6.0,"2022JJ00":6.4,"2024JJ00":5.3},"beweegrichtlijn":{"2012JJ00":47.8,"2016JJ00":50.8,"2020JJ00":51.3,"2022JJ00":43.9,"2024JJ00":47.7},"sporter":{"2012JJ00":50.1,"2016JJ00":47.1,"2020JJ00":48.2,"2022JJ00":49.9,"2024JJ00":53.2},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.2,"2022JJ00":33.1,"2024JJ00":31.9}}},
+ "GM0296": {"naam":"Wijchen","soort":"gemeente","provincie":"Gelderland","slug":"wijchen","reeks":{"goed_ervaren":{"2024JJ00":74.6},"aandoening":{"2024JJ00":33.4},"angst_depressie":{"2024JJ00":6.5},"stress":{"2024JJ00":16.6},"overgewicht":{"2024JJ00":54.9},"obesitas":{"2024JJ00":16.5},"roken":{"2024JJ00":12.8},"overmatig_drinken":{"2024JJ00":4.2},"beweegrichtlijn":{"2024JJ00":47.7},"sporter":{"2024JJ00":60.8},"langdurig_beperkt":{"2024JJ00":30.2},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.3,"2008JJ00":1.3,"2009JJ00":1.3,"2010JJ00":1.3,"2011JJ00":1.3,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.3,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.3,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.3,"2025JJ00":1.3},"afstand_hap":{"2006JJ00":null,"2007JJ00":3.1,"2008JJ00":3.1,"2009JJ00":null,"2010JJ00":null,"2011JJ00":3.1,"2012JJ00":9.7,"2013JJ00":9.7,"2014JJ00":9.7,"2015JJ00":9.7,"2016JJ00":9.7,"2017JJ00":null,"2018JJ00":9.7,"2019JJ00":9.5,"2020JJ00":9.5,"2021JJ00":9.5,"2022JJ00":9.6,"2023JJ00":9.6,"2024JJ00":9.9,"2025JJ00":9.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.6,"2009JJ00":1.6,"2010JJ00":1.6,"2011JJ00":1.6,"2012JJ00":1.6,"2013JJ00":1.4,"2014JJ00":1.6,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.6,"2018JJ00":1.6,"2019JJ00":1.7,"2020JJ00":1.7,"2021JJ00":1.6,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.7},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.2,"2008JJ00":9.2,"2009JJ00":9.2,"2010JJ00":9.3,"2011JJ00":9.3,"2012JJ00":9.8,"2013JJ00":9.8,"2014JJ00":9.8,"2015JJ00":9.8,"2016JJ00":9.8,"2017JJ00":9.8,"2018JJ00":9.8,"2019JJ00":9.4,"2020JJ00":9.4,"2021JJ00":9.5,"2022JJ00":9.6,"2023JJ00":9.6,"2024JJ00":9.6,"2025JJ00":9.6},"iv3_volksgezondheid":{"2017JJ00":35.0,"2018JJ00":40.0,"2019JJ00":38.0,"2020JJ00":45.0,"2021JJ00":46.0,"2022JJ00":48.0,"2023JJ00":59.0,"2024JJ00":65.0,"2025JJ00":73.0}},"ggdregio":"GG2014","interval":{"goed_ervaren":{"2024JJ00":[71.9,77.2]},"aandoening":{"2024JJ00":[30.6,36.3]},"angst_depressie":{"2024JJ00":[4.8,8.3]},"stress":{"2024JJ00":[14.1,19.1]},"overgewicht":{"2024JJ00":[51.6,58.1]},"obesitas":{"2024JJ00":[14.1,19.0]},"roken":{"2024JJ00":[10.5,15.2]},"overmatig_drinken":{"2024JJ00":[2.9,5.5]},"beweegrichtlijn":{"2024JJ00":[44.4,51.0]},"sporter":{"2024JJ00":[57.7,63.9]},"langdurig_beperkt":{"2024JJ00":[27.3,33.1]}},"trend":{"goed_ervaren":{"2012JJ00":76.8,"2016JJ00":76.2,"2020JJ00":77.4,"2022JJ00":69.7,"2024JJ00":73.2},"aandoening":{"2012JJ00":null,"2016JJ00":34.0,"2020JJ00":34.0,"2022JJ00":33.7,"2024JJ00":35.3},"angst_depressie":{"2012JJ00":5.2,"2016JJ00":5.7,"2020JJ00":5.9,"2022JJ00":8.2,"2024JJ00":7.8},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":16.2,"2022JJ00":17.9,"2024JJ00":17.4},"overgewicht":{"2012JJ00":51.5,"2016JJ00":51.1,"2020JJ00":52.6,"2022JJ00":52.4,"2024JJ00":53.3},"obesitas":{"2012JJ00":15.7,"2016JJ00":14.4,"2020JJ00":16.0,"2022JJ00":16.5,"2024JJ00":16.7},"roken":{"2012JJ00":21.8,"2016JJ00":18.9,"2020JJ00":15.7,"2022JJ00":14.7,"2024JJ00":14.5},"overmatig_drinken":{"2012JJ00":8.0,"2016JJ00":6.5,"2020JJ00":6.2,"2022JJ00":6.5,"2024JJ00":5.1},"beweegrichtlijn":{"2012JJ00":50.0,"2016JJ00":51.8,"2020JJ00":51.5,"2022JJ00":46.6,"2024JJ00":47.2},"sporter":{"2012JJ00":53.7,"2016JJ00":52.6,"2020JJ00":52.2,"2022JJ00":53.1,"2024JJ00":56.4},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.0,"2022JJ00":31.4,"2024JJ00":31.3}}},
+ "GG2014": {"naam":"GGD Gelderland-Zuid","soort":"ggd","reeks":{"goed_ervaren":{"2024JJ00":73.9},"aandoening":{"2024JJ00":34.3},"angst_depressie":{"2024JJ00":8.2},"stress":{"2024JJ00":18.9},"overgewicht":{"2024JJ00":49.7},"obesitas":{"2024JJ00":15.3},"roken":{"2024JJ00":15.5},"overmatig_drinken":{"2024JJ00":6.0},"beweegrichtlijn":{"2024JJ00":47.3},"sporter":{"2024JJ00":57.6},"langdurig_beperkt":{"2024JJ00":29.5}},"interval":{"goed_ervaren":{"2024JJ00":[73.0,74.8]},"aandoening":{"2024JJ00":[33.4,35.3]},"angst_depressie":{"2024JJ00":[7.6,8.9]},"stress":{"2024JJ00":[17.9,19.8]},"overgewicht":{"2024JJ00":[48.6,50.8]},"obesitas":{"2024JJ00":[14.5,16.0]},"roken":{"2024JJ00":[14.7,16.4]},"overmatig_drinken":{"2024JJ00":[5.3,6.6]},"beweegrichtlijn":{"2024JJ00":[46.2,48.4]},"sporter":{"2024JJ00":[56.5,58.6]},"langdurig_beperkt":{"2024JJ00":[28.5,30.5]}}},
+ "NL01": {"naam":"Nederland","soort":"land","reeks":{"goed_ervaren":{"2024JJ00":74.1},"aandoening":{"2024JJ00":34.4},"angst_depressie":{"2024JJ00":8.9},"stress":{"2024JJ00":20.3},"overgewicht":{"2024JJ00":50.0},"obesitas":{"2024JJ00":15.6},"roken":{"2024JJ00":15.6},"overmatig_drinken":{"2024JJ00":5.7},"beweegrichtlijn":{"2024JJ00":48.9},"sporter":{"2024JJ00":57.5},"langdurig_beperkt":{"2024JJ00":29.6},"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.0,"2008JJ00":6.0,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.0,"2012JJ00":6.2,"2013JJ00":6.2,"2014JJ00":6.2,"2015JJ00":6.2,"2016JJ00":6.2,"2017JJ00":null,"2018JJ00":6.3,"2019JJ00":6.3,"2020JJ00":6.4,"2021JJ00":6.5,"2022JJ00":6.9,"2023JJ00":6.9,"2024JJ00":7.0,"2025JJ00":7.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.2,"2017JJ00":1.2,"2018JJ00":1.2,"2019JJ00":1.2,"2020JJ00":1.2,"2021JJ00":1.2,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.3,"2025JJ00":1.3},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.4,"2008JJ00":6.4,"2009JJ00":6.4,"2010JJ00":6.4,"2011JJ00":6.5,"2012JJ00":6.5,"2013JJ00":6.5,"2014JJ00":6.6,"2015JJ00":6.8,"2016JJ00":6.9,"2017JJ00":6.9,"2018JJ00":7.0,"2019JJ00":7.1,"2020JJ00":7.1,"2021JJ00":7.1,"2022JJ00":7.3,"2023JJ00":7.3,"2024JJ00":7.3,"2025JJ00":7.2}},"interval":{"goed_ervaren":{"2024JJ00":[73.9,74.3]},"aandoening":{"2024JJ00":[34.2,34.6]},"angst_depressie":{"2024JJ00":[8.8,9.1]},"stress":{"2024JJ00":[20.1,20.5]},"overgewicht":{"2024JJ00":[49.8,50.2]},"obesitas":{"2024JJ00":[15.4,15.8]},"roken":{"2024JJ00":[15.4,15.8]},"overmatig_drinken":{"2024JJ00":[5.6,5.8]},"beweegrichtlijn":{"2024JJ00":[48.7,49.1]},"sporter":{"2024JJ00":[57.3,57.7]},"langdurig_beperkt":{"2024JJ00":[29.4,29.8]}},"trend":{"goed_ervaren":{"2012JJ00":76.3,"2016JJ00":75.4,"2020JJ00":78.4,"2022JJ00":69.0,"2024JJ00":72.8},"aandoening":{"2012JJ00":null,"2016JJ00":33.8,"2020JJ00":32.5,"2022JJ00":33.4,"2024JJ00":34.9},"angst_depressie":{"2012JJ00":5.9,"2016JJ00":6.6,"2020JJ00":6.7,"2022JJ00":10.3,"2024JJ00":9.6},"stress":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":18.0,"2022JJ00":20.8,"2024JJ00":20.5},"overgewicht":{"2012JJ00":50.2,"2016JJ00":49.3,"2020JJ00":50.7,"2022JJ00":51.6,"2024JJ00":51.6},"obesitas":{"2012JJ00":15.9,"2016JJ00":14.2,"2020JJ00":15.6,"2022JJ00":16.5,"2024JJ00":16.7},"roken":{"2012JJ00":24.0,"2016JJ00":21.7,"2020JJ00":18.0,"2022JJ00":18.1,"2024JJ00":17.2},"overmatig_drinken":{"2012JJ00":8.5,"2016JJ00":7.3,"2020JJ00":6.3,"2022JJ00":7.2,"2024JJ00":5.8},"beweegrichtlijn":{"2012JJ00":49.7,"2016JJ00":51.5,"2020JJ00":50.0,"2022JJ00":46.9,"2024JJ00":48.3},"sporter":{"2012JJ00":50.9,"2016JJ00":49.3,"2020JJ00":48.9,"2022JJ00":51.5,"2024JJ00":54.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.0,"2022JJ00":31.0,"2024JJ00":30.5}}},
+ "GG6011": {"naam":"GGD Limburg-Noord","soort":"ggd","reeks":{"goed_ervaren":{"2024JJ00":71.7},"aandoening":{"2024JJ00":35.8},"angst_depressie":{"2024JJ00":6.7},"stress":{"2024JJ00":16.5},"overgewicht":{"2024JJ00":53.1},"obesitas":{"2024JJ00":16.6},"roken":{"2024JJ00":14.2},"overmatig_drinken":{"2024JJ00":5.4},"beweegrichtlijn":{"2024JJ00":46.9},"sporter":{"2024JJ00":54.3},"langdurig_beperkt":{"2024JJ00":31.7}},"interval":{"goed_ervaren":{"2024JJ00":[70.9,72.5]},"aandoening":{"2024JJ00":[35.0,36.7]},"angst_depressie":{"2024JJ00":[6.2,7.3]},"stress":{"2024JJ00":[15.7,17.3]},"overgewicht":{"2024JJ00":[52.1,54.0]},"obesitas":{"2024JJ00":[16.0,17.3]},"roken":{"2024JJ00":[13.5,14.9]},"overmatig_drinken":{"2024JJ00":[5.0,5.8]},"beweegrichtlijn":{"2024JJ00":[46.0,47.9]},"sporter":{"2024JJ00":[53.4,55.3]},"langdurig_beperkt":{"2024JJ00":[30.9,32.6]}}},
+ "GG6106": {"naam":"GGD Zuid-Limburg","soort":"ggd","reeks":{"goed_ervaren":{"2024JJ00":68.1},"aandoening":{"2024JJ00":38.7},"angst_depressie":{"2024JJ00":9.3},"stress":{"2024JJ00":19.9},"overgewicht":{"2024JJ00":54.3},"obesitas":{"2024JJ00":17.7},"roken":{"2024JJ00":15.9},"overmatig_drinken":{"2024JJ00":4.8},"beweegrichtlijn":{"2024JJ00":42.1},"sporter":{"2024JJ00":52.4},"langdurig_beperkt":{"2024JJ00":35.0}},"interval":{"goed_ervaren":{"2024JJ00":[67.4,68.8]},"aandoening":{"2024JJ00":[37.9,39.4]},"angst_depressie":{"2024JJ00":[8.8,9.8]},"stress":{"2024JJ00":[19.2,20.6]},"overgewicht":{"2024JJ00":[53.5,55.2]},"obesitas":{"2024JJ00":[17.1,18.3]},"roken":{"2024JJ00":[15.2,16.5]},"overmatig_drinken":{"2024JJ00":[4.5,5.2]},"beweegrichtlijn":{"2024JJ00":[41.3,42.9]},"sporter":{"2024JJ00":[51.5,53.2]},"langdurig_beperkt":{"2024JJ00":[34.2,35.7]}}},
+ "PV20": {"naam":"Provincie Groningen","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.1,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.2,"2017JJ00":1.2,"2018JJ00":1.2,"2019JJ00":1.2,"2020JJ00":1.2,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.3,"2025JJ00":1.3},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.4,"2008JJ00":6.4,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.4,"2012JJ00":6.3,"2013JJ00":6.3,"2014JJ00":6.3,"2015JJ00":6.3,"2016JJ00":6.3,"2017JJ00":null,"2018JJ00":8.1,"2019JJ00":9.0,"2020JJ00":9.1,"2021JJ00":9.1,"2022JJ00":9.3,"2023JJ00":9.5,"2024JJ00":9.5,"2025JJ00":9.4},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.6,"2011JJ00":1.6,"2012JJ00":1.5,"2013JJ00":1.6,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.5,"2017JJ00":1.5,"2018JJ00":1.5,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.6,"2022JJ00":1.6,"2023JJ00":1.7,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.7,"2008JJ00":8.7,"2009JJ00":8.7,"2010JJ00":8.8,"2011JJ00":8.8,"2012JJ00":8.7,"2013JJ00":8.7,"2014JJ00":8.7,"2015JJ00":8.7,"2016JJ00":8.7,"2017JJ00":8.7,"2018JJ00":8.7,"2019JJ00":10.1,"2020JJ00":10.2,"2021JJ00":10.2,"2022JJ00":10.4,"2023JJ00":10.5,"2024JJ00":10.4,"2025JJ00":10.3}}},
+ "PV21": {"naam":"Provincie Friesland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.5,"2019JJ00":1.5,"2020JJ00":1.6,"2021JJ00":1.6,"2022JJ00":1.6,"2023JJ00":1.6,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_hap":{"2006JJ00":null,"2007JJ00":10.6,"2008JJ00":10.6,"2009JJ00":null,"2010JJ00":null,"2011JJ00":10.6,"2012JJ00":10.6,"2013JJ00":10.5,"2014JJ00":10.6,"2015JJ00":10.6,"2016JJ00":10.6,"2017JJ00":null,"2018JJ00":10.7,"2019JJ00":10.6,"2020JJ00":10.6,"2021JJ00":10.7,"2022JJ00":10.7,"2023JJ00":10.7,"2024JJ00":10.7,"2025JJ00":10.7},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.7,"2009JJ00":1.8,"2010JJ00":1.7,"2011JJ00":1.7,"2012JJ00":1.7,"2013JJ00":1.7,"2014JJ00":1.7,"2015JJ00":1.7,"2016JJ00":1.7,"2017JJ00":1.7,"2018JJ00":1.9,"2019JJ00":1.8,"2020JJ00":1.9,"2021JJ00":1.9,"2022JJ00":1.9,"2023JJ00":2.0,"2024JJ00":2.1,"2025JJ00":2.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":9.6,"2008JJ00":10.8,"2009JJ00":10.8,"2010JJ00":10.9,"2011JJ00":10.8,"2012JJ00":10.9,"2013JJ00":10.9,"2014JJ00":11.0,"2015JJ00":12.8,"2016JJ00":12.8,"2017JJ00":12.8,"2018JJ00":12.8,"2019JJ00":12.7,"2020JJ00":12.7,"2021JJ00":12.8,"2022JJ00":12.8,"2023JJ00":12.8,"2024JJ00":12.8,"2025JJ00":12.8}}},
+ "PV22": {"naam":"Provincie Drenthe","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.5,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":1.6,"2014JJ00":1.6,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.6,"2018JJ00":1.6,"2019JJ00":1.6,"2020JJ00":1.6,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.7,"2024JJ00":1.7,"2025JJ00":1.6},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.3,"2008JJ00":7.3,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.3,"2012JJ00":7.9,"2013JJ00":7.6,"2014JJ00":7.8,"2015JJ00":7.8,"2016JJ00":7.8,"2017JJ00":null,"2018JJ00":7.7,"2019JJ00":7.7,"2020JJ00":7.6,"2021JJ00":7.7,"2022JJ00":7.8,"2023JJ00":7.9,"2024JJ00":8.0,"2025JJ00":7.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.8,"2009JJ00":1.8,"2010JJ00":1.8,"2011JJ00":1.8,"2012JJ00":1.8,"2013JJ00":1.7,"2014JJ00":1.8,"2015JJ00":1.8,"2016JJ00":1.7,"2017JJ00":1.7,"2018JJ00":1.7,"2019JJ00":1.7,"2020JJ00":1.8,"2021JJ00":1.8,"2022JJ00":2.0,"2023JJ00":2.0,"2024JJ00":2.0,"2025JJ00":1.9},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.2,"2008JJ00":8.1,"2009JJ00":8.1,"2010JJ00":8.1,"2011JJ00":8.1,"2012JJ00":8.8,"2013JJ00":8.8,"2014JJ00":8.9,"2015JJ00":8.9,"2016JJ00":8.9,"2017JJ00":8.9,"2018JJ00":8.9,"2019JJ00":8.8,"2020JJ00":8.8,"2021JJ00":8.9,"2022JJ00":8.9,"2023JJ00":9.0,"2024JJ00":9.0,"2025JJ00":8.9}}},
+ "PV23": {"naam":"Provincie Overijssel","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.1,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.2,"2016JJ00":1.2,"2017JJ00":1.2,"2018JJ00":1.2,"2019JJ00":1.2,"2020JJ00":1.2,"2021JJ00":1.2,"2022JJ00":1.3,"2023JJ00":1.3,"2024JJ00":1.3,"2025JJ00":1.3},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.8,"2008JJ00":7.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.8,"2012JJ00":7.9,"2013JJ00":7.8,"2014JJ00":7.9,"2015JJ00":7.4,"2016JJ00":7.5,"2017JJ00":null,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.6,"2021JJ00":8.9,"2022JJ00":9.0,"2023JJ00":9.1,"2024JJ00":9.9,"2025JJ00":9.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.4,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.4,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":7.9,"2008JJ00":7.9,"2009JJ00":7.9,"2010JJ00":7.9,"2011JJ00":7.9,"2012JJ00":8.0,"2013JJ00":8.0,"2014JJ00":8.1,"2015JJ00":8.3,"2016JJ00":9.0,"2017JJ00":9.0,"2018JJ00":8.9,"2019JJ00":8.9,"2020JJ00":8.9,"2021JJ00":8.9,"2022JJ00":9.0,"2023JJ00":9.0,"2024JJ00":9.0,"2025JJ00":9.0}}},
+ "PV24": {"naam":"Provincie Flevoland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.1,"2008JJ00":1.1,"2009JJ00":1.1,"2010JJ00":1.1,"2011JJ00":1.1,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.1,"2015JJ00":1.1,"2016JJ00":1.2,"2017JJ00":1.2,"2018JJ00":1.2,"2019JJ00":1.2,"2020JJ00":1.3,"2021JJ00":1.3,"2022JJ00":1.3,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.3},"afstand_hap":{"2006JJ00":null,"2007JJ00":5.0,"2008JJ00":5.0,"2009JJ00":null,"2010JJ00":null,"2011JJ00":5.2,"2012JJ00":5.2,"2013JJ00":4.6,"2014JJ00":4.7,"2015JJ00":4.8,"2016JJ00":4.8,"2017JJ00":null,"2018JJ00":5.2,"2019JJ00":5.2,"2020JJ00":5.2,"2021JJ00":5.4,"2022JJ00":5.5,"2023JJ00":5.5,"2024JJ00":5.5,"2025JJ00":5.5},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.3,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.4,"2021JJ00":1.5,"2022JJ00":1.6,"2023JJ00":1.6,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.2,"2008JJ00":6.2,"2009JJ00":6.2,"2010JJ00":6.2,"2011JJ00":6.3,"2012JJ00":6.3,"2013JJ00":6.3,"2014JJ00":6.3,"2015JJ00":6.4,"2016JJ00":6.4,"2017JJ00":6.4,"2018JJ00":6.5,"2019JJ00":10.5,"2020JJ00":10.5,"2021JJ00":10.6,"2022JJ00":10.8,"2023JJ00":10.8,"2024JJ00":10.7,"2025JJ00":10.7}}},
+ "PV25": {"naam":"Provincie Gelderland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.0,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.1,"2011JJ00":1.1,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.1,"2015JJ00":1.1,"2016JJ00":1.1,"2017JJ00":1.1,"2018JJ00":1.1,"2019JJ00":1.1,"2020JJ00":1.1,"2021JJ00":1.2,"2022JJ00":1.2,"2023JJ00":1.2,"2024JJ00":1.2,"2025JJ00":1.2},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.8,"2008JJ00":6.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":7.0,"2012JJ00":7.6,"2013JJ00":7.5,"2014JJ00":7.6,"2015JJ00":7.6,"2016JJ00":7.6,"2017JJ00":null,"2018JJ00":7.5,"2019JJ00":7.6,"2020JJ00":7.6,"2021JJ00":7.7,"2022JJ00":8.4,"2023JJ00":8.4,"2024JJ00":8.6,"2025JJ00":8.6},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.3,"2009JJ00":1.4,"2010JJ00":1.4,"2011JJ00":1.4,"2012JJ00":1.4,"2013JJ00":1.5,"2014JJ00":1.5,"2015JJ00":1.5,"2016JJ00":1.5,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.4,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.1,"2008JJ00":8.1,"2009JJ00":8.4,"2010JJ00":8.4,"2011JJ00":8.4,"2012JJ00":8.5,"2013JJ00":8.6,"2014JJ00":8.6,"2015JJ00":8.8,"2016JJ00":8.8,"2017JJ00":8.9,"2018JJ00":8.9,"2019JJ00":8.7,"2020JJ00":8.7,"2021JJ00":8.8,"2022JJ00":8.9,"2023JJ00":8.9,"2024JJ00":8.9,"2025JJ00":8.8}}},
+ "PV26": {"naam":"Provincie Utrecht","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.0,"2008JJ00":6.0,"2009JJ00":null,"2010JJ00":null,"2011JJ00":5.8,"2012JJ00":5.8,"2013JJ00":5.8,"2014JJ00":5.9,"2015JJ00":5.7,"2016JJ00":5.7,"2017JJ00":null,"2018JJ00":6.2,"2019JJ00":6.7,"2020JJ00":6.7,"2021JJ00":6.8,"2022JJ00":7.0,"2023JJ00":7.0,"2024JJ00":6.9,"2025JJ00":6.9},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.1,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":5.3,"2008JJ00":5.3,"2009JJ00":5.4,"2010JJ00":5.4,"2011JJ00":5.4,"2012JJ00":5.7,"2013JJ00":5.7,"2014JJ00":5.7,"2015JJ00":5.7,"2016JJ00":5.7,"2017JJ00":5.7,"2018JJ00":5.7,"2019JJ00":5.9,"2020JJ00":6.0,"2021JJ00":6.1,"2022JJ00":6.2,"2023JJ00":6.2,"2024JJ00":6.2,"2025JJ00":6.2}}},
+ "PV27": {"naam":"Provincie Noord-Holland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":4.7,"2008JJ00":4.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":4.9,"2012JJ00":4.9,"2013JJ00":5.0,"2014JJ00":5.1,"2015JJ00":5.0,"2016JJ00":5.0,"2017JJ00":null,"2018JJ00":5.0,"2019JJ00":4.9,"2020JJ00":5.0,"2021JJ00":5.0,"2022JJ00":5.1,"2023JJ00":5.1,"2024JJ00":5.2,"2025JJ00":5.3},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":1.0,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":5.1,"2008JJ00":5.1,"2009JJ00":5.1,"2010JJ00":5.1,"2011JJ00":5.1,"2012JJ00":5.1,"2013JJ00":5.1,"2014JJ00":5.1,"2015JJ00":5.2,"2016JJ00":5.2,"2017JJ00":5.2,"2018JJ00":5.2,"2019JJ00":5.2,"2020JJ00":5.2,"2021JJ00":5.2,"2022JJ00":5.4,"2023JJ00":5.3,"2024JJ00":5.4,"2025JJ00":5.4}}},
+ "PV28": {"naam":"Provincie Zuid-Holland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_hap":{"2006JJ00":null,"2007JJ00":4.5,"2008JJ00":4.5,"2009JJ00":null,"2010JJ00":null,"2011JJ00":4.6,"2012JJ00":4.6,"2013JJ00":4.7,"2014JJ00":4.7,"2015JJ00":4.9,"2016JJ00":4.9,"2017JJ00":null,"2018JJ00":4.9,"2019JJ00":4.8,"2020JJ00":4.8,"2021JJ00":4.8,"2022JJ00":5.2,"2023JJ00":5.2,"2024JJ00":5.2,"2025JJ00":5.1},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.9,"2015JJ00":0.8,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":4.7,"2008JJ00":4.6,"2009JJ00":4.7,"2010JJ00":4.7,"2011JJ00":4.6,"2012JJ00":4.7,"2013JJ00":4.7,"2014JJ00":4.7,"2015JJ00":4.7,"2016JJ00":4.8,"2017JJ00":4.8,"2018JJ00":5.1,"2019JJ00":5.1,"2020JJ00":5.1,"2021JJ00":5.1,"2022JJ00":5.2,"2023JJ00":5.2,"2024JJ00":5.3,"2025JJ00":5.2}}},
+ "PV29": {"naam":"Provincie Zeeland","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":1.1,"2008JJ00":1.1,"2009JJ00":1.1,"2010JJ00":1.1,"2011JJ00":1.1,"2012JJ00":1.1,"2013JJ00":1.1,"2014JJ00":1.1,"2015JJ00":1.1,"2016JJ00":1.1,"2017JJ00":1.1,"2018JJ00":1.1,"2019JJ00":1.1,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5},"afstand_hap":{"2006JJ00":null,"2007JJ00":7.9,"2008JJ00":7.9,"2009JJ00":null,"2010JJ00":null,"2011JJ00":8.9,"2012JJ00":8.9,"2013JJ00":9.0,"2014JJ00":9.0,"2015JJ00":9.0,"2016JJ00":9.0,"2017JJ00":null,"2018JJ00":9.0,"2019JJ00":8.9,"2020JJ00":8.9,"2021JJ00":8.9,"2022JJ00":8.8,"2023JJ00":8.8,"2024JJ00":8.7,"2025JJ00":10.0},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.5,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.6,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.6,"2019JJ00":1.7,"2020JJ00":1.8,"2021JJ00":1.7,"2022JJ00":1.7,"2023JJ00":1.8,"2024JJ00":1.7,"2025JJ00":1.8},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":8.8,"2008JJ00":8.8,"2009JJ00":8.8,"2010JJ00":8.8,"2011JJ00":8.8,"2012JJ00":8.8,"2013JJ00":8.1,"2014JJ00":8.1,"2015JJ00":8.9,"2016JJ00":10.7,"2017JJ00":10.7,"2018JJ00":10.6,"2019JJ00":10.6,"2020JJ00":10.6,"2021JJ00":10.6,"2022JJ00":10.7,"2023JJ00":10.7,"2024JJ00":10.7,"2025JJ00":10.6}}},
+ "PV30": {"naam":"Provincie Noord-Brabant","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":1.0,"2011JJ00":0.9,"2012JJ00":1.0,"2013JJ00":1.0,"2014JJ00":1.0,"2015JJ00":1.0,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":5.8,"2008JJ00":5.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":5.8,"2012JJ00":6.0,"2013JJ00":6.0,"2014JJ00":6.0,"2015JJ00":6.1,"2016JJ00":6.2,"2017JJ00":null,"2018JJ00":6.2,"2019JJ00":6.1,"2020JJ00":6.7,"2021JJ00":6.7,"2022JJ00":6.8,"2023JJ00":6.8,"2024JJ00":7.2,"2025JJ00":7.5},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.2,"2013JJ00":1.2,"2014JJ00":1.2,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.3,"2018JJ00":1.3,"2019JJ00":1.3,"2020JJ00":1.4,"2021JJ00":1.4,"2022JJ00":1.3,"2023JJ00":1.4,"2024JJ00":1.4,"2025JJ00":1.3},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.5,"2008JJ00":6.5,"2009JJ00":6.5,"2010JJ00":6.5,"2011JJ00":6.6,"2012JJ00":6.6,"2013JJ00":6.7,"2014JJ00":6.7,"2015JJ00":7.2,"2016JJ00":7.2,"2017JJ00":7.2,"2018JJ00":7.2,"2019JJ00":7.1,"2020JJ00":7.1,"2021JJ00":7.2,"2022JJ00":7.4,"2023JJ00":7.4,"2024JJ00":7.4,"2025JJ00":7.4}}},
+ "PV31": {"naam":"Provincie Limburg","soort":"provincie","reeks":{"afstand_huisarts":{"2006JJ00":null,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":1.0,"2017JJ00":0.9,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.1,"2023JJ00":1.1,"2024JJ00":1.1,"2025JJ00":1.1},"afstand_hap":{"2006JJ00":null,"2007JJ00":6.6,"2008JJ00":6.6,"2009JJ00":null,"2010JJ00":null,"2011JJ00":6.7,"2012JJ00":6.5,"2013JJ00":6.4,"2014JJ00":6.4,"2015JJ00":6.4,"2016JJ00":6.6,"2017JJ00":null,"2018JJ00":6.7,"2019JJ00":6.6,"2020JJ00":6.7,"2021JJ00":6.7,"2022JJ00":7.7,"2023JJ00":7.7,"2024JJ00":6.8,"2025JJ00":7.6},"afstand_apotheek":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.2,"2011JJ00":1.2,"2012JJ00":1.3,"2013JJ00":1.4,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.4,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.6,"2024JJ00":1.6,"2025JJ00":1.6},"afstand_ziekenhuis":{"2006JJ00":null,"2007JJ00":6.1,"2008JJ00":6.1,"2009JJ00":6.1,"2010JJ00":6.2,"2011JJ00":6.1,"2012JJ00":6.1,"2013JJ00":6.1,"2014JJ00":6.1,"2015JJ00":6.1,"2016JJ00":6.5,"2017JJ00":6.7,"2018JJ00":6.7,"2019JJ00":6.7,"2020JJ00":6.7,"2021JJ00":6.7,"2022JJ00":6.8,"2023JJ00":6.8,"2024JJ00":6.8,"2025JJ00":6.8}}}
+ }
+}

@@ -66,16 +66,24 @@ export function beschikbaar(paginaId: string, manifest: ManifestLite | null | un
   return eis ? eis(manifest) : true;
 }
 
-/** De pagina's die er voor elke gemeente van Nederland zijn. Ze rusten op
- *  de Iv3-leveringen aan het CBS en op de buurtcijfers van CBS en RIVM; de andere pagina's hebben cijfers nodig die per
- *  gemeente zijn opgehaald of uit de jaarstukken zijn overgenomen. App.vue heeft
- *  voor elk van deze pagina's een landelijke versie. */
-export const LANDELIJKE_PAGINAS = ['start', 'analyse', 'benchmark', 'buurten', 'gezondheidwijk', 'zorgnabij'] as const;
-export const isLandelijk = (id: string): boolean => (LANDELIJKE_PAGINAS as readonly string[]).includes(id);
+/** De pagina's die er voor elke gemeente van Nederland zijn: hun bronnen (CBS, RIVM,
+ *  DUO, UWV, COA, BZK, AERIUS en het Waterkwaliteitsportaal) dekken heel Nederland. De andere pagina's hebben cijfers uit
+ *  de eigen jaarstukken nodig, of een programma van de provincie. */
+export const LANDELIJKE_PAGINAS: readonly string[] = [
+  'start', 'analyse', 'benchmark',
+  'participatie', 'arbeidsmarkt', 'buurten',
+  'jeugdlokaal', 'jeugdzorg', 'jeugdtrajecten', 'jeugdzwaar', 'jeugdkosten', 'jeugdsignalen',
+  'wmogebruik', 'wmokosten', 'wmowijk',
+  'gezondheid', 'gezondheidwijk', 'zorgnabij', 'inclusie', 'inclusiewijk',
+  'huisvesting', 'asielopvang', 'oekraine',
+  'onderwijs', 'vrijetijd', 'wonen', 'buitenruimte', 'afval', 'afvalkosten',
+  'stikstof', 'waterbodem', 'landbouw', 'ontwikkelruimte',
+];
+export const isLandelijk = (id: string): boolean => LANDELIJKE_PAGINAS.includes(id);
 
 /** De pagina's in het menu van een gemeente. */
 export function menuVoor(landelijk: boolean, manifest: ManifestLite | null | undefined): Pagina[] {
-  return PAGINAS.filter((p) => (landelijk ? isLandelijk(p.id) : toonInMenu(p, manifest)));
+  return PAGINAS.filter((p) => (landelijk ? isLandelijk(p.id) && !p.deelVan : toonInMenu(p, manifest)));
 }
 
 /** Hoort deze pagina in het menu? Mist een gemeente één pagina binnen een

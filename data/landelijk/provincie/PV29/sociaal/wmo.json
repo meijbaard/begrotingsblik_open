@@ -1,0 +1,1168 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "wmo",
+  "bron": "CBS: Wmo-cliënten (85896NED), Wmo-voorzieningen (86051NED), Wmo-uitgaven (84580NED), uit de Gemeentelijke Monitor Sociaal Domein",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Gebruik van en uitgaven aan Wmo-maatwerkvoorzieningen per gemeente, naast de provincie en Nederland.",
+  "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten.",
+  "velden": {
+   "wmo_clienten": {
+    "label": "Wmo-cliënten per 1.000 inwoners",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners met ten minste één Wmo-maatwerkvoorziening, per 1.000 inwoners.",
+     "hoe": "Geteld door het CBS uit de Gemeentelijke Monitor Sociaal Domein: de registratie van toegekende maatwerkvoorzieningen die gemeenten aanleveren.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    }
+   },
+   "wmo_clienten_thuis": {
+    "label": "Ondersteuning thuis (begeleiding, dagbesteding)",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners met ten minste één Wmo-maatwerkvoorziening van het type ondersteuning thuis (begeleiding, dagbesteding), per 1.000 inwoners.",
+     "hoe": "Geteld door het CBS uit de Gemeentelijke Monitor Sociaal Domein: de registratie van toegekende maatwerkvoorzieningen die gemeenten aanleveren.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    },
+    "groep": "type"
+   },
+   "wmo_clienten_hbh": {
+    "label": "Hulp bij het huishouden",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners met ten minste één Wmo-maatwerkvoorziening van het type hulp bij het huishouden, per 1.000 inwoners.",
+     "hoe": "Geteld door het CBS uit de Gemeentelijke Monitor Sociaal Domein: de registratie van toegekende maatwerkvoorzieningen die gemeenten aanleveren.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    },
+    "groep": "type"
+   },
+   "wmo_clienten_hulpmiddelen": {
+    "label": "Hulpmiddelen en diensten",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners met ten minste één Wmo-maatwerkvoorziening van het type hulpmiddelen en diensten, per 1.000 inwoners.",
+     "hoe": "Geteld door het CBS uit de Gemeentelijke Monitor Sociaal Domein: de registratie van toegekende maatwerkvoorzieningen die gemeenten aanleveren.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    },
+    "groep": "type"
+   },
+   "wmo_clienten_verblijf": {
+    "label": "Verblijf en opvang",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners met ten minste één Wmo-maatwerkvoorziening van het type verblijf en opvang, per 1.000 inwoners.",
+     "hoe": "Geteld door het CBS uit de Gemeentelijke Monitor Sociaal Domein: de registratie van toegekende maatwerkvoorzieningen die gemeenten aanleveren.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    },
+    "groep": "type"
+   },
+   "wmo_aantal": {
+    "label": "Wmo-cliënten (aantal)",
+    "eenheid": "personen",
+    "richting": null,
+    "duiding": {
+     "wat": "Aantal inwoners met ten minste één Wmo-maatwerkvoorziening.",
+     "hoe": "Geteld (CBS, GMSD).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "personen",
+     "let_op": "Het aantal cliënten zegt iets over het gebruik, niet over de behoefte of de kwaliteit. Een gemeente die meer algemene voorzieningen inzet (zonder indicatie), telt minder maatwerkcliënten."
+    }
+   },
+   "wmo_leeftijd_75plus": {
+    "label": "Cliënten per 1.000 inwoners van 75+",
+    "eenheid": "per 1.000 inwoners 75+",
+    "richting": null,
+    "duiding": {
+     "wat": "Wmo-cliënten van 75 jaar of ouder per 1.000 inwoners van 75 jaar of ouder.",
+     "hoe": "Geteld (CBS, GMSD), gedeeld door het aantal inwoners in dezelfde leeftijdsgroep.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners 75+",
+     "let_op": "Het grootste deel van de Wmo gaat naar ouderen. Een vergrijzende gemeente heeft daardoor vanzelf meer cliënten per 1.000 inwoners; dit cijfer haalt dat effect eruit."
+    },
+    "groep": "leeftijd"
+   },
+   "wmo_leeftijd_60_75": {
+    "label": "Cliënten per 1.000 inwoners van 60–75",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Wmo-cliënten van 60 tot 75 jaar per 1.000 inwoners in die leeftijd.",
+     "hoe": "Geteld (CBS, GMSD).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners"
+    },
+    "groep": "leeftijd"
+   },
+   "wmo_leeftijd_30_45": {
+    "label": "Cliënten per 1.000 inwoners van 30–45",
+    "eenheid": "per 1.000 inwoners",
+    "richting": null,
+    "duiding": {
+     "wat": "Wmo-cliënten van 30 tot 45 jaar per 1.000 inwoners in die leeftijd.",
+     "hoe": "Geteld (CBS, GMSD).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "per 1.000 inwoners"
+    },
+    "groep": "leeftijd"
+   },
+   "wmo_voorz_stand": {
+    "label": "Lopende maatwerkvoorzieningen",
+    "eenheid": "voorzieningen",
+    "richting": null,
+    "duiding": {
+     "wat": "Aantal Wmo-maatwerkvoorzieningen dat aan het eind van de periode liep.",
+     "hoe": "Geteld (CBS, GMSD, 86051NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "voorzieningen",
+     "let_op": "Een cliënt kan meer voorzieningen hebben; dit telt voorzieningen, geen personen."
+    }
+   },
+   "wmo_voorz_instroom": {
+    "label": "Nieuwe voorzieningen in het jaar",
+    "eenheid": "voorzieningen",
+    "richting": null,
+    "duiding": {
+     "wat": "Maatwerkvoorzieningen die in het jaar zijn gestart.",
+     "hoe": "Geteld (CBS, GMSD, 86051NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "voorzieningen"
+    }
+   },
+   "wmo_voorz_uitstroom": {
+    "label": "Beëindigde voorzieningen in het jaar",
+    "eenheid": "voorzieningen",
+    "richting": null,
+    "duiding": {
+     "wat": "Maatwerkvoorzieningen die in het jaar zijn beëindigd.",
+     "hoe": "Geteld (CBS, GMSD, 86051NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo",
+     "eenheid": "voorzieningen"
+    }
+   },
+   "wmo_begroot": {
+    "label": "Begrote Wmo-uitgaven per inwoner",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Begrote uitgaven aan Wmo-maatwerkvoorzieningen, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven (GMSD, 84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner"
+    }
+   },
+   "wmo_uitgaven_totaal": {
+    "label": "Gerealiseerde Wmo-uitgaven",
+    "eenheid": "× €1.000",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan Wmo-maatwerkvoorzieningen.",
+     "hoe": "Door de gemeente opgegeven (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "× €1.000"
+    }
+   },
+   "wmo_per_client": {
+    "label": "Uitgaven per cliënt",
+    "eenheid": "euro per cliënt",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan maatwerkvoorzieningen gedeeld door het aantal cliënten in hetzelfde jaar.",
+     "hoe": "Afgeleid: 84580NED gedeeld door 85896NED.",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per cliënt",
+     "let_op": "Een gemiddelde over heel verschillende voorzieningen: een traplift en beschermd wonen tellen allebei als één cliënt. Geen kostprijs."
+    }
+   },
+   "wmo_uitgaven": {
+    "label": "Gerealiseerde Wmo-uitgaven per inwoner",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan alle Wmo-maatwerkvoorzieningen, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven in de Gemeentelijke Monitor Sociaal Domein (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner",
+     "let_op": "De opgave aan het CBS, niet de jaarrekening: toerekening en volledigheid verschillen per gemeente. Voor de jaarrekening zie de Iv3-cijfers op dezelfde pagina."
+    }
+   },
+   "wmo_uitgaven_thuis": {
+    "label": "Ondersteuning thuis (begeleiding, dagbesteding)",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan ondersteuning thuis (begeleiding, dagbesteding), per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven in de Gemeentelijke Monitor Sociaal Domein (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner",
+     "let_op": "De opgave aan het CBS, niet de jaarrekening: toerekening en volledigheid verschillen per gemeente. Voor de jaarrekening zie de Iv3-cijfers op dezelfde pagina."
+    },
+    "groep": "uitgaven_type"
+   },
+   "wmo_uitgaven_hbh": {
+    "label": "Hulp bij het huishouden",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan hulp bij het huishouden, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven in de Gemeentelijke Monitor Sociaal Domein (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner",
+     "let_op": "De opgave aan het CBS, niet de jaarrekening: toerekening en volledigheid verschillen per gemeente. Voor de jaarrekening zie de Iv3-cijfers op dezelfde pagina."
+    },
+    "groep": "uitgaven_type"
+   },
+   "wmo_uitgaven_hulpmiddelen": {
+    "label": "Hulpmiddelen en diensten",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan hulpmiddelen en diensten, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven in de Gemeentelijke Monitor Sociaal Domein (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner",
+     "let_op": "De opgave aan het CBS, niet de jaarrekening: toerekening en volledigheid verschillen per gemeente. Voor de jaarrekening zie de Iv3-cijfers op dezelfde pagina."
+    },
+    "groep": "uitgaven_type"
+   },
+   "wmo_uitgaven_verblijf": {
+    "label": "Verblijf en opvang",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Gerealiseerde uitgaven aan verblijf en opvang, per inwoner.",
+     "hoe": "Door de gemeente aan het CBS opgegeven in de Gemeentelijke Monitor Sociaal Domein (84580NED).",
+     "peildatum": "2017–2025",
+     "bron": "cbs_wmo_uitgaven",
+     "eenheid": "euro per inwoner",
+     "let_op": "De opgave aan het CBS, niet de jaarrekening: toerekening en volledigheid verschillen per gemeente. Voor de jaarrekening zie de Iv3-cijfers op dezelfde pagina."
+    },
+    "groep": "uitgaven_type"
+   },
+   "iv3_wmo": {
+    "label": "Lasten Wmo per inwoner (jaarrekening)",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Lasten op taakveld 6.6, 6.71, 6.81 per inwoner, uit de jaarrekening.",
+     "hoe": "Uit de Iv3-jaarrekening die de gemeente aan het CBS leverde (data/iv3/), gedeeld door het aantal inwoners in dat jaar.",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "euro per inwoner",
+     "let_op": "Taakveld 6.6 (maatwerkvoorzieningen), 6.71 (maatwerkdienstverlening 18+) en 6.81 (geëscaleerde zorg 18+, waaronder beschermd wonen bij een centrumgemeente). Een centrumgemeente draagt daardoor lasten voor de hele regio. Vanaf 2025 telt de nieuwe indeling mee via het oude taakveld (6.60, 6.711–6.714, 6.791 pgb, 6.91 coördinatie en beleid, 6.811–6.812); de toegang (6.21) niet."
+    },
+    "groep": "kosten"
+   },
+   "iv3_wmo_begroot": {
+    "label": "Lasten Wmo per inwoner (begroting)",
+    "eenheid": "euro per inwoner",
+    "richting": null,
+    "duiding": {
+     "wat": "Lasten op taakveld 6.6, 6.71, 6.81 per inwoner, uit de begroting.",
+     "hoe": "Uit de Iv3-begroting die de gemeente aan het CBS leverde (data/iv3/), gedeeld door het aantal inwoners in dat jaar.",
+     "peildatum": "2017–2026",
+     "bron": "cbs_iv3_gemeenten",
+     "eenheid": "euro per inwoner",
+     "let_op": "Toerekening verschilt per gemeente: wat de ene op dit taakveld boekt, staat bij de andere onder overhead of een ander taakveld."
+    },
+    "groep": "kosten"
+   }
+  },
+  "perioden": {
+   "wmo_clienten": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_clienten_thuis": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_clienten_hbh": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_clienten_hulpmiddelen": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_aantal": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_leeftijd_30_45": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_leeftijd_60_75": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_leeftijd_75plus": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_voorz_stand": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_voorz_instroom": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_voorz_uitstroom": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven_thuis": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven_hbh": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven_verblijf": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven_hulpmiddelen": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_begroot": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_uitgaven_totaal": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "wmo_per_client": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_wmo": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "iv3_wmo_begroot": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    },
+    {
+     "code": "2026JJ00",
+     "label": "2026"
+    },
+    {
+     "code": "2027JJ00",
+     "label": "2027"
+    }
+   ],
+   "wmo_clienten_verblijf": [
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ]
+  }
+ },
+ "gebieden": {
+ "GM0654": {"naam":"Borsele","soort":"gemeente","provincie":"Zeeland","slug":"borsele","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":65,"2019JJ00":67,"2020JJ00":72,"2021JJ00":73,"2022JJ00":72,"2023JJ00":75,"2024JJ00":77,"2025JJ00":77},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":12,"2019JJ00":13,"2020JJ00":14,"2021JJ00":14,"2022JJ00":13,"2023JJ00":14,"2024JJ00":14,"2025JJ00":14},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":25,"2019JJ00":26,"2020JJ00":29,"2021JJ00":29,"2022JJ00":28,"2023JJ00":30,"2024JJ00":31,"2025JJ00":32},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":43,"2019JJ00":44,"2020JJ00":44,"2021JJ00":42,"2022JJ00":43,"2023JJ00":44,"2024JJ00":45,"2025JJ00":45},"wmo_aantal":{"2017JJ00":null,"2018JJ00":1485,"2019JJ00":1530,"2020JJ00":1645,"2021JJ00":1655,"2022JJ00":1650,"2023JJ00":1735,"2024JJ00":1780,"2025JJ00":1770},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":31,"2019JJ00":35,"2020JJ00":40,"2021JJ00":39,"2022JJ00":36,"2023JJ00":38,"2024JJ00":37,"2025JJ00":41},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":75,"2019JJ00":78,"2020JJ00":80,"2021JJ00":79,"2022JJ00":78,"2023JJ00":83,"2024JJ00":83,"2025JJ00":82},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":372,"2019JJ00":368,"2020JJ00":392,"2021JJ00":378,"2022JJ00":368,"2023JJ00":369,"2024JJ00":374,"2025JJ00":367},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":1825,"2019JJ00":1985,"2020JJ00":1440,"2021JJ00":2200,"2022JJ00":2160,"2023JJ00":2205,"2024JJ00":2340,"2025JJ00":2300},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":535,"2019JJ00":480,"2020JJ00":1190,"2021JJ00":440,"2022JJ00":515,"2023JJ00":630,"2024JJ00":590,"2025JJ00":610},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":350,"2019JJ00":1050,"2020JJ00":405,"2021JJ00":470,"2022JJ00":450,"2023JJ00":450,"2024JJ00":565,"2025JJ00":500},"wmo_uitgaven":{"2017JJ00":139,"2018JJ00":144,"2019JJ00":173,"2020JJ00":201,"2021JJ00":212,"2022JJ00":211,"2023JJ00":252,"2024JJ00":263,"2025JJ00":261},"wmo_uitgaven_thuis":{"2017JJ00":57,"2018JJ00":72,"2019JJ00":80,"2020JJ00":72,"2021JJ00":82,"2022JJ00":85,"2023JJ00":100,"2024JJ00":102,"2025JJ00":92},"wmo_uitgaven_hbh":{"2017JJ00":46,"2018JJ00":54,"2019JJ00":64,"2020JJ00":75,"2021JJ00":81,"2022JJ00":79,"2023JJ00":86,"2024JJ00":91,"2025JJ00":94},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":36,"2018JJ00":17,"2019JJ00":19,"2020JJ00":40,"2021JJ00":38,"2022JJ00":38,"2023JJ00":57,"2024JJ00":60,"2025JJ00":63},"wmo_begroot":{"2017JJ00":null,"2018JJ00":133,"2019JJ00":143,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":null,"2024JJ00":null,"2025JJ00":null},"wmo_uitgaven_totaal":{"2017JJ00":3150,"2018JJ00":3262,"2019JJ00":3933,"2020JJ00":4566,"2021JJ00":4835,"2022JJ00":4812,"2023JJ00":5837,"2024JJ00":6087,"2025JJ00":6035},"wmo_per_client":{"2017JJ00":null,"2018JJ00":2197.0,"2019JJ00":2571.0,"2020JJ00":2776.0,"2021JJ00":2921.0,"2022JJ00":2916.0,"2023JJ00":3364.0,"2024JJ00":3420.0,"2025JJ00":3410.0},"iv3_wmo":{"2017JJ00":183.0,"2018JJ00":200.0,"2019JJ00":230.0,"2020JJ00":243.0,"2021JJ00":264.0,"2022JJ00":245.0,"2023JJ00":284.0,"2024JJ00":304.0,"2025JJ00":298.0},"iv3_wmo_begroot":{"2017JJ00":202.0,"2018JJ00":201.0,"2019JJ00":231.0,"2020JJ00":204.0,"2021JJ00":254.0,"2022JJ00":280.0,"2023JJ00":272.0,"2024JJ00":286.0,"2025JJ00":345.0,"2026JJ00":365.0,"2027JJ00":346.0}},"ggdregio":"GG5006"},
+ "GM0664": {"naam":"Goes","soort":"gemeente","provincie":"Zeeland","slug":"goes","reeks":{"wmo_clienten":{"2017JJ00":99,"2018JJ00":104,"2019JJ00":105,"2020JJ00":109,"2021JJ00":106,"2022JJ00":106,"2023JJ00":108,"2024JJ00":109,"2025JJ00":111},"wmo_clienten_thuis":{"2017JJ00":18,"2018JJ00":20,"2019JJ00":22,"2020JJ00":24,"2021JJ00":22,"2022JJ00":22,"2023JJ00":21,"2024JJ00":22,"2025JJ00":21},"wmo_clienten_hbh":{"2017JJ00":36,"2018JJ00":36,"2019JJ00":39,"2020JJ00":42,"2021JJ00":39,"2022JJ00":39,"2023JJ00":40,"2024JJ00":41,"2025JJ00":42},"wmo_clienten_hulpmiddelen":{"2017JJ00":77,"2018JJ00":79,"2019JJ00":76,"2020JJ00":76,"2021JJ00":74,"2022JJ00":74,"2023JJ00":75,"2024JJ00":75,"2025JJ00":76},"wmo_aantal":{"2017JJ00":3695,"2018JJ00":3915,"2019JJ00":3960,"2020JJ00":4155,"2021JJ00":4110,"2022JJ00":4145,"2023JJ00":4260,"2024JJ00":4330,"2025JJ00":4445},"wmo_leeftijd_30_45":{"2017JJ00":48,"2018JJ00":53,"2019JJ00":56,"2020JJ00":60,"2021JJ00":59,"2022JJ00":59,"2023JJ00":62,"2024JJ00":64,"2025JJ00":63},"wmo_leeftijd_60_75":{"2017JJ00":109,"2018JJ00":114,"2019JJ00":117,"2020JJ00":123,"2021JJ00":121,"2022JJ00":121,"2023JJ00":123,"2024JJ00":126,"2025JJ00":131},"wmo_leeftijd_75plus":{"2017JJ00":463,"2018JJ00":478,"2019JJ00":465,"2020JJ00":466,"2021JJ00":445,"2022JJ00":436,"2023JJ00":429,"2024JJ00":423,"2025JJ00":422},"wmo_voorz_stand":{"2017JJ00":5115,"2018JJ00":5270,"2019JJ00":5500,"2020JJ00":3955,"2021JJ00":5865,"2022JJ00":5780,"2023JJ00":5760,"2024JJ00":5930,"2025JJ00":5925},"wmo_voorz_instroom":{"2017JJ00":1015,"2018JJ00":1315,"2019JJ00":1120,"2020JJ00":3095,"2021JJ00":1095,"2022JJ00":1225,"2023JJ00":1360,"2024JJ00":1345,"2025JJ00":1465},"wmo_voorz_uitstroom":{"2017JJ00":825,"2018JJ00":985,"2019JJ00":2720,"2020JJ00":1105,"2021JJ00":1135,"2022JJ00":1165,"2023JJ00":1090,"2024JJ00":1225,"2025JJ00":1165},"wmo_uitgaven":{"2017JJ00":229,"2018JJ00":266,"2019JJ00":313,"2020JJ00":336,"2021JJ00":319,"2022JJ00":318,"2023JJ00":320,"2024JJ00":340,"2025JJ00":338},"wmo_uitgaven_thuis":{"2017JJ00":112,"2018JJ00":140,"2019JJ00":166,"2020JJ00":163,"2021JJ00":148,"2022JJ00":145,"2023JJ00":145,"2024JJ00":143,"2025JJ00":128},"wmo_uitgaven_hbh":{"2017JJ00":74,"2018JJ00":84,"2019JJ00":100,"2020JJ00":112,"2021JJ00":117,"2022JJ00":114,"2023JJ00":113,"2024JJ00":127,"2025JJ00":135},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":42,"2018JJ00":42,"2019JJ00":46,"2020JJ00":61,"2021JJ00":53,"2022JJ00":59,"2023JJ00":61,"2024JJ00":70,"2025JJ00":76},"wmo_begroot":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":336,"2023JJ00":343,"2024JJ00":348,"2025JJ00":366},"wmo_uitgaven_totaal":{"2017JJ00":8525,"2018JJ00":10001,"2019JJ00":11787,"2020JJ00":12798,"2021JJ00":12300,"2022JJ00":12372,"2023JJ00":12604,"2024JJ00":13511,"2025JJ00":13572},"wmo_per_client":{"2017JJ00":2307.0,"2018JJ00":2555.0,"2019JJ00":2977.0,"2020JJ00":3080.0,"2021JJ00":2993.0,"2022JJ00":2985.0,"2023JJ00":2959.0,"2024JJ00":3120.0,"2025JJ00":3053.0},"iv3_wmo":{"2017JJ00":318.0,"2018JJ00":339.0,"2019JJ00":370.0,"2020JJ00":400.0,"2021JJ00":396.0,"2022JJ00":380.0,"2023JJ00":378.0,"2024JJ00":402.0,"2025JJ00":402.0},"iv3_wmo_begroot":{"2017JJ00":334.0,"2018JJ00":323.0,"2019JJ00":329.0,"2020JJ00":318.0,"2021JJ00":358.0,"2022JJ00":433.0,"2023JJ00":369.0,"2024JJ00":409.0,"2025JJ00":436.0,"2026JJ00":489.0,"2027JJ00":452.0}},"ggdregio":"GG5006"},
+ "GM0677": {"naam":"Hulst","soort":"gemeente","provincie":"Zeeland","slug":"hulst","reeks":{"wmo_clienten":{"2017JJ00":33,"2018JJ00":31,"2019JJ00":49,"2020JJ00":52,"2021JJ00":53,"2022JJ00":53,"2023JJ00":51,"2024JJ00":56,"2025JJ00":59},"wmo_clienten_thuis":{"2017JJ00":11,"2018JJ00":11,"2019JJ00":12,"2020JJ00":12,"2021JJ00":13,"2022JJ00":13,"2023JJ00":13,"2024JJ00":16,"2025JJ00":15},"wmo_clienten_hbh":{"2017JJ00":26,"2018JJ00":24,"2019JJ00":28,"2020JJ00":31,"2021JJ00":33,"2022JJ00":35,"2023JJ00":35,"2024JJ00":38,"2025JJ00":40},"wmo_clienten_hulpmiddelen":{"2017JJ00":3,"2018JJ00":4,"2019JJ00":26,"2020JJ00":24,"2021JJ00":22,"2022JJ00":21,"2023JJ00":15,"2024JJ00":15,"2025JJ00":16},"wmo_aantal":{"2017JJ00":910,"2018JJ00":860,"2019JJ00":1355,"2020JJ00":1425,"2021JJ00":1455,"2022JJ00":1475,"2023JJ00":1415,"2024JJ00":1535,"2025JJ00":1605},"wmo_leeftijd_30_45":{"2017JJ00":16,"2018JJ00":16,"2019JJ00":23,"2020JJ00":23,"2021JJ00":22,"2022JJ00":22,"2023JJ00":20,"2024JJ00":27,"2025JJ00":26},"wmo_leeftijd_60_75":{"2017JJ00":29,"2018JJ00":28,"2019JJ00":45,"2020JJ00":49,"2021JJ00":51,"2022JJ00":48,"2023JJ00":47,"2024JJ00":46,"2025JJ00":49},"wmo_leeftijd_75plus":{"2017JJ00":176,"2018JJ00":164,"2019JJ00":241,"2020JJ00":240,"2021JJ00":239,"2022JJ00":241,"2023JJ00":225,"2024JJ00":237,"2025JJ00":246},"wmo_voorz_stand":{"2017JJ00":690,"2018JJ00":650,"2019JJ00":1500,"2020JJ00":1615,"2021JJ00":1620,"2022JJ00":1590,"2023JJ00":1490,"2024JJ00":1485,"2025JJ00":1605},"wmo_voorz_instroom":{"2017JJ00":485,"2018JJ00":495,"2019JJ00":535,"2020JJ00":500,"2021JJ00":520,"2022JJ00":550,"2023JJ00":480,"2024JJ00":610,"2025JJ00":635},"wmo_voorz_uitstroom":{"2017JJ00":515,"2018JJ00":275,"2019JJ00":370,"2020JJ00":405,"2021JJ00":490,"2022JJ00":630,"2023JJ00":460,"2024JJ00":455,"2025JJ00":635},"wmo_uitgaven":{"2017JJ00":null,"2018JJ00":139,"2019JJ00":null,"2020JJ00":null,"2021JJ00":175,"2022JJ00":188,"2023JJ00":208,"2024JJ00":226,"2025JJ00":258},"wmo_uitgaven_thuis":{"2017JJ00":null,"2018JJ00":48,"2019JJ00":null,"2020JJ00":null,"2021JJ00":62,"2022JJ00":62,"2023JJ00":66,"2024JJ00":71,"2025JJ00":69},"wmo_uitgaven_hbh":{"2017JJ00":null,"2018JJ00":52,"2019JJ00":null,"2020JJ00":null,"2021JJ00":68,"2022JJ00":69,"2023JJ00":82,"2024JJ00":91,"2025JJ00":106},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":null,"2018JJ00":39,"2019JJ00":null,"2020JJ00":null,"2021JJ00":45,"2022JJ00":53,"2023JJ00":57,"2024JJ00":61,"2025JJ00":79},"wmo_begroot":{"2017JJ00":null,"2018JJ00":221,"2019JJ00":null,"2020JJ00":null,"2021JJ00":187,"2022JJ00":203,"2023JJ00":233,"2024JJ00":249,"2025JJ00":266},"wmo_uitgaven_totaal":{"2017JJ00":null,"2018JJ00":3808,"2019JJ00":null,"2020JJ00":null,"2021JJ00":4830,"2022JJ00":5172,"2023JJ00":5727,"2024JJ00":6175,"2025JJ00":7054},"wmo_per_client":{"2017JJ00":null,"2018JJ00":4428.0,"2019JJ00":null,"2020JJ00":null,"2021JJ00":3320.0,"2022JJ00":3506.0,"2023JJ00":4047.0,"2024JJ00":4023.0,"2025JJ00":4395.0},"iv3_wmo":{"2017JJ00":186.0,"2018JJ00":171.0,"2019JJ00":188.0,"2020JJ00":192.0,"2021JJ00":205.0,"2022JJ00":226.0,"2023JJ00":255.0,"2024JJ00":264.0,"2025JJ00":292.0},"iv3_wmo_begroot":{"2017JJ00":247.0,"2018JJ00":219.0,"2019JJ00":239.0,"2020JJ00":215.0,"2021JJ00":230.0,"2022JJ00":258.0,"2023JJ00":279.0,"2024JJ00":286.0,"2025JJ00":307.0,"2026JJ00":337.0,"2027JJ00":360.0}},"ggdregio":"GG5006"},
+ "GM0678": {"naam":"Kapelle","soort":"gemeente","provincie":"Zeeland","slug":"kapelle","reeks":{"wmo_clienten":{"2017JJ00":63,"2018JJ00":66,"2019JJ00":68,"2020JJ00":73,"2021JJ00":74,"2022JJ00":73,"2023JJ00":76,"2024JJ00":77,"2025JJ00":82},"wmo_clienten_thuis":{"2017JJ00":12,"2018JJ00":13,"2019JJ00":12,"2020JJ00":13,"2021JJ00":14,"2022JJ00":16,"2023JJ00":17,"2024JJ00":16,"2025JJ00":14},"wmo_clienten_hbh":{"2017JJ00":24,"2018JJ00":26,"2019JJ00":29,"2020JJ00":32,"2021JJ00":32,"2022JJ00":30,"2023JJ00":33,"2024JJ00":34,"2025JJ00":34},"wmo_clienten_hulpmiddelen":{"2017JJ00":47,"2018JJ00":47,"2019JJ00":46,"2020JJ00":49,"2021JJ00":48,"2022JJ00":47,"2023JJ00":48,"2024JJ00":49,"2025JJ00":52},"wmo_aantal":{"2017JJ00":795,"2018JJ00":840,"2019JJ00":870,"2020JJ00":925,"2021JJ00":955,"2022JJ00":955,"2023JJ00":995,"2024JJ00":1005,"2025JJ00":1070},"wmo_leeftijd_30_45":{"2017JJ00":27,"2018JJ00":23,"2019JJ00":24,"2020JJ00":30,"2021JJ00":30,"2022JJ00":24,"2023JJ00":30,"2024JJ00":29,"2025JJ00":32},"wmo_leeftijd_60_75":{"2017JJ00":65,"2018JJ00":72,"2019JJ00":77,"2020JJ00":79,"2021JJ00":83,"2022JJ00":84,"2023JJ00":83,"2024JJ00":79,"2025JJ00":86},"wmo_leeftijd_75plus":{"2017JJ00":420,"2018JJ00":424,"2019JJ00":409,"2020JJ00":410,"2021JJ00":415,"2022JJ00":397,"2023JJ00":398,"2024JJ00":394,"2025JJ00":401},"wmo_voorz_stand":{"2017JJ00":1090,"2018JJ00":1120,"2019JJ00":1195,"2020JJ00":840,"2021JJ00":1280,"2022JJ00":1285,"2023JJ00":1355,"2024JJ00":1370,"2025JJ00":1355},"wmo_voorz_instroom":{"2017JJ00":250,"2018JJ00":300,"2019JJ00":270,"2020JJ00":720,"2021JJ00":310,"2022JJ00":355,"2023JJ00":360,"2024JJ00":355,"2025JJ00":405},"wmo_voorz_uitstroom":{"2017JJ00":225,"2018JJ00":205,"2019JJ00":625,"2020JJ00":250,"2021JJ00":290,"2022JJ00":275,"2023JJ00":330,"2024JJ00":345,"2025JJ00":320},"wmo_uitgaven":{"2017JJ00":149,"2018JJ00":null,"2019JJ00":199,"2020JJ00":222,"2021JJ00":214,"2022JJ00":216,"2023JJ00":228,"2024JJ00":250,"2025JJ00":307},"wmo_uitgaven_thuis":{"2017JJ00":73,"2018JJ00":null,"2019JJ00":83,"2020JJ00":84,"2021JJ00":72,"2022JJ00":86,"2023JJ00":101,"2024JJ00":109,"2025JJ00":107},"wmo_uitgaven_hbh":{"2017JJ00":49,"2018JJ00":null,"2019JJ00":67,"2020JJ00":81,"2021JJ00":92,"2022JJ00":85,"2023JJ00":90,"2024JJ00":97,"2025JJ00":101},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":27,"2018JJ00":null,"2019JJ00":37,"2020JJ00":43,"2021JJ00":40,"2022JJ00":36,"2023JJ00":29,"2024JJ00":34,"2025JJ00":84},"wmo_begroot":{"2017JJ00":null,"2018JJ00":158,"2019JJ00":198,"2020JJ00":214,"2021JJ00":216,"2022JJ00":204,"2023JJ00":238,"2024JJ00":264,"2025JJ00":338},"wmo_uitgaven_totaal":{"2017JJ00":1883,"2018JJ00":null,"2019JJ00":2541,"2020JJ00":2813,"2021JJ00":2759,"2022JJ00":2815,"2023JJ00":2977,"2024JJ00":3256,"2025JJ00":3998},"wmo_per_client":{"2017JJ00":2369.0,"2018JJ00":null,"2019JJ00":2921.0,"2020JJ00":3041.0,"2021JJ00":2889.0,"2022JJ00":2948.0,"2023JJ00":2992.0,"2024JJ00":3240.0,"2025JJ00":3736.0},"iv3_wmo":{"2017JJ00":186.0,"2018JJ00":194.0,"2019JJ00":222.0,"2020JJ00":236.0,"2021JJ00":236.0,"2022JJ00":241.0,"2023JJ00":264.0,"2024JJ00":310.0,"2025JJ00":268.0},"iv3_wmo_begroot":{"2017JJ00":201.0,"2018JJ00":189.0,"2019JJ00":196.0,"2020JJ00":224.0,"2021JJ00":227.0,"2022JJ00":236.0,"2023JJ00":245.0,"2024JJ00":268.0,"2025JJ00":329.0,"2026JJ00":343.0,"2027JJ00":320.0}},"ggdregio":"GG5006"},
+ "GM0687": {"naam":"Middelburg","soort":"gemeente","provincie":"Zeeland","slug":"middelburg","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":79,"2020JJ00":76,"2021JJ00":72,"2022JJ00":70,"2023JJ00":71,"2024JJ00":73,"2025JJ00":74},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":21,"2020JJ00":20,"2021JJ00":18,"2022JJ00":17,"2023JJ00":16,"2024JJ00":17,"2025JJ00":18},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":31,"2020JJ00":30,"2021JJ00":30,"2022JJ00":29,"2023JJ00":29,"2024JJ00":31,"2025JJ00":31},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":54,"2020JJ00":50,"2021JJ00":48,"2022JJ00":48,"2023JJ00":50,"2024JJ00":51,"2025JJ00":51},"wmo_aantal":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":3845,"2020JJ00":3705,"2021JJ00":3540,"2022JJ00":3455,"2023JJ00":3570,"2024JJ00":3655,"2025JJ00":3700},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":42,"2020JJ00":41,"2021JJ00":38,"2022JJ00":39,"2023JJ00":39,"2024JJ00":40,"2025JJ00":41},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":85,"2020JJ00":77,"2021JJ00":76,"2022JJ00":78,"2023JJ00":81,"2024JJ00":83,"2025JJ00":82},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":386,"2020JJ00":367,"2021JJ00":342,"2022JJ00":314,"2023JJ00":319,"2024JJ00":319,"2025JJ00":316},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":4290,"2020JJ00":4635,"2021JJ00":4000,"2022JJ00":4395,"2023JJ00":4560,"2024JJ00":4465,"2025JJ00":3930},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":1655,"2020JJ00":950,"2021JJ00":1355,"2022JJ00":1095,"2023JJ00":1095,"2024JJ00":1305,"2025JJ00":1895},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":1430,"2020JJ00":1525,"2021JJ00":1340,"2022JJ00":925,"2023JJ00":1115,"2024JJ00":1800,"2025JJ00":1215},"wmo_uitgaven":{"2017JJ00":206,"2018JJ00":232,"2019JJ00":281,"2020JJ00":272,"2021JJ00":251,"2022JJ00":225,"2023JJ00":238,"2024JJ00":250,"2025JJ00":273},"wmo_uitgaven_thuis":{"2017JJ00":117,"2018JJ00":143,"2019JJ00":167,"2020JJ00":157,"2021JJ00":140,"2022JJ00":126,"2023JJ00":126,"2024JJ00":119,"2025JJ00":123},"wmo_uitgaven_hbh":{"2017JJ00":41,"2018JJ00":33,"2019JJ00":52,"2020JJ00":56,"2021JJ00":56,"2022JJ00":56,"2023JJ00":60,"2024JJ00":73,"2025JJ00":92},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":48,"2018JJ00":56,"2019JJ00":63,"2020JJ00":59,"2021JJ00":55,"2022JJ00":43,"2023JJ00":52,"2024JJ00":58,"2025JJ00":57},"wmo_begroot":{"2017JJ00":196,"2018JJ00":225,"2019JJ00":264,"2020JJ00":305,"2021JJ00":255,"2022JJ00":235,"2023JJ00":237,"2024JJ00":235,"2025JJ00":281},"wmo_uitgaven_totaal":{"2017JJ00":9900,"2018JJ00":11204,"2019JJ00":13659,"2020JJ00":13275,"2021JJ00":12271,"2022JJ00":11064,"2023JJ00":11879,"2024JJ00":12515,"2025JJ00":13692},"wmo_per_client":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":3552.0,"2020JJ00":3583.0,"2021JJ00":3466.0,"2022JJ00":3202.0,"2023JJ00":3327.0,"2024JJ00":3424.0,"2025JJ00":3701.0},"iv3_wmo":{"2017JJ00":193.0,"2018JJ00":228.0,"2019JJ00":265.0,"2020JJ00":266.0,"2021JJ00":239.0,"2022JJ00":261.0,"2023JJ00":254.0,"2024JJ00":278.0,"2025JJ00":291.0},"iv3_wmo_begroot":{"2017JJ00":170.0,"2018JJ00":172.0,"2019JJ00":186.0,"2020JJ00":201.0,"2021JJ00":339.0,"2022JJ00":265.0,"2023JJ00":292.0,"2024JJ00":290.0,"2025JJ00":282.0,"2026JJ00":302.0}},"ggdregio":"GG5006"},
+ "GM1695": {"naam":"Noord-Beveland","soort":"gemeente","provincie":"Zeeland","slug":"noord-beveland","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":86,"2020JJ00":89,"2021JJ00":86,"2022JJ00":87,"2023JJ00":91,"2024JJ00":92,"2025JJ00":97},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":12,"2020JJ00":13,"2021JJ00":13,"2022JJ00":12,"2023JJ00":14,"2024JJ00":14,"2025JJ00":14},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":36,"2020JJ00":38,"2021JJ00":36,"2022JJ00":37,"2023JJ00":38,"2024JJ00":39,"2025JJ00":41},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":56,"2020JJ00":56,"2021JJ00":54,"2022JJ00":53,"2023JJ00":54,"2024JJ00":53,"2025JJ00":56},"wmo_aantal":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":625,"2020JJ00":655,"2021JJ00":655,"2022JJ00":670,"2023JJ00":715,"2024JJ00":725,"2025JJ00":780},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":29,"2020JJ00":30,"2021JJ00":29,"2022JJ00":33,"2023JJ00":38,"2024JJ00":41,"2025JJ00":37},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":92,"2020JJ00":97,"2021JJ00":97,"2022JJ00":95,"2023JJ00":93,"2024JJ00":85,"2025JJ00":87},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":406,"2020JJ00":404,"2021JJ00":362,"2022JJ00":370,"2023JJ00":375,"2024JJ00":369,"2025JJ00":383},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":790,"2020JJ00":580,"2021JJ00":910,"2022JJ00":865,"2023JJ00":895,"2024JJ00":930,"2025JJ00":955},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":205,"2020JJ00":495,"2021JJ00":180,"2022JJ00":235,"2023JJ00":275,"2024JJ00":250,"2025JJ00":310},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":405,"2020JJ00":150,"2021JJ00":215,"2022JJ00":195,"2023JJ00":225,"2024JJ00":200,"2025JJ00":225},"wmo_uitgaven":{"2017JJ00":153,"2018JJ00":160,"2019JJ00":null,"2020JJ00":null,"2021JJ00":234,"2022JJ00":232,"2023JJ00":257,"2024JJ00":278,"2025JJ00":252},"wmo_uitgaven_thuis":{"2017JJ00":58,"2018JJ00":59,"2019JJ00":null,"2020JJ00":null,"2021JJ00":69,"2022JJ00":81,"2023JJ00":98,"2024JJ00":105,"2025JJ00":78},"wmo_uitgaven_hbh":{"2017JJ00":56,"2018JJ00":61,"2019JJ00":null,"2020JJ00":null,"2021JJ00":110,"2022JJ00":91,"2023JJ00":105,"2024JJ00":118,"2025JJ00":113},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":39,"2018JJ00":40,"2019JJ00":null,"2020JJ00":null,"2021JJ00":47,"2022JJ00":54,"2023JJ00":44,"2024JJ00":44,"2025JJ00":48},"wmo_begroot":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":241,"2022JJ00":268,"2023JJ00":245,"2024JJ00":254,"2025JJ00":281},"wmo_uitgaven_totaal":{"2017JJ00":1130,"2018JJ00":1168,"2019JJ00":null,"2020JJ00":null,"2021JJ00":1771,"2022JJ00":1783,"2023JJ00":2021,"2024JJ00":2209,"2025JJ00":2030},"wmo_per_client":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":2704.0,"2022JJ00":2661.0,"2023JJ00":2827.0,"2024JJ00":3047.0,"2025JJ00":2603.0},"iv3_wmo":{"2017JJ00":220.0,"2018JJ00":222.0,"2019JJ00":259.0,"2020JJ00":284.0,"2021JJ00":271.0,"2022JJ00":266.0,"2023JJ00":320.0,"2024JJ00":337.0,"2025JJ00":304.0},"iv3_wmo_begroot":{"2017JJ00":218.0,"2018JJ00":212.0,"2019JJ00":235.0,"2020JJ00":243.0,"2021JJ00":277.0,"2022JJ00":308.0,"2023JJ00":293.0,"2024JJ00":317.0,"2025JJ00":359.0,"2026JJ00":424.0,"2027JJ00":382.0}},"ggdregio":"GG5006"},
+ "GM0703": {"naam":"Reimerswaal","soort":"gemeente","provincie":"Zeeland","slug":"reimerswaal","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":52,"2020JJ00":57,"2021JJ00":57,"2022JJ00":58,"2023JJ00":61,"2024JJ00":null,"2025JJ00":66},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":11,"2020JJ00":10,"2021JJ00":10,"2022JJ00":10,"2023JJ00":10,"2024JJ00":null,"2025JJ00":11},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":21,"2020JJ00":23,"2021JJ00":23,"2022JJ00":23,"2023JJ00":24,"2024JJ00":null,"2025JJ00":27},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":30,"2020JJ00":34,"2021JJ00":33,"2022JJ00":34,"2023JJ00":36,"2024JJ00":null,"2025JJ00":38},"wmo_aantal":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":1170,"2020JJ00":1305,"2021JJ00":1310,"2022JJ00":1340,"2023JJ00":1420,"2024JJ00":null,"2025JJ00":1540},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":21,"2020JJ00":24,"2021JJ00":25,"2022JJ00":26,"2023JJ00":27,"2024JJ00":null,"2025JJ00":30},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":84,"2020JJ00":89,"2021JJ00":91,"2022JJ00":96,"2023JJ00":99,"2024JJ00":null,"2025JJ00":95},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":318,"2020JJ00":347,"2021JJ00":330,"2022JJ00":329,"2023JJ00":342,"2024JJ00":null,"2025JJ00":358},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":1345,"2020JJ00":975,"2021JJ00":1625,"2022JJ00":1700,"2023JJ00":1715,"2024JJ00":null,"2025JJ00":1895},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":380,"2020JJ00":1000,"2021JJ00":410,"2022JJ00":430,"2023JJ00":505,"2024JJ00":null,"2025JJ00":535},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":830,"2020JJ00":340,"2021JJ00":330,"2022JJ00":400,"2023JJ00":360,"2024JJ00":null,"2025JJ00":465},"wmo_uitgaven":{"2017JJ00":127,"2018JJ00":138,"2019JJ00":150,"2020JJ00":174,"2021JJ00":174,"2022JJ00":182,"2023JJ00":222,"2024JJ00":226,"2025JJ00":225},"wmo_uitgaven_thuis":{"2017JJ00":52,"2018JJ00":61,"2019JJ00":66,"2020JJ00":68,"2021JJ00":70,"2022JJ00":77,"2023JJ00":94,"2024JJ00":95,"2025JJ00":90},"wmo_uitgaven_hbh":{"2017JJ00":42,"2018JJ00":42,"2019JJ00":48,"2020JJ00":62,"2021JJ00":65,"2022JJ00":62,"2023JJ00":71,"2024JJ00":80,"2025JJ00":85},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":33,"2018JJ00":35,"2019JJ00":36,"2020JJ00":44,"2021JJ00":38,"2022JJ00":42,"2023JJ00":56,"2024JJ00":51,"2025JJ00":50},"wmo_begroot":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":172,"2021JJ00":171,"2022JJ00":178,"2023JJ00":223,"2024JJ00":245,"2025JJ00":232},"wmo_uitgaven_totaal":{"2017JJ00":2839,"2018JJ00":3102,"2019JJ00":3405,"2020JJ00":3947,"2021JJ00":3980,"2022JJ00":4162,"2023JJ00":5153,"2024JJ00":5264,"2025JJ00":5255},"wmo_per_client":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":2910.0,"2020JJ00":3025.0,"2021JJ00":3038.0,"2022JJ00":3106.0,"2023JJ00":3629.0,"2024JJ00":null,"2025JJ00":3412.0},"iv3_wmo":{"2017JJ00":159.0,"2018JJ00":187.0,"2019JJ00":189.0,"2020JJ00":229.0,"2021JJ00":228.0,"2022JJ00":226.0,"2023JJ00":273.0,"2024JJ00":282.0,"2025JJ00":291.0},"iv3_wmo_begroot":{"2017JJ00":197.0,"2018JJ00":191.0,"2019JJ00":198.0,"2020JJ00":212.0,"2021JJ00":226.0,"2022JJ00":238.0,"2023JJ00":242.0,"2024JJ00":265.0,"2025JJ00":303.0,"2026JJ00":365.0,"2027JJ00":331.0}},"ggdregio":"GG5006"},
+ "GM1676": {"naam":"Schouwen-Duiveland","soort":"gemeente","provincie":"Zeeland","slug":"schouwen-duiveland","reeks":{"wmo_clienten":{"2017JJ00":53,"2018JJ00":56,"2019JJ00":61,"2020JJ00":68,"2021JJ00":59,"2022JJ00":69,"2023JJ00":72,"2024JJ00":76,"2025JJ00":75},"wmo_clienten_thuis":{"2017JJ00":13,"2018JJ00":14,"2019JJ00":13,"2020JJ00":14,"2021JJ00":14,"2022JJ00":13,"2023JJ00":13,"2024JJ00":13,"2025JJ00":13},"wmo_clienten_hbh":{"2017JJ00":30,"2018JJ00":30,"2019JJ00":31,"2020JJ00":37,"2021JJ00":39,"2022JJ00":41,"2023JJ00":39,"2024JJ00":40,"2025JJ00":41},"wmo_clienten_hulpmiddelen":{"2017JJ00":25,"2018JJ00":30,"2019JJ00":35,"2020JJ00":39,"2021JJ00":23,"2022JJ00":39,"2023JJ00":42,"2024JJ00":46,"2025JJ00":45},"wmo_aantal":{"2017JJ00":1780,"2018JJ00":1890,"2019JJ00":2065,"2020JJ00":2315,"2021JJ00":2010,"2022JJ00":2360,"2023JJ00":2500,"2024JJ00":2615,"2025JJ00":2595},"wmo_leeftijd_30_45":{"2017JJ00":25,"2018JJ00":27,"2019JJ00":27,"2020JJ00":27,"2021JJ00":21,"2022JJ00":24,"2023JJ00":28,"2024JJ00":27,"2025JJ00":29},"wmo_leeftijd_60_75":{"2017JJ00":43,"2018JJ00":46,"2019JJ00":54,"2020JJ00":62,"2021JJ00":57,"2022JJ00":66,"2023JJ00":68,"2024JJ00":67,"2025JJ00":66},"wmo_leeftijd_75plus":{"2017JJ00":271,"2018JJ00":281,"2019JJ00":296,"2020JJ00":319,"2021JJ00":262,"2022JJ00":305,"2023JJ00":310,"2024JJ00":321,"2025JJ00":311},"wmo_voorz_stand":{"2017JJ00":1745,"2018JJ00":1945,"2019JJ00":2230,"2020JJ00":1380,"2021JJ00":2110,"2022JJ00":2625,"2023JJ00":2785,"2024JJ00":3005,"2025JJ00":2860},"wmo_voorz_instroom":{"2017JJ00":720,"2018JJ00":790,"2019JJ00":770,"2020JJ00":2090,"2021JJ00":750,"2022JJ00":930,"2023JJ00":865,"2024JJ00":875,"2025JJ00":940},"wmo_voorz_uitstroom":{"2017JJ00":455,"2018JJ00":450,"2019JJ00":815,"2020JJ00":640,"2021JJ00":715,"2022JJ00":805,"2023JJ00":670,"2024JJ00":810,"2025JJ00":755},"wmo_uitgaven":{"2017JJ00":111,"2018JJ00":138,"2019JJ00":210,"2020JJ00":224,"2021JJ00":240,"2022JJ00":245,"2023JJ00":263,"2024JJ00":269,"2025JJ00":267},"wmo_uitgaven_thuis":{"2017JJ00":43,"2018JJ00":76,"2019JJ00":88,"2020JJ00":88,"2021JJ00":89,"2022JJ00":91,"2023JJ00":95,"2024JJ00":88,"2025JJ00":80},"wmo_uitgaven_hbh":{"2017JJ00":54,"2018JJ00":61,"2019JJ00":80,"2020JJ00":96,"2021JJ00":106,"2022JJ00":107,"2023JJ00":113,"2024JJ00":122,"2025JJ00":125},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":14,"2018JJ00":null,"2019JJ00":42,"2020JJ00":40,"2021JJ00":44,"2022JJ00":47,"2023JJ00":55,"2024JJ00":59,"2025JJ00":63},"wmo_begroot":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":null,"2022JJ00":null,"2023JJ00":270,"2024JJ00":288,"2025JJ00":270},"wmo_uitgaven_totaal":{"2017JJ00":3749,"2018JJ00":4633,"2019JJ00":7102,"2020JJ00":7585,"2021JJ00":8190,"2022JJ00":8364,"2023JJ00":9080,"2024JJ00":9307,"2025JJ00":9195},"wmo_per_client":{"2017JJ00":2106.0,"2018JJ00":2451.0,"2019JJ00":3439.0,"2020JJ00":3276.0,"2021JJ00":4075.0,"2022JJ00":3544.0,"2023JJ00":3632.0,"2024JJ00":3559.0,"2025JJ00":3543.0},"iv3_wmo":{"2017JJ00":200.0,"2018JJ00":209.0,"2019JJ00":272.0,"2020JJ00":253.0,"2021JJ00":266.0,"2022JJ00":259.0,"2023JJ00":274.0,"2024JJ00":276.0,"2025JJ00":282.0},"iv3_wmo_begroot":{"2017JJ00":216.0,"2018JJ00":216.0,"2019JJ00":222.0,"2020JJ00":222.0,"2021JJ00":250.0,"2022JJ00":270.0,"2023JJ00":276.0,"2024JJ00":299.0,"2025JJ00":314.0,"2026JJ00":346.0,"2027JJ00":306.0}},"ggdregio":"GG5006"},
+ "GM1714": {"naam":"Sluis","soort":"gemeente","provincie":"Zeeland","slug":"sluis","reeks":{"wmo_clienten":{"2017JJ00":71,"2018JJ00":76,"2019JJ00":85,"2020JJ00":88,"2021JJ00":90,"2022JJ00":96,"2023JJ00":96,"2024JJ00":97,"2025JJ00":96},"wmo_clienten_thuis":{"2017JJ00":16,"2018JJ00":16,"2019JJ00":19,"2020JJ00":19,"2021JJ00":19,"2022JJ00":18,"2023JJ00":14,"2024JJ00":14,"2025JJ00":15},"wmo_clienten_hbh":{"2017JJ00":41,"2018JJ00":40,"2019JJ00":42,"2020JJ00":43,"2021JJ00":42,"2022JJ00":45,"2023JJ00":47,"2024JJ00":49,"2025JJ00":50},"wmo_clienten_hulpmiddelen":{"2017JJ00":36,"2018JJ00":41,"2019JJ00":46,"2020JJ00":48,"2021JJ00":51,"2022JJ00":57,"2023JJ00":55,"2024JJ00":54,"2025JJ00":52},"wmo_aantal":{"2017JJ00":1670,"2018JJ00":1780,"2019JJ00":1980,"2020JJ00":2040,"2021JJ00":2090,"2022JJ00":2220,"2023JJ00":2230,"2024JJ00":2240,"2025JJ00":2230},"wmo_leeftijd_30_45":{"2017JJ00":29,"2018JJ00":29,"2019JJ00":32,"2020JJ00":29,"2021JJ00":28,"2022JJ00":34,"2023JJ00":31,"2024JJ00":31,"2025JJ00":35},"wmo_leeftijd_60_75":{"2017JJ00":64,"2018JJ00":76,"2019JJ00":88,"2020JJ00":93,"2021JJ00":97,"2022JJ00":100,"2023JJ00":99,"2024JJ00":101,"2025JJ00":99},"wmo_leeftijd_75plus":{"2017JJ00":329,"2018JJ00":332,"2019JJ00":356,"2020JJ00":361,"2021JJ00":364,"2022JJ00":381,"2023JJ00":373,"2024JJ00":364,"2025JJ00":352},"wmo_voorz_stand":{"2017JJ00":1850,"2018JJ00":1415,"2019JJ00":2165,"2020JJ00":2640,"2021JJ00":2650,"2022JJ00":2860,"2023JJ00":2890,"2024JJ00":2910,"2025JJ00":2995},"wmo_voorz_instroom":{"2017JJ00":805,"2018JJ00":1540,"2019JJ00":1155,"2020JJ00":800,"2021JJ00":875,"2022JJ00":880,"2023JJ00":640,"2024JJ00":690,"2025JJ00":590},"wmo_voorz_uitstroom":{"2017JJ00":1175,"2018JJ00":740,"2019JJ00":635,"2020JJ00":690,"2021JJ00":670,"2022JJ00":830,"2023JJ00":660,"2024JJ00":555,"2025JJ00":555},"wmo_uitgaven":{"2017JJ00":193,"2018JJ00":197,"2019JJ00":230,"2020JJ00":213,"2021JJ00":239,"2022JJ00":233,"2023JJ00":243,"2024JJ00":302,"2025JJ00":307},"wmo_uitgaven_thuis":{"2017JJ00":71,"2018JJ00":73,"2019JJ00":96,"2020JJ00":66,"2021JJ00":81,"2022JJ00":72,"2023JJ00":66,"2024JJ00":84,"2025JJ00":87},"wmo_uitgaven_hbh":{"2017JJ00":106,"2018JJ00":93,"2019JJ00":98,"2020JJ00":102,"2021JJ00":105,"2022JJ00":103,"2023JJ00":118,"2024JJ00":129,"2025JJ00":137},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":16,"2018JJ00":31,"2019JJ00":36,"2020JJ00":35,"2021JJ00":42,"2022JJ00":47,"2023JJ00":50,"2024JJ00":88,"2025JJ00":83},"wmo_begroot":{"2017JJ00":200,"2018JJ00":174,"2019JJ00":null,"2020JJ00":212,"2021JJ00":238,"2022JJ00":237,"2023JJ00":212,"2024JJ00":298,"2025JJ00":282},"wmo_uitgaven_totaal":{"2017JJ00":4558,"2018JJ00":4630,"2019JJ00":5373,"2020JJ00":4954,"2021JJ00":5547,"2022JJ00":5402,"2023JJ00":5637,"2024JJ00":6985,"2025JJ00":7092},"wmo_per_client":{"2017JJ00":2729.0,"2018JJ00":2601.0,"2019JJ00":2714.0,"2020JJ00":2428.0,"2021JJ00":2654.0,"2022JJ00":2433.0,"2023JJ00":2528.0,"2024JJ00":3118.0,"2025JJ00":3180.0},"iv3_wmo":{"2017JJ00":54.0,"2018JJ00":56.0,"2019JJ00":69.0,"2020JJ00":159.0,"2021JJ00":67.0,"2022JJ00":70.0,"2023JJ00":67.0,"2024JJ00":303.0,"2025JJ00":288.0},"iv3_wmo_begroot":{"2017JJ00":313.0,"2018JJ00":91.0,"2019JJ00":77.0,"2020JJ00":79.0,"2021JJ00":79.0,"2022JJ00":149.0,"2023JJ00":224.0,"2024JJ00":130.0,"2025JJ00":265.0,"2026JJ00":295.0,"2027JJ00":297.0}},"ggdregio":"GG5006"},
+ "GM0715": {"naam":"Terneuzen","soort":"gemeente","provincie":"Zeeland","slug":"terneuzen","reeks":{"wmo_clienten":{"2017JJ00":45,"2018JJ00":45,"2019JJ00":46,"2020JJ00":62,"2021JJ00":65,"2022JJ00":66,"2023JJ00":70,"2024JJ00":76,"2025JJ00":80},"wmo_clienten_thuis":{"2017JJ00":16,"2018JJ00":17,"2019JJ00":18,"2020JJ00":18,"2021JJ00":19,"2022JJ00":19,"2023JJ00":20,"2024JJ00":23,"2025JJ00":25},"wmo_clienten_hbh":{"2017JJ00":18,"2018JJ00":16,"2019JJ00":16,"2020JJ00":37,"2021JJ00":39,"2022JJ00":41,"2023JJ00":44,"2024JJ00":49,"2025JJ00":51},"wmo_clienten_hulpmiddelen":{"2017JJ00":22,"2018JJ00":23,"2019JJ00":23,"2020JJ00":24,"2021JJ00":23,"2022JJ00":23,"2023JJ00":24,"2024JJ00":25,"2025JJ00":26},"wmo_aantal":{"2017JJ00":2445,"2018JJ00":2455,"2019JJ00":2505,"2020JJ00":3390,"2021JJ00":3520,"2022JJ00":3605,"2023JJ00":3825,"2024JJ00":4175,"2025JJ00":4430},"wmo_leeftijd_30_45":{"2017JJ00":27,"2018JJ00":30,"2019JJ00":30,"2020JJ00":34,"2021JJ00":36,"2022JJ00":33,"2023JJ00":34,"2024JJ00":39,"2025JJ00":43},"wmo_leeftijd_60_75":{"2017JJ00":51,"2018JJ00":54,"2019JJ00":56,"2020JJ00":76,"2021JJ00":78,"2022JJ00":79,"2023JJ00":83,"2024JJ00":86,"2025JJ00":93},"wmo_leeftijd_75plus":{"2017JJ00":176,"2018JJ00":162,"2019JJ00":156,"2020JJ00":240,"2021JJ00":243,"2022JJ00":246,"2023JJ00":254,"2024JJ00":268,"2025JJ00":272},"wmo_voorz_stand":{"2017JJ00":2715,"2018JJ00":2025,"2019JJ00":2960,"2020JJ00":2910,"2021JJ00":3845,"2022JJ00":4010,"2023JJ00":4030,"2024JJ00":4295,"2025JJ00":4765},"wmo_voorz_instroom":{"2017JJ00":870,"2018JJ00":1615,"2019JJ00":840,"2020JJ00":2025,"2021JJ00":1245,"2022JJ00":1130,"2023JJ00":1530,"2024JJ00":1745,"2025JJ00":1650},"wmo_voorz_uitstroom":{"2017JJ00":1525,"2018JJ00":625,"2019JJ00":845,"2020JJ00":1005,"2021JJ00":1040,"2022JJ00":1040,"2023JJ00":1175,"2024JJ00":1175,"2025JJ00":4770},"wmo_uitgaven":{"2017JJ00":169,"2018JJ00":182,"2019JJ00":185,"2020JJ00":181,"2021JJ00":249,"2022JJ00":255,"2023JJ00":303,"2024JJ00":337,"2025JJ00":373},"wmo_uitgaven_thuis":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":101,"2022JJ00":103,"2023JJ00":120,"2024JJ00":138,"2025JJ00":155},"wmo_uitgaven_hbh":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":104,"2022JJ00":102,"2023JJ00":122,"2024JJ00":136,"2025JJ00":152},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":44,"2022JJ00":50,"2023JJ00":60,"2024JJ00":63,"2025JJ00":65},"wmo_begroot":{"2017JJ00":188,"2018JJ00":187,"2019JJ00":180,"2020JJ00":181,"2021JJ00":237,"2022JJ00":255,"2023JJ00":298,"2024JJ00":331,"2025JJ00":372},"wmo_uitgaven_totaal":{"2017JJ00":9247,"2018JJ00":9891,"2019JJ00":10087,"2020JJ00":9846,"2021JJ00":13569,"2022JJ00":13902,"2023JJ00":16666,"2024JJ00":18576,"2025JJ00":20731},"wmo_per_client":{"2017JJ00":3782.0,"2018JJ00":4029.0,"2019JJ00":4027.0,"2020JJ00":2904.0,"2021JJ00":3855.0,"2022JJ00":3856.0,"2023JJ00":4357.0,"2024JJ00":4449.0,"2025JJ00":4680.0},"iv3_wmo":{"2017JJ00":192.0,"2018JJ00":200.0,"2019JJ00":203.0,"2020JJ00":200.0,"2021JJ00":235.0,"2022JJ00":268.0,"2023JJ00":304.0,"2024JJ00":337.0,"2025JJ00":369.0},"iv3_wmo_begroot":{"2017JJ00":240.0,"2018JJ00":213.0,"2019JJ00":196.0,"2020JJ00":202.0,"2021JJ00":208.0,"2022JJ00":246.0,"2023JJ00":311.0,"2024JJ00":313.0,"2025JJ00":348.0,"2026JJ00":428.0,"2027JJ00":496.0}},"ggdregio":"GG5006"},
+ "GM0716": {"naam":"Tholen","soort":"gemeente","provincie":"Zeeland","slug":"tholen","reeks":{"wmo_clienten":{"2017JJ00":45,"2018JJ00":49,"2019JJ00":52,"2020JJ00":50,"2021JJ00":52,"2022JJ00":54,"2023JJ00":56,"2024JJ00":57,"2025JJ00":55},"wmo_clienten_thuis":{"2017JJ00":15,"2018JJ00":16,"2019JJ00":18,"2020JJ00":19,"2021JJ00":19,"2022JJ00":19,"2023JJ00":19,"2024JJ00":19,"2025JJ00":17},"wmo_clienten_hbh":{"2017JJ00":28,"2018JJ00":30,"2019JJ00":31,"2020JJ00":31,"2021JJ00":32,"2022JJ00":34,"2023JJ00":36,"2024JJ00":38,"2025JJ00":38},"wmo_clienten_hulpmiddelen":{"2017JJ00":12,"2018JJ00":13,"2019JJ00":15,"2020JJ00":10,"2021JJ00":11,"2022JJ00":11,"2023JJ00":12,"2024JJ00":11,"2025JJ00":9},"wmo_aantal":{"2017JJ00":1140,"2018JJ00":1250,"2019JJ00":1330,"2020JJ00":1300,"2021JJ00":1370,"2022JJ00":1415,"2023JJ00":1505,"2024JJ00":1530,"2025JJ00":1485},"wmo_leeftijd_30_45":{"2017JJ00":20,"2018JJ00":22,"2019JJ00":29,"2020JJ00":32,"2021JJ00":27,"2022JJ00":24,"2023JJ00":24,"2024JJ00":21,"2025JJ00":21},"wmo_leeftijd_60_75":{"2017JJ00":53,"2018JJ00":57,"2019JJ00":63,"2020JJ00":61,"2021JJ00":67,"2022JJ00":71,"2023JJ00":73,"2024JJ00":69,"2025JJ00":63},"wmo_leeftijd_75plus":{"2017JJ00":293,"2018JJ00":314,"2019JJ00":310,"2020JJ00":265,"2021JJ00":273,"2022JJ00":280,"2023JJ00":300,"2024JJ00":310,"2025JJ00":305},"wmo_voorz_stand":{"2017JJ00":845,"2018JJ00":915,"2019JJ00":940,"2020JJ00":285,"2021JJ00":1045,"2022JJ00":1125,"2023JJ00":1210,"2024JJ00":2270,"2025JJ00":1205},"wmo_voorz_instroom":{"2017JJ00":605,"2018JJ00":675,"2019JJ00":765,"2020JJ00":1410,"2021JJ00":705,"2022JJ00":645,"2023JJ00":685,"2024JJ00":960,"2025JJ00":615},"wmo_voorz_uitstroom":{"2017JJ00":155,"2018JJ00":180,"2019JJ00":870,"2020JJ00":295,"2021JJ00":260,"2022JJ00":215,"2023JJ00":210,"2024JJ00":795,"2025JJ00":285},"wmo_uitgaven":{"2017JJ00":170,"2018JJ00":183,"2019JJ00":214,"2020JJ00":237,"2021JJ00":235,"2022JJ00":234,"2023JJ00":248,"2024JJ00":250,"2025JJ00":215},"wmo_uitgaven_thuis":{"2017JJ00":87,"2018JJ00":100,"2019JJ00":114,"2020JJ00":113,"2021JJ00":106,"2022JJ00":101,"2023JJ00":111,"2024JJ00":95,"2025JJ00":68},"wmo_uitgaven_hbh":{"2017JJ00":55,"2018JJ00":58,"2019JJ00":68,"2020JJ00":73,"2021JJ00":76,"2022JJ00":79,"2023JJ00":87,"2024JJ00":96,"2025JJ00":103},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":28,"2018JJ00":26,"2019JJ00":32,"2020JJ00":36,"2021JJ00":43,"2022JJ00":46,"2023JJ00":43,"2024JJ00":53,"2025JJ00":39},"wmo_begroot":{"2017JJ00":167,"2018JJ00":179,"2019JJ00":210,"2020JJ00":232,"2021JJ00":244,"2022JJ00":234,"2023JJ00":249,"2024JJ00":221,"2025JJ00":233},"wmo_uitgaven_totaal":{"2017JJ00":4342,"2018JJ00":4690,"2019JJ00":5510,"2020JJ00":6116,"2021JJ00":6129,"2022JJ00":6165,"2023JJ00":6649,"2024JJ00":6710,"2025JJ00":5789},"wmo_per_client":{"2017JJ00":3809.0,"2018JJ00":3752.0,"2019JJ00":4143.0,"2020JJ00":4705.0,"2021JJ00":4474.0,"2022JJ00":4357.0,"2023JJ00":4418.0,"2024JJ00":4386.0,"2025JJ00":3898.0},"iv3_wmo":{"2017JJ00":165.0,"2018JJ00":200.0,"2019JJ00":226.0,"2020JJ00":244.0,"2021JJ00":254.0,"2022JJ00":235.0,"2023JJ00":257.0,"2024JJ00":259.0,"2025JJ00":292.0},"iv3_wmo_begroot":{"2017JJ00":196.0,"2018JJ00":175.0,"2019JJ00":190.0,"2020JJ00":233.0,"2021JJ00":240.0,"2022JJ00":256.0,"2023JJ00":249.0,"2024JJ00":266.0,"2025JJ00":338.0,"2026JJ00":354.0,"2027JJ00":316.0}},"ggdregio":"GG5006"},
+ "GM0717": {"naam":"Veere","soort":"gemeente","provincie":"Zeeland","slug":"veere","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":54,"2022JJ00":53,"2023JJ00":51,"2024JJ00":50,"2025JJ00":47},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":1,"2022JJ00":12,"2023JJ00":12,"2024JJ00":12,"2025JJ00":12},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":25,"2022JJ00":26,"2023JJ00":25,"2024JJ00":24,"2025JJ00":25},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":40,"2022JJ00":31,"2023JJ00":27,"2024JJ00":30,"2025JJ00":26},"wmo_aantal":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":1195,"2022JJ00":1165,"2023JJ00":1115,"2024JJ00":1105,"2025JJ00":1035},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":17,"2022JJ00":23,"2023JJ00":19,"2024JJ00":18,"2025JJ00":17},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":46,"2022JJ00":43,"2023JJ00":45,"2024JJ00":42,"2025JJ00":38},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":284,"2022JJ00":236,"2023JJ00":213,"2024JJ00":211,"2025JJ00":195},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":880,"2022JJ00":1210,"2023JJ00":1100,"2024JJ00":1285,"2025JJ00":945},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":780,"2022JJ00":475,"2023JJ00":485,"2024JJ00":360,"2025JJ00":610},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":410,"2022JJ00":475,"2023JJ00":425,"2024JJ00":745,"2025JJ00":425},"wmo_uitgaven":{"2017JJ00":null,"2018JJ00":163,"2019JJ00":190,"2020JJ00":185,"2021JJ00":202,"2022JJ00":191,"2023JJ00":201,"2024JJ00":199,"2025JJ00":197},"wmo_uitgaven_thuis":{"2017JJ00":null,"2018JJ00":70,"2019JJ00":81,"2020JJ00":70,"2021JJ00":91,"2022JJ00":87,"2023JJ00":87,"2024JJ00":84,"2025JJ00":77},"wmo_uitgaven_hbh":{"2017JJ00":null,"2018JJ00":51,"2019JJ00":61,"2020JJ00":68,"2021JJ00":69,"2022JJ00":68,"2023JJ00":72,"2024JJ00":73,"2025JJ00":75},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":null,"2018JJ00":41,"2019JJ00":49,"2020JJ00":46,"2021JJ00":42,"2022JJ00":35,"2023JJ00":42,"2024JJ00":42,"2025JJ00":45},"wmo_begroot":{"2017JJ00":null,"2018JJ00":161,"2019JJ00":155,"2020JJ00":156,"2021JJ00":200,"2022JJ00":217,"2023JJ00":235,"2024JJ00":235,"2025JJ00":223},"wmo_uitgaven_totaal":{"2017JJ00":null,"2018JJ00":3566,"2019JJ00":4156,"2020JJ00":4050,"2021JJ00":4435,"2022JJ00":4171,"2023JJ00":4422,"2024JJ00":4393,"2025JJ00":4322},"wmo_per_client":{"2017JJ00":null,"2018JJ00":null,"2019JJ00":null,"2020JJ00":null,"2021JJ00":3711.0,"2022JJ00":3580.0,"2023JJ00":3966.0,"2024JJ00":3976.0,"2025JJ00":4176.0},"iv3_wmo":{"2017JJ00":124.0,"2018JJ00":170.0,"2019JJ00":203.0,"2020JJ00":211.0,"2021JJ00":219.0,"2022JJ00":213.0,"2023JJ00":209.0,"2024JJ00":209.0,"2025JJ00":211.0},"iv3_wmo_begroot":{"2017JJ00":111.0,"2018JJ00":130.0,"2019JJ00":160.0,"2020JJ00":177.0,"2021JJ00":219.0,"2022JJ00":235.0,"2023JJ00":247.0,"2024JJ00":250.0,"2025JJ00":240.0,"2026JJ00":243.0,"2027JJ00":233.0}},"ggdregio":"GG5006"},
+ "GM0718": {"naam":"Vlissingen","soort":"gemeente","provincie":"Zeeland","slug":"vlissingen","reeks":{"wmo_clienten":{"2017JJ00":null,"2018JJ00":75,"2019JJ00":101,"2020JJ00":105,"2021JJ00":102,"2022JJ00":101,"2023JJ00":98,"2024JJ00":99,"2025JJ00":98},"wmo_clienten_thuis":{"2017JJ00":null,"2018JJ00":21,"2019JJ00":23,"2020JJ00":28,"2021JJ00":28,"2022JJ00":26,"2023JJ00":22,"2024JJ00":23,"2025JJ00":21},"wmo_clienten_hbh":{"2017JJ00":null,"2018JJ00":26,"2019JJ00":32,"2020JJ00":37,"2021JJ00":40,"2022JJ00":42,"2023JJ00":38,"2024JJ00":39,"2025JJ00":38},"wmo_clienten_verblijf":{"2017JJ00":null,"2018JJ00":1,"2019JJ00":19,"2020JJ00":18,"2021JJ00":12,"2022JJ00":8,"2023JJ00":10,"2024JJ00":10,"2025JJ00":10},"wmo_clienten_hulpmiddelen":{"2017JJ00":null,"2018JJ00":50,"2019JJ00":57,"2020JJ00":55,"2021JJ00":57,"2022JJ00":59,"2023JJ00":61,"2024JJ00":63,"2025JJ00":62},"wmo_aantal":{"2017JJ00":null,"2018JJ00":3320,"2019JJ00":4480,"2020JJ00":4640,"2021JJ00":4505,"2022JJ00":4485,"2023JJ00":4420,"2024JJ00":4510,"2025JJ00":4465},"wmo_leeftijd_30_45":{"2017JJ00":null,"2018JJ00":38,"2019JJ00":65,"2020JJ00":69,"2021JJ00":67,"2022JJ00":61,"2023JJ00":55,"2024JJ00":53,"2025JJ00":54},"wmo_leeftijd_60_75":{"2017JJ00":null,"2018JJ00":86,"2019JJ00":111,"2020JJ00":113,"2021JJ00":109,"2022JJ00":112,"2023JJ00":109,"2024JJ00":108,"2025JJ00":107},"wmo_leeftijd_75plus":{"2017JJ00":null,"2018JJ00":344,"2019JJ00":392,"2020JJ00":391,"2021JJ00":388,"2022JJ00":371,"2023JJ00":370,"2024JJ00":376,"2025JJ00":358},"wmo_voorz_stand":{"2017JJ00":null,"2018JJ00":2840,"2019JJ00":4520,"2020JJ00":5300,"2021JJ00":4905,"2022JJ00":5630,"2023JJ00":5145,"2024JJ00":5070,"2025JJ00":4590},"wmo_voorz_instroom":{"2017JJ00":null,"2018JJ00":2145,"2019JJ00":2045,"2020JJ00":1580,"2021JJ00":2085,"2022JJ00":1790,"2023JJ00":1630,"2024JJ00":2010,"2025JJ00":2295},"wmo_voorz_uitstroom":{"2017JJ00":null,"2018JJ00":1210,"2019JJ00":1465,"2020JJ00":1885,"2021JJ00":1960,"2022JJ00":2325,"2023JJ00":1530,"2024JJ00":2120,"2025JJ00":1590},"wmo_uitgaven":{"2017JJ00":1360,"2018JJ00":1416,"2019JJ00":1554,"2020JJ00":1568,"2021JJ00":1101,"2022JJ00":1055,"2023JJ00":1096,"2024JJ00":1087,"2025JJ00":1295},"wmo_uitgaven_thuis":{"2017JJ00":125,"2018JJ00":151,"2019JJ00":173,"2020JJ00":179,"2021JJ00":179,"2022JJ00":168,"2023JJ00":146,"2024JJ00":140,"2025JJ00":145},"wmo_uitgaven_hbh":{"2017JJ00":52,"2018JJ00":78,"2019JJ00":93,"2020JJ00":106,"2021JJ00":104,"2022JJ00":103,"2023JJ00":107,"2024JJ00":109,"2025JJ00":121},"wmo_uitgaven_verblijf":{"2017JJ00":1136,"2018JJ00":1133,"2019JJ00":1231,"2020JJ00":1228,"2021JJ00":768,"2022JJ00":741,"2023JJ00":789,"2024JJ00":783,"2025JJ00":970},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":47,"2018JJ00":54,"2019JJ00":57,"2020JJ00":56,"2021JJ00":50,"2022JJ00":43,"2023JJ00":54,"2024JJ00":56,"2025JJ00":59},"wmo_begroot":{"2017JJ00":1335,"2018JJ00":1377,"2019JJ00":1536,"2020JJ00":1559,"2021JJ00":1160,"2022JJ00":1428,"2023JJ00":1421,"2024JJ00":1231,"2025JJ00":1523},"wmo_uitgaven_totaal":{"2017JJ00":60383,"2018JJ00":63012,"2019JJ00":68952,"2020JJ00":69563,"2021JJ00":48851,"2022JJ00":47052,"2023JJ00":49498,"2024JJ00":49347,"2025JJ00":59245},"wmo_per_client":{"2017JJ00":null,"2018JJ00":18980.0,"2019JJ00":15391.0,"2020JJ00":14992.0,"2021JJ00":10844.0,"2022JJ00":10491.0,"2023JJ00":11199.0,"2024JJ00":10942.0,"2025JJ00":13269.0},"iv3_wmo":{"2017JJ00":1386.0,"2018JJ00":1507.0,"2019JJ00":1633.0,"2020JJ00":1658.0,"2021JJ00":1170.0,"2022JJ00":1119.0,"2023JJ00":1126.0,"2024JJ00":1898.0,"2025JJ00":1575.0},"iv3_wmo_begroot":{"2017JJ00":1352.0,"2018JJ00":1444.0,"2019JJ00":1547.0,"2020JJ00":1713.0,"2021JJ00":1554.0,"2022JJ00":1649.0,"2023JJ00":1411.0,"2024JJ00":1483.0,"2025JJ00":1537.0,"2026JJ00":1606.0,"2027JJ00":1671.0}},"ggdregio":"GG5006"},
+ "NL01": {"naam":"Nederland","soort":"land","reeks":{"wmo_clienten":{"2017JJ00":61,"2018JJ00":64,"2019JJ00":67,"2020JJ00":70,"2021JJ00":null,"2022JJ00":71,"2023JJ00":70,"2024JJ00":72,"2025JJ00":72},"wmo_clienten_thuis":{"2017JJ00":14,"2018JJ00":15,"2019JJ00":15,"2020JJ00":15,"2021JJ00":15,"2022JJ00":14,"2023JJ00":14,"2024JJ00":14,"2025JJ00":14},"wmo_clienten_hbh":{"2017JJ00":23,"2018JJ00":23,"2019JJ00":25,"2020JJ00":28,"2021JJ00":29,"2022JJ00":30,"2023JJ00":30,"2024JJ00":31,"2025JJ00":31},"wmo_clienten_verblijf":{"2017JJ00":2,"2018JJ00":3,"2019JJ00":3,"2020JJ00":3,"2021JJ00":null,"2022JJ00":2,"2023JJ00":2,"2024JJ00":2,"2025JJ00":2},"wmo_clienten_hulpmiddelen":{"2017JJ00":40,"2018JJ00":42,"2019JJ00":44,"2020JJ00":44,"2021JJ00":44,"2022JJ00":44,"2023JJ00":43,"2024JJ00":44,"2025JJ00":44},"wmo_aantal":{"2017JJ00":1046030,"2018JJ00":1092975,"2019JJ00":1161860,"2020JJ00":1216760,"2021JJ00":null,"2022JJ00":1239945,"2023JJ00":1247755,"2024JJ00":1283855,"2025JJ00":1295815},"wmo_leeftijd_30_45":{"2017JJ00":29,"2018JJ00":31,"2019JJ00":33,"2020JJ00":35,"2021JJ00":null,"2022JJ00":34,"2023JJ00":33,"2024JJ00":34,"2025JJ00":33},"wmo_leeftijd_60_75":{"2017JJ00":78,"2018JJ00":81,"2019JJ00":87,"2020JJ00":91,"2021JJ00":null,"2022JJ00":92,"2023JJ00":91,"2024JJ00":92,"2025JJ00":92},"wmo_leeftijd_75plus":{"2017JJ00":357,"2018JJ00":357,"2019JJ00":367,"2020JJ00":370,"2021JJ00":null,"2022JJ00":357,"2023JJ00":347,"2024JJ00":347,"2025JJ00":342},"wmo_uitgaven":{"2017JJ00":269,"2018JJ00":288,"2019JJ00":307,"2020JJ00":322,"2021JJ00":292,"2022JJ00":291,"2023JJ00":310,"2024JJ00":336,"2025JJ00":353},"wmo_uitgaven_thuis":{"2017JJ00":81,"2018JJ00":89,"2019JJ00":94,"2020JJ00":95,"2021JJ00":97,"2022JJ00":95,"2023JJ00":95,"2024JJ00":103,"2025JJ00":106},"wmo_uitgaven_hbh":{"2017JJ00":55,"2018JJ00":58,"2019JJ00":66,"2020JJ00":76,"2021JJ00":80,"2022JJ00":83,"2023JJ00":91,"2024JJ00":99,"2025JJ00":104},"wmo_uitgaven_verblijf":{"2017JJ00":101,"2018JJ00":106,"2019JJ00":107,"2020JJ00":111,"2021JJ00":76,"2022JJ00":73,"2023JJ00":78,"2024JJ00":86,"2025JJ00":92},"wmo_uitgaven_hulpmiddelen":{"2017JJ00":32,"2018JJ00":34,"2019JJ00":39,"2020JJ00":39,"2021JJ00":38,"2022JJ00":39,"2023JJ00":44,"2024JJ00":46,"2025JJ00":47},"wmo_uitgaven_totaal":{"2017JJ00":4597228,"2018JJ00":4940108,"2019JJ00":5310362,"2020JJ00":5598423,"2021JJ00":5105237,"2022JJ00":5114957,"2023JJ00":5524439,"2024JJ00":6036510,"2025JJ00":6365787},"wmo_per_client":{"2017JJ00":4395.0,"2018JJ00":4520.0,"2019JJ00":4571.0,"2020JJ00":4601.0,"2021JJ00":null,"2022JJ00":4125.0,"2023JJ00":4428.0,"2024JJ00":4702.0,"2025JJ00":4913.0}}}
+ }
+}

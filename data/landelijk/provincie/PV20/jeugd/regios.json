@@ -1,0 +1,141 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM1979": {
+   "naam": "Eemsdelta",
+   "slug": "eemsdelta",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 44846,
+   "inwoners_jaar": 2026
+  },
+  "GM0014": {
+   "naam": "Groningen",
+   "slug": "groningen",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007403",
+   "inwoners": 244427,
+   "inwoners_jaar": 2026
+  },
+  "GM1966": {
+   "naam": "Het Hogeland",
+   "slug": "het-hogeland",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 48073,
+   "inwoners_jaar": 2026
+  },
+  "GM1952": {
+   "naam": "Midden-Groningen",
+   "slug": "midden-groningen",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007399",
+   "inwoners": 61346,
+   "inwoners_jaar": 2026
+  },
+  "GM1895": {
+   "naam": "Oldambt",
+   "slug": "oldambt",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 39746,
+   "inwoners_jaar": 2026
+  },
+  "GM0765": {
+   "naam": "Pekela",
+   "slug": "pekela",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007397",
+   "inwoners": 12579,
+   "inwoners_jaar": 2026
+  },
+  "GM0037": {
+   "naam": "Stadskanaal",
+   "slug": "stadskanaal",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 32110,
+   "inwoners_jaar": 2026
+  },
+  "GM0047": {
+   "naam": "Veendam",
+   "slug": "veendam",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 27825,
+   "inwoners_jaar": 2026
+  },
+  "GM1969": {
+   "naam": "Westerkwartier",
+   "slug": "westerkwartier",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007399",
+   "inwoners": 65067,
+   "inwoners_jaar": 2026
+  },
+  "GM1950": {
+   "naam": "Westerwolde",
+   "slug": "westerwolde",
+   "jeugdregio": "JZ01",
+   "grootteklasse": "A007398",
+   "inwoners": 25267,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ01": {
+   "naam": "Groningen",
+   "leden": [
+    "Eemsdelta",
+    "Groningen",
+    "Het Hogeland",
+    "Midden-Groningen",
+    "Oldambt",
+    "Pekela",
+    "Stadskanaal",
+    "Veendam",
+    "Westerkwartier",
+    "Westerwolde"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

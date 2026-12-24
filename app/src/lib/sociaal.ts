@@ -9,6 +9,7 @@
 // dat staat in de pagina's zelf.
 //
 // Zonder Vue: alles hier draait onder node --test (sociaal.test.ts).
+import { landelijkeProvincie } from './landelijk.ts';
 import { laadOpenData, OntbrekendeData, type Duiding } from './opendata.ts';
 
 export { OntbrekendeData } from './opendata.ts';
@@ -161,7 +162,7 @@ export function laadBasisscholen(slug: string): Promise<BasisscholenData | null>
   if (!SLUG.test(slug)) return Promise.reject(new Error(`'${slug}' is geen gemeente`));
   if (!scholenCache.has(slug)) {
     const p = (async () => {
-      const r = await fetch(`/data/gemeenten/${slug}/basisscholen.json`, { cache: 'no-cache' });
+      const r = await fetch(landelijkeProvincie() ? `/data/landelijk/basisscholen/${slug}.json` : `/data/gemeenten/${slug}/basisscholen.json`, { cache: 'no-cache' });
       if (r.status === 404) return null;
       if (!r.ok) throw new Error(`de basisscholen konden niet worden geladen (${r.status})`);
       return r.json() as Promise<BasisscholenData>;

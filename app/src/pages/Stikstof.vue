@@ -343,8 +343,8 @@ async function startKaart() {
 
 async function laad() {
   try {
-    const m = await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
-    heeftSectie.value = !!m?.capabilities.includes('landelijk_gebied');
+    const m = gemeente.landelijk ? null : await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
+    heeftSectie.value = gemeente.landelijk || !!m?.capabilities.includes('landelijk_gebied');
     if (!heeftSectie.value) return;
 
     data.value = await laadStikstof<DepositieData>('depositie.json');
@@ -403,6 +403,11 @@ onBeforeUnmount(ruimKaartOp);
       Tot die tijd toont deze pagina bewust niets in plaats van voorbeeldcijfers.
     </Terugval>
 
+    <Terugval v-else-if="data && !gekozen" soort="ontbreekt" badge="Geen gebied in de buurt">
+      Binnen ongeveer 15 kilometer van {{ gemeente.huidige?.naam }} ligt geen Natura 2000-gebied met
+      stikstofgevoelige natuur waarvoor AERIUS een cijfer geeft. Er is hier dus niets te tonen.
+    </Terugval>
+
     <template v-else-if="data && gekozen">
       <!-- Het antwoord eerst: de telling stond klein
            rechts in de filterbalk en is nu de kopzin boven de cijfers. Ze
@@ -436,7 +441,7 @@ onBeforeUnmount(ruimKaartOp);
           noemt. Dat is voor veel gemeenten normaal: stikstofgevoelige natuur ligt niet overal, en
           AERIUS rekent alleen op die gebieden. Wat wél telt is de depositie op de gebieden in de
           omgeving — daar draagt de uitstoot vanuit deze gemeente aan bij, en daar loopt de
-          vergunningverlening op vast. Hieronder staan alle gebieden uit de dataset.
+          vergunningverlening op vast. Hieronder staan de gebieden binnen ongeveer 15 kilometer.
         </p>
       </div>
 

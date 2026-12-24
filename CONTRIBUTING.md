@@ -74,6 +74,8 @@ welke bron het leest en welke opties er zijn.
 | `fetch_sociaal.py`, `fetch_domeinen.py` | `data/sociaal/` en de schoolbestanden per gemeente (CBS, RIVM/GGD, DUO) |
 | `fetch_jeugd_cbs.py`, `fetch_jeugd_signalen.py` | `data/jeugd/` (CBS, DUO) |
 | `fetch_buurten.py` | `data/buurten/`: de buurtcijfers van alle gemeenten (CBS, RIVM, PDOK); duurt anderhalve minuut |
+| `fetch_per_provincie.py` | `data/landelijk/provincie/` en `data/landelijk/basisscholen/`: dezelfde cijfers over jeugd, Wmo, gezondheid, wonen, onderwijs, afval en werk voor alle gemeenten |
+| `fetch_buitengebied.py` | `data/landelijk/provincie/PVxx/stikstof/`: landbouw, water, stikstof en ontwikkelruimte voor alle gemeenten; haalt zo'n 2,5 GB op |
 | `fetch_uwv_arbeidsmarkt.py` | `data/uwv_arbeidsmarkt.js` (CBS) |
 | `fetch_opvang_spreiding.py`, `lees_verdeelbesluit.py`, `fetch_opvang_huisvesting.py`, `fetch_opvang_oekraine.py` | `data/opvang/` (JenV, BZK, CBS) |
 | `fetch_stikstof_aerius.py`, dan `fetch_stikstof_zichtjaren.py`, `fetch_stikstof_herkomst.py` en `koppel_n2000_gemeenten.py` | `data/stikstof/depositie.json` en `gebieden.geojson` (AERIUS, RIVM) |

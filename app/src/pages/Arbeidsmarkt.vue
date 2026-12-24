@@ -10,6 +10,7 @@ import { laadJsData } from '@/lib/jsdata';
 import { gebruikGrafieken } from '@/lib/grafiek';
 import { useGemeente } from '@/stores/gemeente';
 import { laadUwv, type UwvData } from '@/lib/uwv';
+import { laadIv3Index } from '@/lib/iv3';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
 import DomeinNav from '@/components/DomeinNav.vue';
 import Terugval from '@/components/Terugval.vue';
@@ -251,22 +252,30 @@ function teken() {
   }
 }
 
+/** Naam en inwoners per gemeente: uit het register, en voor een landelijke gemeente
+ *  uit de Iv3-index. Dan alleen de eigen provincie, anders is de grafiek niet te lezen. */
+async function laadInwoners() {
+  const lijst = gemeente.landelijk
+    ? (await laadIv3Index()).gemeenten.filter((g) => g.provincie === gemeente.huidige?.provincie)
+      .map((g) => ({ slug: g.slug ?? '', naam: g.naam, inwoners: Object.values(g.inwoners).at(-1) ?? 0 }))
+    : gemeente.lijst.map((g) => ({ ...g, inwoners: g.inwoners ?? 0 }));
+  return Object.fromEntries(lijst.filter((g) => g.inwoners > 0).map((g) => [g.slug, g]));
+}
+
 async function laad() {
   fout.value = '';
   try {
     // laadFlits en laadBeroepen vullen hun eigen ref en levert niets terug; ze staan bewust
     // NIET in de destructuring — een extra element middenin zou register
     // stilletjes verschuiven.
-    const [data, register] = await Promise.all([
+    const [data, wie] = await Promise.all([
       laadUwv(),
-      fetch('/data/gemeenten/index.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : { gemeenten: [] })),
+      laadInwoners(),
       laadFlits(),
       laadBeroepen(),
     ]);
     uwv.value = data;
-    inwoners.value = Object.fromEntries(
-      (register.gemeenten as { slug: string; naam: string; inwoners: number; kleur?: string }[])
-        .map((g) => [g.slug, g]));
+    inwoners.value = wie;
     requestAnimationFrame(teken);
   } catch (e) {
     fout.value = e instanceof Error ? e.message : String(e);

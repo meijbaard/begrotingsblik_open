@@ -1,0 +1,1878 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "onderwijs",
+  "bron": "CBS: Leerlingen en studenten naar woonregio (85701NED), Nabijheid voorzieningen (80305ned); DUO: Mbo-studenten per instelling",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Hoeveel kinderen en jongeren naar school gaan en hoe ver de school weg is, per gemeente naast de provincie en Nederland.",
+  "let_op": "Voortijdig schoolverlaten staat bij Jeugd, onder Vroege signalen.",
+  "velden": {
+   "leerlingen_po": {
+    "label": "Leerlingen basisonderwijs",
+    "eenheid": "leerlingen",
+    "richting": null,
+    "duiding": {
+     "wat": "Kinderen die in de gemeente wonen en naar de basisschool gaan.",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "leerlingen",
+     "let_op": "Wonen naar woongemeente: een kind dat in de buurgemeente naar school gaat, telt hier. Voor onderwijshuisvesting telt waar de school staat; dat aantal komt van DUO."
+    }
+   },
+   "leerlingen_vo": {
+    "label": "Leerlingen voortgezet onderwijs",
+    "eenheid": "leerlingen",
+    "richting": null,
+    "duiding": {
+     "wat": "Jongeren die in de gemeente wonen en naar het voortgezet onderwijs gaan.",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "leerlingen",
+     "let_op": "Leerlingenvervoer en de afstand tot school hangen hieraan; de school staat vaak in een andere gemeente."
+    }
+   },
+   "leerlingen_so": {
+    "label": "Leerlingen (voortgezet) speciaal onderwijs",
+    "eenheid": "leerlingen",
+    "richting": null,
+    "duiding": {
+     "wat": "Kinderen en jongeren die in de gemeente wonen en naar het (voortgezet) speciaal onderwijs gaan.",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "leerlingen",
+     "let_op": "Vaak met leerlingenvervoer, dat de gemeente betaalt."
+    },
+    "groep": "detail"
+   },
+   "leerlingen_mbo": {
+    "label": "Studenten mbo",
+    "eenheid": "studenten",
+    "richting": null,
+    "duiding": {
+     "wat": "Jongeren en volwassenen die in de gemeente wonen en een mbo-opleiding volgen (zonder extranei).",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "studenten",
+     "let_op": "Waar ze studeren, staat op deze pagina onder Waar mbo-studenten studeren (DUO)."
+    }
+   },
+   "leerlingen_hbo": {
+    "label": "Studenten hbo",
+    "eenheid": "studenten",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners die in het hoger beroepsonderwijs staan ingeschreven.",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "studenten",
+     "let_op": "Wie op kamers gaat, verhuist vaak ook in de BRP; die telt dan in de studentenstad."
+    },
+    "groep": "detail"
+   },
+   "leerlingen_wo": {
+    "label": "Studenten wo",
+    "eenheid": "studenten",
+    "richting": null,
+    "duiding": {
+     "wat": "Inwoners die aan een universiteit staan ingeschreven.",
+     "hoe": "Leerlingen in het onderwijs op 1 oktober, naar de gemeente waar ze wonen (niet waar de school staat), uit de registers van DUO.",
+     "peildatum": "2011/'12–2025/'26",
+     "bron": "cbs_leerlingen",
+     "eenheid": "studenten",
+     "let_op": "Wie op kamers gaat, verhuist vaak ook in de BRP; die telt dan in de studentenstad."
+    },
+    "groep": "detail"
+   },
+   "afstand_po": {
+    "label": "Afstand tot basisschool",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde basisschool.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt."
+    }
+   },
+   "afstand_vo": {
+    "label": "Afstand tot school voor voortgezet onderwijs",
+    "eenheid": "km",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Gemiddelde afstand over de weg van alle inwoners tot de dichtstbijzijnde school voor voortgezet onderwijs.",
+     "hoe": "Berekend door het CBS uit de adressen van inwoners en de locaties van voorzieningen.",
+     "peildatum": "2006–2025",
+     "bron": "cbs_nabijheid",
+     "eenheid": "km",
+     "let_op": "Een gemiddelde: in het buitengebied wonen inwoners verder weg dan het cijfer zegt."
+    },
+    "groep": "detail"
+   }
+  },
+  "perioden": {
+   "leerlingen_po": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "leerlingen_so": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "leerlingen_vo": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "leerlingen_mbo": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "leerlingen_hbo": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "leerlingen_wo": [
+    {
+     "code": "2011SJ00",
+     "label": "2011/'12"
+    },
+    {
+     "code": "2012SJ00",
+     "label": "2012/'13"
+    },
+    {
+     "code": "2013SJ00",
+     "label": "2013/'14"
+    },
+    {
+     "code": "2014SJ00",
+     "label": "2014/'15"
+    },
+    {
+     "code": "2015SJ00",
+     "label": "2015/'16"
+    },
+    {
+     "code": "2016SJ00",
+     "label": "2016/'17"
+    },
+    {
+     "code": "2017SJ00",
+     "label": "2017/'18"
+    },
+    {
+     "code": "2018SJ00",
+     "label": "2018/'19"
+    },
+    {
+     "code": "2019SJ00",
+     "label": "2019/'20"
+    },
+    {
+     "code": "2020SJ00",
+     "label": "2020/'21"
+    },
+    {
+     "code": "2021SJ00",
+     "label": "2021/'22"
+    },
+    {
+     "code": "2022SJ00",
+     "label": "2022/'23"
+    },
+    {
+     "code": "2023SJ00",
+     "label": "2023/'24"
+    },
+    {
+     "code": "2024SJ00",
+     "label": "2024/'25"
+    },
+    {
+     "code": "2025SJ00",
+     "label": "2025/'26"
+    }
+   ],
+   "afstand_po": [
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afstand_vo": [
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ]
+  }
+ },
+ "spreiding": {
+  "mbo": {
+   "bron": "duo_mbo",
+   "jaren": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "toelichting": "Mbo-studenten (bol en bbl, op 1 oktober) die in de gemeente wonen, naar de plaats van hun instelling. Een plaats met minder dan 10 studenten in het laatste jaar staat onder Elders. DUO schermt aantallen van 1 tot 4 af; die tellen niet mee.",
+   "gemeenten": {
+    "GM0074": {
+     "totaal": {
+      "2021": 1681,
+      "2022": 1602,
+      "2023": 1538,
+      "2024": 1539,
+      "2025": 1595
+     },
+     "afgeschermd": {
+      "2021": 82,
+      "2022": 93,
+      "2023": 91,
+      "2024": 91,
+      "2025": 84
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1426,
+        "2022": 1360,
+        "2023": 1298,
+        "2024": 1319,
+        "2025": 1384
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "C I B A P",
+        "Deltion College"
+       ],
+       "reeks": {
+        "2021": 145,
+        "2022": 148,
+        "2023": 147,
+        "2024": 143,
+        "2025": 137
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 73,
+        "2022": 72,
+        "2023": 71,
+        "2024": 64,
+        "2025": 60
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 25,
+        "2022": 11,
+        "2023": 12,
+        "2024": 13,
+        "2025": 14
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 12,
+        "2022": 11,
+        "2023": 10,
+        "2024": 0,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM0080": {
+     "totaal": {
+      "2021": 4673,
+      "2022": 4400,
+      "2023": 4156,
+      "2024": 4125,
+      "2025": 4031
+     },
+     "afgeschermd": {
+      "2021": 98,
+      "2022": 110,
+      "2023": 98,
+      "2024": 92,
+      "2025": 97
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 4372,
+        "2022": 4093,
+        "2023": 3820,
+        "2024": 3790,
+        "2025": 3696
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 145,
+        "2022": 145,
+        "2023": 159,
+        "2024": 160,
+        "2025": 143
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 108,
+        "2022": 86,
+        "2023": 97,
+        "2024": 96,
+        "2025": 100
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "C I B A P",
+        "Deltion College"
+       ],
+       "reeks": {
+        "2021": 29,
+        "2022": 54,
+        "2023": 48,
+        "2024": 46,
+        "2025": 48
+       }
+      },
+      {
+       "plaats": "Doetinchem",
+       "instellingen": [
+        "ROC Graafschap College"
+       ],
+       "reeks": {
+        "2021": 5,
+        "2022": 0,
+        "2023": 6,
+        "2024": 6,
+        "2025": 15
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 14,
+        "2022": 22,
+        "2023": 26,
+        "2024": 27,
+        "2025": 29
+       }
+      }
+     ]
+    },
+    "GM1970": {
+     "totaal": {
+      "2021": 1629,
+      "2022": 1612,
+      "2023": 1559,
+      "2024": 1580,
+      "2025": 1608
+     },
+     "afgeschermd": {
+      "2021": 76,
+      "2022": 67,
+      "2023": 64,
+      "2024": 70,
+      "2025": 80
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1383,
+        "2022": 1368,
+        "2023": 1333,
+        "2024": 1331,
+        "2025": 1330
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 124,
+        "2022": 118,
+        "2023": 112,
+        "2024": 127,
+        "2025": 153
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 115,
+        "2022": 126,
+        "2023": 109,
+        "2024": 122,
+        "2025": 125
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 7,
+        "2022": 0,
+        "2023": 5,
+        "2024": 0,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM0085": {
+     "totaal": {
+      "2021": 761,
+      "2022": 716,
+      "2023": 685,
+      "2024": 666,
+      "2025": 655
+     },
+     "afgeschermd": {
+      "2021": 59,
+      "2022": 53,
+      "2023": 62,
+      "2024": 60,
+      "2025": 76
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 455,
+        "2022": 434,
+        "2023": 433,
+        "2024": 404,
+        "2025": 411
+       }
+      },
+      {
+       "plaats": "Assen",
+       "instellingen": [
+        "Drenthe College Terra"
+       ],
+       "reeks": {
+        "2021": 169,
+        "2022": 153,
+        "2023": 160,
+        "2024": 151,
+        "2025": 165
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 82,
+        "2022": 92,
+        "2023": 64,
+        "2024": 80,
+        "2025": 70
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 55,
+        "2022": 37,
+        "2023": 28,
+        "2024": 31,
+        "2025": 9
+       }
+      }
+     ]
+    },
+    "GM0086": {
+     "totaal": {
+      "2021": 1025,
+      "2022": 970,
+      "2023": 944,
+      "2024": 896,
+      "2025": 902
+     },
+     "afgeschermd": {
+      "2021": 73,
+      "2022": 73,
+      "2023": 71,
+      "2024": 76,
+      "2025": 73
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 929,
+        "2022": 864,
+        "2023": 850,
+        "2024": 824,
+        "2025": 817
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 51,
+        "2022": 41,
+        "2023": 43,
+        "2024": 44,
+        "2025": 44
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort",
+        "ROC Menso Alting"
+       ],
+       "reeks": {
+        "2021": 34,
+        "2022": 40,
+        "2023": 40,
+        "2024": 28,
+        "2025": 36
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 11,
+        "2022": 25,
+        "2023": 11,
+        "2024": 0,
+        "2025": 5
+       }
+      }
+     ]
+    },
+    "GM0090": {
+     "totaal": {
+      "2021": 2088,
+      "2022": 1889,
+      "2023": 1822,
+      "2024": 1782,
+      "2025": 1797
+     },
+     "afgeschermd": {
+      "2021": 60,
+      "2022": 71,
+      "2023": 82,
+      "2024": 73,
+      "2025": 73
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1792,
+        "2022": 1642,
+        "2023": 1576,
+        "2024": 1543,
+        "2025": 1538
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort",
+        "ROC Menso Alting"
+       ],
+       "reeks": {
+        "2021": 216,
+        "2022": 173,
+        "2023": 162,
+        "2024": 157,
+        "2025": 180
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 62,
+        "2022": 62,
+        "2023": 73,
+        "2024": 68,
+        "2025": 57
+       }
+      },
+      {
+       "plaats": "Doetinchem",
+       "instellingen": [
+        "ROC Graafschap College"
+       ],
+       "reeks": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 11
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "Deltion College"
+       ],
+       "reeks": {
+        "2021": 11,
+        "2022": 12,
+        "2023": 11,
+        "2024": 14,
+        "2025": 11
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 7,
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM1949": {
+     "totaal": {
+      "2021": 1691,
+      "2022": 1627,
+      "2023": 1554,
+      "2024": 1487,
+      "2025": 1517
+     },
+     "afgeschermd": {
+      "2021": 65,
+      "2022": 70,
+      "2023": 68,
+      "2024": 70,
+      "2025": 78
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1582,
+        "2022": 1519,
+        "2023": 1450,
+        "2024": 1378,
+        "2025": 1391
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 109,
+        "2022": 108,
+        "2023": 93,
+        "2024": 93,
+        "2025": 107
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "Deltion College"
+       ],
+       "reeks": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 11,
+        "2024": 11,
+        "2025": 12
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 5,
+        "2025": 7
+       }
+      }
+     ]
+    },
+    "GM0059": {
+     "totaal": {
+      "2021": 1013,
+      "2022": 948,
+      "2023": 927,
+      "2024": 980,
+      "2025": 1000
+     },
+     "afgeschermd": {
+      "2021": 54,
+      "2022": 66,
+      "2023": 64,
+      "2024": 54,
+      "2025": 57
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 842,
+        "2022": 772,
+        "2023": 739,
+        "2024": 754,
+        "2025": 778
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort",
+        "ROC Menso Alting"
+       ],
+       "reeks": {
+        "2021": 126,
+        "2022": 122,
+        "2023": 140,
+        "2024": 155,
+        "2025": 142
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 45,
+        "2022": 49,
+        "2023": 43,
+        "2024": 65,
+        "2025": 74
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 0,
+        "2022": 5,
+        "2023": 5,
+        "2024": 6,
+        "2025": 6
+       }
+      }
+     ]
+    },
+    "GM1891": {
+     "totaal": {
+      "2021": 651,
+      "2022": 582,
+      "2023": 540,
+      "2024": 541,
+      "2025": 599
+     },
+     "afgeschermd": {
+      "2021": 47,
+      "2022": 53,
+      "2023": 48,
+      "2024": 50,
+      "2025": 41
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 587,
+        "2022": 536,
+        "2023": 493,
+        "2024": 496,
+        "2025": 538
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 46,
+        "2022": 21,
+        "2023": 21,
+        "2024": 29,
+        "2025": 35
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 18,
+        "2022": 25,
+        "2023": 26,
+        "2024": 11,
+        "2025": 21
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 5,
+        "2025": 5
+       }
+      }
+     ]
+    },
+    "GM1940": {
+     "totaal": {
+      "2021": 1799,
+      "2022": 1725,
+      "2023": 1609,
+      "2024": 1565,
+      "2025": 1536
+     },
+     "afgeschermd": {
+      "2021": 82,
+      "2022": 93,
+      "2023": 99,
+      "2024": 88,
+      "2025": 83
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1601,
+        "2022": 1550,
+        "2023": 1450,
+        "2024": 1420,
+        "2025": 1386
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 130,
+        "2022": 101,
+        "2023": 102,
+        "2024": 92,
+        "2025": 103
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "C I B A P",
+        "Deltion College",
+        "Stichting Landstede"
+       ],
+       "reeks": {
+        "2021": 56,
+        "2022": 56,
+        "2023": 44,
+        "2024": 48,
+        "2025": 47
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 12,
+        "2022": 18,
+        "2023": 13,
+        "2024": 5,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM0072": {
+     "totaal": {
+      "2021": 530,
+      "2022": 548,
+      "2023": 513,
+      "2024": 482,
+      "2025": 501
+     },
+     "afgeschermd": {
+      "2021": 35,
+      "2022": 30,
+      "2023": 33,
+      "2024": 43,
+      "2025": 30
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 458,
+        "2022": 469,
+        "2023": 453,
+        "2024": 438,
+        "2025": 443
+       }
+      },
+      {
+       "plaats": "Haarlem",
+       "instellingen": [
+        "ROC Nova College"
+       ],
+       "reeks": {
+        "2021": 55,
+        "2022": 60,
+        "2023": 50,
+        "2024": 38,
+        "2025": 41
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 17,
+        "2022": 19,
+        "2023": 10,
+        "2024": 6,
+        "2025": 17
+       }
+      }
+     ]
+    },
+    "GM0088": {
+     "totaal": {
+      "2021": 6,
+      "2022": 5,
+      "2023": 5,
+      "2024": 0,
+      "2025": 0
+     },
+     "afgeschermd": {
+      "2021": 16,
+      "2022": 16,
+      "2023": 14,
+      "2024": 17,
+      "2025": 12
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 6,
+        "2022": 5,
+        "2023": 5,
+        "2024": 0,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM1900": {
+     "totaal": {
+      "2021": 3274,
+      "2022": 3134,
+      "2023": 2903,
+      "2024": 2802,
+      "2025": 2761
+     },
+     "afgeschermd": {
+      "2021": 83,
+      "2022": 107,
+      "2023": 98,
+      "2024": 90,
+      "2025": 93
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 3004,
+        "2022": 2907,
+        "2023": 2665,
+        "2024": 2561,
+        "2025": 2526
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 225,
+        "2022": 203,
+        "2023": 200,
+        "2024": 199,
+        "2025": 191
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "Deltion College"
+       ],
+       "reeks": {
+        "2021": 10,
+        "2022": 13,
+        "2023": 11,
+        "2024": 13,
+        "2025": 15
+       }
+      },
+      {
+       "plaats": "Haarlem",
+       "instellingen": [
+        "ROC Nova College"
+       ],
+       "reeks": {
+        "2021": 5,
+        "2022": 0,
+        "2023": 5,
+        "2024": 12,
+        "2025": 14
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 30,
+        "2022": 11,
+        "2023": 22,
+        "2024": 17,
+        "2025": 15
+       }
+      }
+     ]
+    },
+    "GM0093": {
+     "totaal": {
+      "2021": 48,
+      "2022": 39,
+      "2023": 33,
+      "2024": 34,
+      "2025": 29
+     },
+     "afgeschermd": {
+      "2021": 34,
+      "2022": 39,
+      "2023": 29,
+      "2024": 36,
+      "2025": 40
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 48,
+        "2022": 39,
+        "2023": 33,
+        "2024": 28,
+        "2025": 29
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 0,
+        "2022": 0,
+        "2023": 0,
+        "2024": 6,
+        "2025": 0
+       }
+      }
+     ]
+    },
+    "GM0737": {
+     "totaal": {
+      "2021": 1089,
+      "2022": 1011,
+      "2023": 977,
+      "2024": 954,
+      "2025": 975
+     },
+     "afgeschermd": {
+      "2021": 57,
+      "2022": 60,
+      "2023": 55,
+      "2024": 60,
+      "2025": 52
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 1010,
+        "2022": 925,
+        "2023": 891,
+        "2024": 872,
+        "2025": 887
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 69,
+        "2022": 64,
+        "2023": 68,
+        "2024": 69,
+        "2025": 70
+       }
+      },
+      {
+       "plaats": "Groningen",
+       "instellingen": [
+        "Alfa-college",
+        "Noorderpoort"
+       ],
+       "reeks": {
+        "2021": 10,
+        "2022": 10,
+        "2023": 7,
+        "2024": 13,
+        "2025": 11
+       }
+      },
+      {
+       "plaats": "Elders",
+       "instellingen": [],
+       "reeks": {
+        "2021": 0,
+        "2022": 12,
+        "2023": 11,
+        "2024": 0,
+        "2025": 7
+       }
+      }
+     ]
+    },
+    "GM0098": {
+     "totaal": {
+      "2021": 859,
+      "2022": 846,
+      "2023": 818,
+      "2024": 798,
+      "2025": 804
+     },
+     "afgeschermd": {
+      "2021": 61,
+      "2022": 64,
+      "2023": 70,
+      "2024": 74,
+      "2025": 55
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 462,
+        "2022": 454,
+        "2023": 404,
+        "2024": 364,
+        "2025": 353
+       }
+      },
+      {
+       "plaats": "Zwolle",
+       "instellingen": [
+        "C I B A P",
+        "Deltion College",
+        "Stichting Landstede"
+       ],
+       "reeks": {
+        "2021": 258,
+        "2022": 243,
+        "2023": 265,
+        "2024": 282,
+        "2025": 301
+       }
+      },
+      {
+       "plaats": "Assen",
+       "instellingen": [
+        "Drenthe College Terra"
+       ],
+       "reeks": {
+        "2021": 101,
+        "2022": 105,
+        "2023": 106,
+        "2024": 111,
+        "2025": 120
+       }
+      },
+      {
+       "plaats": "Ede",
+       "instellingen": [
+        "Aeres (V) MBO"
+       ],
+       "reeks": {
+        "2021": 38,
+        "2022": 44,
+        "2023": 43,
+        "2024": 41,
+        "2025": 30
+       }
+      }
+     ]
+    },
+    "GM0096": {
+     "totaal": {
+      "2021": 5,
+      "2022": 10,
+      "2023": 5,
+      "2024": 0,
+      "2025": 10
+     },
+     "afgeschermd": {
+      "2021": 21,
+      "2022": 17,
+      "2023": 15,
+      "2024": 12,
+      "2025": 16
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 5,
+        "2022": 10,
+        "2023": 5,
+        "2024": 0,
+        "2025": 10
+       }
+      }
+     ]
+    },
+    "GM0060": {
+     "totaal": {
+      "2021": 69,
+      "2022": 71,
+      "2023": 75,
+      "2024": 66,
+      "2025": 79
+     },
+     "afgeschermd": {
+      "2021": 28,
+      "2022": 22,
+      "2023": 29,
+      "2024": 20,
+      "2025": 25
+     },
+     "bestemmingen": [
+      {
+       "plaats": "Leeuwarden",
+       "instellingen": [
+        "Firda"
+       ],
+       "reeks": {
+        "2021": 69,
+        "2022": 71,
+        "2023": 75,
+        "2024": 66,
+        "2025": 79
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "gebieden": {
+ "GM0059": {"naam":"Achtkarspelen","soort":"gemeente","provincie":"Friesland","slug":"achtkarspelen","reeks":{"leerlingen_po":{"2011SJ00":2900,"2012SJ00":2890,"2013SJ00":2820,"2014SJ00":2770,"2015SJ00":2750,"2016SJ00":2670,"2017SJ00":2600,"2018SJ00":2590,"2019SJ00":2500,"2020SJ00":2430,"2021SJ00":2390,"2022SJ00":2300,"2023SJ00":2300,"2024SJ00":2260,"2025SJ00":2220},"leerlingen_so":{"2011SJ00":110,"2012SJ00":130,"2013SJ00":140,"2014SJ00":160,"2015SJ00":150,"2016SJ00":150,"2017SJ00":150,"2018SJ00":150,"2019SJ00":170,"2020SJ00":160,"2021SJ00":160,"2022SJ00":170,"2023SJ00":190,"2024SJ00":170,"2025SJ00":170},"leerlingen_vo":{"2011SJ00":1640,"2012SJ00":1680,"2013SJ00":1730,"2014SJ00":1730,"2015SJ00":1760,"2016SJ00":1750,"2017SJ00":1780,"2018SJ00":1760,"2019SJ00":1720,"2020SJ00":1700,"2021SJ00":1680,"2022SJ00":1710,"2023SJ00":1650,"2024SJ00":1570,"2025SJ00":1520},"leerlingen_mbo":{"2011SJ00":1050,"2012SJ00":1020,"2013SJ00":990,"2014SJ00":980,"2015SJ00":1000,"2016SJ00":1080,"2017SJ00":1080,"2018SJ00":1130,"2019SJ00":1130,"2020SJ00":1090,"2021SJ00":1080,"2022SJ00":1040,"2023SJ00":1010,"2024SJ00":1050,"2025SJ00":1070},"leerlingen_hbo":{"2011SJ00":520,"2012SJ00":500,"2013SJ00":530,"2014SJ00":530,"2015SJ00":500,"2016SJ00":530,"2017SJ00":570,"2018SJ00":570,"2019SJ00":600,"2020SJ00":660,"2021SJ00":650,"2022SJ00":670,"2023SJ00":630,"2024SJ00":630,"2025SJ00":620},"leerlingen_wo":{"2011SJ00":80,"2012SJ00":70,"2013SJ00":80,"2014SJ00":70,"2015SJ00":90,"2016SJ00":110,"2017SJ00":110,"2018SJ00":120,"2019SJ00":120,"2020SJ00":150,"2021SJ00":150,"2022SJ00":150,"2023SJ00":120,"2024SJ00":130,"2025SJ00":120},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":3.4,"2007JJ00":3.4,"2008JJ00":3.4,"2009JJ00":3.4,"2010JJ00":3.4,"2011JJ00":3.4,"2012JJ00":3.4,"2013JJ00":3.4,"2014JJ00":3.4,"2015JJ00":3.4,"2016JJ00":3.4,"2017JJ00":3.4,"2018JJ00":3.4,"2019JJ00":3.4,"2020JJ00":3.4,"2021JJ00":3.5,"2022JJ00":3.5,"2023JJ00":3.5,"2024JJ00":3.4,"2025JJ00":3.4}},"ggdregio":"GG7206"},
+ "GM0060": {"naam":"Ameland","soort":"gemeente","provincie":"Friesland","slug":"ameland","reeks":{"leerlingen_po":{"2011SJ00":360,"2012SJ00":360,"2013SJ00":360,"2014SJ00":360,"2015SJ00":360,"2016SJ00":350,"2017SJ00":340,"2018SJ00":330,"2019SJ00":330,"2020SJ00":300,"2021SJ00":300,"2022SJ00":290,"2023SJ00":280,"2024SJ00":280,"2025SJ00":280},"leerlingen_so":{"2011SJ00":0,"2012SJ00":10,"2013SJ00":10,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":0,"2021SJ00":0,"2022SJ00":0,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"leerlingen_vo":{"2011SJ00":220,"2012SJ00":230,"2013SJ00":220,"2014SJ00":200,"2015SJ00":200,"2016SJ00":190,"2017SJ00":200,"2018SJ00":200,"2019SJ00":210,"2020SJ00":200,"2021SJ00":200,"2022SJ00":190,"2023SJ00":190,"2024SJ00":200,"2025SJ00":190},"leerlingen_mbo":{"2011SJ00":70,"2012SJ00":80,"2013SJ00":80,"2014SJ00":80,"2015SJ00":90,"2016SJ00":90,"2017SJ00":90,"2018SJ00":100,"2019SJ00":90,"2020SJ00":110,"2021SJ00":110,"2022SJ00":110,"2023SJ00":110,"2024SJ00":100,"2025SJ00":110},"leerlingen_hbo":{"2011SJ00":20,"2012SJ00":10,"2013SJ00":20,"2014SJ00":10,"2015SJ00":30,"2016SJ00":30,"2017SJ00":30,"2018SJ00":40,"2019SJ00":40,"2020SJ00":50,"2021SJ00":50,"2022SJ00":50,"2023SJ00":30,"2024SJ00":20,"2025SJ00":30},"leerlingen_wo":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":10,"2016SJ00":10,"2017SJ00":10,"2018SJ00":10,"2019SJ00":10,"2020SJ00":0,"2021SJ00":10,"2022SJ00":10,"2023SJ00":10,"2024SJ00":0,"2025SJ00":0},"afstand_po":{"2006JJ00":0.8,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":4.6,"2007JJ00":4.7,"2008JJ00":4.7,"2009JJ00":4.7,"2010JJ00":4.6,"2011JJ00":4.6,"2012JJ00":4.7,"2013JJ00":4.7,"2014JJ00":4.7,"2015JJ00":4.6,"2016JJ00":4.6,"2017JJ00":4.6,"2018JJ00":4.6,"2019JJ00":4.5,"2020JJ00":4.5,"2021JJ00":4.6,"2022JJ00":4.5,"2023JJ00":4.5,"2024JJ00":4.5,"2025JJ00":4.6}},"ggdregio":"GG7206"},
+ "GM1891": {"naam":"Dantumadiel","soort":"gemeente","provincie":"Friesland","slug":"dantumadiel","reeks":{"leerlingen_po":{"2011SJ00":1830,"2012SJ00":1790,"2013SJ00":1760,"2014SJ00":1730,"2015SJ00":1700,"2016SJ00":1650,"2017SJ00":1600,"2018SJ00":1640,"2019SJ00":1640,"2020SJ00":1610,"2021SJ00":1600,"2022SJ00":1630,"2023SJ00":1600,"2024SJ00":1610,"2025SJ00":1590},"leerlingen_so":{"2011SJ00":90,"2012SJ00":80,"2013SJ00":80,"2014SJ00":80,"2015SJ00":70,"2016SJ00":60,"2017SJ00":70,"2018SJ00":70,"2019SJ00":70,"2020SJ00":90,"2021SJ00":80,"2022SJ00":80,"2023SJ00":90,"2024SJ00":90,"2025SJ00":90},"leerlingen_vo":{"2011SJ00":1160,"2012SJ00":1150,"2013SJ00":1200,"2014SJ00":1180,"2015SJ00":1180,"2016SJ00":1170,"2017SJ00":1140,"2018SJ00":1040,"2019SJ00":1000,"2020SJ00":960,"2021SJ00":1000,"2022SJ00":1030,"2023SJ00":1050,"2024SJ00":1040,"2025SJ00":1030},"leerlingen_mbo":{"2011SJ00":810,"2012SJ00":780,"2013SJ00":760,"2014SJ00":720,"2015SJ00":700,"2016SJ00":710,"2017SJ00":720,"2018SJ00":750,"2019SJ00":740,"2020SJ00":750,"2021SJ00":730,"2022SJ00":660,"2023SJ00":600,"2024SJ00":620,"2025SJ00":660},"leerlingen_hbo":{"2011SJ00":450,"2012SJ00":450,"2013SJ00":460,"2014SJ00":470,"2015SJ00":450,"2016SJ00":450,"2017SJ00":460,"2018SJ00":440,"2019SJ00":470,"2020SJ00":470,"2021SJ00":480,"2022SJ00":500,"2023SJ00":470,"2024SJ00":460,"2025SJ00":420},"leerlingen_wo":{"2011SJ00":90,"2012SJ00":70,"2013SJ00":70,"2014SJ00":70,"2015SJ00":70,"2016SJ00":90,"2017SJ00":80,"2018SJ00":80,"2019SJ00":80,"2020SJ00":80,"2021SJ00":90,"2022SJ00":80,"2023SJ00":70,"2024SJ00":70,"2025SJ00":70},"afstand_po":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":3.9,"2010JJ00":3.9,"2011JJ00":3.9,"2012JJ00":3.8,"2013JJ00":3.8,"2014JJ00":3.7,"2015JJ00":3.7,"2016JJ00":3.7,"2017JJ00":3.8,"2018JJ00":3.9,"2019JJ00":3.9,"2020JJ00":3.9,"2021JJ00":5.9,"2022JJ00":5.9,"2023JJ00":5.9,"2024JJ00":6.0,"2025JJ00":6.0}},"ggdregio":"GG7206"},
+ "GM1940": {"naam":"De Fryske Marren","soort":"gemeente","provincie":"Friesland","slug":"de-fryske-marren","reeks":{"leerlingen_po":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":4640,"2017SJ00":4560,"2018SJ00":4400,"2019SJ00":4330,"2020SJ00":4220,"2021SJ00":4070,"2022SJ00":4050,"2023SJ00":3910,"2024SJ00":3860,"2025SJ00":3900},"leerlingen_so":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":140,"2017SJ00":130,"2018SJ00":130,"2019SJ00":130,"2020SJ00":120,"2021SJ00":120,"2022SJ00":130,"2023SJ00":130,"2024SJ00":140,"2025SJ00":160},"leerlingen_vo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":3330,"2017SJ00":3360,"2018SJ00":3210,"2019SJ00":3140,"2020SJ00":2940,"2021SJ00":2850,"2022SJ00":2840,"2023SJ00":2890,"2024SJ00":2810,"2025SJ00":2700},"leerlingen_mbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":1940,"2017SJ00":1930,"2018SJ00":1940,"2019SJ00":1880,"2020SJ00":1900,"2021SJ00":1890,"2022SJ00":1840,"2023SJ00":1730,"2024SJ00":1680,"2025SJ00":1650},"leerlingen_hbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":940,"2017SJ00":1060,"2018SJ00":1050,"2019SJ00":1120,"2020SJ00":1240,"2021SJ00":1230,"2022SJ00":1200,"2023SJ00":1060,"2024SJ00":1020,"2025SJ00":1000},"leerlingen_wo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":140,"2017SJ00":170,"2018SJ00":200,"2019SJ00":200,"2020SJ00":250,"2021SJ00":260,"2022SJ00":250,"2023SJ00":160,"2024SJ00":180,"2025SJ00":180},"afstand_po":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":0.9,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":3.8,"2017JJ00":3.8,"2018JJ00":3.8,"2019JJ00":3.8,"2020JJ00":3.8,"2021JJ00":3.8,"2022JJ00":3.8,"2023JJ00":3.8,"2024JJ00":3.8,"2025JJ00":3.8}},"ggdregio":"GG7206"},
+ "GM0072": {"naam":"Harlingen","soort":"gemeente","provincie":"Friesland","slug":"harlingen","reeks":{"leerlingen_po":{"2011SJ00":1390,"2012SJ00":1370,"2013SJ00":1340,"2014SJ00":1310,"2015SJ00":1290,"2016SJ00":1290,"2017SJ00":1280,"2018SJ00":1220,"2019SJ00":1190,"2020SJ00":1180,"2021SJ00":1130,"2022SJ00":1150,"2023SJ00":1130,"2024SJ00":1070,"2025SJ00":1070},"leerlingen_so":{"2011SJ00":60,"2012SJ00":70,"2013SJ00":60,"2014SJ00":60,"2015SJ00":60,"2016SJ00":60,"2017SJ00":60,"2018SJ00":50,"2019SJ00":50,"2020SJ00":40,"2021SJ00":50,"2022SJ00":50,"2023SJ00":40,"2024SJ00":40,"2025SJ00":40},"leerlingen_vo":{"2011SJ00":970,"2012SJ00":1000,"2013SJ00":1010,"2014SJ00":1010,"2015SJ00":1050,"2016SJ00":1050,"2017SJ00":1020,"2018SJ00":1020,"2019SJ00":1000,"2020SJ00":950,"2021SJ00":950,"2022SJ00":920,"2023SJ00":890,"2024SJ00":850,"2025SJ00":830},"leerlingen_mbo":{"2011SJ00":520,"2012SJ00":560,"2013SJ00":570,"2014SJ00":590,"2015SJ00":590,"2016SJ00":580,"2017SJ00":590,"2018SJ00":560,"2019SJ00":570,"2020SJ00":590,"2021SJ00":580,"2022SJ00":580,"2023SJ00":550,"2024SJ00":540,"2025SJ00":550},"leerlingen_hbo":{"2011SJ00":310,"2012SJ00":310,"2013SJ00":310,"2014SJ00":290,"2015SJ00":280,"2016SJ00":280,"2017SJ00":300,"2018SJ00":300,"2019SJ00":300,"2020SJ00":350,"2021SJ00":330,"2022SJ00":330,"2023SJ00":320,"2024SJ00":330,"2025SJ00":330},"leerlingen_wo":{"2011SJ00":30,"2012SJ00":30,"2013SJ00":30,"2014SJ00":30,"2015SJ00":30,"2016SJ00":30,"2017SJ00":40,"2018SJ00":40,"2019SJ00":40,"2020SJ00":50,"2021SJ00":50,"2022SJ00":60,"2023SJ00":50,"2024SJ00":50,"2025SJ00":60},"afstand_po":{"2006JJ00":0.5,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":1.4,"2007JJ00":1.4,"2008JJ00":1.4,"2009JJ00":1.5,"2010JJ00":1.5,"2011JJ00":1.5,"2012JJ00":1.5,"2013JJ00":1.5,"2014JJ00":1.4,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.4,"2018JJ00":1.4,"2019JJ00":1.5,"2020JJ00":1.5,"2021JJ00":1.5,"2022JJ00":1.5,"2023JJ00":1.5,"2024JJ00":1.5,"2025JJ00":1.5}},"ggdregio":"GG7206"},
+ "GM0074": {"naam":"Heerenveen","soort":"gemeente","provincie":"Friesland","slug":"heerenveen","reeks":{"leerlingen_po":{"2011SJ00":4000,"2012SJ00":3910,"2013SJ00":3810,"2014SJ00":4490,"2015SJ00":4400,"2016SJ00":4350,"2017SJ00":4270,"2018SJ00":4280,"2019SJ00":4210,"2020SJ00":4150,"2021SJ00":4130,"2022SJ00":4060,"2023SJ00":3990,"2024SJ00":3870,"2025SJ00":3870},"leerlingen_so":{"2011SJ00":160,"2012SJ00":160,"2013SJ00":150,"2014SJ00":170,"2015SJ00":150,"2016SJ00":140,"2017SJ00":130,"2018SJ00":130,"2019SJ00":130,"2020SJ00":130,"2021SJ00":130,"2022SJ00":140,"2023SJ00":140,"2024SJ00":140,"2025SJ00":160},"leerlingen_vo":{"2011SJ00":2510,"2012SJ00":2570,"2013SJ00":2620,"2014SJ00":3120,"2015SJ00":3170,"2016SJ00":3130,"2017SJ00":3150,"2018SJ00":3050,"2019SJ00":3080,"2020SJ00":3010,"2021SJ00":2880,"2022SJ00":2920,"2023SJ00":2900,"2024SJ00":2800,"2025SJ00":2730},"leerlingen_mbo":{"2011SJ00":1680,"2012SJ00":1640,"2013SJ00":1590,"2014SJ00":1800,"2015SJ00":1810,"2016SJ00":1820,"2017SJ00":1780,"2018SJ00":1870,"2019SJ00":1870,"2020SJ00":1840,"2021SJ00":1780,"2022SJ00":1720,"2023SJ00":1670,"2024SJ00":1660,"2025SJ00":1720},"leerlingen_hbo":{"2011SJ00":960,"2012SJ00":890,"2013SJ00":910,"2014SJ00":1060,"2015SJ00":1050,"2016SJ00":1100,"2017SJ00":1160,"2018SJ00":1210,"2019SJ00":1260,"2020SJ00":1340,"2021SJ00":1390,"2022SJ00":1350,"2023SJ00":1260,"2024SJ00":1240,"2025SJ00":1250},"leerlingen_wo":{"2011SJ00":190,"2012SJ00":160,"2013SJ00":160,"2014SJ00":190,"2015SJ00":210,"2016SJ00":220,"2017SJ00":250,"2018SJ00":260,"2019SJ00":260,"2020SJ00":300,"2021SJ00":360,"2022SJ00":350,"2023SJ00":280,"2024SJ00":300,"2025SJ00":290},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":2.6,"2007JJ00":2.6,"2008JJ00":2.6,"2009JJ00":2.6,"2010JJ00":2.6,"2011JJ00":2.6,"2012JJ00":2.5,"2013JJ00":2.5,"2014JJ00":3.1,"2015JJ00":3.1,"2016JJ00":3.1,"2017JJ00":3.2,"2018JJ00":3.1,"2019JJ00":3.1,"2020JJ00":3.1,"2021JJ00":3.1,"2022JJ00":3.1,"2023JJ00":3.1,"2024JJ00":3.1,"2025JJ00":3.1}},"ggdregio":"GG7206"},
+ "GM0080": {"naam":"Leeuwarden","soort":"gemeente","provincie":"Friesland","slug":"leeuwarden","reeks":{"leerlingen_po":{"2011SJ00":7330,"2012SJ00":7440,"2013SJ00":7460,"2014SJ00":8530,"2015SJ00":8450,"2016SJ00":8480,"2017SJ00":8480,"2018SJ00":9650,"2019SJ00":9510,"2020SJ00":9360,"2021SJ00":9230,"2022SJ00":9180,"2023SJ00":9150,"2024SJ00":9080,"2025SJ00":9110},"leerlingen_so":{"2011SJ00":400,"2012SJ00":380,"2013SJ00":400,"2014SJ00":420,"2015SJ00":430,"2016SJ00":430,"2017SJ00":440,"2018SJ00":470,"2019SJ00":490,"2020SJ00":480,"2021SJ00":500,"2022SJ00":510,"2023SJ00":520,"2024SJ00":530,"2025SJ00":540},"leerlingen_vo":{"2011SJ00":4510,"2012SJ00":4490,"2013SJ00":4510,"2014SJ00":5310,"2015SJ00":5370,"2016SJ00":5380,"2017SJ00":5450,"2018SJ00":6300,"2019SJ00":6270,"2020SJ00":6240,"2021SJ00":6190,"2022SJ00":6300,"2023SJ00":6320,"2024SJ00":6220,"2025SJ00":6160},"leerlingen_mbo":{"2011SJ00":3650,"2012SJ00":3780,"2013SJ00":3730,"2014SJ00":4040,"2015SJ00":4010,"2016SJ00":4210,"2017SJ00":4220,"2018SJ00":4620,"2019SJ00":4620,"2020SJ00":4710,"2021SJ00":4720,"2022SJ00":4490,"2023SJ00":4240,"2024SJ00":4200,"2025SJ00":4120},"leerlingen_hbo":{"2011SJ00":7540,"2012SJ00":7480,"2013SJ00":7830,"2014SJ00":8210,"2015SJ00":7900,"2016SJ00":7680,"2017SJ00":7270,"2018SJ00":7780,"2019SJ00":8140,"2020SJ00":8100,"2021SJ00":8010,"2022SJ00":7860,"2023SJ00":8380,"2024SJ00":8280,"2025SJ00":7830},"leerlingen_wo":{"2011SJ00":600,"2012SJ00":530,"2013SJ00":550,"2014SJ00":570,"2015SJ00":580,"2016SJ00":580,"2017SJ00":670,"2018SJ00":790,"2019SJ00":910,"2020SJ00":1060,"2021SJ00":1120,"2022SJ00":1130,"2023SJ00":1070,"2024SJ00":1010,"2025SJ00":920},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":1.2,"2007JJ00":1.2,"2008JJ00":1.2,"2009JJ00":1.2,"2010JJ00":1.3,"2011JJ00":1.3,"2012JJ00":1.3,"2013JJ00":1.3,"2014JJ00":1.5,"2015JJ00":1.6,"2016JJ00":1.6,"2017JJ00":1.5,"2018JJ00":2.2,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.3,"2023JJ00":2.3,"2024JJ00":2.3,"2025JJ00":2.3}},"ggdregio":"GG7206"},
+ "GM1970": {"naam":"Noardeast-Fryslân","soort":"gemeente","provincie":"Friesland","slug":"noardeast-fryslan","reeks":{"leerlingen_po":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":4020,"2020SJ00":3950,"2021SJ00":3820,"2022SJ00":3710,"2023SJ00":3720,"2024SJ00":3600,"2025SJ00":3520},"leerlingen_so":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":140,"2020SJ00":160,"2021SJ00":160,"2022SJ00":170,"2023SJ00":170,"2024SJ00":180,"2025SJ00":190},"leerlingen_vo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":2690,"2020SJ00":2640,"2021SJ00":2670,"2022SJ00":2650,"2023SJ00":2640,"2024SJ00":2570,"2025SJ00":2530},"leerlingen_mbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":1780,"2020SJ00":1800,"2021SJ00":1710,"2022SJ00":1700,"2023SJ00":1630,"2024SJ00":1660,"2025SJ00":1710},"leerlingen_hbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":1010,"2020SJ00":1090,"2021SJ00":1110,"2022SJ00":1110,"2023SJ00":1030,"2024SJ00":980,"2025SJ00":1010},"leerlingen_wo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":null,"2019SJ00":170,"2020SJ00":190,"2021SJ00":220,"2022SJ00":200,"2023SJ00":160,"2024SJ00":160,"2025SJ00":170},"afstand_po":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":4.2,"2020JJ00":4.2,"2021JJ00":5.6,"2022JJ00":5.6,"2023JJ00":5.6,"2024JJ00":5.5,"2025JJ00":5.5}},"ggdregio":"GG7206"},
+ "GM0085": {"naam":"Ooststellingwerf","soort":"gemeente","provincie":"Friesland","slug":"ooststellingwerf","reeks":{"leerlingen_po":{"2011SJ00":2320,"2012SJ00":2240,"2013SJ00":2140,"2014SJ00":2070,"2015SJ00":2060,"2016SJ00":2030,"2017SJ00":1990,"2018SJ00":1990,"2019SJ00":1950,"2020SJ00":1910,"2021SJ00":1900,"2022SJ00":1880,"2023SJ00":1800,"2024SJ00":1780,"2025SJ00":1770},"leerlingen_so":{"2011SJ00":90,"2012SJ00":80,"2013SJ00":90,"2014SJ00":90,"2015SJ00":70,"2016SJ00":70,"2017SJ00":70,"2018SJ00":80,"2019SJ00":90,"2020SJ00":90,"2021SJ00":100,"2022SJ00":100,"2023SJ00":100,"2024SJ00":110,"2025SJ00":110},"leerlingen_vo":{"2011SJ00":1630,"2012SJ00":1660,"2013SJ00":1640,"2014SJ00":1650,"2015SJ00":1620,"2016SJ00":1540,"2017SJ00":1500,"2018SJ00":1420,"2019SJ00":1400,"2020SJ00":1340,"2021SJ00":1300,"2022SJ00":1360,"2023SJ00":1320,"2024SJ00":1250,"2025SJ00":1240},"leerlingen_mbo":{"2011SJ00":830,"2012SJ00":850,"2013SJ00":830,"2014SJ00":820,"2015SJ00":820,"2016SJ00":870,"2017SJ00":900,"2018SJ00":890,"2019SJ00":860,"2020SJ00":850,"2021SJ00":830,"2022SJ00":790,"2023SJ00":790,"2024SJ00":760,"2025SJ00":760},"leerlingen_hbo":{"2011SJ00":420,"2012SJ00":420,"2013SJ00":470,"2014SJ00":420,"2015SJ00":380,"2016SJ00":420,"2017SJ00":460,"2018SJ00":500,"2019SJ00":540,"2020SJ00":550,"2021SJ00":540,"2022SJ00":530,"2023SJ00":480,"2024SJ00":470,"2025SJ00":480},"leerlingen_wo":{"2011SJ00":60,"2012SJ00":70,"2013SJ00":80,"2014SJ00":70,"2015SJ00":50,"2016SJ00":70,"2017SJ00":80,"2018SJ00":80,"2019SJ00":100,"2020SJ00":120,"2021SJ00":140,"2022SJ00":130,"2023SJ00":90,"2024SJ00":100,"2025SJ00":110},"afstand_po":{"2006JJ00":0.9,"2007JJ00":0.9,"2008JJ00":0.9,"2009JJ00":0.9,"2010JJ00":0.9,"2011JJ00":0.9,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":1.0,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":4.3,"2007JJ00":4.6,"2008JJ00":4.5,"2009JJ00":4.5,"2010JJ00":4.5,"2011JJ00":4.5,"2012JJ00":4.5,"2013JJ00":4.5,"2014JJ00":4.5,"2015JJ00":4.5,"2016JJ00":4.4,"2017JJ00":4.4,"2018JJ00":4.4,"2019JJ00":4.5,"2020JJ00":4.5,"2021JJ00":4.6,"2022JJ00":4.6,"2023JJ00":4.6,"2024JJ00":4.6,"2025JJ00":4.6}},"ggdregio":"GG7206"},
+ "GM0086": {"naam":"Opsterland","soort":"gemeente","provincie":"Friesland","slug":"opsterland","reeks":{"leerlingen_po":{"2011SJ00":3050,"2012SJ00":2980,"2013SJ00":2950,"2014SJ00":2840,"2015SJ00":2780,"2016SJ00":2680,"2017SJ00":2600,"2018SJ00":2520,"2019SJ00":2450,"2020SJ00":2440,"2021SJ00":2360,"2022SJ00":2300,"2023SJ00":2280,"2024SJ00":2300,"2025SJ00":2270},"leerlingen_so":{"2011SJ00":140,"2012SJ00":130,"2013SJ00":140,"2014SJ00":140,"2015SJ00":140,"2016SJ00":120,"2017SJ00":100,"2018SJ00":130,"2019SJ00":120,"2020SJ00":120,"2021SJ00":120,"2022SJ00":130,"2023SJ00":130,"2024SJ00":120,"2025SJ00":120},"leerlingen_vo":{"2011SJ00":1950,"2012SJ00":1960,"2013SJ00":2030,"2014SJ00":2010,"2015SJ00":2010,"2016SJ00":1970,"2017SJ00":1960,"2018SJ00":1870,"2019SJ00":1740,"2020SJ00":1710,"2021SJ00":1700,"2022SJ00":1690,"2023SJ00":1650,"2024SJ00":1550,"2025SJ00":1520},"leerlingen_mbo":{"2011SJ00":1110,"2012SJ00":1100,"2013SJ00":1030,"2014SJ00":1080,"2015SJ00":1100,"2016SJ00":1130,"2017SJ00":1140,"2018SJ00":1170,"2019SJ00":1200,"2020SJ00":1120,"2021SJ00":1130,"2022SJ00":1070,"2023SJ00":1040,"2024SJ00":1010,"2025SJ00":1020},"leerlingen_hbo":{"2011SJ00":570,"2012SJ00":530,"2013SJ00":600,"2014SJ00":590,"2015SJ00":590,"2016SJ00":610,"2017SJ00":650,"2018SJ00":680,"2019SJ00":690,"2020SJ00":720,"2021SJ00":710,"2022SJ00":680,"2023SJ00":660,"2024SJ00":650,"2025SJ00":620},"leerlingen_wo":{"2011SJ00":110,"2012SJ00":100,"2013SJ00":80,"2014SJ00":90,"2015SJ00":100,"2016SJ00":120,"2017SJ00":130,"2018SJ00":130,"2019SJ00":130,"2020SJ00":160,"2021SJ00":170,"2022SJ00":160,"2023SJ00":130,"2024SJ00":120,"2025SJ00":100},"afstand_po":{"2006JJ00":0.8,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":0.9,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":4.7,"2007JJ00":4.7,"2008JJ00":4.7,"2009JJ00":4.6,"2010JJ00":4.6,"2011JJ00":4.6,"2012JJ00":4.7,"2013JJ00":4.7,"2014JJ00":4.7,"2015JJ00":4.7,"2016JJ00":4.7,"2017JJ00":4.7,"2018JJ00":4.7,"2019JJ00":4.6,"2020JJ00":4.6,"2021JJ00":4.6,"2022JJ00":4.7,"2023JJ00":4.7,"2024JJ00":4.7,"2025JJ00":4.7}},"ggdregio":"GG7206"},
+ "GM0088": {"naam":"Schiermonnikoog","soort":"gemeente","provincie":"Friesland","slug":"schiermonnikoog","reeks":{"leerlingen_po":{"2011SJ00":90,"2012SJ00":90,"2013SJ00":70,"2014SJ00":70,"2015SJ00":70,"2016SJ00":60,"2017SJ00":40,"2018SJ00":40,"2019SJ00":50,"2020SJ00":50,"2021SJ00":50,"2022SJ00":50,"2023SJ00":50,"2024SJ00":50,"2025SJ00":50},"leerlingen_so":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":0,"2021SJ00":0,"2022SJ00":0,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"leerlingen_vo":{"2011SJ00":60,"2012SJ00":60,"2013SJ00":60,"2014SJ00":60,"2015SJ00":50,"2016SJ00":50,"2017SJ00":40,"2018SJ00":40,"2019SJ00":40,"2020SJ00":30,"2021SJ00":30,"2022SJ00":30,"2023SJ00":30,"2024SJ00":30,"2025SJ00":30},"leerlingen_mbo":{"2011SJ00":20,"2012SJ00":20,"2013SJ00":20,"2014SJ00":20,"2015SJ00":30,"2016SJ00":30,"2017SJ00":30,"2018SJ00":20,"2019SJ00":20,"2020SJ00":20,"2021SJ00":30,"2022SJ00":30,"2023SJ00":30,"2024SJ00":20,"2025SJ00":20},"leerlingen_hbo":{"2011SJ00":10,"2012SJ00":10,"2013SJ00":10,"2014SJ00":10,"2015SJ00":10,"2016SJ00":10,"2017SJ00":10,"2018SJ00":10,"2019SJ00":10,"2020SJ00":10,"2021SJ00":10,"2022SJ00":10,"2023SJ00":10,"2024SJ00":0,"2025SJ00":0},"leerlingen_wo":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":0,"2021SJ00":10,"2022SJ00":10,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"afstand_po":{"2006JJ00":0.5,"2007JJ00":0.5,"2008JJ00":0.5,"2009JJ00":0.5,"2010JJ00":0.6,"2011JJ00":0.5,"2012JJ00":0.5,"2013JJ00":0.5,"2014JJ00":0.5,"2015JJ00":0.5,"2016JJ00":0.5,"2017JJ00":0.5,"2018JJ00":0.5,"2019JJ00":0.5,"2020JJ00":0.5,"2021JJ00":0.5,"2022JJ00":0.5,"2023JJ00":0.5,"2024JJ00":0.5,"2025JJ00":0.5},"afstand_vo":{"2006JJ00":0.5,"2007JJ00":0.5,"2008JJ00":0.5,"2009JJ00":0.5,"2010JJ00":0.5,"2011JJ00":0.5,"2012JJ00":0.5,"2013JJ00":0.5,"2014JJ00":0.5,"2015JJ00":0.5,"2016JJ00":0.5,"2017JJ00":0.5,"2018JJ00":0.5,"2019JJ00":0.4,"2020JJ00":0.4,"2021JJ00":0.4,"2022JJ00":0.4,"2023JJ00":0.4,"2024JJ00":0.5,"2025JJ00":0.5}},"ggdregio":"GG7206"},
+ "GM0090": {"naam":"Smallingerland","soort":"gemeente","provincie":"Friesland","slug":"smallingerland","reeks":{"leerlingen_po":{"2011SJ00":5130,"2012SJ00":5030,"2013SJ00":4970,"2014SJ00":4860,"2015SJ00":4770,"2016SJ00":4640,"2017SJ00":4600,"2018SJ00":4570,"2019SJ00":4570,"2020SJ00":4450,"2021SJ00":4380,"2022SJ00":4340,"2023SJ00":4360,"2024SJ00":4280,"2025SJ00":4230},"leerlingen_so":{"2011SJ00":350,"2012SJ00":380,"2013SJ00":390,"2014SJ00":420,"2015SJ00":400,"2016SJ00":390,"2017SJ00":360,"2018SJ00":370,"2019SJ00":370,"2020SJ00":360,"2021SJ00":360,"2022SJ00":370,"2023SJ00":380,"2024SJ00":370,"2025SJ00":380},"leerlingen_vo":{"2011SJ00":3370,"2012SJ00":3440,"2013SJ00":3430,"2014SJ00":3560,"2015SJ00":3590,"2016SJ00":3540,"2017SJ00":3460,"2018SJ00":3350,"2019SJ00":3260,"2020SJ00":3180,"2021SJ00":3130,"2022SJ00":3150,"2023SJ00":3220,"2024SJ00":3200,"2025SJ00":3140},"leerlingen_mbo":{"2011SJ00":2130,"2012SJ00":2100,"2013SJ00":2110,"2014SJ00":2070,"2015SJ00":2030,"2016SJ00":2050,"2017SJ00":2100,"2018SJ00":2210,"2019SJ00":2220,"2020SJ00":2180,"2021SJ00":2130,"2022SJ00":1970,"2023SJ00":1900,"2024SJ00":1860,"2025SJ00":1880},"leerlingen_hbo":{"2011SJ00":1080,"2012SJ00":1090,"2013SJ00":1100,"2014SJ00":1160,"2015SJ00":1140,"2016SJ00":1220,"2017SJ00":1230,"2018SJ00":1300,"2019SJ00":1340,"2020SJ00":1390,"2021SJ00":1380,"2022SJ00":1330,"2023SJ00":1230,"2024SJ00":1210,"2025SJ00":1130},"leerlingen_wo":{"2011SJ00":210,"2012SJ00":210,"2013SJ00":210,"2014SJ00":190,"2015SJ00":190,"2016SJ00":230,"2017SJ00":270,"2018SJ00":290,"2019SJ00":300,"2020SJ00":380,"2021SJ00":370,"2022SJ00":350,"2023SJ00":280,"2024SJ00":270,"2025SJ00":260},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":2.2,"2007JJ00":2.2,"2008JJ00":2.2,"2009JJ00":2.2,"2010JJ00":2.2,"2011JJ00":2.2,"2012JJ00":2.2,"2013JJ00":2.2,"2014JJ00":2.2,"2015JJ00":2.2,"2016JJ00":2.2,"2017JJ00":2.2,"2018JJ00":2.1,"2019JJ00":2.2,"2020JJ00":2.2,"2021JJ00":2.2,"2022JJ00":2.2,"2023JJ00":2.2,"2024JJ00":2.2,"2025JJ00":2.2}},"ggdregio":"GG7206"},
+ "GM1900": {"naam":"Súdwest-Fryslân","soort":"gemeente","provincie":"Friesland","slug":"sudwest-fryslan","reeks":{"leerlingen_po":{"2011SJ00":8240,"2012SJ00":7990,"2013SJ00":7750,"2014SJ00":7820,"2015SJ00":7590,"2016SJ00":7340,"2017SJ00":7260,"2018SJ00":7560,"2019SJ00":7390,"2020SJ00":7250,"2021SJ00":7050,"2022SJ00":6990,"2023SJ00":6820,"2024SJ00":6670,"2025SJ00":6680},"leerlingen_so":{"2011SJ00":250,"2012SJ00":230,"2013SJ00":240,"2014SJ00":240,"2015SJ00":230,"2016SJ00":220,"2017SJ00":230,"2018SJ00":250,"2019SJ00":240,"2020SJ00":270,"2021SJ00":270,"2022SJ00":260,"2023SJ00":260,"2024SJ00":280,"2025SJ00":300},"leerlingen_vo":{"2011SJ00":5290,"2012SJ00":5330,"2013SJ00":5440,"2014SJ00":5580,"2015SJ00":5660,"2016SJ00":5590,"2017SJ00":5530,"2018SJ00":5780,"2019SJ00":5500,"2020SJ00":5240,"2021SJ00":5180,"2022SJ00":5130,"2023SJ00":5080,"2024SJ00":4950,"2025SJ00":4810},"leerlingen_mbo":{"2011SJ00":3090,"2012SJ00":3070,"2013SJ00":3000,"2014SJ00":2960,"2015SJ00":2950,"2016SJ00":3100,"2017SJ00":3160,"2018SJ00":3410,"2019SJ00":3440,"2020SJ00":3480,"2021SJ00":3360,"2022SJ00":3260,"2023SJ00":3020,"2024SJ00":2910,"2025SJ00":2870},"leerlingen_hbo":{"2011SJ00":1620,"2012SJ00":1580,"2013SJ00":1620,"2014SJ00":1690,"2015SJ00":1720,"2016SJ00":1750,"2017SJ00":1820,"2018SJ00":2010,"2019SJ00":2100,"2020SJ00":2200,"2021SJ00":2240,"2022SJ00":2150,"2023SJ00":1960,"2024SJ00":1940,"2025SJ00":1880},"leerlingen_wo":{"2011SJ00":160,"2012SJ00":170,"2013SJ00":160,"2014SJ00":150,"2015SJ00":160,"2016SJ00":190,"2017SJ00":230,"2018SJ00":270,"2019SJ00":320,"2020SJ00":390,"2021SJ00":410,"2022SJ00":400,"2023SJ00":250,"2024SJ00":260,"2025SJ00":270},"afstand_po":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.9,"2018JJ00":0.9,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":4.1,"2012JJ00":4.1,"2013JJ00":4.1,"2014JJ00":4.1,"2015JJ00":4.1,"2016JJ00":4.1,"2017JJ00":4.0,"2018JJ00":4.0,"2019JJ00":4.3,"2020JJ00":4.3,"2021JJ00":4.3,"2022JJ00":4.3,"2023JJ00":4.3,"2024JJ00":4.3,"2025JJ00":4.3}},"ggdregio":"GG7206"},
+ "GM0093": {"naam":"Terschelling","soort":"gemeente","provincie":"Friesland","slug":"terschelling","reeks":{"leerlingen_po":{"2011SJ00":400,"2012SJ00":390,"2013SJ00":370,"2014SJ00":350,"2015SJ00":320,"2016SJ00":310,"2017SJ00":310,"2018SJ00":330,"2019SJ00":320,"2020SJ00":320,"2021SJ00":320,"2022SJ00":300,"2023SJ00":300,"2024SJ00":290,"2025SJ00":290},"leerlingen_so":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":0,"2021SJ00":0,"2022SJ00":0,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"leerlingen_vo":{"2011SJ00":250,"2012SJ00":260,"2013SJ00":260,"2014SJ00":270,"2015SJ00":250,"2016SJ00":240,"2017SJ00":230,"2018SJ00":220,"2019SJ00":210,"2020SJ00":210,"2021SJ00":210,"2022SJ00":210,"2023SJ00":200,"2024SJ00":190,"2025SJ00":180},"leerlingen_mbo":{"2011SJ00":80,"2012SJ00":90,"2013SJ00":90,"2014SJ00":90,"2015SJ00":100,"2016SJ00":100,"2017SJ00":100,"2018SJ00":100,"2019SJ00":90,"2020SJ00":100,"2021SJ00":100,"2022SJ00":90,"2023SJ00":70,"2024SJ00":90,"2025SJ00":80},"leerlingen_hbo":{"2011SJ00":310,"2012SJ00":410,"2013SJ00":420,"2014SJ00":460,"2015SJ00":520,"2016SJ00":510,"2017SJ00":500,"2018SJ00":460,"2019SJ00":420,"2020SJ00":420,"2021SJ00":440,"2022SJ00":390,"2023SJ00":380,"2024SJ00":350,"2025SJ00":310},"leerlingen_wo":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":10,"2014SJ00":0,"2015SJ00":10,"2016SJ00":10,"2017SJ00":10,"2018SJ00":20,"2019SJ00":10,"2020SJ00":20,"2021SJ00":30,"2022SJ00":20,"2023SJ00":10,"2024SJ00":0,"2025SJ00":10},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":3.9,"2007JJ00":3.9,"2008JJ00":4.0,"2009JJ00":3.8,"2010JJ00":3.8,"2011JJ00":3.8,"2012JJ00":3.8,"2013JJ00":3.8,"2014JJ00":3.8,"2015JJ00":3.8,"2016JJ00":3.8,"2017JJ00":3.8,"2018JJ00":3.9,"2019JJ00":3.8,"2020JJ00":3.8,"2021JJ00":3.8,"2022JJ00":3.9,"2023JJ00":3.9,"2024JJ00":3.9,"2025JJ00":3.9}},"ggdregio":"GG7206"},
+ "GM0737": {"naam":"Tytsjerksteradiel","soort":"gemeente","provincie":"Friesland","slug":"tytsjerksteradiel","reeks":{"leerlingen_po":{"2011SJ00":3180,"2012SJ00":3090,"2013SJ00":3100,"2014SJ00":3020,"2015SJ00":3030,"2016SJ00":2910,"2017SJ00":2810,"2018SJ00":2740,"2019SJ00":2720,"2020SJ00":2650,"2021SJ00":2650,"2022SJ00":2590,"2023SJ00":2580,"2024SJ00":2620,"2025SJ00":2660},"leerlingen_so":{"2011SJ00":120,"2012SJ00":120,"2013SJ00":120,"2014SJ00":140,"2015SJ00":140,"2016SJ00":140,"2017SJ00":140,"2018SJ00":130,"2019SJ00":130,"2020SJ00":130,"2021SJ00":130,"2022SJ00":140,"2023SJ00":150,"2024SJ00":160,"2025SJ00":160},"leerlingen_vo":{"2011SJ00":1980,"2012SJ00":1980,"2013SJ00":2010,"2014SJ00":2050,"2015SJ00":2110,"2016SJ00":2070,"2017SJ00":2060,"2018SJ00":1960,"2019SJ00":1910,"2020SJ00":1860,"2021SJ00":1890,"2022SJ00":1870,"2023SJ00":1860,"2024SJ00":1760,"2025SJ00":1770},"leerlingen_mbo":{"2011SJ00":1070,"2012SJ00":1060,"2013SJ00":1070,"2014SJ00":1090,"2015SJ00":1070,"2016SJ00":1070,"2017SJ00":1070,"2018SJ00":1160,"2019SJ00":1180,"2020SJ00":1160,"2021SJ00":1150,"2022SJ00":1080,"2023SJ00":1040,"2024SJ00":1030,"2025SJ00":1040},"leerlingen_hbo":{"2011SJ00":640,"2012SJ00":680,"2013SJ00":700,"2014SJ00":730,"2015SJ00":730,"2016SJ00":760,"2017SJ00":750,"2018SJ00":770,"2019SJ00":810,"2020SJ00":860,"2021SJ00":830,"2022SJ00":840,"2023SJ00":810,"2024SJ00":780,"2025SJ00":760},"leerlingen_wo":{"2011SJ00":130,"2012SJ00":120,"2013SJ00":110,"2014SJ00":110,"2015SJ00":110,"2016SJ00":130,"2017SJ00":120,"2018SJ00":140,"2019SJ00":150,"2020SJ00":170,"2021SJ00":180,"2022SJ00":180,"2023SJ00":130,"2024SJ00":140,"2025SJ00":140},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":4.9,"2007JJ00":4.8,"2008JJ00":4.7,"2009JJ00":4.9,"2010JJ00":4.8,"2011JJ00":4.8,"2012JJ00":4.9,"2013JJ00":4.9,"2014JJ00":3.4,"2015JJ00":3.5,"2016JJ00":3.4,"2017JJ00":3.4,"2018JJ00":3.3,"2019JJ00":3.4,"2020JJ00":3.4,"2021JJ00":3.4,"2022JJ00":3.4,"2023JJ00":3.4,"2024JJ00":3.4,"2025JJ00":3.4}},"ggdregio":"GG7206"},
+ "GM0096": {"naam":"Vlieland","soort":"gemeente","provincie":"Friesland","slug":"vlieland","reeks":{"leerlingen_po":{"2011SJ00":120,"2012SJ00":100,"2013SJ00":100,"2014SJ00":90,"2015SJ00":80,"2016SJ00":70,"2017SJ00":60,"2018SJ00":60,"2019SJ00":60,"2020SJ00":50,"2021SJ00":50,"2022SJ00":50,"2023SJ00":50,"2024SJ00":50,"2025SJ00":50},"leerlingen_so":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":0,"2021SJ00":0,"2022SJ00":0,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"leerlingen_vo":{"2011SJ00":70,"2012SJ00":70,"2013SJ00":60,"2014SJ00":50,"2015SJ00":60,"2016SJ00":60,"2017SJ00":70,"2018SJ00":70,"2019SJ00":70,"2020SJ00":50,"2021SJ00":60,"2022SJ00":50,"2023SJ00":30,"2024SJ00":30,"2025SJ00":30},"leerlingen_mbo":{"2011SJ00":30,"2012SJ00":20,"2013SJ00":30,"2014SJ00":20,"2015SJ00":30,"2016SJ00":30,"2017SJ00":20,"2018SJ00":30,"2019SJ00":30,"2020SJ00":40,"2021SJ00":40,"2022SJ00":30,"2023SJ00":30,"2024SJ00":20,"2025SJ00":30},"leerlingen_hbo":{"2011SJ00":10,"2012SJ00":10,"2013SJ00":20,"2014SJ00":10,"2015SJ00":10,"2016SJ00":20,"2017SJ00":20,"2018SJ00":20,"2019SJ00":20,"2020SJ00":20,"2021SJ00":30,"2022SJ00":20,"2023SJ00":20,"2024SJ00":10,"2025SJ00":20},"leerlingen_wo":{"2011SJ00":0,"2012SJ00":0,"2013SJ00":0,"2014SJ00":0,"2015SJ00":0,"2016SJ00":0,"2017SJ00":0,"2018SJ00":0,"2019SJ00":0,"2020SJ00":10,"2021SJ00":10,"2022SJ00":10,"2023SJ00":0,"2024SJ00":0,"2025SJ00":0},"afstand_po":{"2006JJ00":0.9,"2007JJ00":0.9,"2008JJ00":1.0,"2009JJ00":1.0,"2010JJ00":1.0,"2011JJ00":1.0,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.6,"2015JJ00":0.6,"2016JJ00":0.6,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.8,"2025JJ00":0.8}},"ggdregio":"GG7206"},
+ "GM1949": {"naam":"Waadhoeke","soort":"gemeente","provincie":"Friesland","slug":"waadhoeke","reeks":{"leerlingen_po":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":3800,"2019SJ00":3710,"2020SJ00":3660,"2021SJ00":3590,"2022SJ00":3540,"2023SJ00":3530,"2024SJ00":3500,"2025SJ00":3530},"leerlingen_so":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":160,"2019SJ00":160,"2020SJ00":160,"2021SJ00":140,"2022SJ00":140,"2023SJ00":150,"2024SJ00":150,"2025SJ00":150},"leerlingen_vo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":2880,"2019SJ00":2730,"2020SJ00":2560,"2021SJ00":2560,"2022SJ00":2520,"2023SJ00":2480,"2024SJ00":2360,"2025SJ00":2370},"leerlingen_mbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":1750,"2019SJ00":1770,"2020SJ00":1770,"2021SJ00":1760,"2022SJ00":1710,"2023SJ00":1630,"2024SJ00":1560,"2025SJ00":1630},"leerlingen_hbo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":1070,"2019SJ00":1080,"2020SJ00":1150,"2021SJ00":1130,"2022SJ00":1150,"2023SJ00":1160,"2024SJ00":1080,"2025SJ00":1020},"leerlingen_wo":{"2011SJ00":null,"2012SJ00":null,"2013SJ00":null,"2014SJ00":null,"2015SJ00":null,"2016SJ00":null,"2017SJ00":null,"2018SJ00":150,"2019SJ00":140,"2020SJ00":150,"2021SJ00":180,"2022SJ00":160,"2023SJ00":130,"2024SJ00":150,"2025SJ00":140},"afstand_po":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":4.2,"2019JJ00":4.4,"2020JJ00":4.4,"2021JJ00":4.3,"2022JJ00":4.4,"2023JJ00":4.4,"2024JJ00":4.4,"2025JJ00":4.4}},"ggdregio":"GG7206"},
+ "GM0098": {"naam":"Weststellingwerf","soort":"gemeente","provincie":"Friesland","slug":"weststellingwerf","reeks":{"leerlingen_po":{"2011SJ00":2340,"2012SJ00":2250,"2013SJ00":2160,"2014SJ00":2140,"2015SJ00":2090,"2016SJ00":2020,"2017SJ00":2020,"2018SJ00":2010,"2019SJ00":1990,"2020SJ00":1980,"2021SJ00":1960,"2022SJ00":1960,"2023SJ00":1980,"2024SJ00":1910,"2025SJ00":2000},"leerlingen_so":{"2011SJ00":100,"2012SJ00":100,"2013SJ00":100,"2014SJ00":100,"2015SJ00":90,"2016SJ00":80,"2017SJ00":70,"2018SJ00":60,"2019SJ00":60,"2020SJ00":70,"2021SJ00":70,"2022SJ00":70,"2023SJ00":60,"2024SJ00":60,"2025SJ00":60},"leerlingen_vo":{"2011SJ00":1410,"2012SJ00":1420,"2013SJ00":1480,"2014SJ00":1510,"2015SJ00":1480,"2016SJ00":1500,"2017SJ00":1450,"2018SJ00":1380,"2019SJ00":1360,"2020SJ00":1370,"2021SJ00":1340,"2022SJ00":1330,"2023SJ00":1290,"2024SJ00":1250,"2025SJ00":1230},"leerlingen_mbo":{"2011SJ00":990,"2012SJ00":960,"2013SJ00":930,"2014SJ00":900,"2015SJ00":910,"2016SJ00":930,"2017SJ00":970,"2018SJ00":990,"2019SJ00":960,"2020SJ00":950,"2021SJ00":930,"2022SJ00":920,"2023SJ00":900,"2024SJ00":900,"2025SJ00":880},"leerlingen_hbo":{"2011SJ00":480,"2012SJ00":460,"2013SJ00":430,"2014SJ00":420,"2015SJ00":420,"2016SJ00":440,"2017SJ00":470,"2018SJ00":520,"2019SJ00":540,"2020SJ00":580,"2021SJ00":570,"2022SJ00":550,"2023SJ00":520,"2024SJ00":480,"2025SJ00":490},"leerlingen_wo":{"2011SJ00":60,"2012SJ00":60,"2013SJ00":50,"2014SJ00":30,"2015SJ00":50,"2016SJ00":60,"2017SJ00":70,"2018SJ00":90,"2019SJ00":90,"2020SJ00":100,"2021SJ00":90,"2022SJ00":110,"2023SJ00":70,"2024SJ00":70,"2025SJ00":70},"afstand_po":{"2006JJ00":0.8,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.9,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":5.1,"2007JJ00":5.1,"2008JJ00":5.1,"2009JJ00":5.0,"2010JJ00":5.0,"2011JJ00":5.0,"2012JJ00":5.0,"2013JJ00":5.0,"2014JJ00":5.0,"2015JJ00":5.0,"2016JJ00":4.9,"2017JJ00":4.9,"2018JJ00":4.9,"2019JJ00":4.9,"2020JJ00":4.9,"2021JJ00":4.9,"2022JJ00":4.9,"2023JJ00":4.9,"2024JJ00":4.9,"2025JJ00":4.9}},"ggdregio":"GG7206"},
+ "PV20": {"naam":"Provincie Groningen","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":47180,"2012SJ00":46300,"2013SJ00":45450,"2014SJ00":44900,"2015SJ00":44220,"2016SJ00":43510,"2017SJ00":42900,"2018SJ00":42360,"2019SJ00":41670,"2020SJ00":41190,"2021SJ00":40600,"2022SJ00":40310,"2023SJ00":39640,"2024SJ00":39160,"2025SJ00":39210},"leerlingen_so":{"2011SJ00":1940,"2012SJ00":1930,"2013SJ00":1880,"2014SJ00":1850,"2015SJ00":1760,"2016SJ00":1720,"2017SJ00":1710,"2018SJ00":1790,"2019SJ00":1850,"2020SJ00":1930,"2021SJ00":1890,"2022SJ00":1880,"2023SJ00":1910,"2024SJ00":1880,"2025SJ00":1860},"leerlingen_vo":{"2011SJ00":30150,"2012SJ00":30340,"2013SJ00":30820,"2014SJ00":31150,"2015SJ00":31470,"2016SJ00":31040,"2017SJ00":30370,"2018SJ00":29620,"2019SJ00":28770,"2020SJ00":28080,"2021SJ00":27870,"2022SJ00":28170,"2023SJ00":28780,"2024SJ00":29010,"2025SJ00":27670},"leerlingen_mbo":{"2011SJ00":19510,"2012SJ00":19400,"2013SJ00":19250,"2014SJ00":18650,"2015SJ00":18790,"2016SJ00":19150,"2017SJ00":19180,"2018SJ00":19580,"2019SJ00":19820,"2020SJ00":19890,"2021SJ00":19580,"2022SJ00":18640,"2023SJ00":17870,"2024SJ00":17290,"2025SJ00":17080},"leerlingen_hbo":{"2011SJ00":20760,"2012SJ00":20990,"2013SJ00":21890,"2014SJ00":22250,"2015SJ00":22350,"2016SJ00":22280,"2017SJ00":22210,"2018SJ00":22270,"2019SJ00":22230,"2020SJ00":23000,"2021SJ00":22920,"2022SJ00":21880,"2023SJ00":22220,"2024SJ00":21380,"2025SJ00":20400},"leerlingen_wo":{"2011SJ00":22020,"2012SJ00":21980,"2013SJ00":21810,"2014SJ00":22130,"2015SJ00":21230,"2016SJ00":20850,"2017SJ00":20560,"2018SJ00":22430,"2019SJ00":23340,"2020SJ00":23920,"2021SJ00":24700,"2022SJ00":24250,"2023SJ00":26160,"2024SJ00":25490,"2025SJ00":23720},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.7,"2012JJ00":0.8,"2013JJ00":0.8,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.9,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":2.8,"2007JJ00":2.8,"2008JJ00":2.8,"2009JJ00":2.8,"2010JJ00":2.8,"2011JJ00":2.8,"2012JJ00":2.7,"2013JJ00":2.7,"2014JJ00":2.7,"2015JJ00":2.7,"2016JJ00":2.8,"2017JJ00":2.8,"2018JJ00":2.7,"2019JJ00":2.7,"2020JJ00":2.8,"2021JJ00":2.9,"2022JJ00":2.9,"2023JJ00":3.0,"2024JJ00":3.0,"2025JJ00":3.0}}},
+ "PV21": {"naam":"Provincie Friesland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":61160,"2012SJ00":59970,"2013SJ00":58780,"2014SJ00":57710,"2015SJ00":56580,"2016SJ00":55270,"2017SJ00":54430,"2018SJ00":53790,"2019SJ00":52920,"2020SJ00":51950,"2021SJ00":50970,"2022SJ00":50370,"2023SJ00":49820,"2024SJ00":49080,"2025SJ00":49090},"leerlingen_so":{"2011SJ00":2450,"2012SJ00":2440,"2013SJ00":2490,"2014SJ00":2550,"2015SJ00":2430,"2016SJ00":2360,"2017SJ00":2310,"2018SJ00":2320,"2019SJ00":2330,"2020SJ00":2390,"2021SJ00":2400,"2022SJ00":2440,"2023SJ00":2510,"2024SJ00":2560,"2025SJ00":2610},"leerlingen_vo":{"2011SJ00":38430,"2012SJ00":38860,"2013SJ00":39280,"2014SJ00":39600,"2015SJ00":40040,"2016SJ00":39640,"2017SJ00":39380,"2018SJ00":38270,"2019SJ00":37320,"2020SJ00":36180,"2021SJ00":35820,"2022SJ00":35900,"2023SJ00":35670,"2024SJ00":34620,"2025SJ00":33990},"leerlingen_mbo":{"2011SJ00":23670,"2012SJ00":23760,"2013SJ00":23550,"2014SJ00":23180,"2015SJ00":23210,"2016SJ00":23910,"2017SJ00":24070,"2018SJ00":24450,"2019SJ00":24450,"2020SJ00":24430,"2021SJ00":24040,"2022SJ00":23070,"2023SJ00":21990,"2024SJ00":21660,"2025SJ00":21790},"leerlingen_hbo":{"2011SJ00":18630,"2012SJ00":18480,"2013SJ00":19250,"2014SJ00":19450,"2015SJ00":19030,"2016SJ00":19140,"2017SJ00":19230,"2018SJ00":19720,"2019SJ00":20470,"2020SJ00":21170,"2021SJ00":21110,"2022SJ00":20730,"2023SJ00":20410,"2024SJ00":19940,"2025SJ00":19180},"leerlingen_wo":{"2011SJ00":2240,"2012SJ00":2070,"2013SJ00":2040,"2014SJ00":1970,"2015SJ00":2070,"2016SJ00":2290,"2017SJ00":2560,"2018SJ00":2840,"2019SJ00":3060,"2020SJ00":3580,"2021SJ00":3840,"2022SJ00":3740,"2023SJ00":3010,"2024SJ00":3010,"2025SJ00":2930},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":3.5,"2007JJ00":3.5,"2008JJ00":3.5,"2009JJ00":3.5,"2010JJ00":3.5,"2011JJ00":3.5,"2012JJ00":3.5,"2013JJ00":3.5,"2014JJ00":3.4,"2015JJ00":3.4,"2016JJ00":3.4,"2017JJ00":3.4,"2018JJ00":3.4,"2019JJ00":3.5,"2020JJ00":3.5,"2021JJ00":3.6,"2022JJ00":3.6,"2023JJ00":3.6,"2024JJ00":3.6,"2025JJ00":3.6}}},
+ "PV22": {"naam":"Provincie Drenthe","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":46090,"2012SJ00":45070,"2013SJ00":44000,"2014SJ00":42650,"2015SJ00":41930,"2016SJ00":40930,"2017SJ00":40070,"2018SJ00":39410,"2019SJ00":38640,"2020SJ00":37940,"2021SJ00":37450,"2022SJ00":37200,"2023SJ00":36560,"2024SJ00":36250,"2025SJ00":36530},"leerlingen_so":{"2011SJ00":1500,"2012SJ00":1480,"2013SJ00":1510,"2014SJ00":1600,"2015SJ00":1470,"2016SJ00":1440,"2017SJ00":1410,"2018SJ00":1440,"2019SJ00":1500,"2020SJ00":1510,"2021SJ00":1540,"2022SJ00":1610,"2023SJ00":1690,"2024SJ00":1750,"2025SJ00":1800},"leerlingen_vo":{"2011SJ00":29790,"2012SJ00":30250,"2013SJ00":30670,"2014SJ00":31020,"2015SJ00":30910,"2016SJ00":30840,"2017SJ00":30230,"2018SJ00":29230,"2019SJ00":28110,"2020SJ00":27100,"2021SJ00":26570,"2022SJ00":26600,"2023SJ00":26450,"2024SJ00":25940,"2025SJ00":25510},"leerlingen_mbo":{"2011SJ00":17190,"2012SJ00":17160,"2013SJ00":16720,"2014SJ00":16350,"2015SJ00":16340,"2016SJ00":16780,"2017SJ00":17120,"2018SJ00":17770,"2019SJ00":17860,"2020SJ00":17870,"2021SJ00":17680,"2022SJ00":17310,"2023SJ00":16560,"2024SJ00":16380,"2025SJ00":15900},"leerlingen_hbo":{"2011SJ00":8470,"2012SJ00":8330,"2013SJ00":8640,"2014SJ00":8590,"2015SJ00":8470,"2016SJ00":8950,"2017SJ00":9560,"2018SJ00":10090,"2019SJ00":10650,"2020SJ00":11580,"2021SJ00":11750,"2022SJ00":11520,"2023SJ00":10690,"2024SJ00":10310,"2025SJ00":10080},"leerlingen_wo":{"2011SJ00":1600,"2012SJ00":1520,"2013SJ00":1500,"2014SJ00":1490,"2015SJ00":1580,"2016SJ00":1720,"2017SJ00":1880,"2018SJ00":2110,"2019SJ00":2300,"2020SJ00":2630,"2021SJ00":2710,"2022SJ00":2710,"2023SJ00":2180,"2024SJ00":2210,"2025SJ00":2230},"afstand_po":{"2006JJ00":0.8,"2007JJ00":0.8,"2008JJ00":0.8,"2009JJ00":0.8,"2010JJ00":0.8,"2011JJ00":0.8,"2012JJ00":0.9,"2013JJ00":0.9,"2014JJ00":0.9,"2015JJ00":0.9,"2016JJ00":0.9,"2017JJ00":1.0,"2018JJ00":1.0,"2019JJ00":1.0,"2020JJ00":1.0,"2021JJ00":1.0,"2022JJ00":1.0,"2023JJ00":1.0,"2024JJ00":1.0,"2025JJ00":1.0},"afstand_vo":{"2006JJ00":3.8,"2007JJ00":3.9,"2008JJ00":3.8,"2009JJ00":3.9,"2010JJ00":4.0,"2011JJ00":4.0,"2012JJ00":3.9,"2013JJ00":3.9,"2014JJ00":3.8,"2015JJ00":3.9,"2016JJ00":3.8,"2017JJ00":3.8,"2018JJ00":3.8,"2019JJ00":3.9,"2020JJ00":3.9,"2021JJ00":4.2,"2022JJ00":4.2,"2023JJ00":4.2,"2024JJ00":4.2,"2025JJ00":4.2}}},
+ "PV23": {"naam":"Provincie Overijssel","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":111840,"2012SJ00":110380,"2013SJ00":108540,"2014SJ00":106750,"2015SJ00":104420,"2016SJ00":102490,"2017SJ00":100750,"2018SJ00":99350,"2019SJ00":97800,"2020SJ00":96440,"2021SJ00":94900,"2022SJ00":94540,"2023SJ00":93270,"2024SJ00":92370,"2025SJ00":92370},"leerlingen_so":{"2011SJ00":6150,"2012SJ00":6230,"2013SJ00":6190,"2014SJ00":6020,"2015SJ00":5580,"2016SJ00":5230,"2017SJ00":5010,"2018SJ00":5010,"2019SJ00":5180,"2020SJ00":5280,"2021SJ00":5480,"2022SJ00":5610,"2023SJ00":5810,"2024SJ00":5810,"2025SJ00":5780},"leerlingen_vo":{"2011SJ00":66880,"2012SJ00":67940,"2013SJ00":69190,"2014SJ00":70150,"2015SJ00":71580,"2016SJ00":71930,"2017SJ00":71310,"2018SJ00":70210,"2019SJ00":68740,"2020SJ00":66760,"2021SJ00":65480,"2022SJ00":65450,"2023SJ00":64900,"2024SJ00":63550,"2025SJ00":62900},"leerlingen_mbo":{"2011SJ00":40670,"2012SJ00":40150,"2013SJ00":39650,"2014SJ00":38880,"2015SJ00":38560,"2016SJ00":39460,"2017SJ00":40190,"2018SJ00":40550,"2019SJ00":41370,"2020SJ00":41640,"2021SJ00":41360,"2022SJ00":40000,"2023SJ00":38770,"2024SJ00":37950,"2025SJ00":37780},"leerlingen_hbo":{"2011SJ00":30630,"2012SJ00":30440,"2013SJ00":31550,"2014SJ00":31320,"2015SJ00":31310,"2016SJ00":31730,"2017SJ00":32750,"2018SJ00":33320,"2019SJ00":34520,"2020SJ00":36660,"2021SJ00":36900,"2022SJ00":36200,"2023SJ00":34640,"2024SJ00":33780,"2025SJ00":32490},"leerlingen_wo":{"2011SJ00":10650,"2012SJ00":10370,"2013SJ00":10250,"2014SJ00":9980,"2015SJ00":9980,"2016SJ00":10250,"2017SJ00":10940,"2018SJ00":12250,"2019SJ00":13320,"2020SJ00":14580,"2021SJ00":15220,"2022SJ00":15140,"2023SJ00":13800,"2024SJ00":13720,"2025SJ00":13160},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":2.6,"2007JJ00":2.6,"2008JJ00":2.6,"2009JJ00":2.6,"2010JJ00":2.6,"2011JJ00":2.5,"2012JJ00":2.5,"2013JJ00":2.5,"2014JJ00":2.5,"2015JJ00":2.5,"2016JJ00":2.5,"2017JJ00":2.5,"2018JJ00":2.5,"2019JJ00":2.5,"2020JJ00":2.5,"2021JJ00":2.5,"2022JJ00":2.6,"2023JJ00":2.5,"2024JJ00":2.5,"2025JJ00":2.6}}},
+ "PV24": {"naam":"Provincie Flevoland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":43430,"2012SJ00":43070,"2013SJ00":42460,"2014SJ00":41960,"2015SJ00":41510,"2016SJ00":41070,"2017SJ00":40630,"2018SJ00":40290,"2019SJ00":40270,"2020SJ00":40480,"2021SJ00":40130,"2022SJ00":40360,"2023SJ00":40310,"2024SJ00":40410,"2025SJ00":41120},"leerlingen_so":{"2011SJ00":2460,"2012SJ00":2520,"2013SJ00":2530,"2014SJ00":2430,"2015SJ00":2290,"2016SJ00":2220,"2017SJ00":2200,"2018SJ00":2270,"2019SJ00":2310,"2020SJ00":2290,"2021SJ00":2280,"2022SJ00":2350,"2023SJ00":2400,"2024SJ00":2470,"2025SJ00":2460},"leerlingen_vo":{"2011SJ00":26080,"2012SJ00":26380,"2013SJ00":26870,"2014SJ00":27220,"2015SJ00":27730,"2016SJ00":27780,"2017SJ00":27420,"2018SJ00":26950,"2019SJ00":26620,"2020SJ00":26050,"2021SJ00":26170,"2022SJ00":26510,"2023SJ00":26650,"2024SJ00":26410,"2025SJ00":26240},"leerlingen_mbo":{"2011SJ00":15550,"2012SJ00":15210,"2013SJ00":15020,"2014SJ00":14970,"2015SJ00":14660,"2016SJ00":14910,"2017SJ00":15220,"2018SJ00":15840,"2019SJ00":16130,"2020SJ00":16390,"2021SJ00":16390,"2022SJ00":15640,"2023SJ00":15150,"2024SJ00":14970,"2025SJ00":15010},"leerlingen_hbo":{"2011SJ00":9280,"2012SJ00":9160,"2013SJ00":9600,"2014SJ00":9790,"2015SJ00":9830,"2016SJ00":9970,"2017SJ00":10260,"2018SJ00":10520,"2019SJ00":10790,"2020SJ00":11620,"2021SJ00":11570,"2022SJ00":11270,"2023SJ00":11110,"2024SJ00":10980,"2025SJ00":10730},"leerlingen_wo":{"2011SJ00":2360,"2012SJ00":2200,"2013SJ00":2160,"2014SJ00":2160,"2015SJ00":2190,"2016SJ00":2230,"2017SJ00":2450,"2018SJ00":2720,"2019SJ00":2920,"2020SJ00":3280,"2021SJ00":3340,"2022SJ00":3360,"2023SJ00":3190,"2024SJ00":3220,"2025SJ00":3310},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":2.5,"2007JJ00":2.5,"2008JJ00":2.5,"2009JJ00":2.5,"2010JJ00":2.5,"2011JJ00":2.3,"2012JJ00":2.3,"2013JJ00":2.3,"2014JJ00":2.3,"2015JJ00":2.3,"2016JJ00":2.3,"2017JJ00":2.3,"2018JJ00":2.2,"2019JJ00":2.1,"2020JJ00":2.1,"2021JJ00":2.2,"2022JJ00":2.3,"2023JJ00":2.3,"2024JJ00":2.3,"2025JJ00":2.3}}},
+ "PV25": {"naam":"Provincie Gelderland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":188050,"2012SJ00":184290,"2013SJ00":180400,"2014SJ00":176580,"2015SJ00":173620,"2016SJ00":171310,"2017SJ00":169700,"2018SJ00":167840,"2019SJ00":166680,"2020SJ00":165490,"2021SJ00":163780,"2022SJ00":163820,"2023SJ00":162610,"2024SJ00":162290,"2025SJ00":163040},"leerlingen_so":{"2011SJ00":10480,"2012SJ00":10700,"2013SJ00":10580,"2014SJ00":10520,"2015SJ00":9930,"2016SJ00":9620,"2017SJ00":9570,"2018SJ00":9450,"2019SJ00":9570,"2020SJ00":9510,"2021SJ00":9560,"2022SJ00":9600,"2023SJ00":9890,"2024SJ00":10180,"2025SJ00":10260},"leerlingen_vo":{"2011SJ00":119590,"2012SJ00":121520,"2013SJ00":123330,"2014SJ00":124930,"2015SJ00":126380,"2016SJ00":126440,"2017SJ00":124380,"2018SJ00":121350,"2019SJ00":117840,"2020SJ00":115170,"2021SJ00":114140,"2022SJ00":114390,"2023SJ00":114300,"2024SJ00":112010,"2025SJ00":110510},"leerlingen_mbo":{"2011SJ00":64550,"2012SJ00":63600,"2013SJ00":61450,"2014SJ00":59590,"2015SJ00":59490,"2016SJ00":61050,"2017SJ00":61740,"2018SJ00":63430,"2019SJ00":64490,"2020SJ00":65020,"2021SJ00":64130,"2022SJ00":61120,"2023SJ00":59500,"2024SJ00":59160,"2025SJ00":58910},"leerlingen_hbo":{"2011SJ00":46720,"2012SJ00":46720,"2013SJ00":49170,"2014SJ00":49670,"2015SJ00":49430,"2016SJ00":50560,"2017SJ00":51660,"2018SJ00":52840,"2019SJ00":53820,"2020SJ00":56850,"2021SJ00":57240,"2022SJ00":55630,"2023SJ00":53650,"2024SJ00":52540,"2025SJ00":51190},"leerlingen_wo":{"2011SJ00":25810,"2012SJ00":25800,"2013SJ00":26590,"2014SJ00":27300,"2015SJ00":28000,"2016SJ00":28460,"2017SJ00":29780,"2018SJ00":31950,"2019SJ00":32840,"2020SJ00":34450,"2021SJ00":34890,"2022SJ00":35150,"2023SJ00":35540,"2024SJ00":35260,"2025SJ00":33750},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":2.8,"2007JJ00":2.8,"2008JJ00":2.8,"2009JJ00":2.8,"2010JJ00":2.8,"2011JJ00":2.8,"2012JJ00":2.8,"2013JJ00":2.8,"2014JJ00":2.8,"2015JJ00":2.8,"2016JJ00":2.8,"2017JJ00":2.8,"2018JJ00":2.7,"2019JJ00":2.7,"2020JJ00":2.7,"2021JJ00":2.7,"2022JJ00":2.8,"2023JJ00":2.8,"2024JJ00":2.8,"2025JJ00":2.8}}},
+ "PV26": {"naam":"Provincie Utrecht","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":121320,"2012SJ00":120830,"2013SJ00":119800,"2014SJ00":118990,"2015SJ00":118180,"2016SJ00":117240,"2017SJ00":116480,"2018SJ00":115890,"2019SJ00":118190,"2020SJ00":117750,"2021SJ00":116500,"2022SJ00":116340,"2023SJ00":115700,"2024SJ00":115510,"2025SJ00":115600},"leerlingen_so":{"2011SJ00":5110,"2012SJ00":5070,"2013SJ00":5070,"2014SJ00":5000,"2015SJ00":4970,"2016SJ00":4880,"2017SJ00":4820,"2018SJ00":4940,"2019SJ00":5060,"2020SJ00":5130,"2021SJ00":5340,"2022SJ00":5460,"2023SJ00":5600,"2024SJ00":5670,"2025SJ00":5700},"leerlingen_vo":{"2011SJ00":70550,"2012SJ00":72050,"2013SJ00":74270,"2014SJ00":76130,"2015SJ00":78320,"2016SJ00":79140,"2017SJ00":78960,"2018SJ00":78690,"2019SJ00":80250,"2020SJ00":79390,"2021SJ00":79590,"2022SJ00":80310,"2023SJ00":80760,"2024SJ00":79640,"2025SJ00":78930},"leerlingen_mbo":{"2011SJ00":32410,"2012SJ00":31480,"2013SJ00":30650,"2014SJ00":29510,"2015SJ00":29530,"2016SJ00":30550,"2017SJ00":31060,"2018SJ00":32090,"2019SJ00":33690,"2020SJ00":33930,"2021SJ00":33110,"2022SJ00":31610,"2023SJ00":31000,"2024SJ00":30930,"2025SJ00":31490},"leerlingen_hbo":{"2011SJ00":32370,"2012SJ00":31750,"2013SJ00":33380,"2014SJ00":34580,"2015SJ00":34070,"2016SJ00":33920,"2017SJ00":34190,"2018SJ00":34380,"2019SJ00":35760,"2020SJ00":38030,"2021SJ00":38060,"2022SJ00":36970,"2023SJ00":35930,"2024SJ00":34870,"2025SJ00":34180},"leerlingen_wo":{"2011SJ00":27490,"2012SJ00":26690,"2013SJ00":27430,"2014SJ00":28400,"2015SJ00":28160,"2016SJ00":27760,"2017SJ00":28330,"2018SJ00":29260,"2019SJ00":30210,"2020SJ00":32400,"2021SJ00":33290,"2022SJ00":33730,"2023SJ00":34200,"2024SJ00":33080,"2025SJ00":31930},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.6,"2015JJ00":0.6,"2016JJ00":0.6,"2017JJ00":0.6,"2018JJ00":0.6,"2019JJ00":0.6,"2020JJ00":0.6,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":2.0,"2007JJ00":2.1,"2008JJ00":2.0,"2009JJ00":2.0,"2010JJ00":2.0,"2011JJ00":2.0,"2012JJ00":2.0,"2013JJ00":2.0,"2014JJ00":2.1,"2015JJ00":2.0,"2016JJ00":2.0,"2017JJ00":2.0,"2018JJ00":2.0,"2019JJ00":2.0,"2020JJ00":2.1,"2021JJ00":2.1,"2022JJ00":2.2,"2023JJ00":2.1,"2024JJ00":2.2,"2025JJ00":2.2}}},
+ "NL01": {"naam":"Nederland","soort":"land","reeks":{"leerlingen_po":{"2011SJ00":1517500,"2012SJ00":1498010,"2013SJ00":1476720,"2014SJ00":1457550,"2015SJ00":1443130,"2016SJ00":1427300,"2017SJ00":1414020,"2018SJ00":1405490,"2019SJ00":1396450,"2020SJ00":1386110,"2021SJ00":1370880,"2022SJ00":1369470,"2023SJ00":1359280,"2024SJ00":1354280,"2025SJ00":1357010},"leerlingen_so":{"2011SJ00":70150,"2012SJ00":70420,"2013SJ00":71230,"2014SJ00":70980,"2015SJ00":68200,"2016SJ00":67050,"2017SJ00":67520,"2018SJ00":68430,"2019SJ00":69820,"2020SJ00":70210,"2021SJ00":71600,"2022SJ00":72140,"2023SJ00":73540,"2024SJ00":74620,"2025SJ00":75030},"leerlingen_vo":{"2011SJ00":948670,"2012SJ00":960680,"2013SJ00":973510,"2014SJ00":985070,"2015SJ00":995340,"2016SJ00":995480,"2017SJ00":985250,"2018SJ00":968240,"2019SJ00":950460,"2020SJ00":934230,"2021SJ00":929570,"2022SJ00":936560,"2023SJ00":940540,"2024SJ00":929480,"2025SJ00":919810},"leerlingen_mbo":{"2011SJ00":519960,"2012SJ00":510860,"2013SJ00":498110,"2014SJ00":481410,"2015SJ00":476280,"2016SJ00":483360,"2017SJ00":487110,"2018SJ00":497110,"2019SJ00":503010,"2020SJ00":508770,"2021SJ00":502270,"2022SJ00":482800,"2023SJ00":468600,"2024SJ00":465820,"2025SJ00":466800},"leerlingen_hbo":{"2011SJ00":423950,"2012SJ00":421690,"2013SJ00":440290,"2014SJ00":446430,"2015SJ00":442590,"2016SJ00":446650,"2017SJ00":452690,"2018SJ00":455670,"2019SJ00":463330,"2020SJ00":489260,"2021SJ00":491440,"2022SJ00":476830,"2023SJ00":460430,"2024SJ00":449930,"2025SJ00":440220},"leerlingen_wo":{"2011SJ00":245430,"2012SJ00":241370,"2013SJ00":250190,"2014SJ00":255660,"2015SJ00":261170,"2016SJ00":268030,"2017SJ00":280040,"2018SJ00":294710,"2019SJ00":306890,"2020SJ00":331420,"2021SJ00":344630,"2022SJ00":344100,"2023SJ00":343880,"2024SJ00":341720,"2025SJ00":335930},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":2.4,"2007JJ00":2.4,"2008JJ00":2.4,"2009JJ00":2.4,"2010JJ00":2.4,"2011JJ00":2.4,"2012JJ00":2.4,"2013JJ00":2.4,"2014JJ00":2.4,"2015JJ00":2.4,"2016JJ00":2.5,"2017JJ00":2.4,"2018JJ00":2.4,"2019JJ00":2.4,"2020JJ00":2.4,"2021JJ00":2.5,"2022JJ00":2.5,"2023JJ00":2.5,"2024JJ00":2.5,"2025JJ00":2.5}}},
+ "PV27": {"naam":"Provincie Noord-Holland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":239790,"2012SJ00":238220,"2013SJ00":236230,"2014SJ00":234630,"2015SJ00":233150,"2016SJ00":231140,"2017SJ00":228900,"2018SJ00":227950,"2019SJ00":227050,"2020SJ00":225390,"2021SJ00":222650,"2022SJ00":221540,"2023SJ00":220120,"2024SJ00":218780,"2025SJ00":219160},"leerlingen_so":{"2011SJ00":9010,"2012SJ00":8810,"2013SJ00":9010,"2014SJ00":9080,"2015SJ00":8870,"2016SJ00":8870,"2017SJ00":9200,"2018SJ00":9410,"2019SJ00":9650,"2020SJ00":9510,"2021SJ00":9720,"2022SJ00":9850,"2023SJ00":10020,"2024SJ00":10070,"2025SJ00":10190},"leerlingen_vo":{"2011SJ00":146710,"2012SJ00":150190,"2013SJ00":153080,"2014SJ00":155760,"2015SJ00":157860,"2016SJ00":158360,"2017SJ00":157500,"2018SJ00":155700,"2019SJ00":153990,"2020SJ00":152760,"2021SJ00":152660,"2022SJ00":154260,"2023SJ00":154620,"2024SJ00":153510,"2025SJ00":151830},"leerlingen_mbo":{"2011SJ00":71860,"2012SJ00":70540,"2013SJ00":69160,"2014SJ00":66900,"2015SJ00":66450,"2016SJ00":67350,"2017SJ00":67840,"2018SJ00":69760,"2019SJ00":70830,"2020SJ00":72030,"2021SJ00":71240,"2022SJ00":68230,"2023SJ00":66250,"2024SJ00":65360,"2025SJ00":65520},"leerlingen_hbo":{"2011SJ00":63840,"2012SJ00":63310,"2013SJ00":67070,"2014SJ00":67430,"2015SJ00":66080,"2016SJ00":65550,"2017SJ00":65390,"2018SJ00":64970,"2019SJ00":66330,"2020SJ00":71330,"2021SJ00":72310,"2022SJ00":69640,"2023SJ00":66810,"2024SJ00":65250,"2025SJ00":63300},"leerlingen_wo":{"2011SJ00":48480,"2012SJ00":46660,"2013SJ00":48700,"2014SJ00":48940,"2015SJ00":48240,"2016SJ00":48010,"2017SJ00":48860,"2018SJ00":51940,"2019SJ00":54930,"2020SJ00":59330,"2021SJ00":62340,"2022SJ00":64100,"2023SJ00":63670,"2024SJ00":63790,"2025SJ00":60930},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.6,"2015JJ00":0.6,"2016JJ00":0.6,"2017JJ00":0.6,"2018JJ00":0.6,"2019JJ00":0.6,"2020JJ00":0.6,"2021JJ00":0.6,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":1.9,"2007JJ00":1.9,"2008JJ00":1.9,"2009JJ00":2.0,"2010JJ00":2.0,"2011JJ00":2.0,"2012JJ00":2.0,"2013JJ00":2.0,"2014JJ00":2.0,"2015JJ00":2.0,"2016JJ00":2.0,"2017JJ00":2.0,"2018JJ00":1.9,"2019JJ00":1.9,"2020JJ00":1.9,"2021JJ00":1.9,"2022JJ00":2.0,"2023JJ00":2.0,"2024JJ00":2.0,"2025JJ00":2.0}}},
+ "PV28": {"naam":"Provincie Zuid-Holland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":318930,"2012SJ00":316690,"2013SJ00":314690,"2014SJ00":313110,"2015SJ00":313450,"2016SJ00":313170,"2017SJ00":313030,"2018SJ00":313740,"2019SJ00":310340,"2020SJ00":309440,"2021SJ00":306750,"2022SJ00":306880,"2023SJ00":304860,"2024SJ00":303380,"2025SJ00":303430},"leerlingen_so":{"2011SJ00":12930,"2012SJ00":12940,"2013SJ00":13410,"2014SJ00":13480,"2015SJ00":13210,"2016SJ00":13280,"2017SJ00":13670,"2018SJ00":13970,"2019SJ00":14290,"2020SJ00":14400,"2021SJ00":14700,"2022SJ00":14710,"2023SJ00":14810,"2024SJ00":14810,"2025SJ00":14850},"leerlingen_vo":{"2011SJ00":196610,"2012SJ00":198700,"2013SJ00":200440,"2014SJ00":202770,"2015SJ00":204640,"2016SJ00":205630,"2017SJ00":205300,"2018SJ00":203310,"2019SJ00":199130,"2020SJ00":197750,"2021SJ00":198530,"2022SJ00":201090,"2023SJ00":203700,"2024SJ00":202900,"2025SJ00":202480},"leerlingen_mbo":{"2011SJ00":107180,"2012SJ00":106600,"2013SJ00":104780,"2014SJ00":102050,"2015SJ00":100650,"2016SJ00":101320,"2017SJ00":101300,"2018SJ00":102780,"2019SJ00":102540,"2020SJ00":104500,"2021SJ00":103460,"2022SJ00":99540,"2023SJ00":96990,"2024SJ00":97040,"2025SJ00":98580},"leerlingen_hbo":{"2011SJ00":85960,"2012SJ00":85500,"2013SJ00":88600,"2014SJ00":89420,"2015SJ00":89140,"2016SJ00":90610,"2017SJ00":91920,"2018SJ00":92810,"2019SJ00":93850,"2020SJ00":99340,"2021SJ00":99600,"2022SJ00":97530,"2023SJ00":94230,"2024SJ00":92670,"2025SJ00":90820},"leerlingen_wo":{"2011SJ00":59160,"2012SJ00":60240,"2013SJ00":62930,"2014SJ00":63710,"2015SJ00":65290,"2016SJ00":66530,"2017SJ00":69400,"2018SJ00":73350,"2019SJ00":77090,"2020SJ00":81110,"2021SJ00":84210,"2022SJ00":84730,"2023SJ00":86160,"2024SJ00":85510,"2025SJ00":81840},"afstand_po":{"2006JJ00":0.5,"2007JJ00":0.5,"2008JJ00":0.5,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.6,"2013JJ00":0.6,"2014JJ00":0.6,"2015JJ00":0.6,"2016JJ00":0.6,"2017JJ00":0.6,"2018JJ00":0.6,"2019JJ00":0.6,"2020JJ00":0.6,"2021JJ00":0.6,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":1.7,"2007JJ00":1.7,"2008JJ00":1.8,"2009JJ00":1.8,"2010JJ00":1.8,"2011JJ00":1.8,"2012JJ00":1.8,"2013JJ00":1.8,"2014JJ00":1.9,"2015JJ00":1.9,"2016JJ00":1.9,"2017JJ00":1.9,"2018JJ00":1.8,"2019JJ00":1.8,"2020JJ00":1.8,"2021JJ00":1.9,"2022JJ00":1.9,"2023JJ00":1.9,"2024JJ00":1.9,"2025JJ00":1.9}}},
+ "PV29": {"naam":"Provincie Zeeland","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":33150,"2012SJ00":32370,"2013SJ00":31570,"2014SJ00":30820,"2015SJ00":30340,"2016SJ00":29880,"2017SJ00":29510,"2018SJ00":29380,"2019SJ00":29310,"2020SJ00":28990,"2021SJ00":28830,"2022SJ00":28970,"2023SJ00":28720,"2024SJ00":28490,"2025SJ00":28650},"leerlingen_so":{"2011SJ00":1310,"2012SJ00":1350,"2013SJ00":1420,"2014SJ00":1500,"2015SJ00":1480,"2016SJ00":1490,"2017SJ00":1500,"2018SJ00":1500,"2019SJ00":1480,"2020SJ00":1450,"2021SJ00":1490,"2022SJ00":1440,"2023SJ00":1450,"2024SJ00":1510,"2025SJ00":1530},"leerlingen_vo":{"2011SJ00":21990,"2012SJ00":22030,"2013SJ00":22020,"2014SJ00":21940,"2015SJ00":21930,"2016SJ00":21540,"2017SJ00":21080,"2018SJ00":20490,"2019SJ00":19860,"2020SJ00":19400,"2021SJ00":19060,"2022SJ00":19070,"2023SJ00":19200,"2024SJ00":19050,"2025SJ00":19110},"leerlingen_mbo":{"2011SJ00":13020,"2012SJ00":12100,"2013SJ00":11440,"2014SJ00":11180,"2015SJ00":10800,"2016SJ00":10910,"2017SJ00":11050,"2018SJ00":11190,"2019SJ00":11320,"2020SJ00":11270,"2021SJ00":11190,"2022SJ00":10720,"2023SJ00":10510,"2024SJ00":10530,"2025SJ00":10290},"leerlingen_hbo":{"2011SJ00":5870,"2012SJ00":5890,"2013SJ00":6230,"2014SJ00":6220,"2015SJ00":6350,"2016SJ00":6600,"2017SJ00":6760,"2018SJ00":6910,"2019SJ00":7170,"2020SJ00":7680,"2021SJ00":7800,"2022SJ00":7800,"2023SJ00":7010,"2024SJ00":6700,"2025SJ00":6470},"leerlingen_wo":{"2011SJ00":1110,"2012SJ00":1070,"2013SJ00":1080,"2014SJ00":1120,"2015SJ00":1240,"2016SJ00":1350,"2017SJ00":1440,"2018SJ00":1620,"2019SJ00":1660,"2020SJ00":1810,"2021SJ00":1950,"2022SJ00":2000,"2023SJ00":1480,"2024SJ00":1330,"2025SJ00":1240},"afstand_po":{"2006JJ00":0.7,"2007JJ00":0.7,"2008JJ00":0.7,"2009JJ00":0.7,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.8,"2015JJ00":0.8,"2016JJ00":0.8,"2017JJ00":0.8,"2018JJ00":0.8,"2019JJ00":0.8,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.9,"2023JJ00":0.9,"2024JJ00":0.9,"2025JJ00":0.9},"afstand_vo":{"2006JJ00":5.1,"2007JJ00":5.2,"2008JJ00":5.1,"2009JJ00":5.3,"2010JJ00":5.3,"2011JJ00":5.2,"2012JJ00":5.2,"2013JJ00":5.2,"2014JJ00":5.2,"2015JJ00":5.2,"2016JJ00":5.2,"2017JJ00":5.3,"2018JJ00":5.2,"2019JJ00":5.1,"2020JJ00":5.1,"2021JJ00":5.1,"2022JJ00":5.2,"2023JJ00":5.2,"2024JJ00":5.2,"2025JJ00":5.3}}},
+ "PV30": {"naam":"Provincie Noord-Brabant","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":218690,"2012SJ00":215310,"2013SJ00":211460,"2014SJ00":208270,"2015SJ00":205830,"2016SJ00":202740,"2017SJ00":200310,"2018SJ00":199020,"2019SJ00":198080,"2020SJ00":196300,"2021SJ00":194510,"2022SJ00":194780,"2023SJ00":193810,"2024SJ00":193470,"2025SJ00":194800},"leerlingen_so":{"2011SJ00":11040,"2012SJ00":10990,"2013SJ00":11130,"2014SJ00":11110,"2015SJ00":10750,"2016SJ00":10830,"2017SJ00":11100,"2018SJ00":11340,"2019SJ00":11590,"2020SJ00":11730,"2021SJ00":11910,"2022SJ00":11950,"2023SJ00":12170,"2024SJ00":12310,"2025SJ00":12310},"leerlingen_vo":{"2011SJ00":141520,"2012SJ00":142190,"2013SJ00":143420,"2014SJ00":144550,"2015SJ00":144950,"2016SJ00":144390,"2017SJ00":142330,"2018SJ00":139580,"2019SJ00":136310,"2020SJ00":133430,"2021SJ00":132410,"2022SJ00":132880,"2023SJ00":134340,"2024SJ00":132860,"2025SJ00":130750},"leerlingen_mbo":{"2011SJ00":75080,"2012SJ00":73510,"2013SJ00":72110,"2014SJ00":69050,"2015SJ00":67980,"2016SJ00":68660,"2017SJ00":68860,"2018SJ00":70010,"2019SJ00":70540,"2020SJ00":71540,"2021SJ00":70280,"2022SJ00":67970,"2023SJ00":65810,"2024SJ00":66510,"2025SJ00":66690},"leerlingen_hbo":{"2011SJ00":63940,"2012SJ00":64990,"2013SJ00":67720,"2014SJ00":69230,"2015SJ00":68290,"2016SJ00":68650,"2017SJ00":69100,"2018SJ00":69680,"2019SJ00":70550,"2020SJ00":73070,"2021SJ00":72550,"2022SJ00":70110,"2023SJ00":67560,"2024SJ00":65730,"2025SJ00":63720},"leerlingen_wo":{"2011SJ00":24230,"2012SJ00":23420,"2013SJ00":23590,"2014SJ00":23530,"2015SJ00":24530,"2016SJ00":25880,"2017SJ00":27790,"2018SJ00":30180,"2019SJ00":32180,"2020SJ00":34630,"2021SJ00":35300,"2022SJ00":35410,"2023SJ00":34150,"2024SJ00":34580,"2025SJ00":32980},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.6,"2011JJ00":0.6,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.7,"2021JJ00":0.7,"2022JJ00":0.7,"2023JJ00":0.7,"2024JJ00":0.7,"2025JJ00":0.7},"afstand_vo":{"2006JJ00":2.4,"2007JJ00":2.4,"2008JJ00":2.4,"2009JJ00":2.5,"2010JJ00":2.5,"2011JJ00":2.5,"2012JJ00":2.5,"2013JJ00":2.5,"2014JJ00":2.5,"2015JJ00":2.5,"2016JJ00":2.5,"2017JJ00":2.5,"2018JJ00":2.5,"2019JJ00":2.5,"2020JJ00":2.5,"2021JJ00":2.6,"2022JJ00":2.6,"2023JJ00":2.6,"2024JJ00":2.6,"2025JJ00":2.6}}},
+ "PV31": {"naam":"Provincie Limburg","soort":"provincie","reeks":{"leerlingen_po":{"2011SJ00":84270,"2012SJ00":81800,"2013SJ00":79470,"2014SJ00":77310,"2015SJ00":76140,"2016SJ00":74690,"2017SJ00":73510,"2018SJ00":72700,"2019SJ00":71880,"2020SJ00":71220,"2021SJ00":70380,"2022SJ00":70620,"2023SJ00":70350,"2024SJ00":70020,"2025SJ00":70340},"leerlingen_so":{"2011SJ00":5580,"2012SJ00":5730,"2013SJ00":5830,"2014SJ00":5680,"2015SJ00":5340,"2016SJ00":4980,"2017SJ00":4900,"2018SJ00":4870,"2019SJ00":4880,"2020SJ00":4950,"2021SJ00":5220,"2022SJ00":5190,"2023SJ00":5240,"2024SJ00":5470,"2025SJ00":5580},"leerlingen_vo":{"2011SJ00":58260,"2012SJ00":58080,"2013SJ00":58040,"2014SJ00":57760,"2015SJ00":57320,"2016SJ00":56560,"2017SJ00":54870,"2018SJ00":52770,"2019SJ00":50930,"2020SJ00":49020,"2021SJ00":47990,"2022SJ00":47830,"2023SJ00":48270,"2024SJ00":47570,"2025SJ00":47480},"leerlingen_mbo":{"2011SJ00":34660,"2012SJ00":32940,"2013SJ00":31760,"2014SJ00":29780,"2015SJ00":28520,"2016SJ00":28170,"2017SJ00":27910,"2018SJ00":28070,"2019SJ00":28300,"2020SJ00":28460,"2021SJ00":28150,"2022SJ00":27190,"2023SJ00":26380,"2024SJ00":26130,"2025SJ00":25860},"leerlingen_hbo":{"2011SJ00":24630,"2012SJ00":24320,"2013SJ00":24580,"2014SJ00":24700,"2015SJ00":24240,"2016SJ00":24250,"2017SJ00":24490,"2018SJ00":24950,"2019SJ00":25480,"2020SJ00":26720,"2021SJ00":26490,"2022SJ00":25470,"2023SJ00":24330,"2024SJ00":23850,"2025SJ00":23100},"leerlingen_wo":{"2011SJ00":13230,"2012SJ00":13920,"2013SJ00":13500,"2014SJ00":13060,"2015SJ00":12960,"2016SJ00":12760,"2017SJ00":13000,"2018SJ00":15310,"2019SJ00":16390,"2020SJ00":17680,"2021SJ00":19330,"2022SJ00":19310,"2023SJ00":20070,"2024SJ00":19720,"2025SJ00":17200},"afstand_po":{"2006JJ00":0.6,"2007JJ00":0.6,"2008JJ00":0.6,"2009JJ00":0.6,"2010JJ00":0.7,"2011JJ00":0.7,"2012JJ00":0.7,"2013JJ00":0.7,"2014JJ00":0.7,"2015JJ00":0.7,"2016JJ00":0.7,"2017JJ00":0.7,"2018JJ00":0.7,"2019JJ00":0.7,"2020JJ00":0.8,"2021JJ00":0.8,"2022JJ00":0.8,"2023JJ00":0.8,"2024JJ00":0.8,"2025JJ00":0.8},"afstand_vo":{"2006JJ00":2.6,"2007JJ00":2.7,"2008JJ00":2.7,"2009JJ00":2.7,"2010JJ00":2.8,"2011JJ00":2.8,"2012JJ00":2.8,"2013JJ00":2.7,"2014JJ00":2.8,"2015JJ00":2.8,"2016JJ00":2.8,"2017JJ00":2.9,"2018JJ00":2.9,"2019JJ00":2.9,"2020JJ00":3.0,"2021JJ00":3.0,"2022JJ00":3.1,"2023JJ00":3.1,"2024JJ00":3.1,"2025JJ00":3.1}}}
+ }
+}

@@ -79,7 +79,7 @@ FIXTURE_GEBIEDEN = ["GM0351", "GM0307", "PV26", "NL01"]
 # Alle provincies; welke er meegaan volgt uit de gemeenten van de Iv3-laag
 # (provincies_van), zodat een gemeente buiten Utrecht haar eigen provincie
 # als vergelijking krijgt.
-ALLE_PROVINCIES = {"Groningen": "PV20", "Fryslân": "PV21", "Drenthe": "PV22", "Overijssel": "PV23",
+ALLE_PROVINCIES = {"Groningen": "PV20", "Friesland": "PV21", "Drenthe": "PV22", "Overijssel": "PV23",
                    "Flevoland": "PV24", "Gelderland": "PV25", "Utrecht": "PV26",
                    "Noord-Holland": "PV27", "Zuid-Holland": "PV28", "Zeeland": "PV29",
                    "Noord-Brabant": "PV30", "Limburg": "PV31"}
@@ -136,8 +136,8 @@ DUO_KOLOMMEN = {
     "verzuim_absoluut": "Absoluut Verzuim totaal",
     "verzuim_relatief": "Relatief Verzuim totaal",
 }
-# DUO schrijft de provincienaam voluit; Friesland ook als 'Friesland'.
-DUO_PROVINCIES = {**ALLE_PROVINCIES, "Friesland": "PV21"}
+# DUO schrijft Friesland ook als 'Fryslân'.
+DUO_PROVINCIES = {**ALLE_PROVINCIES, "Fryslân": "PV21"}
 
 # ── GGD-monitor ──────────────────────────────────────────────────────────────
 DERDEN = "https://dataderden.cbs.nl/ODataApi/odata"

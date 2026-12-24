@@ -1,0 +1,404 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0888": {
+   "naam": "Beek",
+   "slug": "beek",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 16141,
+   "inwoners_jaar": 2026
+  },
+  "GM1954": {
+   "naam": "Beekdaelen",
+   "slug": "beekdaelen",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 35903,
+   "inwoners_jaar": 2026
+  },
+  "GM0889": {
+   "naam": "Beesel",
+   "slug": "beesel",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007397",
+   "inwoners": 13579,
+   "inwoners_jaar": 2026
+  },
+  "GM1945": {
+   "naam": "Berg en Dal",
+   "slug": "berg-en-dal",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007398",
+   "inwoners": 35700,
+   "inwoners_jaar": 2026
+  },
+  "GM0893": {
+   "naam": "Bergen (L.)",
+   "slug": "bergen-l",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007397",
+   "inwoners": 13037,
+   "inwoners_jaar": 2026
+  },
+  "GM0209": {
+   "naam": "Beuningen",
+   "slug": "beuningen",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007398",
+   "inwoners": 26868,
+   "inwoners_jaar": 2026
+  },
+  "GM0899": {
+   "naam": "Brunssum",
+   "slug": "brunssum",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 27474,
+   "inwoners_jaar": 2026
+  },
+  "GM0225": {
+   "naam": "Druten",
+   "slug": "druten",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007398",
+   "inwoners": 20019,
+   "inwoners_jaar": 2026
+  },
+  "GM1711": {
+   "naam": "Echt-Susteren",
+   "slug": "echt-susteren",
+   "jeugdregio": "JZ42",
+   "grootteklasse": "A007398",
+   "inwoners": 32385,
+   "inwoners_jaar": 2026
+  },
+  "GM1903": {
+   "naam": "Eijsden-Margraten",
+   "slug": "eijsden-margraten",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 26350,
+   "inwoners_jaar": 2026
+  },
+  "GM0907": {
+   "naam": "Gennep",
+   "slug": "gennep",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007397",
+   "inwoners": 17953,
+   "inwoners_jaar": 2026
+  },
+  "GM1729": {
+   "naam": "Gulpen-Wittem",
+   "slug": "gulpen-wittem",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 13945,
+   "inwoners_jaar": 2026
+  },
+  "GM0917": {
+   "naam": "Heerlen",
+   "slug": "heerlen",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007399",
+   "inwoners": 87764,
+   "inwoners_jaar": 2026
+  },
+  "GM0252": {
+   "naam": "Heumen",
+   "slug": "heumen",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007397",
+   "inwoners": 16978,
+   "inwoners_jaar": 2026
+  },
+  "GM1507": {
+   "naam": "Horst aan de Maas",
+   "slug": "horst-aan-de-maas",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007398",
+   "inwoners": 44821,
+   "inwoners_jaar": 2026
+  },
+  "GM0928": {
+   "naam": "Kerkrade",
+   "slug": "kerkrade",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 45824,
+   "inwoners_jaar": 2026
+  },
+  "GM0882": {
+   "naam": "Landgraaf",
+   "slug": "landgraaf",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 36844,
+   "inwoners_jaar": 2026
+  },
+  "GM1640": {
+   "naam": "Leudal",
+   "slug": "leudal",
+   "jeugdregio": "JZ43",
+   "grootteklasse": "A007398",
+   "inwoners": 36099,
+   "inwoners_jaar": 2026
+  },
+  "GM1641": {
+   "naam": "Maasgouw",
+   "slug": "maasgouw",
+   "jeugdregio": "JZ42",
+   "grootteklasse": "A007398",
+   "inwoners": 24377,
+   "inwoners_jaar": 2026
+  },
+  "GM0935": {
+   "naam": "Maastricht",
+   "slug": "maastricht",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007402",
+   "inwoners": 126026,
+   "inwoners_jaar": 2026
+  },
+  "GM0938": {
+   "naam": "Meerssen",
+   "slug": "meerssen",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 18454,
+   "inwoners_jaar": 2026
+  },
+  "GM0944": {
+   "naam": "Mook en Middelaar",
+   "slug": "mook-en-middelaar",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007397",
+   "inwoners": 8192,
+   "inwoners_jaar": 2026
+  },
+  "GM0946": {
+   "naam": "Nederweert",
+   "slug": "nederweert",
+   "jeugdregio": "JZ43",
+   "grootteklasse": "A007397",
+   "inwoners": 17533,
+   "inwoners_jaar": 2026
+  },
+  "GM0268": {
+   "naam": "Nijmegen",
+   "slug": "nijmegen",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007403",
+   "inwoners": 189871,
+   "inwoners_jaar": 2026
+  },
+  "GM1894": {
+   "naam": "Peel en Maas",
+   "slug": "peel-en-maas",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007398",
+   "inwoners": 45816,
+   "inwoners_jaar": 2026
+  },
+  "GM1669": {
+   "naam": "Roerdalen",
+   "slug": "roerdalen",
+   "jeugdregio": "JZ42",
+   "grootteklasse": "A007398",
+   "inwoners": 20995,
+   "inwoners_jaar": 2026
+  },
+  "GM0957": {
+   "naam": "Roermond",
+   "slug": "roermond",
+   "jeugdregio": "JZ42",
+   "grootteklasse": "A007399",
+   "inwoners": 61431,
+   "inwoners_jaar": 2026
+  },
+  "GM0965": {
+   "naam": "Simpelveld",
+   "slug": "simpelveld",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 10459,
+   "inwoners_jaar": 2026
+  },
+  "GM1883": {
+   "naam": "Sittard-Geleen",
+   "slug": "sittard-geleen",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007399",
+   "inwoners": 92461,
+   "inwoners_jaar": 2026
+  },
+  "GM0971": {
+   "naam": "Stein",
+   "slug": "stein",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007398",
+   "inwoners": 24691,
+   "inwoners_jaar": 2026
+  },
+  "GM0981": {
+   "naam": "Vaals",
+   "slug": "vaals",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 10106,
+   "inwoners_jaar": 2026
+  },
+  "GM0994": {
+   "naam": "Valkenburg aan de Geul",
+   "slug": "valkenburg-aan-de-geul",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 16481,
+   "inwoners_jaar": 2026
+  },
+  "GM0983": {
+   "naam": "Venlo",
+   "slug": "venlo",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007402",
+   "inwoners": 104195,
+   "inwoners_jaar": 2026
+  },
+  "GM0984": {
+   "naam": "Venray",
+   "slug": "venray",
+   "jeugdregio": "JZ37",
+   "grootteklasse": "A007398",
+   "inwoners": 45108,
+   "inwoners_jaar": 2026
+  },
+  "GM0986": {
+   "naam": "Voerendaal",
+   "slug": "voerendaal",
+   "jeugdregio": "JZ41",
+   "grootteklasse": "A007397",
+   "inwoners": 12432,
+   "inwoners_jaar": 2026
+  },
+  "GM0988": {
+   "naam": "Weert",
+   "slug": "weert",
+   "jeugdregio": "JZ43",
+   "grootteklasse": "A007399",
+   "inwoners": 51498,
+   "inwoners_jaar": 2026
+  },
+  "GM0296": {
+   "naam": "Wijchen",
+   "slug": "wijchen",
+   "jeugdregio": "JZ32",
+   "grootteklasse": "A007398",
+   "inwoners": 42106,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ32": {
+   "naam": "Rijk van Nijmegen",
+   "leden": [
+    "Berg en Dal",
+    "Beuningen",
+    "Druten",
+    "Heumen",
+    "Mook en Middelaar",
+    "Nijmegen",
+    "Wijchen"
+   ]
+  },
+  "JZ37": {
+   "naam": "Noord-Limburg",
+   "leden": [
+    "Beesel",
+    "Bergen (L.)",
+    "Gennep",
+    "Horst aan de Maas",
+    "Peel en Maas",
+    "Venlo",
+    "Venray"
+   ]
+  },
+  "JZ41": {
+   "naam": "Zuid-Limburg",
+   "leden": [
+    "Beek (L.)",
+    "Beekdaelen",
+    "Brunssum",
+    "Eijsden-Margraten",
+    "Gulpen-Wittem",
+    "Heerlen",
+    "Kerkrade",
+    "Landgraaf",
+    "Maastricht",
+    "Meerssen",
+    "Simpelveld",
+    "Sittard-Geleen",
+    "Stein (L.)",
+    "Vaals",
+    "Valkenburg aan de Geul",
+    "Voerendaal"
+   ]
+  },
+  "JZ42": {
+   "naam": "Midden-Limburg Oost",
+   "leden": [
+    "Echt-Susteren",
+    "Maasgouw",
+    "Roerdalen",
+    "Roermond"
+   ]
+  },
+  "JZ43": {
+   "naam": "Midden-Limburg West",
+   "leden": [
+    "Leudal",
+    "Nederweert",
+    "Weert"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

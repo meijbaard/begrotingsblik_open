@@ -8,16 +8,19 @@
 // al zoekt.
 import { computed, provide, defineAsyncComponent, type Component } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { delenVan } from '@/lib/paginas';
+import { delenVan, isLandelijk } from '@/lib/paginas';
 import { DEEL } from '@/lib/deel';
+import { useGemeente } from '@/stores/gemeente';
 import DomeinNav from '@/components/DomeinNav.vue';
 import { DEEL_LADER } from './delen';
 
 const route = useRoute();
 const router = useRouter();
+const gemeente = useGemeente();
 
 const gast = computed(() => String(route.name ?? ''));
-const delen = computed(() => delenVan(gast.value).filter((p) => DEEL_LADER[p.id]));
+const delen = computed(() => delenVan(gast.value)
+  .filter((p) => DEEL_LADER[p.id] && (!gemeente.landelijk || isLandelijk(p.id))));
 const actief = computed(() => {
   const gevraagd = typeof route.query.deel === 'string' ? route.query.deel : '';
   return delen.value.find((p) => p.id === gevraagd) ?? delen.value[0] ?? null;

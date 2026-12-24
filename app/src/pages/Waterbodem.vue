@@ -357,8 +357,8 @@ async function startKaart() {
 
 async function laad() {
   try {
-    const m = await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
-    heeftSectie.value = !!m?.capabilities.includes('landelijk_gebied');
+    const m = gemeente.landelijk ? null : await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
+    heeftSectie.value = gemeente.landelijk || !!m?.capabilities.includes('landelijk_gebied');
     if (!heeftSectie.value) return;
     data.value = await laadStikstof<WaterbodemData>('waterbodem.json');
     // De kaartlaag is optioneel, net als op Stikstof: zonder het geojson
@@ -386,8 +386,8 @@ onBeforeUnmount(ruimKaartOp);
     </p>
 
     <PaginaUitleg>
-      Water en bodem zijn in het <Begrip :sleutel="profiel?.programma.begrip ?? 'uplg'">{{ prog }}</Begrip> sturend: ze bepalen mede wat waar
-      nog kan. De <Begrip sleutel="krw">Kaderrichtlijn Water</Begrip> vraagt een goede toestand in 2027
+      <template v-if="profiel">Water en bodem zijn in het <Begrip :sleutel="profiel.programma.begrip">{{ prog }}</Begrip>
+      sturend: ze bepalen mede wat waar nog kan.</template> De <Begrip sleutel="krw">Kaderrichtlijn Water</Begrip> vraagt een goede toestand in 2027
       en is een <strong>eigen juridisch spoor</strong> naast de natuurdoelen — met een eigen deadline
       en eigen consequenties. Let bij de tabel op het <strong>one-out-all-out-principe</strong>: één
       onvoldoende kwaliteitselement maakt het hele waterlichaam onvoldoende. Een waterlichaam dat op
@@ -414,6 +414,10 @@ onBeforeUnmount(ruimKaartOp);
         {{ alleenEigen && !geenGemeenten ? `bij ${gemeente.huidige?.naam ?? 'de gemeente'}` : 'in de export' }}
         {{ goedTelling.goed === 1 ? 'heeft' : 'hebben' }} een goede toestand; de Kaderrichtlijn Water
         vraagt dat in 2027 voor allemaal.
+      </p>
+      <p v-else-if="alleenEigen" class="kernzin">
+        {{ gemeente.huidige?.naam }} raakt geen oppervlaktewater dat onder de Kaderrichtlijn Water valt.
+        Zet het vinkje uit om de waterlichamen in de rest van de provincie te zien.
       </p>
       <!-- KRW-oordelen zijn toestanden, geen reeksen; grondwater en
            bodemdaling zijn dat wel. Het grafiekblok verschijnt dus pas als er
@@ -645,8 +649,8 @@ onBeforeUnmount(ruimKaartOp);
           </p>
           <p>
             Voor de gemeentelijke praktijk is vooral de chemische toestand herkenbaar: die hangt
-            samen met bemesting en met de opgave van het <Begrip :sleutel="profiel?.programma.begrip ?? 'uplg'">{{ prog }}</Begrip> in het
-            landelijk gebied. De kwantitatieve toestand raakt eerder aan onttrekkingen en aan
+            samen met bemesting<template v-if="profiel"> en met de opgave van het
+            <Begrip :sleutel="profiel.programma.begrip">{{ prog }}</Begrip> in het landelijk gebied</template>. De kwantitatieve toestand raakt eerder aan onttrekkingen en aan
             verdroging van natuur.
           </p>
         </Toelichting>

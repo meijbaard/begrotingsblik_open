@@ -17,6 +17,7 @@
 //   één handmatig getal zonder jaar is. Anders staan er twee inwonertallen
 //   voor één gemeente op één scherm.
 import { laadOpenData } from './opendata.ts';
+import { landelijkeProvincie } from './landelijk.ts';
 import { bedragLeesbaar } from './bedrag.ts';
 import type { Duiding, Metadata } from './opendata.ts';
 
@@ -106,7 +107,16 @@ export interface Iv3Gemeente {
 
 const GM = /^GM\d{4}$/;
 
-export const laadIv3Index = () => laadOpenData<Iv3Index>('iv3', 'index.json');
+/** De gemeenten waarmee de domeinpagina's werken: de selectie van het dashboard, en
+ *  voor een landelijke gemeente heel Nederland, met het adres als slug. */
+export const laadIv3Index = async (): Promise<Iv3Index> => {
+  if (!landelijkeProvincie()) return laadOpenData<Iv3Index>('iv3', 'index.json');
+  const [index, lijst] = await Promise.all([laadOpenData<Iv3Index>('landelijk', 'index.json'),
+    laadOpenData<{ gemeenten: { code: string; adres: string; naam: string }[] }>('landelijk', 'gemeenten.json')]);
+  const nu = new Map(lijst.gemeenten.map((g) => [g.code, g]));
+  return { ...index, gemeenten: index.gemeenten.filter((g) => nu.has(g.code))
+    .map((g) => ({ ...g, naam: nu.get(g.code)!.naam, slug: nu.get(g.code)!.adres })) };
+};
 /** Alle gemeenten van Nederland, in dezelfde vorm. */
 export const laadLandelijk = async (): Promise<Iv3Index> => {
   const index = await laadOpenData<Iv3Index>('landelijk', 'index.json');

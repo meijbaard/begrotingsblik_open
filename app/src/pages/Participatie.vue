@@ -12,6 +12,8 @@ import Toelichting from '@/components/Toelichting.vue';
 import { bedragK, bedragEuro } from '@/lib/bedrag';
 import { tvKolommen } from '@/lib/taakvelden';
 import { werkInvoer } from '@/lib/kern';
+import { werkIv3 } from '@/lib/werkiv3';
+import { laadIv3Gemeente, laadIv3Index, laadIv3Taakvelden } from '@/lib/iv3';
 import Cijferuitleg from '@/components/Cijferuitleg.vue';
 
 const gemeente = useGemeente();
@@ -23,12 +25,22 @@ const fout = ref('');
 // voeren (lib/jsdata.ts; geen 'unsafe-eval' in de CSP nodig).
 const laadGlobal = laadJsData;
 
+/** Zonder verwerkte jaarstukken: alleen de Iv3-levering en het inwonertal. */
+async function laadUitIv3(): Promise<FinData> {
+  const [index, tv] = await Promise.all([laadIv3Index(), laadIv3Taakvelden()]);
+  const info = index.gemeenten.find((g) => g.slug === gemeente.actief);
+  if (!info) throw new Error('Voor deze gemeente heeft het CBS geen levering.');
+  const werk = werkIv3(await laadIv3Gemeente(info.code), tv.taakvelden);
+  return { manifest: { naam: info.naam, inwoners: Object.values(info.inwoners).at(-1) ?? 0, capabilities: [] },
+    fin: werk ? { WERK_IV3: werk } : {} } as unknown as FinData;
+}
+
 async function laad() {
   if (!gemeente.actief) return;
   fout.value = ''; data.value = null;
   try {
     const [fin, b] = await Promise.all([
-      laadFinData(gemeente.actief),
+      gemeente.landelijk ? laadUitIv3() : laadFinData(gemeente.actief),
       // De Iv3-benchmark is optioneel: ontbreekt hij, dan valt alleen dat
       // ene blok weg.
       iv3.value ? Promise.resolve(iv3.value)
@@ -181,9 +193,9 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
       Deze pagina laat zien wat de gemeente uitgeeft op werk en inkomen,
       <template v-if="uitIv3">uit de Iv3-levering van de jaarrekening aan het CBS (de eigen
       taakveldbijlage is voor deze gemeente nog niet ingelezen)</template>
-      <template v-else>uit de eigen jaarstukken en de SiSa-verantwoording</template>. Ernaast staan de
-      <strong>rijksverdeling</strong> van het cluster Participatie, het rijksbudget voor de bijstand (BUIG) en
-      een vergelijking per inwoner met gemeenten van dezelfde grootte. De regionale opgave voor beschut werk
+      <template v-else>uit de eigen jaarstukken en de SiSa-verantwoording</template>. Ernaast staat
+      <template v-if="!gemeente.landelijk">de <strong>rijksverdeling</strong> van het cluster Participatie, het
+      rijksbudget voor de bijstand (BUIG) en</template> een vergelijking per inwoner met gemeenten van dezelfde grootte. De regionale opgave voor beschut werk
       en de banenafspraak staat hier niet: daarvoor is geen openbare bron per gemeente verwerkt.
     </PaginaUitleg>
 
@@ -221,7 +233,8 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
               <!-- Dubbel geld (punt 14): de geldregel bovenaan (lib/domeingeld.ts) telt
                    dezelfde taakvelden netto, maar uit de Iv3-levering en voor het
                    laatste jaar in het verdeelmodel. -->
-              <template v-if="uitIv3">Zelfde taakvelden en bron als <em>Het geld</em> bovenaan; een ander bedrag
+              <template v-if="gemeente.landelijk" />
+              <template v-else-if="uitIv3">Zelfde taakvelden en bron als <em>Het geld</em> bovenaan; een ander bedrag
                 daar betekent een ander jaar.</template>
               <template v-else>Zelfde taakvelden als <em>Het geld</em> bovenaan, maar dat komt uit de Iv3-levering
                 aan het CBS en dit uit de eigen jaarrekening; een verschil zit in jaar of boeking.</template>
@@ -289,8 +302,8 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
             Bron:
             <a v-if="bron.url" :href="bron.url" target="_blank" rel="noopener">{{ bron.tekst }}</a>
             <template v-else>{{ bron.tekst }}</template>.
-            De eigen taakveldbijlage van {{ data.manifest.naam }} is nog niet ingelezen; zodra
-            die er is, neemt deze pagina die over.
+            <template v-if="!gemeente.landelijk">De eigen taakveldbijlage van {{ data.manifest.naam }} is nog
+              niet ingelezen; zodra die er is, neemt deze pagina die over.</template>
           </template>
           <template v-else>
             Bron: de taakveldbijlage<template v-if="rekeningJaar"> van de jaarrekening {{ rekeningJaar }}</template>

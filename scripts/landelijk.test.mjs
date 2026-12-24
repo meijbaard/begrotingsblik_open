@@ -64,3 +64,65 @@ test('elke landelijke pagina is een pagina uit het register', () => {
   const ids = new Set(PAGINAS.map((p) => p.id));
   assert.deepEqual(LANDELIJKE_PAGINAS.filter((p) => !ids.has(p)), []);
 });
+
+test('elke provincie heeft alle bestanden, met al haar gemeenten erin', async () => {
+  const { PER_PROVINCIE, PROVINCIE_CODE } = await import('../app/src/lib/landelijk.ts');
+  const verwerkt = new Set(lees('data/gemeenten/index.json').gemeenten.map((g) => g.slug));
+  const mis = [];
+  for (const [naam, pv] of Object.entries(PROVINCIE_CODE)) {
+    const eigen = gemeenten.filter((g) => g.provincie === naam);
+    assert.ok(eigen.length, naam);
+    const map = `data/landelijk/provincie/${pv}`;
+    const inhoud = {};
+    for (const [m, bestanden] of Object.entries(PER_PROVINCIE)) {
+      for (const b of bestanden) inhoud[`${m}/${b}`] = lees(`${map}/${m}/${b}`);
+    }
+    const uwv = lees(`${map}/uwv.json`);
+    for (const g of eigen) {
+      const erin = {
+        regios: inhoud['jeugd/regios.json'].gemeenten[g.code], gebruik: inhoud['jeugd/gebruik.json'].gebieden[g.code],
+        wmo: inhoud['sociaal/wmo.json'].gebieden[g.code], gezondheid: inhoud['sociaal/gezondheid.json'].gebieden[g.code],
+        kaart: inhoud['sociaal/gemeenten.json'].features.some((f) => f.properties.code === g.code),
+        uwv: uwv.uitkeringen[g.adres], landbouw: inhoud['stikstof/landbouw.json'].gebieden[g.adres],
+        excretie: inhoud['stikstof/excretie.json'].aandeel[g.adres],
+        grondwater: inhoud['stikstof/waterbodem.json'].grondwaterlichamen.some((w) => w.gemeenten.includes(g.adres)),
+        scholen: verwerkt.has(g.adres) || existsSync(new URL(`data/landelijk/basisscholen/${g.adres}.json`, wortel)),
+      };
+      for (const [k, v] of Object.entries(erin)) if (!v) mis.push(`${g.adres}: ${k}`);
+    }
+  }
+  assert.deepEqual(mis, []);
+});
+
+test('elke gemeente staat in de opvangcijfers', () => {
+  const huisvesting = lees('data/opvang/huisvesting.json').peilingen.at(-1);
+  const oekraine = lees('data/opvang/oekraine.json');
+  const tekst = [JSON.stringify(huisvesting), JSON.stringify(oekraine)];
+  assert.deepEqual(gemeenten.filter((g) => tekst.some((t) => !t.includes(`"${g.adres}"`))).map((g) => g.adres), []);
+});
+
+test('een verwerkte gemeente heeft in de provinciebestanden dezelfde cijfers', () => {
+  const oud = lees('data/sociaal/wmo.json').gebieden;
+  const nieuw = lees('data/landelijk/provincie/PV26/sociaal/wmo.json').gebieden;
+  const zonderNaam = ({ naam: _, slug: __, ...rest }) => rest;
+  for (const g of gemeenten.filter((x) => x.provincie === 'Utrecht' && oud[x.code])) {
+    assert.deepEqual(zonderNaam(nieuw[g.code]), zonderNaam(oud[g.code]), g.naam);
+  }
+});
+
+test('een natuurgebied heeft in elk bestand hetzelfde cijfer', () => {
+  const stand = new Map();
+  const mis = [];
+  const mappen = ['data/stikstof', ...readdirSync(new URL('data/landelijk/provincie/', wortel)).map((p) => `data/landelijk/provincie/${p}/stikstof`)];
+  for (const m of mappen) {
+    for (const g of lees(`${m}/depositie.json`).gebieden) {
+      for (const p of g.depositie.filter((x) => x.versie.startsWith('opendata'))) {
+        const sleutel = `${g.id} ${p.jaar} ${p.versie}`;
+        const nu = JSON.stringify([p.waarde, g.kdw, g.overbelast_pct.waarde]);
+        if ((stand.get(sleutel) ?? nu) !== nu) mis.push(`${m}: ${sleutel}`);
+        stand.set(sleutel, nu);
+      }
+    }
+  }
+  assert.deepEqual(mis, []);
+});

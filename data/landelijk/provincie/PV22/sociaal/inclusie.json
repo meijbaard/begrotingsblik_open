@@ -1,0 +1,768 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "inclusie",
+  "bron": "RIVM, GGD'en en CBS: Gezondheidsmonitor Volwassenen en Ouderen 2024 (50142NED), Gezondheid per wijk en buurt 2012–2024 (50150NED); CBS: laag en langdurig laag inkomen (86202NED)",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Meedoen in de samenleving: eenzaamheid, beperkingen, regie, mantelzorg, vrijwilligerswerk en een laag inkomen, per gemeente naast GGD-regio en Nederland.",
+  "let_op": "Signalen over meedoen, geen totaalscore. Niet optellen en niet tot één index samenvoegen.",
+  "velden": {
+   "eenzaam": {
+    "label": "Eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich matig of sterk eenzaam voelt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat zich matig of sterk eenzaam voelt. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sterk_eenzaam": {
+    "label": "Sterk eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat zich sterk eenzaam voelt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat zich sterk eenzaam voelt. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sociaal_eenzaam": {
+    "label": "Sociaal eenzaam",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat een breder netwerk mist.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat een breder netwerk mist. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "langdurig_beperkt": {
+    "label": "Langdurig beperkt door gezondheid",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat al minstens zes maanden beperkt is in gewone activiteiten door gezondheidsproblemen. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "lich_beperking": {
+    "label": "Eén of meer lichamelijke beperkingen",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ met een beperking in horen, zien of bewegen.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een beperking in horen, zien of bewegen. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beperking_horen": {
+    "label": "Beperking in horen",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ met een beperking in horen.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een beperking in horen. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beperking_zien": {
+    "label": "Beperking in zien",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ met een beperking in zien.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een beperking in zien. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "beperking_bewegen": {
+    "label": "Beperking in bewegen",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ met een beperking in bewegen.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met een beperking in bewegen. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "regie": {
+    "label": "Regie over het eigen leven",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ met matig tot veel regie over het eigen leven.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ met matig tot veel regie over het eigen leven. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "sociale_steun": {
+    "label": "Krijgt steun van anderen",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ dat voldoende steun van anderen ervaart.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat voldoende steun van anderen ervaart. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "mantelzorger": {
+    "label": "Geeft mantelzorg",
+    "eenheid": "%",
+    "richting": null,
+    "duiding": {
+     "wat": "Aandeel 18+ dat de afgelopen twaalf maanden mantelzorg gaf.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat de afgelopen twaalf maanden mantelzorg gaf. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "zwaar_mantelzorger": {
+    "label": "Zwaar belaste mantelzorger",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat mantelzorg geeft en zich daardoor zwaar of overbelast voelt.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    }
+   },
+   "vrijwilligerswerk": {
+    "label": "Doet vrijwilligerswerk",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel 18+ dat vrijwilligerswerk doet.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    },
+    "trend": {
+     "wat": "Aandeel 18+ dat vrijwilligerswerk doet. Verloop volgens de modelschatting.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "stress_geld": {
+    "label": "Stress door geldzaken",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat stress ervaart door geldzaken.",
+     "hoe": "Gezondheidsmonitor Volwassenen en Ouderen van de GGD'en, CBS en RIVM: een vragenlijst onder een steekproef van inwoners van 18 jaar en ouder, gewogen naar de bevolking.",
+     "peildatum": "2024",
+     "bron": "rivm_ggd_2024",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een steekproef: bij een kleine gemeente is het 95%-interval breed. Een verschil met de regio dat binnen dat interval valt, is geen aantoonbaar verschil."
+    }
+   },
+   "moeite_rondkomen": {
+    "label": "Moeite met rondkomen",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel 18+ dat moeite heeft om rond te komen van het huishoudinkomen.",
+     "hoe": "Modelschatting van het RIVM per gemeente, wijk en buurt op basis van de Gezondheidsmonitor en registerkenmerken van de bewoners.",
+     "peildatum": "2012–2024",
+     "bron": "rivm_buurt",
+     "eenheid": "% van de inwoners van 18+",
+     "let_op": "Een schatting, geen meting in die buurt. Geeft voor de gemeente een iets ander getal dan de enquête zelf; vergelijk buurten onderling, niet met het kerncijfer."
+    }
+   },
+   "laag_inkomen": {
+    "label": "Huishoudens met een laag inkomen",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel particuliere huishoudens met een inkomen onder de lage-inkomensgrens.",
+     "hoe": "Geteld door het CBS uit de inkomensregistraties (86202NED).",
+     "peildatum": "2011–2024",
+     "bron": "cbs_laag_inkomen",
+     "eenheid": "% van de huishoudens",
+     "let_op": "Studentenhuishoudens en huishoudens met alleen een inkomen uit vermogen tellen niet mee."
+    }
+   },
+   "laag_inkomen_lang": {
+    "label": "Langdurig laag inkomen (4 jaar+)",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel huishoudens dat vier jaar of langer onder de lage-inkomensgrens zit.",
+     "hoe": "Geteld door het CBS (86202NED).",
+     "peildatum": "2011–2024",
+     "bron": "cbs_laag_inkomen",
+     "eenheid": "% van de huishoudens"
+    }
+   },
+   "sociaal_minimum_120": {
+    "label": "Inkomen tot 120% van het sociaal minimum",
+    "eenheid": "%",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Aandeel huishoudens met een inkomen tot 120% van het sociaal minimum, de grens die veel gemeenten voor minimaregelingen gebruiken.",
+     "hoe": "Geteld door het CBS (86202NED).",
+     "peildatum": "2011–2024",
+     "bron": "cbs_laag_inkomen",
+     "eenheid": "% van de huishoudens",
+     "let_op": "De eigen gemeentelijke grens kan anders liggen (110%, 130%)."
+    }
+   }
+  },
+  "perioden": {
+   "eenzaam": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sterk_eenzaam": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sociaal_eenzaam": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "langdurig_beperkt": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "lich_beperking": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "beperking_horen": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "beperking_zien": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "beperking_bewegen": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "regie": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sociale_steun": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "mantelzorger": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "zwaar_mantelzorger": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "vrijwilligerswerk": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "stress_geld": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "moeite_rondkomen": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "laag_inkomen": [
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    }
+   ],
+   "laag_inkomen_lang": [
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    }
+   ],
+   "sociaal_minimum_120": [
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "eenzaam@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sterk_eenzaam@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sociaal_eenzaam@trend": [
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "langdurig_beperkt@trend": [
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "regie@trend": [
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "sociale_steun@trend": [
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "mantelzorger@trend": [
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "vrijwilligerswerk@trend": [
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ]
+  }
+ },
+ "gebieden": {
+ "GM1680": {"naam":"Aa en Hunze","soort":"gemeente","provincie":"Drenthe","slug":"aa-en-hunze","reeks":{"eenzaam":{"2024JJ00":44.8},"sterk_eenzaam":{"2024JJ00":9.3},"sociaal_eenzaam":{"2024JJ00":28.5},"langdurig_beperkt":{"2024JJ00":30.9},"lich_beperking":{"2024JJ00":20.4},"beperking_horen":{"2024JJ00":6.8},"beperking_zien":{"2024JJ00":5.2},"beperking_bewegen":{"2024JJ00":13.6},"regie":{"2024JJ00":88.3},"sociale_steun":{"2024JJ00":95.9},"mantelzorger":{"2024JJ00":14.8},"zwaar_mantelzorger":{"2024JJ00":23.1},"vrijwilligerswerk":{"2024JJ00":30.9},"stress_geld":{"2024JJ00":4.3},"moeite_rondkomen":{"2012JJ00":19.9,"2016JJ00":14.8,"2020JJ00":9.3,"2022JJ00":14.6,"2024JJ00":10.1},"laag_inkomen":{"2011JJ00":4.7,"2012JJ00":5.7,"2013JJ00":7.0,"2014JJ00":5.4,"2015JJ00":5.2,"2016JJ00":5.0,"2017JJ00":5.0,"2018JJ00":5.4,"2019JJ00":5.0,"2020JJ00":4.7,"2021JJ00":3.9,"2022JJ00":3.1,"2023JJ00":2.9,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.4,"2015JJ00":1.6,"2016JJ00":1.5,"2017JJ00":1.5,"2018JJ00":1.7,"2019JJ00":1.9,"2020JJ00":1.8,"2021JJ00":1.7,"2022JJ00":1.1,"2023JJ00":0.6,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":11.9,"2012JJ00":12.4,"2013JJ00":12.7,"2014JJ00":10.6,"2015JJ00":10.2,"2016JJ00":10.1,"2017JJ00":10.0,"2018JJ00":9.8,"2019JJ00":9.5,"2020JJ00":9.6,"2021JJ00":9.1,"2022JJ00":8.9,"2023JJ00":8.9,"2024JJ00":8.6}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[40.6,49.1]},"sterk_eenzaam":{"2024JJ00":[6.9,11.8]},"sociaal_eenzaam":{"2024JJ00":[24.8,32.3]},"langdurig_beperkt":{"2024JJ00":[27.2,34.6]},"lich_beperking":{"2024JJ00":[16.1,24.6]},"beperking_horen":{"2024JJ00":[4.1,9.5]},"beperking_zien":{"2024JJ00":[2.8,7.6]},"beperking_bewegen":{"2024JJ00":[9.9,17.3]},"regie":{"2024JJ00":[85.5,91.1]},"sociale_steun":{"2024JJ00":[94.3,97.5]},"mantelzorger":{"2024JJ00":[12.0,17.6]},"zwaar_mantelzorger":{"2024JJ00":[14.9,31.3]},"vrijwilligerswerk":{"2024JJ00":[27.1,34.8]},"stress_geld":{"2024JJ00":[2.2,6.4]}},"trend":{"eenzaam":{"2012JJ00":33.5,"2016JJ00":39.4,"2020JJ00":42.5,"2022JJ00":43.6,"2024JJ00":43.2},"sterk_eenzaam":{"2012JJ00":5.9,"2016JJ00":6.8,"2020JJ00":8.0,"2022JJ00":10.3,"2024JJ00":10.7},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":41.3,"2020JJ00":27.7,"2022JJ00":30.7,"2024JJ00":30.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.7,"2022JJ00":31.2,"2024JJ00":32.0},"regie":{"2012JJ00":null,"2016JJ00":91.6,"2020JJ00":92.3,"2022JJ00":null,"2024JJ00":89.0},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":94.8},"mantelzorger":{"2012JJ00":14.5,"2016JJ00":16.3,"2020JJ00":15.0,"2022JJ00":14.8,"2024JJ00":15.4},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":34.0,"2020JJ00":30.6,"2022JJ00":29.1,"2024JJ00":30.1}}},
+ "GM0106": {"naam":"Assen","soort":"gemeente","provincie":"Drenthe","slug":"assen","reeks":{"eenzaam":{"2024JJ00":46.7},"sterk_eenzaam":{"2024JJ00":12.6},"sociaal_eenzaam":{"2024JJ00":31.2},"langdurig_beperkt":{"2024JJ00":35.9},"lich_beperking":{"2024JJ00":21.1},"beperking_horen":{"2024JJ00":7.1},"beperking_zien":{"2024JJ00":5.5},"beperking_bewegen":{"2024JJ00":12.4},"regie":{"2024JJ00":89.0},"sociale_steun":{"2024JJ00":94.9},"mantelzorger":{"2024JJ00":15.2},"zwaar_mantelzorger":{"2024JJ00":19.1},"vrijwilligerswerk":{"2024JJ00":25.9},"stress_geld":{"2024JJ00":7.3},"moeite_rondkomen":{"2012JJ00":24.4,"2016JJ00":18.7,"2020JJ00":13.0,"2022JJ00":18.9,"2024JJ00":14.4},"laag_inkomen":{"2011JJ00":7.3,"2012JJ00":8.8,"2013JJ00":9.8,"2014JJ00":9.4,"2015JJ00":9.2,"2016JJ00":8.7,"2017JJ00":9.0,"2018JJ00":8.7,"2019JJ00":8.2,"2020JJ00":7.1,"2021JJ00":6.6,"2022JJ00":4.2,"2023JJ00":3.2,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":3.3,"2015JJ00":3.7,"2016JJ00":3.8,"2017JJ00":3.8,"2018JJ00":4.0,"2019JJ00":4.0,"2020JJ00":3.6,"2021JJ00":3.3,"2022JJ00":1.9,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.6,"2012JJ00":14.3,"2013JJ00":14.7,"2014JJ00":14.9,"2015JJ00":14.7,"2016JJ00":14.5,"2017JJ00":14.7,"2018JJ00":14.1,"2019JJ00":13.7,"2020JJ00":13.3,"2021JJ00":12.7,"2022JJ00":12.6,"2023JJ00":12.6,"2024JJ00":12.3}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[41.8,51.6]},"sterk_eenzaam":{"2024JJ00":[9.1,16.0]},"sociaal_eenzaam":{"2024JJ00":[26.6,35.8]},"langdurig_beperkt":{"2024JJ00":[31.3,40.5]},"lich_beperking":{"2024JJ00":[16.4,25.8]},"beperking_horen":{"2024JJ00":[4.1,10.2]},"beperking_zien":{"2024JJ00":[2.9,8.1]},"beperking_bewegen":{"2024JJ00":[8.6,16.2]},"regie":{"2024JJ00":[85.7,92.3]},"sociale_steun":{"2024JJ00":[92.7,97.0]},"mantelzorger":{"2024JJ00":[12.1,18.3]},"zwaar_mantelzorger":{"2024JJ00":[11.0,27.3]},"vrijwilligerswerk":{"2024JJ00":[21.7,30.0]},"stress_geld":{"2024JJ00":[4.3,10.3]}},"trend":{"eenzaam":{"2012JJ00":38.2,"2016JJ00":43.7,"2020JJ00":46.7,"2022JJ00":48.4,"2024JJ00":48.2},"sterk_eenzaam":{"2012JJ00":8.6,"2016JJ00":9.6,"2020JJ00":10.4,"2022JJ00":13.5,"2024JJ00":14.1},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":44.1,"2020JJ00":29.8,"2022JJ00":34.2,"2024JJ00":33.8},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.2,"2022JJ00":32.2,"2024JJ00":33.4},"regie":{"2012JJ00":null,"2016JJ00":90.1,"2020JJ00":90.9,"2022JJ00":null,"2024JJ00":87.4},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":93.0},"mantelzorger":{"2012JJ00":12.6,"2016JJ00":14.3,"2020JJ00":13.7,"2022JJ00":14.2,"2024JJ00":14.5},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":27.8,"2020JJ00":23.3,"2022JJ00":22.5,"2024JJ00":23.5}}},
+ "GM1681": {"naam":"Borger-Odoorn","soort":"gemeente","provincie":"Drenthe","slug":"borger-odoorn","reeks":{"eenzaam":{"2024JJ00":47.6},"sterk_eenzaam":{"2024JJ00":13.7},"sociaal_eenzaam":{"2024JJ00":33.8},"langdurig_beperkt":{"2024JJ00":33.0},"lich_beperking":{"2024JJ00":18.0},"beperking_horen":{"2024JJ00":4.3},"beperking_zien":{"2024JJ00":4.1},"beperking_bewegen":{"2024JJ00":12.2},"regie":{"2024JJ00":87.0},"sociale_steun":{"2024JJ00":94.2},"mantelzorger":{"2024JJ00":13.7},"zwaar_mantelzorger":{"2024JJ00":17.5},"vrijwilligerswerk":{"2024JJ00":29.2},"stress_geld":{"2024JJ00":2.3},"moeite_rondkomen":{"2012JJ00":23.9,"2016JJ00":18.2,"2020JJ00":11.2,"2022JJ00":17.0,"2024JJ00":11.8},"laag_inkomen":{"2011JJ00":5.3,"2012JJ00":6.2,"2013JJ00":7.1,"2014JJ00":6.6,"2015JJ00":6.4,"2016JJ00":6.4,"2017JJ00":6.1,"2018JJ00":6.4,"2019JJ00":6.1,"2020JJ00":5.1,"2021JJ00":4.8,"2022JJ00":3.2,"2023JJ00":2.9,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.7,"2015JJ00":2.1,"2016JJ00":2.5,"2017JJ00":2.4,"2018JJ00":2.5,"2019JJ00":2.5,"2020JJ00":2.2,"2021JJ00":2.1,"2022JJ00":1.2,"2023JJ00":0.6,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":12.2,"2012JJ00":12.4,"2013JJ00":12.9,"2014JJ00":12.6,"2015JJ00":12.0,"2016JJ00":12.0,"2017JJ00":11.7,"2018JJ00":11.7,"2019JJ00":11.5,"2020JJ00":11.5,"2021JJ00":10.8,"2022JJ00":10.0,"2023JJ00":10.4,"2024JJ00":9.8}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[42.9,52.4]},"sterk_eenzaam":{"2024JJ00":[10.1,17.4]},"sociaal_eenzaam":{"2024JJ00":[29.2,38.4]},"langdurig_beperkt":{"2024JJ00":[28.6,37.3]},"lich_beperking":{"2024JJ00":[13.7,22.2]},"beperking_horen":{"2024JJ00":[2.0,6.6]},"beperking_zien":{"2024JJ00":[1.9,6.2]},"beperking_bewegen":{"2024JJ00":[8.6,15.9]},"regie":{"2024JJ00":[83.8,90.2]},"sociale_steun":{"2024JJ00":[91.7,96.7]},"mantelzorger":{"2024JJ00":[10.8,16.6]},"zwaar_mantelzorger":{"2024JJ00":[8.5,26.4]},"vrijwilligerswerk":{"2024JJ00":[25.0,33.5]},"stress_geld":{"2024JJ00":[0.9,3.8]}},"trend":{"eenzaam":{"2012JJ00":34.4,"2016JJ00":40.9,"2020JJ00":43.2,"2022JJ00":45.2,"2024JJ00":45.7},"sterk_eenzaam":{"2012JJ00":6.6,"2016JJ00":7.5,"2020JJ00":8.7,"2022JJ00":11.6,"2024JJ00":11.5},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":43.4,"2020JJ00":29.5,"2022JJ00":32.4,"2024JJ00":32.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.7,"2022JJ00":33.6,"2024JJ00":33.7},"regie":{"2012JJ00":null,"2016JJ00":90.0,"2020JJ00":90.9,"2022JJ00":null,"2024JJ00":87.6},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":94.1},"mantelzorger":{"2012JJ00":13.8,"2016JJ00":15.9,"2020JJ00":14.7,"2022JJ00":14.9,"2024JJ00":15.7},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":32.7,"2020JJ00":28.4,"2022JJ00":26.7,"2024JJ00":28.3}}},
+ "GM0109": {"naam":"Coevorden","soort":"gemeente","provincie":"Drenthe","slug":"coevorden","reeks":{"eenzaam":{"2024JJ00":44.8},"sterk_eenzaam":{"2024JJ00":15.5},"sociaal_eenzaam":{"2024JJ00":32.9},"langdurig_beperkt":{"2024JJ00":35.9},"lich_beperking":{"2024JJ00":22.6},"beperking_horen":{"2024JJ00":6.4},"beperking_zien":{"2024JJ00":5.5},"beperking_bewegen":{"2024JJ00":18.2},"regie":{"2024JJ00":86.4},"sociale_steun":{"2024JJ00":93.6},"mantelzorger":{"2024JJ00":14.4},"zwaar_mantelzorger":{"2024JJ00":26.0},"vrijwilligerswerk":{"2024JJ00":31.2},"stress_geld":{"2024JJ00":5.0},"moeite_rondkomen":{"2012JJ00":22.4,"2016JJ00":17.3,"2020JJ00":11.2,"2022JJ00":16.5,"2024JJ00":12.3},"laag_inkomen":{"2011JJ00":6.4,"2012JJ00":7.2,"2013JJ00":7.9,"2014JJ00":7.7,"2015JJ00":7.9,"2016JJ00":7.5,"2017JJ00":7.3,"2018JJ00":7.4,"2019JJ00":6.8,"2020JJ00":6.2,"2021JJ00":5.7,"2022JJ00":3.9,"2023JJ00":3.1,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.4,"2015JJ00":2.9,"2016JJ00":3.0,"2017JJ00":3.2,"2018JJ00":3.0,"2019JJ00":3.2,"2020JJ00":3.0,"2021JJ00":2.8,"2022JJ00":1.6,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":14.0,"2012JJ00":13.9,"2013JJ00":13.8,"2014JJ00":14.1,"2015JJ00":14.2,"2016JJ00":13.9,"2017JJ00":13.7,"2018JJ00":13.4,"2019JJ00":12.9,"2020JJ00":12.9,"2021JJ00":12.1,"2022JJ00":11.6,"2023JJ00":11.7,"2024JJ00":11.2}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[40.3,49.3]},"sterk_eenzaam":{"2024JJ00":[11.9,19.1]},"sociaal_eenzaam":{"2024JJ00":[28.5,37.4]},"langdurig_beperkt":{"2024JJ00":[31.7,40.1]},"lich_beperking":{"2024JJ00":[18.1,27.2]},"beperking_horen":{"2024JJ00":[3.7,9.2]},"beperking_zien":{"2024JJ00":[3.1,7.9]},"beperking_bewegen":{"2024JJ00":[14.0,22.5]},"regie":{"2024JJ00":[83.3,89.5]},"sociale_steun":{"2024JJ00":[91.0,96.1]},"mantelzorger":{"2024JJ00":[11.4,17.4]},"zwaar_mantelzorger":{"2024JJ00":[15.6,36.4]},"vrijwilligerswerk":{"2024JJ00":[27.2,35.3]},"stress_geld":{"2024JJ00":[2.5,7.5]}},"trend":{"eenzaam":{"2012JJ00":35.3,"2016JJ00":41.1,"2020JJ00":43.3,"2022JJ00":45.3,"2024JJ00":44.4},"sterk_eenzaam":{"2012JJ00":7.1,"2016JJ00":8.2,"2020JJ00":9.5,"2022JJ00":11.6,"2024JJ00":11.9},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":42.2,"2020JJ00":28.4,"2022JJ00":32.2,"2024JJ00":31.6},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.6,"2022JJ00":33.3,"2024JJ00":34.0},"regie":{"2012JJ00":null,"2016JJ00":89.8,"2020JJ00":90.3,"2022JJ00":null,"2024JJ00":87.4},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":93.9},"mantelzorger":{"2012JJ00":12.7,"2016JJ00":15.5,"2020JJ00":14.3,"2022JJ00":14.4,"2024JJ00":15.6},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":35.6,"2020JJ00":30.4,"2022JJ00":29.5,"2024JJ00":31.3}}},
+ "GM1690": {"naam":"De Wolden","soort":"gemeente","provincie":"Drenthe","slug":"de-wolden","reeks":{"eenzaam":{"2024JJ00":42.7},"sterk_eenzaam":{"2024JJ00":9.3},"sociaal_eenzaam":{"2024JJ00":30.6},"langdurig_beperkt":{"2024JJ00":31.3},"lich_beperking":{"2024JJ00":18.4},"beperking_horen":{"2024JJ00":6.3},"beperking_zien":{"2024JJ00":4.3},"beperking_bewegen":{"2024JJ00":13.7},"regie":{"2024JJ00":90.3},"sociale_steun":{"2024JJ00":94.0},"mantelzorger":{"2024JJ00":13.7},"zwaar_mantelzorger":{"2024JJ00":19.1},"vrijwilligerswerk":{"2024JJ00":38.1},"stress_geld":{"2024JJ00":4.8},"moeite_rondkomen":{"2012JJ00":17.6,"2016JJ00":12.2,"2020JJ00":8.6,"2022JJ00":12.9,"2024JJ00":9.2},"laag_inkomen":{"2011JJ00":3.9,"2012JJ00":4.8,"2013JJ00":5.1,"2014JJ00":5.0,"2015JJ00":5.1,"2016JJ00":4.5,"2017JJ00":4.9,"2018JJ00":4.8,"2019JJ00":4.7,"2020JJ00":4.1,"2021JJ00":3.5,"2022JJ00":2.6,"2023JJ00":2.5,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.2,"2015JJ00":1.3,"2016JJ00":1.3,"2017JJ00":1.4,"2018JJ00":1.5,"2019JJ00":1.6,"2020JJ00":1.7,"2021JJ00":1.5,"2022JJ00":1.0,"2023JJ00":0.7,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":9.7,"2012JJ00":9.8,"2013JJ00":10.0,"2014JJ00":9.7,"2015JJ00":9.6,"2016JJ00":9.4,"2017JJ00":9.5,"2018JJ00":9.5,"2019JJ00":9.3,"2020JJ00":9.2,"2021JJ00":8.5,"2022JJ00":8.1,"2023JJ00":8.1,"2024JJ00":7.8}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[38.1,47.3]},"sterk_eenzaam":{"2024JJ00":[6.4,12.2]},"sociaal_eenzaam":{"2024JJ00":[26.3,34.9]},"langdurig_beperkt":{"2024JJ00":[27.1,35.4]},"lich_beperking":{"2024JJ00":[14.0,22.7]},"beperking_horen":{"2024JJ00":[3.5,9.1]},"beperking_zien":{"2024JJ00":[2.0,6.6]},"beperking_bewegen":{"2024JJ00":[9.8,17.5]},"regie":{"2024JJ00":[87.4,93.2]},"sociale_steun":{"2024JJ00":[91.5,96.4]},"mantelzorger":{"2024JJ00":[11.0,16.5]},"zwaar_mantelzorger":{"2024JJ00":[10.9,27.3]},"vrijwilligerswerk":{"2024JJ00":[33.7,42.5]},"stress_geld":{"2024JJ00":[2.3,7.2]}},"trend":{"eenzaam":{"2012JJ00":32.3,"2016JJ00":37.4,"2020JJ00":40.5,"2022JJ00":42.2,"2024JJ00":39.8},"sterk_eenzaam":{"2012JJ00":5.4,"2016JJ00":6.2,"2020JJ00":7.8,"2022JJ00":9.3,"2024JJ00":9.4},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":39.0,"2020JJ00":25.9,"2022JJ00":29.4,"2024JJ00":27.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.1,"2022JJ00":29.5,"2024JJ00":29.3},"regie":{"2012JJ00":null,"2016JJ00":92.0,"2020JJ00":92.2,"2022JJ00":null,"2024JJ00":89.4},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":95.3},"mantelzorger":{"2012JJ00":13.4,"2016JJ00":16.0,"2020JJ00":14.9,"2022JJ00":14.9,"2024JJ00":16.2},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":39.4,"2020JJ00":34.3,"2022JJ00":34.1,"2024JJ00":36.6}}},
+ "GM0114": {"naam":"Emmen","soort":"gemeente","provincie":"Drenthe","slug":"emmen","reeks":{"eenzaam":{"2024JJ00":45.9},"sterk_eenzaam":{"2024JJ00":14.9},"sociaal_eenzaam":{"2024JJ00":34.5},"langdurig_beperkt":{"2024JJ00":37.9},"lich_beperking":{"2024JJ00":25.8},"beperking_horen":{"2024JJ00":6.1},"beperking_zien":{"2024JJ00":5.8},"beperking_bewegen":{"2024JJ00":20.3},"regie":{"2024JJ00":88.6},"sociale_steun":{"2024JJ00":92.4},"mantelzorger":{"2024JJ00":13.7},"zwaar_mantelzorger":{"2024JJ00":23.9},"vrijwilligerswerk":{"2024JJ00":19.3},"stress_geld":{"2024JJ00":6.5},"moeite_rondkomen":{"2012JJ00":26.5,"2016JJ00":20.3,"2020JJ00":12.7,"2022JJ00":20.9,"2024JJ00":15.1},"laag_inkomen":{"2011JJ00":7.2,"2012JJ00":8.4,"2013JJ00":9.5,"2014JJ00":9.2,"2015JJ00":9.1,"2016JJ00":8.7,"2017JJ00":8.8,"2018JJ00":8.8,"2019JJ00":8.3,"2020JJ00":7.5,"2021JJ00":7.0,"2022JJ00":4.4,"2023JJ00":3.1,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":3.0,"2015JJ00":3.5,"2016JJ00":3.6,"2017JJ00":3.7,"2018JJ00":3.8,"2019JJ00":3.8,"2020JJ00":3.6,"2021JJ00":3.5,"2022JJ00":2.0,"2023JJ00":1.0,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":16.0,"2012JJ00":16.2,"2013JJ00":16.5,"2014JJ00":17.0,"2015JJ00":16.6,"2016JJ00":16.7,"2017JJ00":16.7,"2018JJ00":16.3,"2019JJ00":15.8,"2020JJ00":15.8,"2021JJ00":14.8,"2022JJ00":14.3,"2023JJ00":14.1,"2024JJ00":13.7}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[41.1,50.6]},"sterk_eenzaam":{"2024JJ00":[11.2,18.5]},"sociaal_eenzaam":{"2024JJ00":[29.9,39.0]},"langdurig_beperkt":{"2024JJ00":[33.4,42.4]},"lich_beperking":{"2024JJ00":[21.1,30.5]},"beperking_horen":{"2024JJ00":[3.6,8.6]},"beperking_zien":{"2024JJ00":[3.3,8.3]},"beperking_bewegen":{"2024JJ00":[15.9,24.7]},"regie":{"2024JJ00":[85.7,91.4]},"sociale_steun":{"2024JJ00":[89.8,95.0]},"mantelzorger":{"2024JJ00":[10.7,16.7]},"zwaar_mantelzorger":{"2024JJ00":[13.8,34.0]},"vrijwilligerswerk":{"2024JJ00":[15.8,22.7]},"stress_geld":{"2024JJ00":[3.8,9.2]}},"trend":{"eenzaam":{"2012JJ00":37.1,"2016JJ00":42.8,"2020JJ00":46.3,"2022JJ00":49.3,"2024JJ00":47.9},"sterk_eenzaam":{"2012JJ00":8.2,"2016JJ00":9.4,"2020JJ00":11.1,"2022JJ00":13.3,"2024JJ00":13.6},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":43.1,"2020JJ00":31.1,"2022JJ00":34.8,"2024JJ00":34.5},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":34.1,"2022JJ00":35.8,"2024JJ00":35.6},"regie":{"2012JJ00":null,"2016JJ00":89.0,"2020JJ00":89.1,"2022JJ00":null,"2024JJ00":86.4},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":93.0},"mantelzorger":{"2012JJ00":13.1,"2016JJ00":14.7,"2020JJ00":13.8,"2022JJ00":14.5,"2024JJ00":14.5},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":28.8,"2020JJ00":26.5,"2022JJ00":23.4,"2024JJ00":23.6}}},
+ "GM0118": {"naam":"Hoogeveen","soort":"gemeente","provincie":"Drenthe","slug":"hoogeveen","reeks":{"eenzaam":{"2024JJ00":41.4},"sterk_eenzaam":{"2024JJ00":13.2},"sociaal_eenzaam":{"2024JJ00":29.4},"langdurig_beperkt":{"2024JJ00":31.2},"lich_beperking":{"2024JJ00":22.1},"beperking_horen":{"2024JJ00":6.7},"beperking_zien":{"2024JJ00":4.9},"beperking_bewegen":{"2024JJ00":16.1},"regie":{"2024JJ00":88.5},"sociale_steun":{"2024JJ00":94.5},"mantelzorger":{"2024JJ00":12.4},"zwaar_mantelzorger":{"2024JJ00":23.1},"vrijwilligerswerk":{"2024JJ00":28.8},"stress_geld":{"2024JJ00":6.4},"moeite_rondkomen":{"2012JJ00":24.3,"2016JJ00":18.1,"2020JJ00":12.2,"2022JJ00":18.6,"2024JJ00":13.9},"laag_inkomen":{"2011JJ00":6.0,"2012JJ00":7.2,"2013JJ00":8.0,"2014JJ00":7.8,"2015JJ00":7.5,"2016JJ00":7.1,"2017JJ00":7.3,"2018JJ00":7.3,"2019JJ00":6.9,"2020JJ00":6.0,"2021JJ00":5.7,"2022JJ00":3.6,"2023JJ00":2.8,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.3,"2015JJ00":2.7,"2016JJ00":2.9,"2017JJ00":3.0,"2018JJ00":3.0,"2019JJ00":3.1,"2020JJ00":2.8,"2021JJ00":2.8,"2022JJ00":1.6,"2023JJ00":0.6,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.5,"2012JJ00":13.8,"2013JJ00":14.1,"2014JJ00":14.3,"2015JJ00":14.1,"2016JJ00":13.9,"2017JJ00":13.9,"2018JJ00":13.7,"2019JJ00":13.4,"2020JJ00":13.2,"2021JJ00":12.5,"2022JJ00":12.2,"2023JJ00":12.3,"2024JJ00":11.8}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[36.9,46.0]},"sterk_eenzaam":{"2024JJ00":[9.8,16.5]},"sociaal_eenzaam":{"2024JJ00":[25.2,33.6]},"langdurig_beperkt":{"2024JJ00":[27.2,35.3]},"lich_beperking":{"2024JJ00":[17.5,26.7]},"beperking_horen":{"2024JJ00":[4.0,9.4]},"beperking_zien":{"2024JJ00":[2.5,7.3]},"beperking_bewegen":{"2024JJ00":[11.9,20.2]},"regie":{"2024JJ00":[85.6,91.4]},"sociale_steun":{"2024JJ00":[92.2,96.8]},"mantelzorger":{"2024JJ00":[9.7,15.0]},"zwaar_mantelzorger":{"2024JJ00":[13.3,32.9]},"vrijwilligerswerk":{"2024JJ00":[24.9,32.7]},"stress_geld":{"2024JJ00":[3.7,9.1]}},"trend":{"eenzaam":{"2012JJ00":37.0,"2016JJ00":42.3,"2020JJ00":44.7,"2022JJ00":47.6,"2024JJ00":46.2},"sterk_eenzaam":{"2012JJ00":7.7,"2016JJ00":8.7,"2020JJ00":10.5,"2022JJ00":12.6,"2024JJ00":13.3},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":42.5,"2020JJ00":28.9,"2022JJ00":33.4,"2024JJ00":32.8},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":32.1,"2022JJ00":33.0,"2024JJ00":32.8},"regie":{"2012JJ00":null,"2016JJ00":89.6,"2020JJ00":90.2,"2022JJ00":null,"2024JJ00":87.0},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":93.2},"mantelzorger":{"2012JJ00":12.7,"2016JJ00":14.3,"2020JJ00":13.1,"2022JJ00":13.9,"2024JJ00":14.5},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":33.0,"2020JJ00":28.6,"2022JJ00":27.2,"2024JJ00":28.1}}},
+ "GM0119": {"naam":"Meppel","soort":"gemeente","provincie":"Drenthe","slug":"meppel","reeks":{"eenzaam":{"2024JJ00":45.4},"sterk_eenzaam":{"2024JJ00":14.4},"sociaal_eenzaam":{"2024JJ00":31.7},"langdurig_beperkt":{"2024JJ00":34.0},"lich_beperking":{"2024JJ00":24.0},"beperking_horen":{"2024JJ00":9.4},"beperking_zien":{"2024JJ00":3.7},"beperking_bewegen":{"2024JJ00":17.1},"regie":{"2024JJ00":89.9},"sociale_steun":{"2024JJ00":91.4},"mantelzorger":{"2024JJ00":12.3},"zwaar_mantelzorger":{"2024JJ00":19.1},"vrijwilligerswerk":{"2024JJ00":29.9},"stress_geld":{"2024JJ00":4.5},"moeite_rondkomen":{"2012JJ00":23.1,"2016JJ00":17.3,"2020JJ00":12.5,"2022JJ00":17.8,"2024JJ00":13.2},"laag_inkomen":{"2011JJ00":6.0,"2012JJ00":7.0,"2013JJ00":8.1,"2014JJ00":7.7,"2015JJ00":7.5,"2016JJ00":6.6,"2017JJ00":7.0,"2018JJ00":7.3,"2019JJ00":6.5,"2020JJ00":5.8,"2021JJ00":5.4,"2022JJ00":3.3,"2023JJ00":2.8,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.4,"2015JJ00":2.8,"2016JJ00":3.0,"2017JJ00":2.8,"2018JJ00":3.0,"2019JJ00":3.0,"2020JJ00":2.9,"2021JJ00":2.7,"2022JJ00":1.5,"2023JJ00":0.7,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.1,"2012JJ00":13.0,"2013JJ00":13.9,"2014JJ00":13.6,"2015JJ00":13.2,"2016JJ00":12.9,"2017JJ00":13.1,"2018JJ00":12.8,"2019JJ00":12.1,"2020JJ00":12.1,"2021JJ00":11.4,"2022JJ00":10.8,"2023JJ00":11.2,"2024JJ00":11.1}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[40.1,50.6]},"sterk_eenzaam":{"2024JJ00":[10.6,18.3]},"sociaal_eenzaam":{"2024JJ00":[26.8,36.7]},"langdurig_beperkt":{"2024JJ00":[29.2,38.8]},"lich_beperking":{"2024JJ00":[19.3,28.7]},"beperking_horen":{"2024JJ00":[6.2,12.7]},"beperking_zien":{"2024JJ00":[1.6,5.8]},"beperking_bewegen":{"2024JJ00":[12.9,21.4]},"regie":{"2024JJ00":[86.8,93.0]},"sociale_steun":{"2024JJ00":[88.3,94.6]},"mantelzorger":{"2024JJ00":[9.4,15.2]},"zwaar_mantelzorger":{"2024JJ00":[8.3,29.8]},"vrijwilligerswerk":{"2024JJ00":[25.1,34.7]},"stress_geld":{"2024JJ00":[2.0,7.0]}},"trend":{"eenzaam":{"2012JJ00":36.2,"2016JJ00":41.8,"2020JJ00":45.8,"2022JJ00":47.1,"2024JJ00":45.6},"sterk_eenzaam":{"2012JJ00":7.7,"2016JJ00":8.7,"2020JJ00":10.3,"2022JJ00":12.6,"2024JJ00":13.2},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":41.9,"2020JJ00":28.7,"2022JJ00":32.7,"2024JJ00":31.9},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.1,"2022JJ00":31.2,"2024JJ00":31.0},"regie":{"2012JJ00":null,"2016JJ00":90.3,"2020JJ00":91.1,"2022JJ00":null,"2024JJ00":87.9},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":93.5},"mantelzorger":{"2012JJ00":11.9,"2016JJ00":14.5,"2020JJ00":14.2,"2022JJ00":13.8,"2024JJ00":14.6},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":32.1,"2020JJ00":27.3,"2022JJ00":26.9,"2024JJ00":26.6}}},
+ "GM1731": {"naam":"Midden-Drenthe","soort":"gemeente","provincie":"Drenthe","slug":"midden-drenthe","reeks":{"eenzaam":{"2024JJ00":42.3},"sterk_eenzaam":{"2024JJ00":10.8},"sociaal_eenzaam":{"2024JJ00":28.9},"langdurig_beperkt":{"2024JJ00":32.0},"lich_beperking":{"2024JJ00":21.9},"beperking_horen":{"2024JJ00":8.3},"beperking_zien":{"2024JJ00":6.8},"beperking_bewegen":{"2024JJ00":13.0},"regie":{"2024JJ00":91.9},"sociale_steun":{"2024JJ00":96.2},"mantelzorger":{"2024JJ00":15.5},"zwaar_mantelzorger":{"2024JJ00":19.9},"vrijwilligerswerk":{"2024JJ00":32.8},"stress_geld":{"2024JJ00":2.5},"moeite_rondkomen":{"2012JJ00":20.4,"2016JJ00":15.3,"2020JJ00":9.9,"2022JJ00":15.9,"2024JJ00":11.5},"laag_inkomen":{"2011JJ00":4.8,"2012JJ00":5.4,"2013JJ00":5.9,"2014JJ00":6.0,"2015JJ00":5.7,"2016JJ00":5.6,"2017JJ00":5.6,"2018JJ00":5.6,"2019JJ00":5.3,"2020JJ00":4.7,"2021JJ00":4.2,"2022JJ00":2.7,"2023JJ00":2.4,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.6,"2015JJ00":1.8,"2016JJ00":1.9,"2017JJ00":2.0,"2018JJ00":2.0,"2019JJ00":2.0,"2020JJ00":1.9,"2021JJ00":1.8,"2022JJ00":1.0,"2023JJ00":0.5,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":10.9,"2012JJ00":10.8,"2013JJ00":10.7,"2014JJ00":10.9,"2015JJ00":10.8,"2016JJ00":10.9,"2017JJ00":10.5,"2018JJ00":10.3,"2019JJ00":9.8,"2020JJ00":9.8,"2021JJ00":9.1,"2022JJ00":8.6,"2023JJ00":8.8,"2024JJ00":8.2}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[37.7,46.9]},"sterk_eenzaam":{"2024JJ00":[7.6,14.0]},"sociaal_eenzaam":{"2024JJ00":[24.6,33.1]},"langdurig_beperkt":{"2024JJ00":[27.9,36.0]},"lich_beperking":{"2024JJ00":[17.3,26.5]},"beperking_horen":{"2024JJ00":[5.3,11.4]},"beperking_zien":{"2024JJ00":[4.0,9.7]},"beperking_bewegen":{"2024JJ00":[9.1,16.8]},"regie":{"2024JJ00":[89.2,94.5]},"sociale_steun":{"2024JJ00":[94.4,98.0]},"mantelzorger":{"2024JJ00":[12.5,18.6]},"zwaar_mantelzorger":{"2024JJ00":[12.3,27.6]},"vrijwilligerswerk":{"2024JJ00":[28.5,37.0]},"stress_geld":{"2024JJ00":[0.8,4.2]}},"trend":{"eenzaam":{"2012JJ00":33.8,"2016JJ00":39.2,"2020JJ00":41.0,"2022JJ00":43.7,"2024JJ00":42.1},"sterk_eenzaam":{"2012JJ00":6.1,"2016JJ00":7.4,"2020JJ00":8.3,"2022JJ00":10.5,"2024JJ00":10.8},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":40.8,"2020JJ00":26.5,"2022JJ00":31.0,"2024JJ00":29.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":30.6,"2022JJ00":31.2,"2024JJ00":31.3},"regie":{"2012JJ00":null,"2016JJ00":91.2,"2020JJ00":92.0,"2022JJ00":null,"2024JJ00":88.9},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":94.7},"mantelzorger":{"2012JJ00":14.0,"2016JJ00":15.2,"2020JJ00":14.5,"2022JJ00":14.3,"2024JJ00":15.6},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":36.6,"2020JJ00":30.7,"2022JJ00":30.9,"2024JJ00":32.0}}},
+ "GM1699": {"naam":"Noordenveld","soort":"gemeente","provincie":"Drenthe","slug":"noordenveld","reeks":{"eenzaam":{"2024JJ00":45.2},"sterk_eenzaam":{"2024JJ00":13.8},"sociaal_eenzaam":{"2024JJ00":34.4},"langdurig_beperkt":{"2024JJ00":30.9},"lich_beperking":{"2024JJ00":25.2},"beperking_horen":{"2024JJ00":9.0},"beperking_zien":{"2024JJ00":7.2},"beperking_bewegen":{"2024JJ00":15.6},"regie":{"2024JJ00":89.6},"sociale_steun":{"2024JJ00":92.7},"mantelzorger":{"2024JJ00":16.0},"zwaar_mantelzorger":{"2024JJ00":19.4},"vrijwilligerswerk":{"2024JJ00":31.8},"stress_geld":{"2024JJ00":4.0},"moeite_rondkomen":{"2012JJ00":19.7,"2016JJ00":14.2,"2020JJ00":9.4,"2022JJ00":14.0,"2024JJ00":11.2},"laag_inkomen":{"2011JJ00":4.6,"2012JJ00":5.6,"2013JJ00":6.5,"2014JJ00":6.0,"2015JJ00":5.9,"2016JJ00":5.5,"2017JJ00":5.9,"2018JJ00":5.6,"2019JJ00":5.3,"2020JJ00":4.8,"2021JJ00":4.2,"2022JJ00":2.8,"2023JJ00":2.7,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.8,"2015JJ00":2.1,"2016JJ00":2.3,"2017JJ00":2.2,"2018JJ00":2.2,"2019JJ00":2.3,"2020JJ00":2.1,"2021JJ00":2.0,"2022JJ00":1.3,"2023JJ00":0.7,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":10.7,"2012JJ00":11.2,"2013JJ00":11.5,"2014JJ00":11.3,"2015JJ00":11.3,"2016JJ00":11.1,"2017JJ00":11.3,"2018JJ00":10.7,"2019JJ00":10.3,"2020JJ00":10.3,"2021JJ00":9.7,"2022JJ00":9.2,"2023JJ00":9.5,"2024JJ00":9.3}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[41.2,49.2]},"sterk_eenzaam":{"2024JJ00":[10.7,16.8]},"sociaal_eenzaam":{"2024JJ00":[30.5,38.4]},"langdurig_beperkt":{"2024JJ00":[27.5,34.4]},"lich_beperking":{"2024JJ00":[20.8,29.7]},"beperking_horen":{"2024JJ00":[6.1,12.0]},"beperking_zien":{"2024JJ00":[4.5,9.9]},"beperking_bewegen":{"2024JJ00":[11.9,19.4]},"regie":{"2024JJ00":[87.1,92.1]},"sociale_steun":{"2024JJ00":[90.5,95.0]},"mantelzorger":{"2024JJ00":[13.2,18.8]},"zwaar_mantelzorger":{"2024JJ00":[12.3,26.6]},"vrijwilligerswerk":{"2024JJ00":[28.1,35.6]},"stress_geld":{"2024JJ00":[2.2,5.8]}},"trend":{"eenzaam":{"2012JJ00":34.2,"2016JJ00":40.1,"2020JJ00":43.2,"2022JJ00":44.2,"2024JJ00":43.7},"sterk_eenzaam":{"2012JJ00":6.2,"2016JJ00":7.1,"2020JJ00":8.5,"2022JJ00":10.5,"2024JJ00":10.6},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":41.6,"2020JJ00":27.2,"2022JJ00":31.4,"2024JJ00":30.5},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.1,"2022JJ00":31.0,"2024JJ00":32.4},"regie":{"2012JJ00":null,"2016JJ00":91.4,"2020JJ00":91.6,"2022JJ00":null,"2024JJ00":88.7},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":94.5},"mantelzorger":{"2012JJ00":14.8,"2016JJ00":15.7,"2020JJ00":13.9,"2022JJ00":14.9,"2024JJ00":15.7},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":33.8,"2020JJ00":29.8,"2022JJ00":29.2,"2024JJ00":29.8}}},
+ "GM1730": {"naam":"Tynaarlo","soort":"gemeente","provincie":"Drenthe","slug":"tynaarlo","reeks":{"eenzaam":{"2024JJ00":40.1},"sterk_eenzaam":{"2024JJ00":8.7},"sociaal_eenzaam":{"2024JJ00":25.8},"langdurig_beperkt":{"2024JJ00":29.2},"lich_beperking":{"2024JJ00":20.2},"beperking_horen":{"2024JJ00":5.7},"beperking_zien":{"2024JJ00":5.7},"beperking_bewegen":{"2024JJ00":16.1},"regie":{"2024JJ00":91.2},"sociale_steun":{"2024JJ00":94.8},"mantelzorger":{"2024JJ00":18.0},"zwaar_mantelzorger":{"2024JJ00":31.7},"vrijwilligerswerk":{"2024JJ00":29.0},"stress_geld":{"2024JJ00":4.4},"moeite_rondkomen":{"2012JJ00":17.4,"2016JJ00":12.8,"2020JJ00":8.4,"2022JJ00":11.9,"2024JJ00":9.3},"laag_inkomen":{"2011JJ00":4.1,"2012JJ00":5.0,"2013JJ00":5.3,"2014JJ00":4.7,"2015JJ00":4.8,"2016JJ00":4.7,"2017JJ00":4.9,"2018JJ00":4.7,"2019JJ00":4.8,"2020JJ00":4.3,"2021JJ00":3.6,"2022JJ00":2.8,"2023JJ00":2.7,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.3,"2015JJ00":1.4,"2016JJ00":1.4,"2017JJ00":1.5,"2018JJ00":1.6,"2019JJ00":1.8,"2020JJ00":1.7,"2021JJ00":1.5,"2022JJ00":1.0,"2023JJ00":0.6,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":9.5,"2012JJ00":9.7,"2013JJ00":9.8,"2014JJ00":8.5,"2015JJ00":8.6,"2016JJ00":8.7,"2017JJ00":9.2,"2018JJ00":8.6,"2019JJ00":8.4,"2020JJ00":8.4,"2021JJ00":7.8,"2022JJ00":7.6,"2023JJ00":8.0,"2024JJ00":7.5}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[36.3,44.0]},"sterk_eenzaam":{"2024JJ00":[6.5,11.0]},"sociaal_eenzaam":{"2024JJ00":[22.6,29.1]},"langdurig_beperkt":{"2024JJ00":[25.9,32.5]},"lich_beperking":{"2024JJ00":[16.2,24.1]},"beperking_horen":{"2024JJ00":[3.5,8.0]},"beperking_zien":{"2024JJ00":[3.3,8.0]},"beperking_bewegen":{"2024JJ00":[12.3,19.8]},"regie":{"2024JJ00":[89.1,93.3]},"sociale_steun":{"2024JJ00":[93.0,96.6]},"mantelzorger":{"2024JJ00":[15.1,20.9]},"zwaar_mantelzorger":{"2024JJ00":[23.2,40.2]},"vrijwilligerswerk":{"2024JJ00":[25.5,32.5]},"stress_geld":{"2024JJ00":[2.4,6.4]}},"trend":{"eenzaam":{"2012JJ00":32.9,"2016JJ00":38.6,"2020JJ00":41.9,"2022JJ00":42.3,"2024JJ00":41.6},"sterk_eenzaam":{"2012JJ00":5.8,"2016JJ00":6.7,"2020JJ00":7.8,"2022JJ00":9.7,"2024JJ00":10.1},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":40.3,"2020JJ00":26.8,"2022JJ00":29.9,"2024JJ00":29.3},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.2,"2022JJ00":29.2,"2024JJ00":30.3},"regie":{"2012JJ00":null,"2016JJ00":92.1,"2020JJ00":92.7,"2022JJ00":null,"2024JJ00":89.8},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":95.1},"mantelzorger":{"2012JJ00":14.5,"2016JJ00":15.9,"2020JJ00":14.3,"2022JJ00":14.6,"2024JJ00":15.6},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":34.4,"2020JJ00":30.3,"2022JJ00":28.7,"2024JJ00":30.2}}},
+ "GM1701": {"naam":"Westerveld","soort":"gemeente","provincie":"Drenthe","slug":"westerveld","reeks":{"eenzaam":{"2024JJ00":47.5},"sterk_eenzaam":{"2024JJ00":12.9},"sociaal_eenzaam":{"2024JJ00":35.5},"langdurig_beperkt":{"2024JJ00":32.2},"lich_beperking":{"2024JJ00":20.1},"beperking_horen":{"2024JJ00":5.6},"beperking_zien":{"2024JJ00":3.2},"beperking_bewegen":{"2024JJ00":13.8},"regie":{"2024JJ00":88.2},"sociale_steun":{"2024JJ00":93.3},"mantelzorger":{"2024JJ00":16.9},"zwaar_mantelzorger":{"2024JJ00":32.7},"vrijwilligerswerk":{"2024JJ00":34.1},"stress_geld":{"2024JJ00":4.0},"moeite_rondkomen":{"2012JJ00":18.8,"2016JJ00":13.8,"2020JJ00":9.3,"2022JJ00":14.6,"2024JJ00":10.2},"laag_inkomen":{"2011JJ00":4.9,"2012JJ00":5.7,"2013JJ00":6.4,"2014JJ00":6.1,"2015JJ00":6.0,"2016JJ00":5.2,"2017JJ00":5.3,"2018JJ00":5.1,"2019JJ00":4.9,"2020JJ00":4.6,"2021JJ00":4.1,"2022JJ00":3.3,"2023JJ00":2.8,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":1.6,"2015JJ00":1.8,"2016JJ00":1.9,"2017JJ00":1.9,"2018JJ00":1.9,"2019JJ00":1.8,"2020JJ00":1.7,"2021JJ00":1.7,"2022JJ00":1.2,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":10.9,"2012JJ00":11.0,"2013JJ00":11.3,"2014JJ00":11.0,"2015JJ00":11.1,"2016JJ00":10.4,"2017JJ00":10.2,"2018JJ00":9.8,"2019JJ00":9.4,"2020JJ00":9.6,"2021JJ00":8.8,"2022JJ00":8.7,"2023JJ00":8.8,"2024JJ00":8.6}},"ggdregio":"GG0706","interval":{"eenzaam":{"2024JJ00":[43.0,52.0]},"sterk_eenzaam":{"2024JJ00":[9.7,16.0]},"sociaal_eenzaam":{"2024JJ00":[31.1,39.8]},"langdurig_beperkt":{"2024JJ00":[28.2,36.1]},"lich_beperking":{"2024JJ00":[15.6,24.6]},"beperking_horen":{"2024JJ00":[3.1,8.2]},"beperking_zien":{"2024JJ00":[1.2,5.2]},"beperking_bewegen":{"2024JJ00":[9.9,17.8]},"regie":{"2024JJ00":[85.3,91.0]},"sociale_steun":{"2024JJ00":[90.9,95.7]},"mantelzorger":{"2024JJ00":[13.8,20.1]},"zwaar_mantelzorger":{"2024JJ00":[23.3,42.1]},"vrijwilligerswerk":{"2024JJ00":[29.9,38.4]},"stress_geld":{"2024JJ00":[2.0,6.1]}},"trend":{"eenzaam":{"2012JJ00":33.6,"2016JJ00":38.7,"2020JJ00":41.3,"2022JJ00":43.2,"2024JJ00":41.9},"sterk_eenzaam":{"2012JJ00":6.0,"2016JJ00":6.7,"2020JJ00":7.6,"2022JJ00":9.8,"2024JJ00":9.8},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":40.2,"2020JJ00":27.0,"2022JJ00":30.9,"2024JJ00":29.7},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":31.2,"2022JJ00":31.7,"2024JJ00":31.5},"regie":{"2012JJ00":null,"2016JJ00":91.3,"2020JJ00":92.1,"2022JJ00":null,"2024JJ00":88.8},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":95.1},"mantelzorger":{"2012JJ00":13.7,"2016JJ00":16.2,"2020JJ00":15.0,"2022JJ00":15.1,"2024JJ00":16.1},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":39.0,"2020JJ00":33.3,"2022JJ00":33.0,"2024JJ00":34.7}}},
+ "GG0706": {"naam":"GGD Drenthe","soort":"ggd","reeks":{"eenzaam":{"2024JJ00":44.7},"sterk_eenzaam":{"2024JJ00":12.9},"sociaal_eenzaam":{"2024JJ00":31.7},"langdurig_beperkt":{"2024JJ00":33.9},"lich_beperking":{"2024JJ00":22.4},"beperking_horen":{"2024JJ00":6.8},"beperking_zien":{"2024JJ00":5.4},"beperking_bewegen":{"2024JJ00":15.9},"regie":{"2024JJ00":89.0},"sociale_steun":{"2024JJ00":93.8},"mantelzorger":{"2024JJ00":14.5},"zwaar_mantelzorger":{"2024JJ00":22.9},"vrijwilligerswerk":{"2024JJ00":27.9},"stress_geld":{"2024JJ00":5.3}},"interval":{"eenzaam":{"2024JJ00":[43.1,46.2]},"sterk_eenzaam":{"2024JJ00":[11.8,14.1]},"sociaal_eenzaam":{"2024JJ00":[30.2,33.2]},"langdurig_beperkt":{"2024JJ00":[32.4,35.3]},"lich_beperking":{"2024JJ00":[20.9,23.9]},"beperking_horen":{"2024JJ00":[5.9,7.7]},"beperking_zien":{"2024JJ00":[4.5,6.2]},"beperking_bewegen":{"2024JJ00":[14.6,17.3]},"regie":{"2024JJ00":[88.0,90.0]},"sociale_steun":{"2024JJ00":[93.0,94.6]},"mantelzorger":{"2024JJ00":[13.5,15.4]},"zwaar_mantelzorger":{"2024JJ00":[19.8,25.9]},"vrijwilligerswerk":{"2024JJ00":[26.6,29.2]},"stress_geld":{"2024JJ00":[4.4,6.1]}}},
+ "NL01": {"naam":"Nederland","soort":"land","reeks":{"eenzaam":{"2024JJ00":46.2},"sterk_eenzaam":{"2024JJ00":13.2},"sociaal_eenzaam":{"2024JJ00":32.2},"langdurig_beperkt":{"2024JJ00":29.6},"lich_beperking":{"2024JJ00":22.8},"beperking_horen":{"2024JJ00":6.5},"beperking_zien":{"2024JJ00":6.4},"beperking_bewegen":{"2024JJ00":16.6},"regie":{"2024JJ00":88.3},"sociale_steun":{"2024JJ00":93.3},"mantelzorger":{"2024JJ00":13.8},"zwaar_mantelzorger":{"2024JJ00":22.3},"vrijwilligerswerk":{"2024JJ00":26.1},"stress_geld":{"2024JJ00":6.7},"moeite_rondkomen":{"2012JJ00":24.0,"2016JJ00":19.2,"2020JJ00":14.1,"2022JJ00":20.6,"2024JJ00":15.3},"laag_inkomen":{"2011JJ00":6.9,"2012JJ00":8.0,"2013JJ00":8.9,"2014JJ00":8.5,"2015JJ00":8.2,"2016JJ00":7.9,"2017JJ00":7.9,"2018JJ00":7.9,"2019JJ00":7.5,"2020JJ00":6.8,"2021JJ00":6.3,"2022JJ00":4.2,"2023JJ00":3.6,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.7,"2015JJ00":3.1,"2016JJ00":3.2,"2017JJ00":3.3,"2018JJ00":3.3,"2019JJ00":3.4,"2020JJ00":3.1,"2021JJ00":3.0,"2022JJ00":1.7,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.6,"2012JJ00":13.9,"2013JJ00":14.3,"2014JJ00":14.3,"2015JJ00":14.1,"2016JJ00":14.0,"2017JJ00":13.8,"2018JJ00":13.4,"2019JJ00":13.0,"2020JJ00":13.0,"2021JJ00":12.4,"2022JJ00":12.0,"2023JJ00":12.1,"2024JJ00":11.8}},"interval":{"eenzaam":{"2024JJ00":[46.0,46.4]},"sterk_eenzaam":{"2024JJ00":[13.0,13.3]},"sociaal_eenzaam":{"2024JJ00":[31.9,32.4]},"langdurig_beperkt":{"2024JJ00":[29.4,29.8]},"lich_beperking":{"2024JJ00":[22.6,23.0]},"beperking_horen":{"2024JJ00":[6.4,6.7]},"beperking_zien":{"2024JJ00":[6.3,6.6]},"beperking_bewegen":{"2024JJ00":[16.4,16.8]},"regie":{"2024JJ00":[88.2,88.5]},"sociale_steun":{"2024JJ00":[93.2,93.4]},"mantelzorger":{"2024JJ00":[13.6,13.9]},"zwaar_mantelzorger":{"2024JJ00":[21.9,22.8]},"vrijwilligerswerk":{"2024JJ00":[25.9,26.3]},"stress_geld":{"2024JJ00":[6.6,6.9]}},"trend":{"eenzaam":{"2012JJ00":39.4,"2016JJ00":43.3,"2020JJ00":47.0,"2022JJ00":49.1,"2024JJ00":47.2},"sterk_eenzaam":{"2012JJ00":8.5,"2016JJ00":10.0,"2020JJ00":11.2,"2022JJ00":14.4,"2024JJ00":13.6},"sociaal_eenzaam":{"2012JJ00":null,"2016JJ00":43.5,"2020JJ00":30.0,"2022JJ00":35.2,"2024JJ00":33.0},"langdurig_beperkt":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":29.0,"2022JJ00":31.0,"2024JJ00":30.5},"regie":{"2012JJ00":null,"2016JJ00":89.8,"2020JJ00":90.1,"2022JJ00":null,"2024JJ00":87.6},"sociale_steun":{"2012JJ00":null,"2016JJ00":null,"2020JJ00":null,"2022JJ00":null,"2024JJ00":92.9},"mantelzorger":{"2012JJ00":12.0,"2016JJ00":14.1,"2020JJ00":13.5,"2022JJ00":13.5,"2024JJ00":13.7},"vrijwilligerswerk":{"2012JJ00":null,"2016JJ00":28.6,"2020JJ00":24.5,"2022JJ00":23.8,"2024JJ00":24.7}}},
+ "PV20": {"naam":"Provincie Groningen","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":8.4,"2012JJ00":9.8,"2013JJ00":10.9,"2014JJ00":10.5,"2015JJ00":10.5,"2016JJ00":10.1,"2017JJ00":10.4,"2018JJ00":10.4,"2019JJ00":10.0,"2020JJ00":9.0,"2021JJ00":8.3,"2022JJ00":4.8,"2023JJ00":4.1,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":3.7,"2015JJ00":4.2,"2016JJ00":4.5,"2017JJ00":4.6,"2018JJ00":4.7,"2019JJ00":4.8,"2020JJ00":4.4,"2021JJ00":4.3,"2022JJ00":1.9,"2023JJ00":1.1,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":16.6,"2012JJ00":17.0,"2013JJ00":17.4,"2014JJ00":17.7,"2015JJ00":17.6,"2016JJ00":17.5,"2017JJ00":17.6,"2018JJ00":17.2,"2019JJ00":16.8,"2020JJ00":16.8,"2021JJ00":15.9,"2022JJ00":15.4,"2023JJ00":15.3,"2024JJ00":15.0}}},
+ "PV21": {"naam":"Provincie Friesland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":6.7,"2012JJ00":7.9,"2013JJ00":8.9,"2014JJ00":8.6,"2015JJ00":8.6,"2016JJ00":8.2,"2017JJ00":8.3,"2018JJ00":8.1,"2019JJ00":7.8,"2020JJ00":6.9,"2021JJ00":6.5,"2022JJ00":4.4,"2023JJ00":3.2,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.7,"2015JJ00":3.2,"2016JJ00":3.4,"2017JJ00":3.5,"2018JJ00":3.6,"2019JJ00":3.6,"2020JJ00":3.3,"2021JJ00":3.2,"2022JJ00":2.0,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.9,"2012JJ00":14.3,"2013JJ00":14.9,"2014JJ00":14.9,"2015JJ00":14.9,"2016JJ00":14.7,"2017JJ00":14.6,"2018JJ00":14.2,"2019JJ00":13.8,"2020JJ00":13.7,"2021JJ00":13.1,"2022JJ00":12.7,"2023JJ00":12.8,"2024JJ00":12.5}}},
+ "PV22": {"naam":"Provincie Drenthe","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":5.9,"2012JJ00":7.0,"2013JJ00":7.9,"2014JJ00":7.5,"2015JJ00":7.4,"2016JJ00":7.0,"2017JJ00":7.1,"2018JJ00":7.1,"2019JJ00":6.7,"2020JJ00":6.0,"2021JJ00":5.4,"2022JJ00":3.6,"2023JJ00":2.9,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.3,"2015JJ00":2.7,"2016JJ00":2.8,"2017JJ00":2.8,"2018JJ00":2.9,"2019JJ00":3.0,"2020JJ00":2.8,"2021JJ00":2.6,"2022JJ00":1.5,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.0,"2012JJ00":13.3,"2013JJ00":13.6,"2014JJ00":13.5,"2015JJ00":13.3,"2016JJ00":13.2,"2017JJ00":13.2,"2018JJ00":12.8,"2019JJ00":12.4,"2020JJ00":12.4,"2021JJ00":11.6,"2022JJ00":11.2,"2023JJ00":11.3,"2024JJ00":10.9}}},
+ "PV23": {"naam":"Provincie Overijssel","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":6.2,"2012JJ00":7.2,"2013JJ00":8.2,"2014JJ00":8.0,"2015JJ00":7.8,"2016JJ00":7.5,"2017JJ00":7.6,"2018JJ00":7.6,"2019JJ00":7.2,"2020JJ00":6.4,"2021JJ00":5.9,"2022JJ00":3.9,"2023JJ00":3.1,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.4,"2015JJ00":2.8,"2016JJ00":3.0,"2017JJ00":3.0,"2018JJ00":3.1,"2019JJ00":3.2,"2020JJ00":2.9,"2021JJ00":2.8,"2022JJ00":1.7,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":13.4,"2012JJ00":13.6,"2013JJ00":14.1,"2014JJ00":14.1,"2015JJ00":14.0,"2016JJ00":14.0,"2017JJ00":13.9,"2018JJ00":13.6,"2019JJ00":13.2,"2020JJ00":13.1,"2021JJ00":12.4,"2022JJ00":11.9,"2023JJ00":11.9,"2024JJ00":11.6}}},
+ "PV24": {"naam":"Provincie Flevoland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":7.1,"2012JJ00":8.6,"2013JJ00":9.3,"2014JJ00":8.9,"2015JJ00":8.4,"2016JJ00":7.8,"2017JJ00":7.9,"2018JJ00":7.6,"2019JJ00":7.1,"2020JJ00":6.5,"2021JJ00":5.9,"2022JJ00":4.2,"2023JJ00":3.3,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.5,"2015JJ00":2.9,"2016JJ00":3.0,"2017JJ00":3.0,"2018JJ00":3.0,"2019JJ00":2.9,"2020JJ00":2.8,"2021JJ00":2.7,"2022JJ00":1.7,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":12.9,"2012JJ00":13.6,"2013JJ00":13.9,"2014JJ00":13.8,"2015JJ00":13.3,"2016JJ00":13.0,"2017JJ00":12.9,"2018JJ00":12.3,"2019JJ00":11.8,"2020JJ00":11.8,"2021JJ00":11.2,"2022JJ00":10.7,"2023JJ00":10.6,"2024JJ00":10.5}}},
+ "PV25": {"naam":"Provincie Gelderland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":5.9,"2012JJ00":6.8,"2013JJ00":7.7,"2014JJ00":7.5,"2015JJ00":7.3,"2016JJ00":7.0,"2017JJ00":7.2,"2018JJ00":7.1,"2019JJ00":6.7,"2020JJ00":6.0,"2021JJ00":5.5,"2022JJ00":3.7,"2023JJ00":3.0,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.2,"2015JJ00":2.5,"2016JJ00":2.7,"2017JJ00":2.7,"2018JJ00":2.8,"2019JJ00":2.9,"2020JJ00":2.7,"2021JJ00":2.6,"2022JJ00":1.5,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":12.4,"2012JJ00":12.6,"2013JJ00":13.2,"2014JJ00":13.2,"2015JJ00":13.1,"2016JJ00":13.0,"2017JJ00":13.0,"2018JJ00":12.6,"2019JJ00":12.2,"2020JJ00":12.2,"2021JJ00":11.5,"2022JJ00":11.1,"2023JJ00":11.2,"2024JJ00":10.9}}},
+ "PV26": {"naam":"Provincie Utrecht","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":5.9,"2012JJ00":6.9,"2013JJ00":7.7,"2014JJ00":7.3,"2015JJ00":7.0,"2016JJ00":6.8,"2017JJ00":6.9,"2018JJ00":6.8,"2019JJ00":6.4,"2020JJ00":5.8,"2021JJ00":5.4,"2022JJ00":3.8,"2023JJ00":3.2,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.2,"2015JJ00":2.5,"2016JJ00":2.7,"2017JJ00":2.7,"2018JJ00":2.7,"2019JJ00":2.8,"2020JJ00":2.6,"2021JJ00":2.5,"2022JJ00":1.5,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":11.3,"2012JJ00":11.6,"2013JJ00":12.0,"2014JJ00":11.8,"2015JJ00":11.6,"2016JJ00":11.5,"2017JJ00":11.4,"2018JJ00":11.1,"2019JJ00":10.7,"2020JJ00":10.6,"2021JJ00":10.1,"2022JJ00":9.9,"2023JJ00":10.0,"2024JJ00":9.9}}},
+ "PV27": {"naam":"Provincie Noord-Holland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":8.1,"2012JJ00":9.2,"2013JJ00":10.1,"2014JJ00":9.7,"2015JJ00":9.2,"2016JJ00":8.8,"2017JJ00":8.7,"2018JJ00":8.6,"2019JJ00":8.2,"2020JJ00":7.5,"2021JJ00":7.0,"2022JJ00":4.2,"2023JJ00":5.1,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":3.3,"2015JJ00":3.6,"2016JJ00":3.7,"2017JJ00":3.7,"2018JJ00":3.8,"2019JJ00":3.8,"2020JJ00":3.5,"2021JJ00":3.4,"2022JJ00":1.5,"2023JJ00":1.0,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":14.7,"2012JJ00":15.0,"2013JJ00":15.3,"2014JJ00":15.3,"2015JJ00":14.9,"2016JJ00":14.7,"2017JJ00":14.4,"2018JJ00":14.0,"2019JJ00":13.5,"2020JJ00":13.6,"2021JJ00":13.1,"2022JJ00":12.6,"2023JJ00":12.8,"2024JJ00":12.6}}},
+ "PV28": {"naam":"Provincie Zuid-Holland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":7.8,"2012JJ00":9.1,"2013JJ00":10.1,"2014JJ00":9.7,"2015JJ00":9.3,"2016JJ00":9.0,"2017JJ00":9.0,"2018JJ00":8.9,"2019JJ00":8.4,"2020JJ00":7.7,"2021JJ00":7.2,"2022JJ00":5.0,"2023JJ00":3.9,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":3.3,"2015JJ00":3.6,"2016JJ00":3.8,"2017JJ00":3.8,"2018JJ00":3.9,"2019JJ00":4.0,"2020JJ00":3.7,"2021JJ00":3.6,"2022JJ00":2.3,"2023JJ00":1.1,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":15.0,"2012JJ00":15.3,"2013JJ00":15.9,"2014JJ00":15.8,"2015JJ00":15.5,"2016JJ00":15.6,"2017JJ00":15.3,"2018JJ00":14.8,"2019JJ00":14.3,"2020JJ00":14.3,"2021JJ00":13.6,"2022JJ00":13.3,"2023JJ00":13.3,"2024JJ00":13.0}}},
+ "PV29": {"naam":"Provincie Zeeland","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":5.5,"2012JJ00":6.2,"2013JJ00":6.9,"2014JJ00":6.8,"2015JJ00":6.5,"2016JJ00":6.4,"2017JJ00":6.7,"2018JJ00":6.7,"2019JJ00":6.3,"2020JJ00":5.6,"2021JJ00":5.1,"2022JJ00":3.6,"2023JJ00":3.0,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.1,"2015JJ00":2.3,"2016JJ00":2.4,"2017JJ00":2.5,"2018JJ00":2.6,"2019JJ00":2.7,"2020JJ00":2.5,"2021JJ00":2.4,"2022JJ00":1.5,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":11.6,"2012JJ00":11.8,"2013JJ00":12.0,"2014JJ00":12.1,"2015JJ00":12.0,"2016JJ00":12.0,"2017JJ00":12.1,"2018JJ00":11.9,"2019JJ00":11.5,"2020JJ00":11.5,"2021JJ00":10.8,"2022JJ00":10.6,"2023JJ00":10.8,"2024JJ00":10.4}}},
+ "PV30": {"naam":"Provincie Noord-Brabant","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":5.8,"2012JJ00":6.7,"2013JJ00":7.4,"2014JJ00":7.1,"2015JJ00":6.9,"2016JJ00":6.6,"2017JJ00":6.6,"2018JJ00":6.5,"2019JJ00":6.2,"2020JJ00":5.6,"2021JJ00":5.2,"2022JJ00":3.6,"2023JJ00":2.9,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.1,"2015JJ00":2.4,"2016JJ00":2.5,"2017JJ00":2.5,"2018JJ00":2.6,"2019JJ00":2.6,"2020JJ00":2.4,"2021JJ00":2.3,"2022JJ00":1.5,"2023JJ00":0.8,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":12.0,"2012JJ00":12.3,"2013JJ00":12.7,"2014JJ00":12.7,"2015JJ00":12.5,"2016JJ00":12.3,"2017JJ00":12.2,"2018JJ00":11.9,"2019JJ00":11.5,"2020JJ00":11.5,"2021JJ00":10.8,"2022JJ00":10.5,"2023JJ00":10.5,"2024JJ00":10.3}}},
+ "PV31": {"naam":"Provincie Limburg","soort":"provincie","reeks":{"laag_inkomen":{"2011JJ00":6.9,"2012JJ00":7.9,"2013JJ00":8.8,"2014JJ00":8.5,"2015JJ00":8.1,"2016JJ00":7.7,"2017JJ00":7.7,"2018JJ00":7.7,"2019JJ00":7.3,"2020JJ00":6.6,"2021JJ00":6.3,"2022JJ00":4.2,"2023JJ00":3.2,"2024JJ00":null},"laag_inkomen_lang":{"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":2.9,"2015JJ00":3.2,"2016JJ00":3.3,"2017JJ00":3.3,"2018JJ00":3.4,"2019JJ00":3.4,"2020JJ00":3.1,"2021JJ00":3.0,"2022JJ00":1.9,"2023JJ00":0.9,"2024JJ00":null},"sociaal_minimum_120":{"2011JJ00":14.1,"2012JJ00":14.3,"2013JJ00":14.8,"2014JJ00":14.9,"2015JJ00":14.6,"2016JJ00":14.4,"2017JJ00":14.3,"2018JJ00":14.0,"2019JJ00":13.6,"2020JJ00":13.8,"2021JJ00":13.2,"2022JJ00":12.9,"2023JJ00":12.9,"2024JJ00":12.6}}}
+ }
+}

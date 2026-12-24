@@ -1,0 +1,281 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0141": {
+   "naam": "Almelo",
+   "slug": "almelo",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007399",
+   "inwoners": 75166,
+   "inwoners_jaar": 2026
+  },
+  "GM0147": {
+   "naam": "Borne",
+   "slug": "borne",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 25038,
+   "inwoners_jaar": 2026
+  },
+  "GM0148": {
+   "naam": "Dalfsen",
+   "slug": "dalfsen",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007398",
+   "inwoners": 30264,
+   "inwoners_jaar": 2026
+  },
+  "GM0150": {
+   "naam": "Deventer",
+   "slug": "deventer",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007402",
+   "inwoners": 105111,
+   "inwoners_jaar": 2026
+  },
+  "GM1774": {
+   "naam": "Dinkelland",
+   "slug": "dinkelland",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 26958,
+   "inwoners_jaar": 2026
+  },
+  "GM0153": {
+   "naam": "Enschede",
+   "slug": "enschede",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007403",
+   "inwoners": 162683,
+   "inwoners_jaar": 2026
+  },
+  "GM0158": {
+   "naam": "Haaksbergen",
+   "slug": "haaksbergen",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 24313,
+   "inwoners_jaar": 2026
+  },
+  "GM0160": {
+   "naam": "Hardenberg",
+   "slug": "hardenberg",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007399",
+   "inwoners": 64116,
+   "inwoners_jaar": 2026
+  },
+  "GM0163": {
+   "naam": "Hellendoorn",
+   "slug": "hellendoorn",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 36354,
+   "inwoners_jaar": 2026
+  },
+  "GM0164": {
+   "naam": "Hengelo",
+   "slug": "hengelo",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007399",
+   "inwoners": 84045,
+   "inwoners_jaar": 2026
+  },
+  "GM1735": {
+   "naam": "Hof van Twente",
+   "slug": "hof-van-twente",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 35775,
+   "inwoners_jaar": 2026
+  },
+  "GM0166": {
+   "naam": "Kampen",
+   "slug": "kampen",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007399",
+   "inwoners": 56835,
+   "inwoners_jaar": 2026
+  },
+  "GM0168": {
+   "naam": "Losser",
+   "slug": "losser",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 23472,
+   "inwoners_jaar": 2026
+  },
+  "GM0173": {
+   "naam": "Oldenzaal",
+   "slug": "oldenzaal",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 32033,
+   "inwoners_jaar": 2026
+  },
+  "GM1773": {
+   "naam": "Olst-Wijhe",
+   "slug": "olst-wijhe",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007397",
+   "inwoners": 19079,
+   "inwoners_jaar": 2026
+  },
+  "GM0175": {
+   "naam": "Ommen",
+   "slug": "ommen",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007397",
+   "inwoners": 19365,
+   "inwoners_jaar": 2026
+  },
+  "GM0177": {
+   "naam": "Raalte",
+   "slug": "raalte",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007398",
+   "inwoners": 39084,
+   "inwoners_jaar": 2026
+  },
+  "GM1742": {
+   "naam": "Rijssen-Holten",
+   "slug": "rijssen-holten",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 39274,
+   "inwoners_jaar": 2026
+  },
+  "GM0180": {
+   "naam": "Staphorst",
+   "slug": "staphorst",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007397",
+   "inwoners": 18219,
+   "inwoners_jaar": 2026
+  },
+  "GM1708": {
+   "naam": "Steenwijkerland",
+   "slug": "steenwijkerland",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007398",
+   "inwoners": 45926,
+   "inwoners_jaar": 2026
+  },
+  "GM0183": {
+   "naam": "Tubbergen",
+   "slug": "tubbergen",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 21604,
+   "inwoners_jaar": 2026
+  },
+  "GM1700": {
+   "naam": "Twenterand",
+   "slug": "twenterand",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 34234,
+   "inwoners_jaar": 2026
+  },
+  "GM0189": {
+   "naam": "Wierden",
+   "slug": "wierden",
+   "jeugdregio": "JZ14",
+   "grootteklasse": "A007398",
+   "inwoners": 25547,
+   "inwoners_jaar": 2026
+  },
+  "GM1896": {
+   "naam": "Zwartewaterland",
+   "slug": "zwartewaterland",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007398",
+   "inwoners": 23733,
+   "inwoners_jaar": 2026
+  },
+  "GM0193": {
+   "naam": "Zwolle",
+   "slug": "zwolle",
+   "jeugdregio": "JZ07",
+   "grootteklasse": "A007402",
+   "inwoners": 134147,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ07": {
+   "naam": "IJsselland",
+   "leden": [
+    "Dalfsen",
+    "Deventer",
+    "Hardenberg",
+    "Kampen",
+    "Olst-Wijhe",
+    "Ommen",
+    "Raalte",
+    "Staphorst",
+    "Steenwijkerland",
+    "Zwartewaterland",
+    "Zwolle"
+   ]
+  },
+  "JZ14": {
+   "naam": "Twente",
+   "leden": [
+    "Almelo",
+    "Borne",
+    "Dinkelland",
+    "Enschede",
+    "Haaksbergen",
+    "Hellendoorn",
+    "Hengelo (O.)",
+    "Hof van Twente",
+    "Losser",
+    "Oldenzaal",
+    "Rijssen-Holten",
+    "Tubbergen",
+    "Twenterand",
+    "Wierden"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

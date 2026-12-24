@@ -33,11 +33,15 @@ import json
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 import urllib.request
 from datetime import datetime, timezone
 from hashlib import sha1
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from adressen import gemeente_bij  # noqa: E402
 
 WORTEL = Path(__file__).parent.parent
 UITVOER = WORTEL / "data" / "opvang" / "spreidingswet.json"
@@ -62,6 +66,8 @@ def _slug(tekst: str) -> str:
 
 def gebiedsslug(naam: str) -> str:
     """'De Bilt' → 'de-bilt'. Zelfde regel als de stikstofpijplijnen."""
+    if g := gemeente_bij(naam):
+        return g["adres"]
     return _slug(naam.split("(")[0].strip())
 
 
@@ -350,7 +356,7 @@ def schrijf(data: dict, toon: bool) -> None:
             print(f"  {p['naam']:16} opgave {p['opgave']:>7} · beschikbaar "
                   f"{p['al_beschikbaar']:>7} · nog nodig {p['nog_benodigd']:>7}")
         print(f"\n{len(data['gemeenten'])} gemeenten gelezen. Enkele:")
-        for slug in ["woudenberg", "baarn", "soest", "amersfoort", "s-gravenhage"]:
+        for slug in ["woudenberg", "baarn", "soest", "amersfoort", "den-haag"]:
             g = data["gemeenten"].get(slug)
             if g:
                 print(f"  {g['naam']:22} {g['plaatsen']:>6} plaatsen "
@@ -386,7 +392,7 @@ def zelftest() -> None:
     # Namen met een aanhalingsteken of een accent moeten meekomen. De slug
     # houdt het accent, net als in de stikstofpijplijnen: hij is een sleutel,
     # geen URL, en de gemeentenamen van dit dashboard dragen er geen.
-    for slug in ["s-gravenhage", "s-hertogenbosch", "súdwest-fryslân"]:
+    for slug in ["den-haag", "den-bosch", "sudwest-fryslan"]:
         assert slug in d["gemeenten"], f"{slug} ontbreekt"
     # Beek is uniek en houdt dus de kale slug, ook al draagt de naam een
     # toevoeging. De twee gemeenten Bergen zijn dat niet en krijgen hem wel.

@@ -151,8 +151,8 @@ const zonderRuimte = computed(() =>
 
 async function laad() {
   try {
-    const m = await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
-    heeftSectie.value = !!m?.capabilities.includes('landelijk_gebied');
+    const m = gemeente.landelijk ? null : await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
+    heeftSectie.value = gemeente.landelijk || !!m?.capabilities.includes('landelijk_gebied');
     heeftBeleidspagina.value = !!m?.capabilities.includes('uplg');
     if (!heeftSectie.value) return;
     data.value = await laadStikstof<OntwikkelruimteData>('ontwikkelruimte.json');
@@ -205,6 +205,13 @@ laad();
       landelijke stand staat in Kamerbrieven, en van de twaalf provincies publiceren er drie een
       getal dat telkens iets anders telt. Per gemeente bestaat het cijfer nergens. Die aantallen en
       de projectenlijst worden daarom met de hand bijgehouden.
+    </Terugval>
+
+    <Terugval v-else-if="data && !ruimteGebieden.length && !bankGebieden.length && !zonderRuimte.length"
+              soort="ontbreekt" badge="Geen gebied in de buurt">
+      Binnen ongeveer 15 kilometer van {{ gemeente.huidige?.naam }} ligt geen Natura 2000-gebied met
+      stikstofgevoelige natuur. De stikstofbanken en de ruimte tot de kritische depositiewaarde gaan over
+      zulke gebieden, dus er is hier niets te tonen.
     </Terugval>
 
     <template v-else-if="data">

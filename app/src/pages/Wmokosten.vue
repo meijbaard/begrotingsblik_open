@@ -48,7 +48,7 @@ const THEMAS: Thema[] = [
       <!-- Dubbel geld: de geldregel bovenaan
            (lib/domeingeld.ts) rekent netto op hetzelfde cluster; hier staan lasten. -->
       <template #boven>
-        <p class="verschil">
+        <p v-if="!gemeente.landelijk" class="verschil">
           De bedragen uit de jaarrekening hieronder zijn lasten; de regel <em>Het geld</em> bovenaan noemt
           voor dezelfde taakvelden het netto bedrag, met de baten (zoals eigen bijdragen) eraf, en komt
           daardoor lager uit.

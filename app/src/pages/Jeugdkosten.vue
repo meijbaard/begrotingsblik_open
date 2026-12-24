@@ -18,6 +18,7 @@
 // door het CBS-aantal jongeren met jeugdzorg in hetzelfde kalenderjaar. Het
 // is geen kostprijs; pgb-lasten zitten in de teller en pgb-jongeren in de
 // noemer, maar overhead en voorzieningen buiten de Jeugdwet ook.
+import { landelijkeProvincie } from '@/lib/landelijk';
 import { ref, computed, watch } from 'vue';
 import { gebruikGrafieken } from '@/lib/grafiek';
 import { gebruikJeugdKeuze } from '@/lib/jeugdkeuze';
@@ -269,7 +270,7 @@ watch([eigenRegels, groepRegels, canvas], () => teken());
 
         <!-- Dubbel geld: de geldregel bovenaan
              (lib/domeingeld.ts) noemt het netto bedrag van hetzelfde cluster. -->
-        <p class="voet verschil">
+        <p v-if="!landelijkeProvincie()" class="voet verschil">
           Dit zijn de lasten; de regel <em>Het geld</em> bovenaan noemt voor dezelfde taakvelden het netto
           bedrag, met de baten (zoals bijdragen van regiogemeenten) eraf, en komt daardoor lager uit.
         </p>

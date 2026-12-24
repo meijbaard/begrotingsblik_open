@@ -78,7 +78,7 @@ const vergelijking = computed(() => {
   if (!p) return [];
   const eigen = gemeente.huidige;
   const regios = new Set(eigen?.regios ?? []);
-  const kandidaten = gemeente.lijst.filter((g) => {
+  const kandidaten = gemeente.vergelijkers.filter((g) => {
     if (g.slug === gemeente.actief) return true;
     if (!p.gemeenten[g.slug]) return false;
     if (!regios.size) return true;
@@ -228,9 +228,7 @@ watch([rij, canvas], () => tekenGrafiek());
 
     <template v-else-if="data && peiling">
       <Terugval v-if="!inDataset" soort="ontbreekt" badge="Buiten de dataset">
-        {{ gemeente.huidige?.naam }} staat niet in de opgehaalde peiling. Het overzicht van BZK dekt
-        alle Nederlandse gemeenten, maar deze pijplijn leest alleen de provincies van de gemeenten
-        van het dashboard ({{ (data.metadata.provincies ?? [data.metadata.provincie]).join(', ') }}).
+        {{ gemeente.huidige?.naam }} staat niet in het overzicht van BZK.
       </Terugval>
 
       <template v-else-if="rij && oordeel">

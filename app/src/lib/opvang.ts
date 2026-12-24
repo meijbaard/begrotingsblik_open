@@ -28,6 +28,7 @@
 // De extensie in de import hoort erbij: node --test leest TypeScript
 // rechtstreeks en lost een extensieloos pad niet op (Vite doet dat wel).
 import { laadOpenData } from './opendata.ts';
+import { landelijkeProvincie } from './landelijk.ts';
 
 export type {
   Duiding, Cijfer, Bron, Begrip, Begrippen, Bronnen, Metadata,
@@ -305,6 +306,8 @@ export async function laadOpvangBeleid(slug: string): Promise<BeleidData> {
   // bestand is gewoon: dan heeft zij geen eigen besluiten. Elke andere fout
   // moet zichtbaar zijn, anders ontbreekt een besluit zonder dat iemand het ziet.
   let eigen: BeleidData['items'] = [];
+  // Alleen een verwerkte gemeente heeft zo'n map.
+  if (landelijkeProvincie()) return beleidVoor(algemeen, slug);
   const r = await fetch(`/data/gemeenten/${encodeURIComponent(slug)}/opvang_beleid.json`, { cache: 'no-cache' });
   if (r.ok) eigen = ((await r.json()) as Partial<BeleidData>).items ?? [];
   else if (r.status !== 404) throw new Error(`opvang_beleid.json van ${slug} laadt niet (${r.status})`);

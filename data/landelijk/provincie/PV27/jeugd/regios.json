@@ -1,0 +1,479 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0358": {
+   "naam": "Aalsmeer",
+   "slug": "aalsmeer",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007398",
+   "inwoners": 33459,
+   "inwoners_jaar": 2026
+  },
+  "GM0361": {
+   "naam": "Alkmaar",
+   "slug": "alkmaar",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007402",
+   "inwoners": 113196,
+   "inwoners_jaar": 2026
+  },
+  "GM0362": {
+   "naam": "Amstelveen",
+   "slug": "amstelveen",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007399",
+   "inwoners": 95840,
+   "inwoners_jaar": 2026
+  },
+  "GM0363": {
+   "naam": "Amsterdam",
+   "slug": "amsterdam",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007404",
+   "inwoners": 941927,
+   "inwoners_jaar": 2026
+  },
+  "GM0373": {
+   "naam": "Bergen (NH.)",
+   "slug": "bergen-nh",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007398",
+   "inwoners": 29653,
+   "inwoners_jaar": 2026
+  },
+  "GM0375": {
+   "naam": "Beverwijk",
+   "slug": "beverwijk",
+   "jeugdregio": "JZ10",
+   "grootteklasse": "A007398",
+   "inwoners": 43052,
+   "inwoners_jaar": 2026
+  },
+  "GM0376": {
+   "naam": "Blaricum",
+   "slug": "blaricum",
+   "jeugdregio": "JZ16",
+   "grootteklasse": "A007397",
+   "inwoners": 12938,
+   "inwoners_jaar": 2026
+  },
+  "GM0377": {
+   "naam": "Bloemendaal",
+   "slug": "bloemendaal",
+   "jeugdregio": "JZ11",
+   "grootteklasse": "A007398",
+   "inwoners": 23554,
+   "inwoners_jaar": 2026
+  },
+  "GM0383": {
+   "naam": "Castricum",
+   "slug": "castricum",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007398",
+   "inwoners": 37077,
+   "inwoners_jaar": 2026
+  },
+  "GM0400": {
+   "naam": "Den Helder",
+   "slug": "den-helder",
+   "jeugdregio": "JZ03",
+   "grootteklasse": "A007399",
+   "inwoners": 56678,
+   "inwoners_jaar": 2026
+  },
+  "GM0384": {
+   "naam": "Diemen",
+   "slug": "diemen",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007398",
+   "inwoners": 33327,
+   "inwoners_jaar": 2026
+  },
+  "GM1980": {
+   "naam": "Dijk en Waard",
+   "slug": "dijk-en-waard",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007399",
+   "inwoners": 91411,
+   "inwoners_jaar": 2026
+  },
+  "GM0498": {
+   "naam": "Drechterland",
+   "slug": "drechterland",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007398",
+   "inwoners": 20550,
+   "inwoners_jaar": 2026
+  },
+  "GM0385": {
+   "naam": "Edam-Volendam",
+   "slug": "edam-volendam",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007398",
+   "inwoners": 37126,
+   "inwoners_jaar": 2026
+  },
+  "GM0388": {
+   "naam": "Enkhuizen",
+   "slug": "enkhuizen",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007397",
+   "inwoners": 18738,
+   "inwoners_jaar": 2026
+  },
+  "GM1942": {
+   "naam": "Gooise Meren",
+   "slug": "gooise-meren",
+   "jeugdregio": "JZ16",
+   "grootteklasse": "A007399",
+   "inwoners": 61213,
+   "inwoners_jaar": 2026
+  },
+  "GM0392": {
+   "naam": "Haarlem",
+   "slug": "haarlem",
+   "jeugdregio": "JZ11",
+   "grootteklasse": "A007403",
+   "inwoners": 168898,
+   "inwoners_jaar": 2026
+  },
+  "GM0394": {
+   "naam": "Haarlemmermeer",
+   "slug": "haarlemmermeer",
+   "jeugdregio": "JZ15",
+   "grootteklasse": "A007403",
+   "inwoners": 166978,
+   "inwoners_jaar": 2026
+  },
+  "GM0396": {
+   "naam": "Heemskerk",
+   "slug": "heemskerk",
+   "jeugdregio": "JZ10",
+   "grootteklasse": "A007398",
+   "inwoners": 39529,
+   "inwoners_jaar": 2026
+  },
+  "GM0397": {
+   "naam": "Heemstede",
+   "slug": "heemstede",
+   "jeugdregio": "JZ11",
+   "grootteklasse": "A007398",
+   "inwoners": 27556,
+   "inwoners_jaar": 2026
+  },
+  "GM0399": {
+   "naam": "Heiloo",
+   "slug": "heiloo",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007398",
+   "inwoners": 24613,
+   "inwoners_jaar": 2026
+  },
+  "GM0402": {
+   "naam": "Hilversum",
+   "slug": "hilversum",
+   "jeugdregio": "JZ16",
+   "grootteklasse": "A007399",
+   "inwoners": 94595,
+   "inwoners_jaar": 2026
+  },
+  "GM1911": {
+   "naam": "Hollands Kroon",
+   "slug": "hollands-kroon",
+   "jeugdregio": "JZ03",
+   "grootteklasse": "A007399",
+   "inwoners": 50592,
+   "inwoners_jaar": 2026
+  },
+  "GM0405": {
+   "naam": "Hoorn",
+   "slug": "hoorn",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007399",
+   "inwoners": 76202,
+   "inwoners_jaar": 2026
+  },
+  "GM0406": {
+   "naam": "Huizen",
+   "slug": "huizen",
+   "jeugdregio": "JZ16",
+   "grootteklasse": "A007398",
+   "inwoners": 41287,
+   "inwoners_jaar": 2026
+  },
+  "GM1598": {
+   "naam": "Koggenland",
+   "slug": "koggenland",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007398",
+   "inwoners": 24214,
+   "inwoners_jaar": 2026
+  },
+  "GM0415": {
+   "naam": "Landsmeer",
+   "slug": "landsmeer",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007397",
+   "inwoners": 11685,
+   "inwoners_jaar": 2026
+  },
+  "GM0417": {
+   "naam": "Laren",
+   "slug": "laren",
+   "jeugdregio": "JZ16",
+   "grootteklasse": "A007397",
+   "inwoners": 11547,
+   "inwoners_jaar": 2026
+  },
+  "GM0420": {
+   "naam": "Medemblik",
+   "slug": "medemblik",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007398",
+   "inwoners": 46305,
+   "inwoners_jaar": 2026
+  },
+  "GM0431": {
+   "naam": "Oostzaan",
+   "slug": "oostzaan",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007397",
+   "inwoners": 9778,
+   "inwoners_jaar": 2026
+  },
+  "GM0432": {
+   "naam": "Opmeer",
+   "slug": "opmeer",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007397",
+   "inwoners": 12669,
+   "inwoners_jaar": 2026
+  },
+  "GM0437": {
+   "naam": "Ouder-Amstel",
+   "slug": "ouder-amstel",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007397",
+   "inwoners": 14525,
+   "inwoners_jaar": 2026
+  },
+  "GM0439": {
+   "naam": "Purmerend",
+   "slug": "purmerend",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007399",
+   "inwoners": 96182,
+   "inwoners_jaar": 2026
+  },
+  "GM0441": {
+   "naam": "Schagen",
+   "slug": "schagen",
+   "jeugdregio": "JZ03",
+   "grootteklasse": "A007398",
+   "inwoners": 48778,
+   "inwoners_jaar": 2026
+  },
+  "GM0532": {
+   "naam": "Stede Broec",
+   "slug": "stede-broec",
+   "jeugdregio": "JZ05",
+   "grootteklasse": "A007398",
+   "inwoners": 22445,
+   "inwoners_jaar": 2026
+  },
+  "GM0448": {
+   "naam": "Texel",
+   "slug": "texel",
+   "jeugdregio": "JZ03",
+   "grootteklasse": "A007397",
+   "inwoners": 13958,
+   "inwoners_jaar": 2026
+  },
+  "GM0450": {
+   "naam": "Uitgeest",
+   "slug": "uitgeest",
+   "jeugdregio": "JZ06",
+   "grootteklasse": "A007397",
+   "inwoners": 13489,
+   "inwoners_jaar": 2026
+  },
+  "GM0451": {
+   "naam": "Uithoorn",
+   "slug": "uithoorn",
+   "jeugdregio": "JZ13",
+   "grootteklasse": "A007398",
+   "inwoners": 32204,
+   "inwoners_jaar": 2026
+  },
+  "GM0453": {
+   "naam": "Velsen",
+   "slug": "velsen",
+   "jeugdregio": "JZ10",
+   "grootteklasse": "A007399",
+   "inwoners": 70361,
+   "inwoners_jaar": 2026
+  },
+  "GM0852": {
+   "naam": "Waterland",
+   "slug": "waterland",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007397",
+   "inwoners": 17721,
+   "inwoners_jaar": 2026
+  },
+  "GM0880": {
+   "naam": "Wormerland",
+   "slug": "wormerland",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007397",
+   "inwoners": 16328,
+   "inwoners_jaar": 2026
+  },
+  "GM0479": {
+   "naam": "Zaanstad",
+   "slug": "zaanstad",
+   "jeugdregio": "JZ09",
+   "grootteklasse": "A007403",
+   "inwoners": 165201,
+   "inwoners_jaar": 2026
+  },
+  "GM0473": {
+   "naam": "Zandvoort",
+   "slug": "zandvoort",
+   "jeugdregio": "JZ11",
+   "grootteklasse": "A007397",
+   "inwoners": 17335,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ03": {
+   "naam": "Kop van Noord-Holland",
+   "leden": [
+    "Den Helder",
+    "Hollands Kroon",
+    "Schagen",
+    "Texel"
+   ]
+  },
+  "JZ05": {
+   "naam": "West Friesland",
+   "leden": [
+    "Drechterland",
+    "Enkhuizen",
+    "Hoorn",
+    "Koggenland",
+    "Medemblik",
+    "Opmeer",
+    "Stede Broec"
+   ]
+  },
+  "JZ06": {
+   "naam": "Alkmaar (Noord-Kennemerland)",
+   "leden": [
+    "Alkmaar",
+    "Bergen (NH.)",
+    "Castricum",
+    "Dijk en Waard",
+    "Heiloo",
+    "Uitgeest"
+   ]
+  },
+  "JZ09": {
+   "naam": "Zaanstreek-Waterland",
+   "leden": [
+    "Edam-Volendam",
+    "Landsmeer",
+    "Oostzaan",
+    "Purmerend",
+    "Waterland",
+    "Wormerland",
+    "Zaanstad"
+   ]
+  },
+  "JZ10": {
+   "naam": "IJmond (Midden Kennemerland)",
+   "leden": [
+    "Beverwijk",
+    "Heemskerk",
+    "Velsen"
+   ]
+  },
+  "JZ11": {
+   "naam": "Zuid Kennemerland",
+   "leden": [
+    "Bloemendaal",
+    "Haarlem",
+    "Heemstede",
+    "Zandvoort"
+   ]
+  },
+  "JZ13": {
+   "naam": "Amsterdam-Amstelland",
+   "leden": [
+    "Aalsmeer",
+    "Amstelveen",
+    "Amsterdam",
+    "Diemen",
+    "Ouder-Amstel",
+    "Uithoorn"
+   ]
+  },
+  "JZ15": {
+   "naam": "Haarlemmermeer",
+   "leden": [
+    "Haarlemmermeer"
+   ]
+  },
+  "JZ16": {
+   "naam": "Gooi en Vechtstreek",
+   "leden": [
+    "Blaricum",
+    "Gooise Meren",
+    "Hilversum",
+    "Huizen",
+    "Laren (NH.)",
+    "Wijdemeren"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}

@@ -30,7 +30,8 @@ async function laad() {
   // Pas laden als de gemeente bekend is: zonder naam valt het profiel terug op
   // Utrecht, en dan flitst bij een andere provincie het Utrechtse blok op.
   const naam = gemeente.huidige?.naam;
-  if (!naam) { hefboom.value = null; return; }
+  // Een gemeente zonder verwerkte stukken krijgt geen provinciaal verhaal.
+  if (!naam || gemeente.landelijk) { hefboom.value = null; return; }
   const profiel = await laadProvincieProfiel(naam);
   const bestand = profiel ? profiel.bestanden.gebiedsproces : 'gebiedsproces.json';
   Promise.all([

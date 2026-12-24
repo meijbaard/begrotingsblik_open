@@ -68,7 +68,9 @@ PDOK_GEMEENTEN = ("https://service.pdok.nl/cbs/gebiedsindelingen/2025/wfs/v1_0?r
                   "&outputFormat=application/json&srsName=EPSG:4326")
 
 NL = "NL01"
-PROVINCIES = {"Utrecht": "PV26", "Gelderland": "PV25", "Zuid-Holland": "PV28", "Noord-Holland": "PV27"}
+PROVINCIES = {"Groningen": "PV20", "Friesland": "PV21", "Drenthe": "PV22", "Overijssel": "PV23", "Flevoland": "PV24",
+              "Gelderland": "PV25", "Utrecht": "PV26", "Noord-Holland": "PV27", "Zuid-Holland": "PV28",
+              "Zeeland": "PV29", "Noord-Brabant": "PV30", "Limburg": "PV31"}
 VANDAAG = date.today().isoformat()
 
 # ── Duiding ──────────────────────────────────────────────────────────────────

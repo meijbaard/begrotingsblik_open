@@ -1,0 +1,317 @@
+{
+ "schema": "sociaal-cijfers/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "domein": "buitenruimte",
+  "bron": "CBS: Zonnestroom (85005NED), Voorraad woningen (81955NED), Huishoudelijk afval (83452NED)",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Zonnepanelen op woningen en afval, per gemeente naast de provincie en Nederland.",
+  "let_op": "Verkeersongevallen, de staat van wegen en riolering en de rioolheffing staan hier nog niet: die komen niet via het CBS.",
+  "velden": {
+   "afval_restafval": {
+    "label": "Restafval (fijn en grof)",
+    "eenheid": "kg per inwoner",
+    "richting": "lager",
+    "duiding": {
+     "wat": "Huishoudelijk restafval plus grof restafval, per inwoner: wat niet gescheiden is ingezameld.",
+     "hoe": "Door de gemeente aan het CBS opgegeven ingezamelde hoeveelheden huishoudelijk afval, gedeeld door het aantal inwoners op 1 januari.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "kg per inwoner",
+     "let_op": "Het landelijke VANG-streefdoel (100 kg in 2020, 30 kg in 2025) is een ambitie, geen wettelijke norm. Gemeenten met veel toerisme, recreatiewoningen of bedrijfsafval dat via de huishoudelijke inzameling loopt, tellen meer kilo per inwoner."
+    }
+   },
+   "afval_gescheiden": {
+    "label": "Gescheiden ingezameld",
+    "eenheid": "%",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Aandeel van het huishoudelijk afval dat niet als (grof) restafval is ingezameld.",
+     "hoe": "Afgeleid: 1 − (restafval + grof restafval) / totaal huishoudelijk afval.",
+     "peildatum": "2001–2025",
+     "bron": "cbs_afval",
+     "eenheid": "%",
+     "let_op": "Benadert het scheidingspercentage van Rijkswaterstaat, maar zonder correctie voor nascheiding en voor bouw- en sloopafval. Niet één op één vergelijken met die cijfers."
+    }
+   },
+   "zon_installaties_per1000": {
+    "label": "Woningen met zonnepanelen",
+    "eenheid": "per 1.000 woningen",
+    "richting": "hoger",
+    "duiding": {
+     "wat": "Installaties met zonnepanelen op woningen, per 1.000 woningen.",
+     "hoe": "CBS, uit de registratie van installaties bij de netbeheerders, gedeeld door de woningvoorraad op 31 december (81955NED).",
+     "peildatum": "2019–2024",
+     "bron": "cbs_zonnestroom",
+     "eenheid": "per 1.000 woningen",
+     "let_op": "Een installatie is niet altijd één woning: een appartementencomplex met één installatie telt één keer. Daardoor ligt het cijfer lager waar veel gestapeld gebouwd is."
+    }
+   }
+  },
+  "perioden": {
+   "zon_installaties_per1000": [
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021 "
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023 "
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    }
+   ],
+   "afval_restafval": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ],
+   "afval_gescheiden": [
+    {
+     "code": "2001JJ00",
+     "label": "2001"
+    },
+    {
+     "code": "2002JJ00",
+     "label": "2002"
+    },
+    {
+     "code": "2003JJ00",
+     "label": "2003"
+    },
+    {
+     "code": "2004JJ00",
+     "label": "2004"
+    },
+    {
+     "code": "2005JJ00",
+     "label": "2005"
+    },
+    {
+     "code": "2006JJ00",
+     "label": "2006"
+    },
+    {
+     "code": "2007JJ00",
+     "label": "2007"
+    },
+    {
+     "code": "2008JJ00",
+     "label": "2008"
+    },
+    {
+     "code": "2009JJ00",
+     "label": "2009"
+    },
+    {
+     "code": "2010JJ00",
+     "label": "2010"
+    },
+    {
+     "code": "2011JJ00",
+     "label": "2011"
+    },
+    {
+     "code": "2012JJ00",
+     "label": "2012"
+    },
+    {
+     "code": "2013JJ00",
+     "label": "2013"
+    },
+    {
+     "code": "2014JJ00",
+     "label": "2014"
+    },
+    {
+     "code": "2015JJ00",
+     "label": "2015"
+    },
+    {
+     "code": "2016JJ00",
+     "label": "2016"
+    },
+    {
+     "code": "2017JJ00",
+     "label": "2017"
+    },
+    {
+     "code": "2018JJ00",
+     "label": "2018"
+    },
+    {
+     "code": "2019JJ00",
+     "label": "2019"
+    },
+    {
+     "code": "2020JJ00",
+     "label": "2020"
+    },
+    {
+     "code": "2021JJ00",
+     "label": "2021"
+    },
+    {
+     "code": "2022JJ00",
+     "label": "2022"
+    },
+    {
+     "code": "2023JJ00",
+     "label": "2023"
+    },
+    {
+     "code": "2024JJ00",
+     "label": "2024"
+    },
+    {
+     "code": "2025JJ00",
+     "label": "2025"
+    }
+   ]
+  }
+ },
+ "gebieden": {
+ "GM0059": {"naam":"Achtkarspelen","soort":"gemeente","provincie":"Friesland","slug":"achtkarspelen","reeks":{"zon_installaties_per1000":{"2019JJ00":141.6,"2020JJ00":188.8,"2021JJ00":236.2,"2022JJ00":305.2,"2023JJ00":389.0,"2024JJ00":428.5,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":278.5,"2002JJ00":271.9,"2003JJ00":255.1,"2004JJ00":250.3,"2005JJ00":262.5,"2006JJ00":251.8,"2007JJ00":270.7,"2008JJ00":251.0,"2009JJ00":255.5,"2010JJ00":252.3,"2011JJ00":252.2,"2012JJ00":248.2,"2013JJ00":243.9,"2014JJ00":243.8,"2015JJ00":248.1,"2016JJ00":239.6,"2017JJ00":231.6,"2018JJ00":227.9,"2019JJ00":229.2,"2020JJ00":240.3,"2021JJ00":234.1,"2022JJ00":219.2,"2023JJ00":218.9,"2024JJ00":224.6,"2025JJ00":225.2},"afval_gescheiden":{"2001JJ00":62.6,"2002JJ00":null,"2003JJ00":62.9,"2004JJ00":60.8,"2005JJ00":61.1,"2006JJ00":62.5,"2007JJ00":61.3,"2008JJ00":63.5,"2009JJ00":64.0,"2010JJ00":62.4,"2011JJ00":62.5,"2012JJ00":63.7,"2013JJ00":63.1,"2014JJ00":64.0,"2015JJ00":67.4,"2016JJ00":68.4,"2017JJ00":69.6,"2018JJ00":69.9,"2019JJ00":71.6,"2020JJ00":72.6,"2021JJ00":69.0,"2022JJ00":68.1,"2023JJ00":69.0,"2024JJ00":69.0,"2025JJ00":68.4}},"ggdregio":"GG7206"},
+ "GM0060": {"naam":"Ameland","soort":"gemeente","provincie":"Friesland","slug":"ameland","reeks":{"zon_installaties_per1000":{"2019JJ00":119.7,"2020JJ00":155.7,"2021JJ00":192.4,"2022JJ00":276.0,"2023JJ00":321.5,"2024JJ00":359.1,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":491.9,"2003JJ00":488.5,"2004JJ00":465.0,"2005JJ00":480.1,"2006JJ00":423.6,"2007JJ00":464.7,"2008JJ00":null,"2009JJ00":479.5,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":363.9,"2015JJ00":356.3,"2016JJ00":null,"2017JJ00":413.2,"2018JJ00":544.2,"2019JJ00":436.8,"2020JJ00":null,"2021JJ00":null,"2022JJ00":781.5,"2023JJ00":665.8,"2024JJ00":450.1,"2025JJ00":457.1},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":52.2,"2003JJ00":49.1,"2004JJ00":50.0,"2005JJ00":50.5,"2006JJ00":51.6,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":62.3,"2015JJ00":62.7,"2016JJ00":null,"2017JJ00":60.7,"2018JJ00":52.9,"2019JJ00":61.0,"2020JJ00":null,"2021JJ00":null,"2022JJ00":44.7,"2023JJ00":48.6,"2024JJ00":58.7,"2025JJ00":56.8}},"ggdregio":"GG7206"},
+ "GM1891": {"naam":"Dantumadiel","soort":"gemeente","provincie":"Friesland","slug":"dantumadiel","reeks":{"zon_installaties_per1000":{"2019JJ00":166.6,"2020JJ00":285.8,"2021JJ00":391.7,"2022JJ00":498.2,"2023JJ00":567.4,"2024JJ00":604.4,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":234.8,"2010JJ00":244.5,"2011JJ00":220.6,"2012JJ00":233.6,"2013JJ00":null,"2014JJ00":229.4,"2015JJ00":230.5,"2016JJ00":225.6,"2017JJ00":225.9,"2018JJ00":223.5,"2019JJ00":222.9,"2020JJ00":239.4,"2021JJ00":227.2,"2022JJ00":211.4,"2023JJ00":211.0,"2024JJ00":213.1,"2025JJ00":212.7},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":63.3,"2010JJ00":61.2,"2011JJ00":62.6,"2012JJ00":60.9,"2013JJ00":null,"2014JJ00":61.7,"2015JJ00":60.8,"2016JJ00":61.3,"2017JJ00":61.8,"2018JJ00":62.0,"2019JJ00":63.3,"2020JJ00":63.9,"2021JJ00":65.6,"2022JJ00":65.4,"2023JJ00":66.3,"2024JJ00":67.1,"2025JJ00":67.8}},"ggdregio":"GG7206"},
+ "GM1940": {"naam":"De Fryske Marren","soort":"gemeente","provincie":"Friesland","slug":"de-fryske-marren","reeks":{"zon_installaties_per1000":{"2019JJ00":174.7,"2020JJ00":242.5,"2021JJ00":321.0,"2022JJ00":403.9,"2023JJ00":490.2,"2024JJ00":537.8,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":186.7,"2017JJ00":186.4,"2018JJ00":186.1,"2019JJ00":188.6,"2020JJ00":215.5,"2021JJ00":195.1,"2022JJ00":179.0,"2023JJ00":176.7,"2024JJ00":180.0,"2025JJ00":177.8},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":69.6,"2017JJ00":70.1,"2018JJ00":71.0,"2019JJ00":71.7,"2020JJ00":69.2,"2021JJ00":72.1,"2022JJ00":71.0,"2023JJ00":71.4,"2024JJ00":73.4,"2025JJ00":71.9}},"ggdregio":"GG7206"},
+ "GM0072": {"naam":"Harlingen","soort":"gemeente","provincie":"Friesland","slug":"harlingen","reeks":{"zon_installaties_per1000":{"2019JJ00":311.0,"2020JJ00":339.2,"2021JJ00":381.1,"2022JJ00":453.3,"2023JJ00":506.3,"2024JJ00":536.3,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":266.3,"2002JJ00":258.2,"2003JJ00":261.4,"2004JJ00":300.9,"2005JJ00":241.2,"2006JJ00":null,"2007JJ00":277.4,"2008JJ00":270.4,"2009JJ00":272.0,"2010JJ00":278.2,"2011JJ00":265.8,"2012JJ00":256.0,"2013JJ00":254.0,"2014JJ00":254.7,"2015JJ00":251.0,"2016JJ00":255.9,"2017JJ00":252.2,"2018JJ00":256.8,"2019JJ00":248.9,"2020JJ00":263.4,"2021JJ00":259.9,"2022JJ00":243.7,"2023JJ00":233.2,"2024JJ00":242.1,"2025JJ00":247.8},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":48.9,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":50.9,"2008JJ00":54.8,"2009JJ00":56.1,"2010JJ00":54.8,"2011JJ00":55.5,"2012JJ00":56.9,"2013JJ00":54.5,"2014JJ00":55.0,"2015JJ00":55.3,"2016JJ00":54.1,"2017JJ00":55.3,"2018JJ00":55.2,"2019JJ00":56.9,"2020JJ00":57.2,"2021JJ00":57.8,"2022JJ00":56.1,"2023JJ00":57.2,"2024JJ00":58.2,"2025JJ00":57.6}},"ggdregio":"GG7206"},
+ "GM0074": {"naam":"Heerenveen","soort":"gemeente","provincie":"Friesland","slug":"heerenveen","reeks":{"zon_installaties_per1000":{"2019JJ00":171.8,"2020JJ00":217.1,"2021JJ00":263.9,"2022JJ00":325.0,"2023JJ00":387.6,"2024JJ00":418.3,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":245.8,"2002JJ00":247.0,"2003JJ00":245.7,"2004JJ00":229.3,"2005JJ00":222.5,"2006JJ00":213.2,"2007JJ00":193.3,"2008JJ00":231.9,"2009JJ00":221.9,"2010JJ00":218.4,"2011JJ00":222.0,"2012JJ00":221.1,"2013JJ00":206.6,"2014JJ00":202.2,"2015JJ00":200.8,"2016JJ00":184.6,"2017JJ00":166.7,"2018JJ00":179.4,"2019JJ00":143.7,"2020JJ00":null,"2021JJ00":null,"2022JJ00":142.8,"2023JJ00":141.5,"2024JJ00":147.5,"2025JJ00":145.8},"afval_gescheiden":{"2001JJ00":56.6,"2002JJ00":55.7,"2003JJ00":54.8,"2004JJ00":57.1,"2005JJ00":59.9,"2006JJ00":62.5,"2007JJ00":null,"2008JJ00":64.5,"2009JJ00":64.7,"2010JJ00":63.8,"2011JJ00":64.1,"2012JJ00":63.2,"2013JJ00":64.1,"2014JJ00":64.8,"2015JJ00":67.5,"2016JJ00":69.8,"2017JJ00":69.7,"2018JJ00":67.8,"2019JJ00":74.4,"2020JJ00":null,"2021JJ00":null,"2022JJ00":72.5,"2023JJ00":73.3,"2024JJ00":72.4,"2025JJ00":71.4}},"ggdregio":"GG7206"},
+ "GM0080": {"naam":"Leeuwarden","soort":"gemeente","provincie":"Friesland","slug":"leeuwarden","reeks":{"zon_installaties_per1000":{"2019JJ00":152.4,"2020JJ00":190.0,"2021JJ00":227.8,"2022JJ00":273.4,"2023JJ00":314.4,"2024JJ00":342.0,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":358.0,"2002JJ00":331.4,"2003JJ00":337.0,"2004JJ00":337.6,"2005JJ00":298.3,"2006JJ00":317.6,"2007JJ00":322.4,"2008JJ00":295.3,"2009JJ00":288.5,"2010JJ00":284.0,"2011JJ00":272.9,"2012JJ00":261.7,"2013JJ00":249.3,"2014JJ00":246.3,"2015JJ00":246.4,"2016JJ00":249.6,"2017JJ00":251.8,"2018JJ00":246.7,"2019JJ00":243.6,"2020JJ00":256.3,"2021JJ00":248.2,"2022JJ00":217.6,"2023JJ00":189.8,"2024JJ00":188.1,"2025JJ00":188.3},"afval_gescheiden":{"2001JJ00":33.0,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":45.4,"2008JJ00":47.7,"2009JJ00":47.6,"2010JJ00":46.8,"2011JJ00":48.3,"2012JJ00":47.9,"2013JJ00":48.3,"2014JJ00":51.7,"2015JJ00":51.6,"2016JJ00":51.6,"2017JJ00":52.6,"2018JJ00":54.3,"2019JJ00":55.5,"2020JJ00":54.4,"2021JJ00":54.3,"2022JJ00":55.3,"2023JJ00":59.7,"2024JJ00":60.0,"2025JJ00":59.1}},"ggdregio":"GG7206"},
+ "GM1970": {"naam":"Noardeast-Fryslân","soort":"gemeente","provincie":"Friesland","slug":"noardeast-fryslan","reeks":{"zon_installaties_per1000":{"2019JJ00":138.6,"2020JJ00":213.3,"2021JJ00":293.1,"2022JJ00":398.2,"2023JJ00":467.4,"2024JJ00":512.5,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":227.5,"2020JJ00":246.9,"2021JJ00":233.1,"2022JJ00":217.6,"2023JJ00":216.8,"2024JJ00":220.6,"2025JJ00":214.8},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":null,"2019JJ00":62.1,"2020JJ00":62.7,"2021JJ00":63.7,"2022JJ00":63.7,"2023JJ00":64.6,"2024JJ00":65.4,"2025JJ00":66.1}},"ggdregio":"GG7206"},
+ "GM0085": {"naam":"Ooststellingwerf","soort":"gemeente","provincie":"Friesland","slug":"ooststellingwerf","reeks":{"zon_installaties_per1000":{"2019JJ00":292.5,"2020JJ00":343.5,"2021JJ00":399.6,"2022JJ00":504.1,"2023JJ00":541.1,"2024JJ00":589.8,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":271.5,"2002JJ00":263.6,"2003JJ00":252.5,"2004JJ00":259.3,"2005JJ00":258.9,"2006JJ00":249.9,"2007JJ00":248.8,"2008JJ00":244.3,"2009JJ00":236.4,"2010JJ00":239.5,"2011JJ00":241.5,"2012JJ00":236.5,"2013JJ00":240.4,"2014JJ00":219.6,"2015JJ00":215.0,"2016JJ00":205.6,"2017JJ00":204.5,"2018JJ00":194.6,"2019JJ00":150.7,"2020JJ00":162.1,"2021JJ00":164.4,"2022JJ00":156.1,"2023JJ00":156.8,"2024JJ00":160.7,"2025JJ00":158.7},"afval_gescheiden":{"2001JJ00":59.9,"2002JJ00":57.7,"2003JJ00":56.2,"2004JJ00":57.3,"2005JJ00":58.6,"2006JJ00":64.5,"2007JJ00":65.3,"2008JJ00":62.4,"2009JJ00":63.1,"2010JJ00":64.5,"2011JJ00":65.5,"2012JJ00":64.7,"2013JJ00":63.5,"2014JJ00":66.0,"2015JJ00":66.4,"2016JJ00":67.2,"2017JJ00":68.3,"2018JJ00":69.2,"2019JJ00":76.2,"2020JJ00":76.2,"2021JJ00":75.8,"2022JJ00":74.8,"2023JJ00":76.4,"2024JJ00":76.0,"2025JJ00":75.5}},"ggdregio":"GG7206"},
+ "GM0086": {"naam":"Opsterland","soort":"gemeente","provincie":"Friesland","slug":"opsterland","reeks":{"zon_installaties_per1000":{"2019JJ00":176.4,"2020JJ00":221.9,"2021JJ00":274.9,"2022JJ00":344.8,"2023JJ00":414.6,"2024JJ00":461.6,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":265.4,"2002JJ00":232.1,"2003JJ00":209.5,"2004JJ00":221.5,"2005JJ00":191,"2006JJ00":192,"2007JJ00":191.3,"2008JJ00":190.5,"2009JJ00":188.7,"2010JJ00":212.3,"2011JJ00":214.3,"2012JJ00":208.1,"2013JJ00":198.5,"2014JJ00":181.8,"2015JJ00":187.6,"2016JJ00":177.3,"2017JJ00":172.0,"2018JJ00":166.4,"2019JJ00":163.3,"2020JJ00":173.1,"2021JJ00":164.9,"2022JJ00":161.2,"2023JJ00":159.2,"2024JJ00":160.8,"2025JJ00":161.6},"afval_gescheiden":{"2001JJ00":60.2,"2002JJ00":62.4,"2003JJ00":63.9,"2004JJ00":64.3,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":66.4,"2012JJ00":67.3,"2013JJ00":66.9,"2014JJ00":68.6,"2015JJ00":68.3,"2016JJ00":69.9,"2017JJ00":71.6,"2018JJ00":71.8,"2019JJ00":73.7,"2020JJ00":74.4,"2021JJ00":74.5,"2022JJ00":73.0,"2023JJ00":74.2,"2024JJ00":74.2,"2025JJ00":74.2}},"ggdregio":"GG7206"},
+ "GM0088": {"naam":"Schiermonnikoog","soort":"gemeente","provincie":"Friesland","slug":"schiermonnikoog","reeks":{"zon_installaties_per1000":{"2019JJ00":178.9,"2020JJ00":188.8,"2021JJ00":245.4,"2022JJ00":310.5,"2023JJ00":321.4,"2024JJ00":351.2,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":517.2,"2002JJ00":1018.6,"2003JJ00":998,"2004JJ00":987.9,"2005JJ00":912.7,"2006JJ00":932.1,"2007JJ00":925,"2008JJ00":705.6,"2009JJ00":643.8,"2010JJ00":681.6,"2011JJ00":711.6,"2012JJ00":662.1,"2013JJ00":690.6,"2014JJ00":683.7,"2015JJ00":494.6,"2016JJ00":522.3,"2017JJ00":495.7,"2018JJ00":504.5,"2019JJ00":499.8,"2020JJ00":523.6,"2021JJ00":585.2,"2022JJ00":473.2,"2023JJ00":451.6,"2024JJ00":453.7,"2025JJ00":442.3},"afval_gescheiden":{"2001JJ00":57.8,"2002JJ00":35.9,"2003JJ00":35.3,"2004JJ00":33.7,"2005JJ00":39.3,"2006JJ00":40.5,"2007JJ00":40.9,"2008JJ00":56.8,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":63.8,"2015JJ00":65.2,"2016JJ00":62.3,"2017JJ00":62.0,"2018JJ00":59.1,"2019JJ00":62.2,"2020JJ00":64.3,"2021JJ00":61.4,"2022JJ00":62.6,"2023JJ00":63.6,"2024JJ00":65.7,"2025JJ00":63.2}},"ggdregio":"GG7206"},
+ "GM0090": {"naam":"Smallingerland","soort":"gemeente","provincie":"Friesland","slug":"smallingerland","reeks":{"zon_installaties_per1000":{"2019JJ00":157.3,"2020JJ00":203.7,"2021JJ00":257.5,"2022JJ00":330.1,"2023JJ00":404.2,"2024JJ00":446.7,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":216.6,"2003JJ00":226.7,"2004JJ00":236.8,"2005JJ00":231.4,"2006JJ00":225.9,"2007JJ00":226.5,"2008JJ00":231.9,"2009JJ00":229.9,"2010JJ00":204.1,"2011JJ00":207.7,"2012JJ00":188.8,"2013JJ00":181.9,"2014JJ00":185.7,"2015JJ00":176.7,"2016JJ00":177.4,"2017JJ00":162.2,"2018JJ00":169.1,"2019JJ00":150.7,"2020JJ00":148.8,"2021JJ00":150.7,"2022JJ00":139.2,"2023JJ00":136.1,"2024JJ00":140.8,"2025JJ00":128.3},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":65.7,"2003JJ00":64.4,"2004JJ00":64.6,"2005JJ00":62.8,"2006JJ00":62.6,"2007JJ00":63.3,"2008JJ00":61.8,"2009JJ00":62.6,"2010JJ00":65.7,"2011JJ00":66.4,"2012JJ00":68.7,"2013JJ00":68.3,"2014JJ00":68.5,"2015JJ00":70.7,"2016JJ00":71.0,"2017JJ00":73.1,"2018JJ00":72.9,"2019JJ00":75.7,"2020JJ00":77.0,"2021JJ00":77.4,"2022JJ00":76.0,"2023JJ00":76.5,"2024JJ00":75.5,"2025JJ00":77.0}},"ggdregio":"GG7206"},
+ "GM1900": {"naam":"Súdwest-Fryslân","soort":"gemeente","provincie":"Friesland","slug":"sudwest-fryslan","reeks":{"zon_installaties_per1000":{"2019JJ00":160.4,"2020JJ00":206.9,"2021JJ00":251.2,"2022JJ00":316.5,"2023JJ00":386.2,"2024JJ00":432.0,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":232.8,"2012JJ00":241.5,"2013JJ00":248.5,"2014JJ00":239.4,"2015JJ00":228.8,"2016JJ00":229.0,"2017JJ00":240.1,"2018JJ00":237.0,"2019JJ00":230.4,"2020JJ00":246.0,"2021JJ00":237.9,"2022JJ00":230.4,"2023JJ00":222.5,"2024JJ00":227.5,"2025JJ00":230.5},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":63.0,"2012JJ00":61.3,"2013JJ00":59.7,"2014JJ00":61.0,"2015JJ00":62.1,"2016JJ00":61.6,"2017JJ00":60.2,"2018JJ00":61.6,"2019JJ00":63.4,"2020JJ00":63.4,"2021JJ00":62.3,"2022JJ00":59.9,"2023JJ00":61.9,"2024JJ00":61.4,"2025JJ00":60.1}},"ggdregio":"GG7206"},
+ "GM0093": {"naam":"Terschelling","soort":"gemeente","provincie":"Friesland","slug":"terschelling","reeks":{"zon_installaties_per1000":{"2019JJ00":119.5,"2020JJ00":139.1,"2021JJ00":160.8,"2022JJ00":185.1,"2023JJ00":355.0,"2024JJ00":391.1,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":494.6,"2002JJ00":502.7,"2003JJ00":null,"2004JJ00":492.3,"2005JJ00":null,"2006JJ00":380.9,"2007JJ00":461.3,"2008JJ00":511.4,"2009JJ00":485.9,"2010JJ00":452.1,"2011JJ00":441.2,"2012JJ00":389.9,"2013JJ00":376.5,"2014JJ00":397.1,"2015JJ00":383.0,"2016JJ00":386.2,"2017JJ00":386.7,"2018JJ00":374.2,"2019JJ00":null,"2020JJ00":389.1,"2021JJ00":null,"2022JJ00":378.9,"2023JJ00":384.2,"2024JJ00":375.6,"2025JJ00":379.2},"afval_gescheiden":{"2001JJ00":52.6,"2002JJ00":55.0,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":48.6,"2010JJ00":null,"2011JJ00":null,"2012JJ00":55.8,"2013JJ00":43.7,"2014JJ00":43.3,"2015JJ00":36.8,"2016JJ00":33.7,"2017JJ00":34.1,"2018JJ00":35.3,"2019JJ00":null,"2020JJ00":50.0,"2021JJ00":null,"2022JJ00":35.5,"2023JJ00":36.3,"2024JJ00":36.9,"2025JJ00":34.7}},"ggdregio":"GG7206"},
+ "GM0737": {"naam":"Tytsjerksteradiel","soort":"gemeente","provincie":"Friesland","slug":"tytsjerksteradiel","reeks":{"zon_installaties_per1000":{"2019JJ00":214.0,"2020JJ00":272.8,"2021JJ00":333.4,"2022JJ00":419.5,"2023JJ00":496.1,"2024JJ00":529.6,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":243.0,"2002JJ00":231.1,"2003JJ00":225.6,"2004JJ00":224.2,"2005JJ00":216.4,"2006JJ00":216.4,"2007JJ00":220.9,"2008JJ00":214.3,"2009JJ00":214.3,"2010JJ00":196.6,"2011JJ00":187.2,"2012JJ00":185.9,"2013JJ00":183.1,"2014JJ00":192.8,"2015JJ00":182.4,"2016JJ00":179.6,"2017JJ00":182.1,"2018JJ00":194.6,"2019JJ00":189.4,"2020JJ00":197.8,"2021JJ00":170.7,"2022JJ00":157.7,"2023JJ00":159.1,"2024JJ00":160.1,"2025JJ00":160.3},"afval_gescheiden":{"2001JJ00":62.3,"2002JJ00":63.9,"2003JJ00":64.0,"2004JJ00":66.7,"2005JJ00":68.8,"2006JJ00":68.0,"2007JJ00":68.1,"2008JJ00":67.8,"2009JJ00":67.7,"2010JJ00":69.7,"2011JJ00":72.1,"2012JJ00":72.2,"2013JJ00":70.6,"2014JJ00":70.0,"2015JJ00":71.6,"2016JJ00":72.3,"2017JJ00":72.9,"2018JJ00":71.4,"2019JJ00":69.5,"2020JJ00":72.0,"2021JJ00":75.1,"2022JJ00":75.6,"2023JJ00":75.6,"2024JJ00":75.0,"2025JJ00":74.3}},"ggdregio":"GG7206"},
+ "GM0096": {"naam":"Vlieland","soort":"gemeente","provincie":"Friesland","slug":"vlieland","reeks":{"zon_installaties_per1000":{"2019JJ00":157.2,"2020JJ00":230.5,"2021JJ00":283.6,"2022JJ00":384.4,"2023JJ00":426.8,"2024JJ00":451.0,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":1013.2,"2002JJ00":null,"2003JJ00":403.9,"2004JJ00":434.9,"2005JJ00":411.3,"2006JJ00":436.6,"2007JJ00":540.9,"2008JJ00":585.8,"2009JJ00":549.7,"2010JJ00":787.8,"2011JJ00":754.3,"2012JJ00":723.1,"2013JJ00":658.8,"2014JJ00":706.6,"2015JJ00":730.1,"2016JJ00":792.6,"2017JJ00":753.9,"2018JJ00":696.2,"2019JJ00":646.2,"2020JJ00":null,"2021JJ00":679.1,"2022JJ00":626.3,"2023JJ00":533.9,"2024JJ00":554.2,"2025JJ00":526.7},"afval_gescheiden":{"2001JJ00":34.1,"2002JJ00":null,"2003JJ00":55.7,"2004JJ00":53.0,"2005JJ00":53.5,"2006JJ00":56.5,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":47.5,"2011JJ00":41.6,"2012JJ00":47.3,"2013JJ00":48.1,"2014JJ00":50.0,"2015JJ00":46.3,"2016JJ00":null,"2017JJ00":46.6,"2018JJ00":46.9,"2019JJ00":51.0,"2020JJ00":null,"2021JJ00":45.0,"2022JJ00":44.8,"2023JJ00":43.0,"2024JJ00":44.0,"2025JJ00":45.6}},"ggdregio":"GG7206"},
+ "GM1949": {"naam":"Waadhoeke","soort":"gemeente","provincie":"Friesland","slug":"waadhoeke","reeks":{"zon_installaties_per1000":{"2019JJ00":148.6,"2020JJ00":206.1,"2021JJ00":267.6,"2022JJ00":352.3,"2023JJ00":439.0,"2024JJ00":491.3,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":228.1,"2019JJ00":227.6,"2020JJ00":244.8,"2021JJ00":234.6,"2022JJ00":226.7,"2023JJ00":221.7,"2024JJ00":225.1,"2025JJ00":222.8},"afval_gescheiden":{"2001JJ00":null,"2002JJ00":null,"2003JJ00":null,"2004JJ00":null,"2005JJ00":null,"2006JJ00":null,"2007JJ00":null,"2008JJ00":null,"2009JJ00":null,"2010JJ00":null,"2011JJ00":null,"2012JJ00":null,"2013JJ00":null,"2014JJ00":null,"2015JJ00":null,"2016JJ00":null,"2017JJ00":null,"2018JJ00":62.5,"2019JJ00":63.4,"2020JJ00":62.8,"2021JJ00":62.6,"2022JJ00":60.8,"2023JJ00":62.2,"2024JJ00":63.7,"2025JJ00":63.0}},"ggdregio":"GG7206"},
+ "GM0098": {"naam":"Weststellingwerf","soort":"gemeente","provincie":"Friesland","slug":"weststellingwerf","reeks":{"zon_installaties_per1000":{"2019JJ00":142.9,"2020JJ00":249.4,"2021JJ00":363.7,"2022JJ00":495.9,"2023JJ00":540.0,"2024JJ00":586.0,"2025JJ00":null,"2026JJ00":null},"afval_restafval":{"2001JJ00":357.5,"2002JJ00":311.8,"2003JJ00":270.9,"2004JJ00":302.3,"2005JJ00":309.5,"2006JJ00":312.0,"2007JJ00":325.9,"2008JJ00":320.7,"2009JJ00":322.9,"2010JJ00":275.2,"2011JJ00":278.8,"2012JJ00":254.7,"2013JJ00":250.7,"2014JJ00":254.3,"2015JJ00":295.5,"2016JJ00":289.8,"2017JJ00":288.5,"2018JJ00":281.0,"2019JJ00":280.3,"2020JJ00":295.6,"2021JJ00":281.5,"2022JJ00":262.7,"2023JJ00":260.3,"2024JJ00":267.1,"2025JJ00":232.4},"afval_gescheiden":{"2001JJ00":55.8,"2002JJ00":null,"2003JJ00":54.2,"2004JJ00":59.8,"2005JJ00":null,"2006JJ00":null,"2007JJ00":59.4,"2008JJ00":54.8,"2009JJ00":53.5,"2010JJ00":56.4,"2011JJ00":55.7,"2012JJ00":58.4,"2013JJ00":58.0,"2014JJ00":58.1,"2015JJ00":55.4,"2016JJ00":55.8,"2017JJ00":58.0,"2018JJ00":58.7,"2019JJ00":60.9,"2020JJ00":60.6,"2021JJ00":60.4,"2022JJ00":58.0,"2023JJ00":59.2,"2024JJ00":59.5,"2025JJ00":63.4}},"ggdregio":"GG7206"},
+ "PV20": {"naam":"Provincie Groningen","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":153.2,"2020JJ00":198.3,"2021JJ00":250.1,"2022JJ00":311.9,"2023JJ00":388.5,"2024JJ00":438.0,"2025JJ00":null,"2026JJ00":null}}},
+ "PV21": {"naam":"Provincie Friesland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":168.3,"2020JJ00":221.5,"2021JJ00":277.4,"2022JJ00":350.7,"2023JJ00":415.1,"2024JJ00":454.6,"2025JJ00":null,"2026JJ00":null}}},
+ "PV22": {"naam":"Provincie Drenthe","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":217.4,"2020JJ00":266.4,"2021JJ00":312.7,"2022JJ00":379.4,"2023JJ00":473.5,"2024JJ00":519.3,"2025JJ00":null,"2026JJ00":null}}},
+ "PV23": {"naam":"Provincie Overijssel","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":138.3,"2020JJ00":180.3,"2021JJ00":225.7,"2022JJ00":288.4,"2023JJ00":370.7,"2024JJ00":412.8,"2025JJ00":null,"2026JJ00":null}}},
+ "PV24": {"naam":"Provincie Flevoland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":156.9,"2020JJ00":197.4,"2021JJ00":241.9,"2022JJ00":314.7,"2023JJ00":374.0,"2024JJ00":414.8,"2025JJ00":null,"2026JJ00":null}}},
+ "PV25": {"naam":"Provincie Gelderland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":144.2,"2020JJ00":187.9,"2021JJ00":233.1,"2022JJ00":301.3,"2023JJ00":365.5,"2024JJ00":405.8,"2025JJ00":null,"2026JJ00":null}}},
+ "PV26": {"naam":"Provincie Utrecht","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":123.0,"2020JJ00":161.8,"2021JJ00":208.9,"2022JJ00":282.4,"2023JJ00":327.2,"2024JJ00":368.2,"2025JJ00":null,"2026JJ00":null}}},
+ "NL01": {"naam":"Nederland","soort":"land","reeks":{"zon_installaties_per1000":{"2019JJ00":121.7,"2020JJ00":159.1,"2021JJ00":200.3,"2022JJ00":262.3,"2023JJ00":317.5,"2024JJ00":353.3,"2025JJ00":null,"2026JJ00":null}}},
+ "PV27": {"naam":"Provincie Noord-Holland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":89.2,"2020JJ00":118.0,"2021JJ00":148.6,"2022JJ00":194.1,"2023JJ00":228.8,"2024JJ00":256.7,"2025JJ00":null,"2026JJ00":null}}},
+ "PV28": {"naam":"Provincie Zuid-Holland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":76.9,"2020JJ00":102.9,"2021JJ00":135.2,"2022JJ00":193.5,"2023JJ00":229.9,"2024JJ00":259.5,"2025JJ00":null,"2026JJ00":null}}},
+ "PV29": {"naam":"Provincie Zeeland","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":203.1,"2020JJ00":236.1,"2021JJ00":276.8,"2022JJ00":405.9,"2023JJ00":394.6,"2024JJ00":464.5,"2025JJ00":null,"2026JJ00":null}}},
+ "PV30": {"naam":"Provincie Noord-Brabant","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":122.8,"2020JJ00":169.0,"2021JJ00":218.6,"2022JJ00":279.2,"2023JJ00":359.2,"2024JJ00":394.1,"2025JJ00":null,"2026JJ00":null}}},
+ "PV31": {"naam":"Provincie Limburg","soort":"provincie","reeks":{"zon_installaties_per1000":{"2019JJ00":163.8,"2020JJ00":207.3,"2021JJ00":251.6,"2022JJ00":310.5,"2023JJ00":385.0,"2024JJ00":416.8,"2025JJ00":null,"2026JJ00":null}}}
+ }
+}

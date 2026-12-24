@@ -1,0 +1,521 @@
+{
+ "schema": "jeugd-regios/1",
+ "metadata": {
+  "gegenereerd_op": "2026-12-24",
+  "bron": "CBS, Gebieden in Nederland 2024 (85755NED); inwoners uit data/iv3/index.json",
+  "herkomst": "https://opendata.cbs.nl/ODataApi/odata",
+  "toelichting": "Per gemeente de jeugdzorgregio waarin zij volgens het CBS valt, en de grootteklasse naar het laatst gemeten inwonertal.",
+  "let_op": "De jeugdzorgregio is de indeling die het CBS gebruikt; de inkoopsamenwerking van een gemeente kan daarvan afwijken. De grootteklasse is hier berekend uit het inwonertal en kan op de grens verschillen van de indeling die het CBS in een eerder jaar gebruikte."
+ },
+ "gemeenten": {
+  "GM0482": {
+   "naam": "Alblasserdam",
+   "slug": "alblasserdam",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 20250,
+   "inwoners_jaar": 2026
+  },
+  "GM0613": {
+   "naam": "Albrandswaard",
+   "slug": "albrandswaard",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007398",
+   "inwoners": 26559,
+   "inwoners_jaar": 2026
+  },
+  "GM0484": {
+   "naam": "Alphen aan den Rijn",
+   "slug": "alphen-aan-den-rijn",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007402",
+   "inwoners": 117284,
+   "inwoners_jaar": 2027
+  },
+  "GM0489": {
+   "naam": "Barendrecht",
+   "slug": "barendrecht",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007398",
+   "inwoners": 48701,
+   "inwoners_jaar": 2026
+  },
+  "GM1901": {
+   "naam": "Bodegraven-Reeuwijk",
+   "slug": "bodegraven-reeuwijk",
+   "jeugdregio": "JZ27",
+   "grootteklasse": "A007398",
+   "inwoners": 37291,
+   "inwoners_jaar": 2026
+  },
+  "GM0502": {
+   "naam": "Capelle aan den IJssel",
+   "slug": "capelle-aan-den-ijssel",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 69698,
+   "inwoners_jaar": 2026
+  },
+  "GM0503": {
+   "naam": "Delft",
+   "slug": "delft",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007402",
+   "inwoners": 110089,
+   "inwoners_jaar": 2026
+  },
+  "GM0505": {
+   "naam": "Dordrecht",
+   "slug": "dordrecht",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007402",
+   "inwoners": 122991,
+   "inwoners_jaar": 2026
+  },
+  "GM1924": {
+   "naam": "Goeree-Overflakkee",
+   "slug": "goeree-overflakkee",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 52798,
+   "inwoners_jaar": 2026
+  },
+  "GM0512": {
+   "naam": "Gorinchem",
+   "slug": "gorinchem",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 39060,
+   "inwoners_jaar": 2026
+  },
+  "GM0513": {
+   "naam": "Gouda",
+   "slug": "gouda",
+   "jeugdregio": "JZ27",
+   "grootteklasse": "A007399",
+   "inwoners": 77818,
+   "inwoners_jaar": 2026
+  },
+  "GM0523": {
+   "naam": "Hardinxveld-Giessendam",
+   "slug": "hardinxveld-giessendam",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007397",
+   "inwoners": 19402,
+   "inwoners_jaar": 2026
+  },
+  "GM0531": {
+   "naam": "Hendrik-Ido-Ambacht",
+   "slug": "hendrik-ido-ambacht",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 33100,
+   "inwoners_jaar": 2026
+  },
+  "GM0534": {
+   "naam": "Hillegom",
+   "slug": "hillegom",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 23078,
+   "inwoners_jaar": 2027
+  },
+  "GM1963": {
+   "naam": "Hoeksche Waard",
+   "slug": "hoeksche-waard",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007399",
+   "inwoners": 91445,
+   "inwoners_jaar": 2026
+  },
+  "GM1884": {
+   "naam": "Kaag en Braassem",
+   "slug": "kaag-en-braassem",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 29467,
+   "inwoners_jaar": 2027
+  },
+  "GM0537": {
+   "naam": "Katwijk",
+   "slug": "katwijk",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007399",
+   "inwoners": 67149,
+   "inwoners_jaar": 2027
+  },
+  "GM0542": {
+   "naam": "Krimpen aan den IJssel",
+   "slug": "krimpen-aan-den-ijssel",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007398",
+   "inwoners": 29864,
+   "inwoners_jaar": 2026
+  },
+  "GM1931": {
+   "naam": "Krimpenerwaard",
+   "slug": "krimpenerwaard",
+   "jeugdregio": "JZ27",
+   "grootteklasse": "A007399",
+   "inwoners": 57898,
+   "inwoners_jaar": 2026
+  },
+  "GM1621": {
+   "naam": "Lansingerland",
+   "slug": "lansingerland",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 66633,
+   "inwoners_jaar": 2026
+  },
+  "GM0546": {
+   "naam": "Leiden",
+   "slug": "leiden",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007402",
+   "inwoners": 130328,
+   "inwoners_jaar": 2027
+  },
+  "GM0547": {
+   "naam": "Leiderdorp",
+   "slug": "leiderdorp",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 27973,
+   "inwoners_jaar": 2027
+  },
+  "GM1916": {
+   "naam": "Leidschendam-Voorburg",
+   "slug": "leidschendam-voorburg",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007399",
+   "inwoners": 78916,
+   "inwoners_jaar": 2026
+  },
+  "GM0553": {
+   "naam": "Lisse",
+   "slug": "lisse",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 23842,
+   "inwoners_jaar": 2027
+  },
+  "GM0556": {
+   "naam": "Maassluis",
+   "slug": "maassluis",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007398",
+   "inwoners": 37125,
+   "inwoners_jaar": 2026
+  },
+  "GM1842": {
+   "naam": "Midden-Delfland",
+   "slug": "midden-delfland",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007397",
+   "inwoners": 19355,
+   "inwoners_jaar": 2026
+  },
+  "GM1978": {
+   "naam": "Molenlanden",
+   "slug": "molenlanden",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 45625,
+   "inwoners_jaar": 2026
+  },
+  "GM0569": {
+   "naam": "Nieuwkoop",
+   "slug": "nieuwkoop",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 29728,
+   "inwoners_jaar": 2027
+  },
+  "GM1930": {
+   "naam": "Nissewaard",
+   "slug": "nissewaard",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 89112,
+   "inwoners_jaar": 2026
+  },
+  "GM0575": {
+   "naam": "Noordwijk",
+   "slug": "noordwijk",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 46453,
+   "inwoners_jaar": 2027
+  },
+  "GM0579": {
+   "naam": "Oegstgeest",
+   "slug": "oegstgeest",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 26095,
+   "inwoners_jaar": 2027
+  },
+  "GM0590": {
+   "naam": "Papendrecht",
+   "slug": "papendrecht",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 32267,
+   "inwoners_jaar": 2026
+  },
+  "GM1926": {
+   "naam": "Pijnacker-Nootdorp",
+   "slug": "pijnacker-nootdorp",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007399",
+   "inwoners": 58741,
+   "inwoners_jaar": 2026
+  },
+  "GM0597": {
+   "naam": "Ridderkerk",
+   "slug": "ridderkerk",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007398",
+   "inwoners": 48084,
+   "inwoners_jaar": 2026
+  },
+  "GM0603": {
+   "naam": "Rijswijk",
+   "slug": "rijswijk",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007399",
+   "inwoners": 61857,
+   "inwoners_jaar": 2026
+  },
+  "GM0599": {
+   "naam": "Rotterdam",
+   "slug": "rotterdam",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007404",
+   "inwoners": 673804,
+   "inwoners_jaar": 2026
+  },
+  "GM0518": {
+   "naam": "'s-Gravenhage",
+   "slug": "den-haag",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007404",
+   "inwoners": 569468,
+   "inwoners_jaar": 2026
+  },
+  "GM0606": {
+   "naam": "Schiedam",
+   "slug": "schiedam",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 81931,
+   "inwoners_jaar": 2026
+  },
+  "GM0610": {
+   "naam": "Sliedrecht",
+   "slug": "sliedrecht",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 26531,
+   "inwoners_jaar": 2026
+  },
+  "GM1525": {
+   "naam": "Teylingen",
+   "slug": "teylingen",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 38739,
+   "inwoners_jaar": 2027
+  },
+  "GM0622": {
+   "naam": "Vlaardingen",
+   "slug": "vlaardingen",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 77480,
+   "inwoners_jaar": 2026
+  },
+  "GM1992": {
+   "naam": "Voorne aan Zee",
+   "slug": "voorne-aan-zee",
+   "jeugdregio": "JZ29",
+   "grootteklasse": "A007399",
+   "inwoners": 75012,
+   "inwoners_jaar": 2026
+  },
+  "GM0626": {
+   "naam": "Voorschoten",
+   "slug": "voorschoten",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007398",
+   "inwoners": 25975,
+   "inwoners_jaar": 2027
+  },
+  "GM0627": {
+   "naam": "Waddinxveen",
+   "slug": "waddinxveen",
+   "jeugdregio": "JZ27",
+   "grootteklasse": "A007398",
+   "inwoners": 35542,
+   "inwoners_jaar": 2026
+  },
+  "GM0629": {
+   "naam": "Wassenaar",
+   "slug": "wassenaar",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007398",
+   "inwoners": 27975,
+   "inwoners_jaar": 2026
+  },
+  "GM1783": {
+   "naam": "Westland",
+   "slug": "westland",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007402",
+   "inwoners": 118874,
+   "inwoners_jaar": 2026
+  },
+  "GM0637": {
+   "naam": "Zoetermeer",
+   "slug": "zoetermeer",
+   "jeugdregio": "JZ24",
+   "grootteklasse": "A007402",
+   "inwoners": 130836,
+   "inwoners_jaar": 2026
+  },
+  "GM0638": {
+   "naam": "Zoeterwoude",
+   "slug": "zoeterwoude",
+   "jeugdregio": "JZ18",
+   "grootteklasse": "A007397",
+   "inwoners": 10355,
+   "inwoners_jaar": 2027
+  },
+  "GM1892": {
+   "naam": "Zuidplas",
+   "slug": "zuidplas",
+   "jeugdregio": "JZ27",
+   "grootteklasse": "A007398",
+   "inwoners": 49291,
+   "inwoners_jaar": 2026
+  },
+  "GM0642": {
+   "naam": "Zwijndrecht",
+   "slug": "zwijndrecht",
+   "jeugdregio": "JZ31",
+   "grootteklasse": "A007398",
+   "inwoners": 44819,
+   "inwoners_jaar": 2026
+  }
+ },
+ "jeugdregios": {
+  "JZ18": {
+   "naam": "Holland Rijnland",
+   "leden": [
+    "Alphen aan den Rijn",
+    "Hillegom",
+    "Kaag en Braassem",
+    "Katwijk",
+    "Leiden",
+    "Leiderdorp",
+    "Lisse",
+    "Nieuwkoop",
+    "Noordwijk",
+    "Oegstgeest",
+    "Teylingen",
+    "Voorschoten",
+    "Zoeterwoude"
+   ]
+  },
+  "JZ24": {
+   "naam": "Haaglanden",
+   "leden": [
+    "'s-Gravenhage",
+    "Delft",
+    "Leidschendam-Voorburg",
+    "Midden-Delfland",
+    "Pijnacker-Nootdorp",
+    "Rijswijk (ZH.)",
+    "Wassenaar",
+    "Westland",
+    "Zoetermeer"
+   ]
+  },
+  "JZ27": {
+   "naam": "Midden Holland",
+   "leden": [
+    "Bodegraven-Reeuwijk",
+    "Gouda",
+    "Krimpenerwaard",
+    "Waddinxveen",
+    "Zuidplas"
+   ]
+  },
+  "JZ29": {
+   "naam": "Rijnmond",
+   "leden": [
+    "Albrandswaard",
+    "Barendrecht",
+    "Capelle aan den IJssel",
+    "Goeree-Overflakkee",
+    "Krimpen aan den IJssel",
+    "Lansingerland",
+    "Maassluis",
+    "Nissewaard",
+    "Ridderkerk",
+    "Rotterdam",
+    "Schiedam",
+    "Vlaardingen",
+    "Voorne aan Zee"
+   ]
+  },
+  "JZ31": {
+   "naam": "Zuid-Holland Zuid",
+   "leden": [
+    "Alblasserdam",
+    "Dordrecht",
+    "Gorinchem",
+    "Hardinxveld-Giessendam",
+    "Hendrik-Ido-Ambacht",
+    "Hoeksche Waard",
+    "Molenlanden",
+    "Papendrecht",
+    "Sliedrecht",
+    "Zwijndrecht"
+   ]
+  }
+ },
+ "grootteklassen": {
+  "A007397": {
+   "naam": "Minder dan 20.000 inwoners",
+   "van": 0,
+   "tot": 20000
+  },
+  "A007398": {
+   "naam": "20.000 tot 50.000 inwoners",
+   "van": 20000,
+   "tot": 50000
+  },
+  "A007399": {
+   "naam": "50.000 tot 100.000 inwoners",
+   "van": 50000,
+   "tot": 100000
+  },
+  "A007402": {
+   "naam": "100.000 tot 150.000 inwoners",
+   "van": 100000,
+   "tot": 150000
+  },
+  "A007403": {
+   "naam": "150.000 tot 250.000 inwoners",
+   "van": 150000,
+   "tot": 250000
+  },
+  "A007404": {
+   "naam": "250.000 inwoners of meer",
+   "van": 250000,
+   "tot": null
+  }
+ }
+}
