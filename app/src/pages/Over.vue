@@ -14,9 +14,10 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
 
     <h2>Waarom het bestaat</h2>
     <p>
-      Gemeentefinanciën komen in een paar vaste momenten per jaar: de begroting, de jaarrekening, soms een voorjaars-,
-      najaars- of perspectiefnota. Daartussen is het beeld onoverzichtelijk en weinig transparant. Daardoor is het moeilijk om
-      te sturen op de problemen die er nu zijn, en op wat je in de volgende begroting wilt oplossen.
+      Een paar keer per jaar gaat het in de gemeenteraad over geld: bij de begroting, bij de jaarrekening en soms bij een
+      voorjaars-, najaars- of perspectiefnota. De cijfers staan er dan wel, maar wat ze betekenen is lastig te zien. Is een
+      tegenvaller iets van één jaar, of gebeurt het elk jaar? Is een bedrag hoog, of is het overal zo? Daarvoor moet je
+      meerdere stukken, en die van andere gemeenten, naast elkaar leggen.
     </p>
     <p>
       Vooral de <strong>structurele ruimte</strong> is slecht te zien. Een gemeente werkt ook anders dan een bedrijf: ze maakt
@@ -25,8 +26,8 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
 
     <h2>Wat het doet</h2>
     <p>
-      Begrotingsblik haalt de cijfers uit openbare bronnen en zet ze naast elkaar, op een manier die je zonder financiële
-      achtergrond kunt volgen. Het helpt bij vragen als:
+      Begrotingsblik doet dat voor je. Het haalt de cijfers uit openbare bronnen, zet ze naast elkaar en legt uit wat je ziet,
+      ook als je geen financiële achtergrond hebt. Het helpt bij vragen als:
     </p>
     <ul>
       <li>Is er structureel ruimte of een tekort, en waar zit het?</li>

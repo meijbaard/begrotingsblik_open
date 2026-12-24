@@ -39,8 +39,7 @@ const wapens = WAPENS.flatMap((s) => gemeente.alle.find((g) => g.slug === s) ?? 
       <h1>Grip op gemeentelijke financiën.</h1>
       <p class="inleiding">
         Een paar keer per jaar gaat het in de gemeenteraad over geld. Dan ligt er een begroting of een jaarrekening op
-        tafel. Begrotingsblik laat je ook in de maanden ertussen zien waar ruimte zit, waar het knelt en waar het steeds
-        anders loopt dan gedacht.
+        tafel, vol cijfers. Begrotingsblik helpt je om die te begrijpen: wat staat er, wat valt op en waar kun je naar vragen?
       </p>
       <p v-if="gemeente.onbekend" class="onbekend" role="status">
         <strong>{{ gemeente.onbekend }}</strong> is geen gemeente die we kennen. Zoek haar hieronder op.
