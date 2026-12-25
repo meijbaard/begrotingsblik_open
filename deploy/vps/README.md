@@ -98,3 +98,11 @@ git pull && docker compose up -d --build
 
 De webserver houdt een toegangslog bij met IP-adressen. Docker bewaart daarvan
 hooguit 30 MB; oudere regels vervallen.
+
+## 6. Bezoeken tellen (mag, hoeft niet)
+
+De site telt standaard niets. Heb je een eigen [Umami](https://umami.is), zet dan in
+`.env` het adres van het script (`STATISTIEK_SCRIPT`) en het id van de website
+(`STATISTIEK_ID`), en bouw opnieuw. De pagina Over legt dan uit wat er geteld wordt.
+Lees die tekst na: ze gaat uit van een Umami die de bezoekerscode elke dag ververst
+(`SALT_ROTATION: day`).

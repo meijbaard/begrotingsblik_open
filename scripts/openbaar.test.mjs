@@ -38,7 +38,8 @@ test('nergens een verwijzing naar een api of een inlog', () => {
 
 test('de schil laadt niets van een andere host', () => {
   // Links naar bronnen mogen; laden niet. De enige uitzondering is de
-  // achtergrondkaart van PDOK, die ook in de Content-Security-Policy staat.
+  // achtergrondkaart van PDOK, die ook in de Content-Security-Policy staat. De
+  // bezoekteller staat niet in de code: die komt uit de instellingen (lib/bezoek.ts).
   assert.deepEqual(treffers(/(?:fetch|import)\(\s*["'`]https?:[^"'`]*/g), []);
   const elders = treffers(/\b(?:src|:src)=["'`]+https?:[^"'`]*|url\(\s*["']?https?:[^)]*|["'`]https?:\/\/[^"'`]*\{z\}[^"'`]*/g)
     .filter((r) => !/https:\/\/service\.pdok\.nl\//.test(r));

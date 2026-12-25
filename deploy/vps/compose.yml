@@ -6,6 +6,8 @@ services:
       dockerfile: deploy/Dockerfile
       args:
         VITE_BASISDOMEIN: ${BASISDOMEIN:?vul BASISDOMEIN in .env in}
+        VITE_STATISTIEK_SCRIPT: ${STATISTIEK_SCRIPT:-}
+        VITE_STATISTIEK_ID: ${STATISTIEK_ID:-}
     environment:
       BASISDOMEIN: ${BASISDOMEIN}
     volumes:

@@ -2,9 +2,11 @@
 // Het verhaal achter de site: waarom ze er is, wat ze doet, waar de cijfers
 // vandaan komen en wat er met je gegevens gebeurt.
 import { computed } from 'vue';
+import { teller } from '@/lib/bezoek';
 import { useGemeente } from '@/stores/gemeente';
 
 const gemeente = useGemeente();
+const telt = teller(import.meta.env.VITE_STATISTIEK_SCRIPT, import.meta.env.VITE_STATISTIEK_ID) !== null;
 const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map((g) => g.naam)));
 </script>
 
@@ -78,10 +80,22 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
 
     <h2>Privacy</h2>
     <p>
-      Er zijn geen accounts, geen cookies en geen bezoekstatistieken. Voorkeuren, zoals een ingeklapt menu, blijven op je
+      Er zijn geen accounts en geen cookies<template v-if="!telt">, en we houden geen bezoekstatistieken bij</template>. Voorkeuren, zoals een ingeklapt menu, blijven op je
       eigen apparaat. De webserver houdt een kort logboek bij met IP-adressen, om storingen en misbruik te herkennen; oude
       regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
     </p>
+    <template v-if="telt">
+      <p>
+        We tellen wel hoe vaak de pagina's bekeken worden, om te weten of en hoe de site gebruikt wordt. Dat doen we met Umami,
+        op een eigen server. We leggen vast welke pagina je bekijkt en van welke gemeente, via welke site je kwam, je taal, het
+        soort browser en apparaat en de grootte van je scherm. Wat er in het adres achter het vraagteken staat, laten we weg.
+      </p>
+      <p>
+        Je IP-adres bewaart de teller niet. Het wordt alleen gebruikt om een code te berekenen die elke dag verandert, zodat
+        twee pagina's op één dag als één bezoek tellen. De teller zet niets op je apparaat en volgt je niet op andere sites. De
+        grondslag is ons gerechtvaardigd belang. Staat <em>Do Not Track</em> aan in je browser, dan tellen we je niet mee.
+      </p>
+    </template>
 
     <h2>Contact</h2>
     <p>

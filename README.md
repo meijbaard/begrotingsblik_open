@@ -94,9 +94,9 @@ Elke gemeente heeft een eigen adres, zoals [soest.begrotingsblik.nl](https://soe
 
 ## 🔒 Alleen wat al openbaar was
 
-Je hoeft niet in te loggen en we houden niet bij wie er kijkt. Er staan geen namen van bestuurders, raadsleden of medewerkers
-in. De code is met AI geschreven, in de site zelf zit geen AI. Hoe dat ging, lees je in
-[het verhaal](https://begrotingsblik.nl/over).
+Je hoeft niet in te loggen en er zijn geen cookies. We tellen op begrotingsblik.nl hoe vaak een pagina bekeken wordt, niet door
+wie. Er staan geen namen van bestuurders, raadsleden of medewerkers in. De code is met AI geschreven, in de site zelf zit
+geen AI. Hoe dat ging, lees je in [het verhaal](https://begrotingsblik.nl/over).
 
 We nemen over wat de overheid zelf publiceert. Alleen bij Oekraïense ontheemden voegen we heel kleine groepen samen. Zie je
 toch iets wat over één persoon gaat, [meld het dan](SECURITY.md).

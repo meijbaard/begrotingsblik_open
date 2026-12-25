@@ -3,6 +3,7 @@ import { createPinia } from 'pinia';
 import App from './App.vue';
 import { router } from './router';
 import { laadfout } from './lib/laadfout';
+import { startTeller, teller } from './lib/bezoek';
 import './assets/base.css';
 
 // Een opgeslagen keuze voor licht of donker gaat voor op die van het systeem.
@@ -26,3 +27,4 @@ app.config.errorHandler = (fout, _instantie, info) => {
 };
 
 app.use(createPinia()).use(router).mount('#app');
+startTeller(teller(import.meta.env.VITE_STATISTIEK_SCRIPT, import.meta.env.VITE_STATISTIEK_ID));
