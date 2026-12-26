@@ -66,18 +66,19 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
       ontheemden laten we groepen van minder dan vijf mensen weg, ook al publiceert de bron ze wel. Begrotingsblik is geen site van een gemeente. Zie je een fout, dan horen we dat graag.
     </p>
 
-    <h2>Gebouwd met AI</h2>
+    <h2>Wie erachter zit</h2>
     <p>
-      Deze site is gebouwd met Claude Code, het AI-programmeergereedschap van Anthropic. Er is geen ontwikkelteam: de
-      initiatiefnemer beschrijft wat er moet gebeuren, beoordeelt het resultaat en bepaalt de koers; de AI schrijft de code.
-      Bij het inlezen van begrotingen en jaarstukken helpt een model met het uitlezen van de tabellen, met een controle door
-      een mens voordat de cijfers op de site komen. In de site zelf zit geen AI.
-    </p>
-    <p>
-      De code en de gegevens zijn openbaar:
+      Begrotingsblik is gemaakt door <strong>Mark Eijbaard</strong>. De code en de gegevens zijn openbaar:
       <a href="https://github.com/meijbaard/begrotingsblik_open" rel="noopener">begrotingsblik_open op GitHub</a>.
     </p>
 
+    <h2>Gebouwd met AI</h2>
+    <p>
+      Deze site is gebouwd met Claude Code, het AI-programmeergereedschap van Anthropic. Er is geen ontwikkelteam: de
+      maker beschrijft wat er moet gebeuren, beoordeelt het resultaat en bepaalt de koers; de AI schrijft de code.
+      Bij het inlezen van begrotingen en jaarstukken helpt een model met het uitlezen van de tabellen, met een controle door
+      een mens voordat de cijfers op de site komen. In de site zelf zit geen AI.
+    </p>
     <h2>Privacy</h2>
     <p>
       Er zijn geen accounts en geen cookies<template v-if="!telt">, en we houden geen bezoekstatistieken bij</template>. Voorkeuren, zoals een ingeklapt menu, blijven op je
