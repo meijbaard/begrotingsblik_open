@@ -51,6 +51,8 @@ export function plek(waarde: number | null | undefined, k: Kwartielen | null | u
 
 export interface InhuurJaar {
   jaar: string;
+  /** Personeel in de primitieve begroting min de rekening. Negatief: hoger uitgevallen. */
+  over: number;
   /** Inhuur in de rekening min inhuur in de primitieve begroting. */
   verschil: number;
   /** Het deel daarvan dat past in wat er op personeelskosten overbleef. */
@@ -75,9 +77,9 @@ export function splitsInhuur(personeel: Reeks | null | undefined, inhuur: Reeks 
     .filter((j) => [personeel.prim[j], personeel.rek[j], inhuur.prim[j], inhuur.rek[j]].every((v) => Number.isFinite(v)))
     .map((jaar) => {
       const verschil = inhuur.rek[jaar] - inhuur.prim[jaar];
-      const ruimte = Math.max(0, personeel.prim[jaar] - personeel.rek[jaar]);
-      const opRuimte = Math.min(ruimte, Math.max(0, verschil));
-      return { jaar, verschil, opRuimte, bovenBudget: verschil - opRuimte };
+      const over = personeel.prim[jaar] - personeel.rek[jaar];
+      const opRuimte = Math.min(Math.max(0, over), Math.max(0, verschil));
+      return { jaar, over, verschil, opRuimte, bovenBudget: verschil - opRuimte };
     });
   if (!jaren.length) return null;
   const vier = jaren.slice(-4);
@@ -155,4 +157,22 @@ export function inhuurZin(b: PersoneelBeeld): string {
   if (l.bovenBudget === 0) return `${begin}, maar dat past helemaal binnen wat er op personeelskosten overbleef.`;
   return `${begin}; ${bedragLeesbaar(l.opRuimte)} daarvan past binnen wat er op personeelskosten overbleef, `
     + `${bedragLeesbaar(l.bovenBudget)} is echt meer dan begroot.`;
+}
+
+/** Een bedrag zoals het in de tabel staat: × € 1.000, met een echt minteken. */
+export const duizend = (v: number): string => Math.round(v).toLocaleString('nl-NL').replace('-', '−');
+
+/** Leest één rij van de tabel voor, met dezelfde getallen (× € 1.000). */
+export function rijUitleg(r: InhuurJaar): string {
+  const p = r.over > 0 ? `Op personeel bleef ${duizend(r.over)} over`
+    : r.over < 0 ? `Personeel kostte ${duizend(-r.over)} meer dan begroot, dus daar was geen ruimte`
+      : 'Op personeel bleef niets over';
+  if (r.verschil <= 0) {
+    return `${p}. Aan inhuur is ${r.verschil < 0 ? `${duizend(-r.verschil)} minder uitgegeven dan begroot` : 'precies uitgegeven wat er begroot was'}, `
+      + 'dus er was geen ruimte nodig.';
+  }
+  const i = `${p}. Aan inhuur is ${duizend(r.verschil)} meer uitgegeven dan begroot.`;
+  if (r.opRuimte === 0) return `${i} Dat is dus helemaal boven budget.`;
+  if (r.bovenBudget === 0) return `${i} Dat past helemaal in wat er op personeel overbleef, dus boven budget is 0.`;
+  return `${i} Daarvan past ${duizend(r.opRuimte)} in wat er op personeel overbleef; de andere ${duizend(r.bovenBudget)} is boven budget.`;
 }

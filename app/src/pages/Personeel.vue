@@ -14,7 +14,7 @@ import { useGemeente } from '@/stores/gemeente';
 import { laadFinData, heeft, type FinData } from '@/lib/findata';
 import { bedragLeesbaar } from '@/lib/bedrag';
 import { PATROON_TEKST, type Structureel } from '@/lib/structureel';
-import { personeelBeeld, personeelZin, inhuurZin, ruimBovenBudget, type PersoneelVergelijk } from '@/lib/personeel';
+import { personeelBeeld, personeelZin, inhuurZin, ruimBovenBudget, rijUitleg, duizend, type PersoneelVergelijk } from '@/lib/personeel';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
 import ZieOok from '@/components/ZieOok.vue';
 import Terugval from '@/components/Terugval.vue';
@@ -31,7 +31,7 @@ const pv = computed(() => (s.value?.vergelijk as { personeel?: PersoneelVergelij
 const euro = (v: number | null | undefined) => (v == null ? '–' : `€ ${Math.round(v).toLocaleString('nl-NL')}`);
 const pct = (v: number | null | undefined) => (v == null ? '–'
   : `${v.toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`);
-const k = (v: number | null | undefined) => (v == null ? '–' : Math.round(v).toLocaleString('nl-NL').replace('-', '−'));
+const k = (v: number | null | undefined) => (v == null ? '–' : duizend(v));
 
 // Per jaar: begroot en rekening, plus het inhuurpercentage naast de mediaan
 // van de vergelijkbare gemeenten. Het laatste jaar heeft vaak alleen een
@@ -156,32 +156,45 @@ watch(() => gemeente.actief, laad, { immediate: true });
     <div class="card blok">
       <div class="blok-kop"><h3>Per jaar <span class="eenheid">primitieve begroting en jaarrekening · × €1.000</span></h3></div>
       <div class="tabel-wrap">
-        <table class="tabel">
+        <table class="tabel per-jaar">
           <thead>
+            <tr class="groepen">
+              <td></td>
+              <th scope="colgroup" colspan="3" class="groep">Personeel</th>
+              <th scope="colgroup" colspan="3" class="groep">Inhuur</th>
+              <th scope="colgroup" colspan="2" class="groep">Extra inhuur, waarvan</th>
+              <th scope="colgroup" colspan="2" class="groep">Inhuur in %</th>
+            </tr>
             <tr>
               <th scope="col">Jaar</th>
-              <th scope="col" class="num">Personeel begroot</th><th scope="col" class="num">rekening</th>
-              <th scope="col" class="num">Inhuur begroot</th><th scope="col" class="num">rekening</th>
-              <th scope="col" class="num">op ruimte</th><th scope="col" class="num">boven budget</th>
-              <th scope="col" class="num">Inhuur %</th><th scope="col" class="num">vergelijkbaar</th>
+              <th scope="col" class="num groep">begroot</th><th scope="col" class="num">rekening</th><th scope="col" class="num">over</th>
+              <th scope="col" class="num groep">begroot</th><th scope="col" class="num">rekening</th><th scope="col" class="num">extra</th>
+              <th scope="col" class="num groep">op ruimte</th><th scope="col" class="num">boven budget</th>
+              <th scope="col" class="num groep">hier</th><th scope="col" class="num">vergelijkbaar</th>
             </tr>
           </thead>
           <tbody>
             <tr v-for="r in jaren" :key="r.jaar">
               <td>{{ r.jaar }}</td>
-              <td class="num stil">{{ k(r.persPrim) }}</td>
+              <td class="num stil groep">{{ k(r.persPrim) }}</td>
               <td class="num" :class="afw(r.persPrim, r.persRek)">{{ k(r.persRek) }}</td>
-              <td class="num stil">{{ k(r.inhPrim) }}</td>
+              <td class="num">{{ k(r.splits?.over) }}</td>
+              <td class="num stil groep">{{ k(r.inhPrim) }}</td>
               <td class="num">{{ k(r.inhRek) }}</td>
-              <td class="num">{{ k(r.splits?.opRuimte) }}</td>
+              <td class="num">{{ k(r.splits?.verschil) }}</td>
+              <td class="num groep">{{ k(r.splits?.opRuimte) }}</td>
               <td class="num" :class="{ boven: ruimBovenBudget(r.splits, r.inhPrim) }">{{ k(r.splits?.bovenBudget) }}</td>
-              <td class="num sterk">{{ pct(r.pct) }}</td>
+              <td class="num sterk groep">{{ pct(r.pct) }}</td>
               <td class="num stil">{{ pct(r.mediaan) }}</td>
             </tr>
           </tbody>
         </table>
       </div>
+      <p v-if="b.splitsing" class="voorbeeld"><strong>Zo lees je {{ b.splitsing.laatste.jaar }}:</strong> {{ rijUitleg(b.splitsing.laatste) }}</p>
       <p class="tekst">
+        <strong>Over</strong> is wat er op personeel overbleef; een min betekent dat personeel meer kostte dan begroot.
+        <strong>Extra</strong> is wat er meer is ingehuurd dan begroot. Dat splitsen we in <strong>op ruimte</strong>, het deel dat
+        past in wat er overbleef, en <strong>boven budget</strong>, de rest.
         Inhuur begroot + op ruimte + boven budget = rekening. Een min bij boven budget betekent minder inhuur dan begroot.
         In kleur: personeelskosten die meer dan 10% en € 75.000 boven de begroting uitkomen, en inhuur die meer dan 10% van
         de begrote inhuur en € 75.000 boven budget is.
@@ -229,6 +242,12 @@ watch(() => gemeente.actief, laad, { immediate: true });
 .signaal { color: color-mix(in srgb, var(--orange) 80%, var(--text)); }
 .tabel-wrap { overflow-x: auto; }
 .tabel .sterk { font-weight: 600; }
+.tabel .groep { border-left: 1px solid var(--border); }
+.tabel .groepen th { text-align: left; border-bottom: 0; padding-bottom: 0; }
+.tabel .groepen td { border-bottom: 0; }
+/* Op een smal scherm blijft het jaar staan als je de tabel opzij schuift. */
+.per-jaar tr > :first-child { position: sticky; left: 0; background: var(--surface); }
+.voorbeeld { font-size: 13.5px; line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
 .tabel td.stil { color: var(--text-muted); }
 .tabel td.boven { color: color-mix(in srgb, var(--orange) 80%, var(--text)); font-weight: 600; }
 .tabel tr.eigen td { font-weight: 600; }
