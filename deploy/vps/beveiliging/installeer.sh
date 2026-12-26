@@ -90,12 +90,16 @@ Persistent=true
 [Install]
 WantedBy=timers.target
 U
-cat > /etc/systemd/system/begrotingsblik-controle.service <<'U'
+# Wie dit installeert, ziet het rapport bij het inloggen. Niet de groep sudo: daar zit
+# een beheerder niet altijd in.
+groep=$(id -gn "${SUDO_USER:-root}")
+cat > /etc/systemd/system/begrotingsblik-controle.service <<U
 [Unit]
 Description=Controle van de beveiliging
 After=docker.service fail2ban.service begrotingsblik-blokkeer.service
 [Service]
 Type=oneshot
+Environment=RAPPORT_GROEP=$groep
 ExecStart=/usr/local/sbin/check-security.sh --uur
 U
 cat > /etc/systemd/system/begrotingsblik-controle.timer <<'U'

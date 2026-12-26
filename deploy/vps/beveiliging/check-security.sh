@@ -18,8 +18,8 @@ BEWAAR=${BEWAAR:-/var/lib/begrotingsblik}
 if [ "${1:-}" = --uur ]; then
   rapport=${RAPPORT:-/var/log/security-report.txt}; tmp=$(mktemp)
   KLEUR=1 "$0" --meld > "$tmp"; uit=$?
-  # Alleen voor beheerders: er staan IP-adressen in.
-  install -m 640 -g sudo "$tmp" "$rapport.nieuw" && mv "$rapport.nieuw" "$rapport"
+  # Er staan IP-adressen in: alleen leesbaar voor de groep die installeer.sh meegeeft.
+  install -m 640 -g "${RAPPORT_GROEP:-root}" "$tmp" "$rapport.nieuw" && mv "$rapport.nieuw" "$rapport"
   tail -2 "$tmp"; rm -f "$tmp"; exit "$uit"
 fi
 
