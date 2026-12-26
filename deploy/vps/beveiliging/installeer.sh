@@ -34,6 +34,7 @@ install -m 755 check-security.sh /usr/local/sbin/check-security.sh
 ln -sf check-security.sh /usr/local/sbin/check-security
 rm -f /usr/local/sbin/begrotingsblik-controle  # de naam tot december 2026
 install -m 644 melden.conf /etc/fail2ban/action.d/begrotingsblik-melden.conf
+install -m 644 inloggen.sh /etc/profile.d/zz-security-report.sh
 install -m 644 actie.conf /etc/fail2ban/action.d/begrotingsblik.conf
 install -m 644 filter.conf /etc/fail2ban/filter.d/begrotingsblik-scanner.conf
 sed "s#@VERTROUWD@#$vertrouwd#" jail.conf > /etc/fail2ban/jail.d/zz-begrotingsblik.local
@@ -95,7 +96,7 @@ Description=Controle van de beveiliging
 After=docker.service fail2ban.service begrotingsblik-blokkeer.service
 [Service]
 Type=oneshot
-ExecStart=/usr/local/sbin/check-security.sh --meld
+ExecStart=/usr/local/sbin/check-security.sh --uur
 U
 cat > /etc/systemd/system/begrotingsblik-controle.timer <<'U'
 [Unit]
@@ -116,4 +117,5 @@ systemctl start begrotingsblik-lijst.timer begrotingsblik-controle.timer
 # AbuseIPDB staat maar een paar verzoeken per dag toe: alleen ophalen als er nog niets is.
 [ -s /var/lib/begrotingsblik/lijst4 ] || systemctl start begrotingsblik-lijst.service || echo "De lijst ophalen lukte niet: journalctl -u begrotingsblik-lijst" >&2
 sleep 3
-check-security.sh || true
+systemctl start begrotingsblik-controle.service || true
+cat /var/log/security-report.txt

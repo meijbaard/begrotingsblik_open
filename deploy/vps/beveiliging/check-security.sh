@@ -3,7 +3,9 @@
 # als probleem. Verandert niets.
 #
 #   sudo check-security.sh          het rapport
-#   sudo check-security.sh --meld   ook een melding naar Uptime Kuma (elk uur, via de timer)
+#   sudo check-security.sh --meld   ook een melding naar Uptime Kuma
+#   sudo check-security.sh --uur    wat de timer elk uur doet: melden, en het rapport bewaren
+#                                   voor bij het inloggen (/var/log/security-report.txt)
 #
 # Er is iets mis als de laatste regel met PROBLEEM begint; de exitcode is dan 1.
 set -uo pipefail
@@ -13,7 +15,15 @@ INSTELLINGEN=${INSTELLINGEN:-/etc/begrotingsblik/beveiliging.env}
 BEWAAR=${BEWAAR:-/var/lib/begrotingsblik}
 [ "$(id -u)" -eq 0 ] || { echo "Start dit met sudo." >&2; exit 1; }
 
-if [ -t 1 ]; then R=$'\e[31m'; G=$'\e[32m'; Y=$'\e[33m'; B=$'\e[1m'; N=$'\e[0m'; else R=; G=; Y=; B=; N=; fi
+if [ "${1:-}" = --uur ]; then
+  rapport=${RAPPORT:-/var/log/security-report.txt}; tmp=$(mktemp)
+  KLEUR=1 "$0" --meld > "$tmp"; uit=$?
+  # Alleen voor beheerders: er staan IP-adressen in.
+  install -m 640 -g sudo "$tmp" "$rapport.nieuw" && mv "$rapport.nieuw" "$rapport"
+  tail -2 "$tmp"; rm -f "$tmp"; exit "$uit"
+fi
+
+if [ -t 1 ] || [ -n "${KLEUR:-}" ]; then R=$'\e[31m'; G=$'\e[32m'; Y=$'\e[33m'; B=$'\e[1m'; N=$'\e[0m'; else R=; G=; Y=; B=; N=; fi
 MIS=()
 kop() { printf '\n%s%s%s\n' "$B" "$1" "$N"; }
 goed() { printf '  %sok%s    %s\n' "$G" "$N" "$1"; }
