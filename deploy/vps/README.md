@@ -126,11 +126,16 @@ Vul daarna de sleutel en je eigen adres in, en draai het script nog een keer:
 sudo nano /etc/begrotingsblik/beveiliging.env
 ```
 
-Zien wat er geblokkeerd is:
+Een rapport van blokkade, firewall, SSH, certificaat, updates en schijf:
 
 ```bash
-sudo begrotingsblik-blokkeer status
+sudo begrotingsblik-controle
 ```
+
+Die controle draait ook elk uur. Zet het adres van een push-monitor van
+[Uptime Kuma](https://uptime.kuma.pet) in hetzelfde bestand
+(`UPTIME_KUMA_PUSH_URL`) en je krijgt bericht als er iets niet klopt, of als de
+server niets meer laat horen. Neem in Uptime Kuma een interval van 2 uur.
 
 Een adres vrijgeven dat Fail2Ban heeft geblokkeerd:
 

@@ -19,9 +19,14 @@ ABUSEIPDB_API_KEY=
 VERTROUWD=
 I
 fi
+grep -q '^UPTIME_KUMA_PUSH_URL=' "$INST" || cat >> "$INST" <<'I'
+# Adres van een push-monitor in Uptime Kuma; krijgt elk uur de uitkomst van de controle.
+UPTIME_KUMA_PUSH_URL=
+I
 vertrouwd=$(sed -nE 's/^VERTROUWD="?([0-9a-fA-F:.\/ ]*)"?[[:space:]]*$/\1/p' "$INST" | tail -1)
 
 install -m 755 blokkeer.sh /usr/local/sbin/begrotingsblik-blokkeer
+install -m 755 controle.sh /usr/local/sbin/begrotingsblik-controle
 install -m 644 actie.conf /etc/fail2ban/action.d/begrotingsblik.conf
 install -m 644 filter.conf /etc/fail2ban/filter.d/begrotingsblik-scanner.conf
 sed "s#@VERTROUWD@#$vertrouwd#" jail.conf > /etc/fail2ban/jail.d/zz-begrotingsblik.local
@@ -71,14 +76,31 @@ Persistent=true
 [Install]
 WantedBy=timers.target
 U
+cat > /etc/systemd/system/begrotingsblik-controle.service <<'U'
+[Unit]
+Description=Controle van de beveiliging
+After=docker.service fail2ban.service begrotingsblik-blokkeer.service
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/begrotingsblik-controle --meld
+U
+cat > /etc/systemd/system/begrotingsblik-controle.timer <<'U'
+[Unit]
+Description=Controle van de beveiliging, elk uur
+[Timer]
+OnBootSec=5min
+OnCalendar=hourly
+RandomizedDelaySec=2min
+[Install]
+WantedBy=timers.target
+U
 systemctl daemon-reload
-systemctl enable -q begrotingsblik-blokkeer.service begrotingsblik-lijst.timer fail2ban
+systemctl enable -q begrotingsblik-blokkeer.service begrotingsblik-lijst.timer begrotingsblik-controle.timer fail2ban
 systemctl restart begrotingsblik-blokkeer.service
 fail2ban-client -t
 systemctl restart fail2ban
-systemctl start begrotingsblik-lijst.timer
+systemctl start begrotingsblik-lijst.timer begrotingsblik-controle.timer
 # AbuseIPDB staat maar een paar verzoeken per dag toe: alleen ophalen als er nog niets is.
 [ -s /var/lib/begrotingsblik/lijst4 ] || systemctl start begrotingsblik-lijst.service || echo "De lijst ophalen lukte niet: journalctl -u begrotingsblik-lijst" >&2
 sleep 3
-fail2ban-client status
-begrotingsblik-blokkeer status
+begrotingsblik-controle || true
