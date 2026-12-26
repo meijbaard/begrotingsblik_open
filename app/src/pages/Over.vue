@@ -66,24 +66,43 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
       ontheemden laten we groepen van minder dan vijf mensen weg, ook al publiceert de bron ze wel. Begrotingsblik is geen site van een gemeente. Zie je een fout, dan horen we dat graag.
     </p>
 
-    <h2>Gebouwd met AI</h2>
+    <h2>Wie erachter zit</h2>
     <p>
-      Deze site is gebouwd met Claude Code, het AI-programmeergereedschap van Anthropic. Er is geen ontwikkelteam: de
-      initiatiefnemer beschrijft wat er moet gebeuren, beoordeelt het resultaat en bepaalt de koers; de AI schrijft de code.
-      Bij het inlezen van begrotingen en jaarstukken helpt een model met het uitlezen van de tabellen, met een controle door
-      een mens voordat de cijfers op de site komen. In de site zelf zit geen AI.
+      Begrotingsblik is gemaakt door <strong>Mark Eijbaard</strong>. Hij is sinds 2 juli 2026 wethouder in Woudenberg, met in
+      zijn portefeuille het sociaal domein, afval en duurzaamheid, en een vitaal platteland. Daarvoor was hij in Baarn twaalf
+      jaar gemeenteraadslid en vier jaar wethouder.
+    </p>
+    <p>
+      Hij begon met Begrotingsblik als dashboard voor zichzelf, om grip te krijgen op de begroting en op de budgetten waar hij
+      als wethouder over gaat. Meer over hem lees je op
+      <a href="https://markeijbaard.nl/over/" rel="noopener">markeijbaard.nl</a>.
     </p>
     <p>
       De code en de gegevens zijn openbaar:
       <a href="https://github.com/meijbaard/begrotingsblik_open" rel="noopener">begrotingsblik_open op GitHub</a>.
     </p>
 
+    <h2>Gebouwd met AI</h2>
+    <p>
+      Deze site is gebouwd met Claude Code, het AI-programmeergereedschap van Anthropic. Er is geen ontwikkelteam: de
+      maker beschrijft wat er moet gebeuren, beoordeelt het resultaat en bepaalt de koers; de AI schrijft de code.
+      Bij het inlezen van begrotingen en jaarstukken helpt een model met het uitlezen van de tabellen, met een controle door
+      een mens voordat de cijfers op de site komen. In de site zelf zit geen AI.
+    </p>
     <h2>Privacy</h2>
     <p>
       Er zijn geen accounts en geen cookies<template v-if="!telt">, en we houden geen bezoekstatistieken bij</template>. Voorkeuren, zoals een ingeklapt menu, blijven op je
       eigen apparaat. De webserver houdt een kort logboek bij met IP-adressen, om storingen en misbruik te herkennen. Een
       adres dat de site aanvalt, kan een dag geblokkeerd worden en gemeld worden bij AbuseIPDB, een lijst van aanvallers die
       andere sites ook gebruiken. Oude regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
+    </p>
+    <p>
+      Op de kaarten van het landelijk gebied staan landbouwpercelen: de omtrek, het gewas, de soort grond en de oppervlakte. Ze
+      komen uit het openbare bestand Gewaspercelen van de Rijksdienst voor Ondernemend Nederland (RVO), via PDOK. Er staat niet
+      bij wie een perceel gebruikt of bezit, en ook geen adres of perceelnummer. Wie de omgeving kent, kan soms toch weten van
+      wie een perceel is. We tonen de kaart om te laten zien waar het in een gebied over gaat, en koppelen er nooit een doel of
+      maatregel aan een bedrijf. De grondslag is ons gerechtvaardigd belang. Ben je het niet eens met hoe jouw perceel erop
+      staat, dan kun je bezwaar maken via het adres onder Contact.
     </p>
     <template v-if="telt">
       <p>

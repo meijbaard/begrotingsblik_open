@@ -14,8 +14,8 @@
 //   er NIET staat, is een koppeling tussen die lagen tot "dit bedrijf, met
 //   deze grond, moet dit doel halen". Een doel wordt getoond bij een SOORT
 //   grond, nooit bij een bedrijf of bouwvlak. Dat is geen technisch
-//   onvermogen maar een keuze: een bestuurlijk dashboard met brede toegang is
-//   geen handhavingsinstrument, en een boer die zijn eigen erf met een
+//   onvermogen maar een keuze: een openbare site is geen
+//   handhavingsinstrument, en een boer die zijn eigen erf met een
 //   reductieopgave op een gemeentelijke kaart ziet staan, ziet een besluit
 //   dat niemand heeft genomen.
 //
@@ -252,7 +252,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
             eenmanszaak of maatschap is in de zin van de AVG een persoon; grond, erf en een
             reductieopgave aan elkaar koppelen maakt van drie openbare kaarten één dossier over iemand.
             Dat gesprek hoort in het gebiedsproces, met de provincie als regievoerder — niet op een
-            dashboard met brede toegang.
+            openbare site.
           </p>
           <p>
             Daarom staan de drie lagen naast elkaar en niet in elkaar: een perceel is een stuk grond
