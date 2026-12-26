@@ -325,7 +325,7 @@ laad();
           <p>
             De landbouwtelling is openbaar op <strong>gemeenteniveau</strong>. Cijfers die tot een
             individueel bedrijf herleidbaar zijn, publiceert het CBS niet — en dit dashboard zou ze ook
-            niet tonen als ze er waren: het is een bestuurlijk dashboard met brede toegang, geen
+            niet tonen als ze er waren: dit is een openbare site, geen
             handhavingsinstrument.
           </p>
           <p>

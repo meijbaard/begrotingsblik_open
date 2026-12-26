@@ -96,6 +96,14 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
       adres dat de site aanvalt, kan een dag geblokkeerd worden en gemeld worden bij AbuseIPDB, een lijst van aanvallers die
       andere sites ook gebruiken. Oude regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
     </p>
+    <p>
+      Op de kaarten van het landelijk gebied staan landbouwpercelen: de omtrek, het gewas, de soort grond en de oppervlakte. Ze
+      komen uit het openbare bestand Gewaspercelen van de Rijksdienst voor Ondernemend Nederland (RVO), via PDOK. Er staat niet
+      bij wie een perceel gebruikt of bezit, en ook geen adres of perceelnummer. Wie de omgeving kent, kan soms toch weten van
+      wie een perceel is. We tonen de kaart om te laten zien waar het in een gebied over gaat, en koppelen er nooit een doel of
+      maatregel aan een bedrijf. De grondslag is ons gerechtvaardigd belang. Ben je het niet eens met hoe jouw perceel erop
+      staat, dan kun je bezwaar maken via het adres onder Contact.
+    </p>
     <template v-if="telt">
       <p>
         We tellen wel hoe vaak de pagina's bekeken worden, om te weten of en hoe de site gebruikt wordt. Dat doen we met Umami,
