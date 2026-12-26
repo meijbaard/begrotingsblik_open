@@ -55,6 +55,21 @@ export interface Patroon {
   gemiddeld_laatste4: number;
 }
 
+/** De regel van patroon() in scripts/genereer_structureel.mjs, voor een reeks die
+ *  pas op de pagina ontstaat. scripts/patroon.test.mjs legt de twee naast elkaar. */
+export function patroonVan(verschil: Record<string, number>, basis: Record<string, number>): Patroon {
+  const jaren = Object.keys(verschil).sort();
+  const telt = jaren.filter((j) => Math.abs(verschil[j]) > Math.max(75, 0.03 * Math.abs(basis[j] ?? 0)));
+  const boven = telt.filter((j) => verschil[j] > 0).length;
+  const onder = telt.filter((j) => verschil[j] < 0).length;
+  const gem = (js: string[]) => (js.length ? Math.round(js.reduce((t, j) => t + verschil[j], 0) / js.length) : 0);
+  const n = jaren.length;
+  const genoeg = Math.ceil(0.7 * n);
+  const soort = boven >= genoeg ? 'te_laag_geraamd' : onder >= genoeg ? 'te_hoog_geraamd'
+    : boven + onder >= Math.ceil(n / 2) ? 'wisselend' : 'geen';
+  return { soort, jaren_boven: boven, jaren_onder: onder, jaren: n, gemiddeld: gem(jaren), gemiddeld_laatste4: gem(jaren.slice(-4)) };
+}
+
 export interface Reeks {
   id: string;
   naam: string;

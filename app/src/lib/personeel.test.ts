@@ -1,7 +1,8 @@
 // node --test app/src/lib/personeel.test.ts
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { personeelBeeld, personeelZin, plek, type PersoneelVergelijk } from './personeel.ts';
+import { readFileSync } from 'node:fs';
+import { personeelBeeld, personeelZin, inhuurZin, splitsInhuur, ruimBovenBudget, plek, type PersoneelVergelijk } from './personeel.ts';
 import type { Structureel, Reeks } from './structureel.ts';
 
 const k = (p25: number, mediaan: number, p75: number, n = 6) => ({ p25, mediaan, p75, n });
@@ -35,8 +36,9 @@ test('het beeld voor Woudenberg 2025', () => {
   assert.equal(b.reeksen.inhuur?.patroon.soort, 'te_laag_geraamd');
   assert.equal(personeelZin(b),
     'In 2025 kostten personeel en inhuur samen € 12,2 mln, waarvan 24,4% inhuur; '
-    + 'dat is meer dan bij vergelijkbare gemeenten (16,2%); '
-    + 'de begroting raamt inhuur elk jaar te laag, gemiddeld +€ 2,0 mln per jaar.');
+    + 'dat is meer dan bij vergelijkbare gemeenten (16,2%).');
+  assert.equal(b.splitsing, null, 'zonder bedragen per jaar geen splitsing');
+  assert.equal(inhuurZin(b), '');
 });
 
 test('apparaat elders: geen vergelijking', () => {
@@ -57,4 +59,79 @@ test('plek: kwartielen, en niets bij te weinig gemeenten', () => {
   assert.equal(plek(15, k(10, 15, 20)), 'midden');
   assert.equal(plek(30, k(10, 15, 20, 3)), null);
   assert.equal(plek(null, k(10, 15, 20)), null);
+});
+
+// [personeel begroot, rekening, inhuur begroot, rekening] per jaar.
+type Vier = [number, number, number, number];
+const uit = (per: Record<string, Vier>) => {
+  const deel = (id: string, a: number, c: number): Reeks => ({ ...reeks(id, 'geen', 0),
+    prim: Object.fromEntries(Object.entries(per).map(([j, v]) => [j, v[a]])),
+    rek: Object.fromEntries(Object.entries(per).map(([j, v]) => [j, v[c]])) });
+  return { personeel: deel('personeel', 0, 1), inhuur: deel('inhuur', 2, 3) };
+};
+const splits = (per: Record<string, Vier>) => { const r = uit(per); return splitsInhuur(r.personeel, r.inhuur); };
+const zin = (v: Vier) => inhuurZin({ splitsing: splits({ 2025: v }) } as Parameters<typeof inhuurZin>[0]);
+
+test('volledig gedekt: Woudenberg 2025', () => {
+  const v: Vier = [11428, 9228, 1610, 2971];
+  assert.deepEqual(splits({ 2025: v })!.laatste, { jaar: '2025', verschil: 1361, opRuimte: 1361, bovenBudget: 0 });
+  assert.equal(zin(v), 'De inhuur kwam in 2025 € 1,4 mln boven de begroting uit, maar dat past helemaal binnen wat er op personeelskosten overbleef.');
+});
+
+test('deels gedekt: Baarn 2025', () => {
+  const v: Vier = [17690, 15726, 1072, 3542];
+  assert.deepEqual(splits({ 2025: v })!.laatste, { jaar: '2025', verschil: 2470, opRuimte: 1964, bovenBudget: 506 });
+  assert.equal(zin(v), 'De inhuur kwam in 2025 € 2,5 mln boven de begroting uit; € 2,0 mln daarvan past binnen wat er op personeelskosten overbleef, € 506.000 is echt meer dan begroot.');
+});
+
+test('geen ruimte: alles is boven budget', () => {
+  const v: Vier = [1000, 1200, 100, 400];
+  assert.deepEqual(splits({ 2025: v })!.laatste, { jaar: '2025', verschil: 300, opRuimte: 0, bovenBudget: 300 });
+  assert.equal(zin(v), 'De inhuur kwam in 2025 € 300.000 boven de begroting uit; op de personeelskosten was geen ruimte om dat op te vangen.');
+});
+
+test('minder inhuur dan begroot: negatief, en geen zin', () => {
+  const v: Vier = [1000, 500, 400, 100];
+  assert.deepEqual(splits({ 2025: v })!.laatste, { jaar: '2025', verschil: -300, opRuimte: 0, bovenBudget: -300 });
+  assert.equal(zin(v), '');
+  assert.equal(zin([1000, 500, 400, 400]), '');
+});
+
+test('geen bruikbare jaren: null, en een jaar met alleen een begroting telt niet mee', () => {
+  assert.equal(splitsInhuur(null, null), null);
+  assert.equal(splits({}), null);
+  const r = uit({ 2025: [1000, 900, 100, 200], 2026: [1000, 0, 100, 0] });
+  delete r.personeel.rek['2026']; delete r.inhuur.rek['2026'];
+  assert.deepEqual(splitsInhuur(r.personeel, r.inhuur)!.jaren.map((x) => x.jaar), ['2025']);
+  delete r.personeel.prim['2025'];
+  assert.equal(splitsInhuur(r.personeel, r.inhuur), null);
+});
+
+test('ruimte in het ene jaar dekt geen overschrijding in een ander jaar', () => {
+  const x = splits({ 2024: [2000, 1000, 100, 100], 2025: [1000, 1000, 100, 600] })!;
+  assert.equal(x.laatste.bovenBudget, 500);
+  assert.deepEqual(x.gemiddeld, { verschil: 250, opRuimte: 0, bovenBudget: 250 });
+  assert.equal(x.aantal4, 2);
+});
+
+test('kleur: meer dan 10% van de begrote inhuur én meer dan € 75.000', () => {
+  const r = (bovenBudget: number) => ({ jaar: '2025', verschil: bovenBudget, opRuimte: 0, bovenBudget });
+  assert.equal(ruimBovenBudget(r(506), 1072), true);
+  assert.equal(ruimBovenBudget(r(75), 100), false);
+  assert.equal(ruimBovenBudget(r(200), 2000), false);
+  assert.equal(ruimBovenBudget(r(-500), 1000), false);
+  assert.equal(ruimBovenBudget(undefined, 1000), false);
+});
+
+const echt = (slug: string) => personeelBeeld(JSON.parse(readFileSync(
+  new URL(`../../../data/gemeenten/${slug}/financien.json`, import.meta.url), 'utf8')).STRUCTUREEL)!;
+
+test('de cijfers van Baarn en Woudenberg', () => {
+  const baarn = echt('baarn').splitsing!;
+  assert.deepEqual(baarn.laatste, { jaar: '2025', verschil: 2470, opRuimte: 1964, bovenBudget: 506 });
+  assert.deepEqual(baarn.gemiddeld, { verschil: 2590, opRuimte: 1302, bovenBudget: 1288 });
+  const w = echt('woudenberg').splitsing!;
+  assert.deepEqual(w.jaren.find((x) => x.jaar === '2023'), { jaar: '2023', verschil: 2643, opRuimte: 679, bovenBudget: 1964 });
+  assert.deepEqual(w.laatste, { jaar: '2025', verschil: 1361, opRuimte: 1361, bovenBudget: 0 });
+  assert.deepEqual(w.gemiddeld, { verschil: 2039, opRuimte: 588, bovenBudget: 1452 });
 });

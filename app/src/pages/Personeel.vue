@@ -14,7 +14,7 @@ import { useGemeente } from '@/stores/gemeente';
 import { laadFinData, heeft, type FinData } from '@/lib/findata';
 import { bedragLeesbaar } from '@/lib/bedrag';
 import { PATROON_TEKST, type Structureel } from '@/lib/structureel';
-import { personeelBeeld, personeelZin, type PersoneelVergelijk } from '@/lib/personeel';
+import { personeelBeeld, personeelZin, inhuurZin, ruimBovenBudget, type PersoneelVergelijk } from '@/lib/personeel';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
 import ZieOok from '@/components/ZieOok.vue';
 import Terugval from '@/components/Terugval.vue';
@@ -31,7 +31,7 @@ const pv = computed(() => (s.value?.vergelijk as { personeel?: PersoneelVergelij
 const euro = (v: number | null | undefined) => (v == null ? '–' : `€ ${Math.round(v).toLocaleString('nl-NL')}`);
 const pct = (v: number | null | undefined) => (v == null ? '–'
   : `${v.toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`);
-const k = (v: number | null | undefined) => (v == null ? '–' : Math.round(v).toLocaleString('nl-NL'));
+const k = (v: number | null | undefined) => (v == null ? '–' : Math.round(v).toLocaleString('nl-NL').replace('-', '−'));
 
 // Per jaar: begroot en rekening, plus het inhuurpercentage naast de mediaan
 // van de vergelijkbare gemeenten. Het laatste jaar heeft vaak alleen een
@@ -44,9 +44,17 @@ const jaren = computed(() => {
     jaar: j,
     persPrim: r.personeel!.prim[j], persRek: r.personeel!.rek[j],
     inhPrim: r.inhuur!.prim[j], inhRek: r.inhuur!.rek[j],
+    splits: b.value?.splitsing?.jaren.find((x) => x.jaar === j),
     pct: pv.value?.eigen[j]?.inhuur_pct ?? null,
     mediaan: pv.value?.groep[j]?.inhuur_pct?.mediaan ?? null,
   }));
+});
+// '2022–2025', of minder jaren als er niet meer bruikbaar zijn.
+const periode = computed(() => {
+  const x = b.value?.splitsing;
+  if (!x) return '';
+  const eerste = x.jaren[x.jaren.length - x.aantal4].jaar;
+  return eerste === x.laatste.jaar ? eerste : `${eerste}–${x.laatste.jaar}`;
 });
 const afw = (prim: number | undefined, rek: number | undefined) =>
   (prim != null && rek != null && Math.abs(rek - prim) >= 75 && Math.abs(rek - prim) >= 0.1 * Math.abs(prim)
@@ -93,10 +101,13 @@ watch(() => gemeente.actief, laad, { immediate: true });
       loonkosten als bijdrage aan die regeling, en ze tellen niet mee in de vergelijking. Hoe gemeenten
       inhuur boeken verschilt: een opvallend laag percentage kan ook betekenen dat inhuur onder een andere
       categorie staat. De begroting is de primitieve, vóór de wijzigingen in het jaar.
+      Komt de inhuur boven de begroting uit, dan splitsen we dat verschil. <strong>Op beschikbare ruimte</strong> is
+      het deel dat past in wat er dat jaar op personeelskosten overbleef. <strong>Boven budget</strong> is de rest.
+      Dat rekenen we per jaar uit: ruimte in het ene jaar dekt geen inhuur in een ander jaar.
     </PaginaUitleg>
 
     <div class="card blok">
-      <p class="antwoord">{{ personeelZin(b) }}</p>
+      <p class="antwoord">{{ personeelZin(b) }} {{ inhuurZin(b) }}</p>
       <div class="meta-grid">
         <div>
           <div class="meta-label">Personeel en inhuur {{ b.jaar }}</div>
@@ -113,19 +124,32 @@ watch(() => gemeente.actief, laad, { immediate: true });
               {{ b.rang }}e hoogste van {{ b.aantal }}</template></template>
           </div>
         </div>
-        <div v-if="b.reeksen.inhuur">
-          <div class="meta-label">Raming van de inhuur</div>
-          <div class="meta-waarde" :class="{ signaal: b.reeksen.inhuur.patroon.soort === 'te_laag_geraamd' }">
-            {{ bedragLeesbaar(b.reeksen.inhuur.patroon.gemiddeld_laatste4, { plus: true }) }}</div>
-          <div class="meta-sub">per jaar boven de begroting, gemiddeld over vier jaar ·
-            {{ PATROON_TEKST[b.reeksen.inhuur.patroon.soort] }}</div>
-        </div>
+        <template v-if="b.splitsing">
+          <div>
+            <div class="meta-label">Inhuur op beschikbare ruimte</div>
+            <div class="meta-waarde">{{ bedragLeesbaar(b.splitsing.gemiddeld.opRuimte) }}</div>
+            <div class="meta-sub">gemiddeld per jaar, {{ periode }}</div>
+          </div>
+          <div>
+            <div class="meta-label">Inhuur boven budget</div>
+            <div class="meta-waarde" :class="{ signaal: b.splitsing.patroon.soort === 'te_laag_geraamd' }">
+              {{ bedragLeesbaar(b.splitsing.gemiddeld.bovenBudget, { plus: true }) }}</div>
+            <div class="meta-sub">gemiddeld per jaar, {{ periode }} · {{ PATROON_TEKST[b.splitsing.patroon.soort] }}</div>
+          </div>
+        </template>
       </div>
+      <p v-if="b.splitsing" class="tekst">
+        <strong>Inhuur op beschikbare ruimte.</strong> Vallen de personeelskosten lager uit dan begroot, bijvoorbeeld door
+        vacatures, dan kan de gemeente met dat geld inhuren. Dat deel van de inhuur was dus al begroot, alleen op een
+        andere post. Pas wat daar bovenop komt, is inhuur boven budget. Waardoor de personeelskosten lager uitvielen,
+        staat niet in deze cijfers: het kan ook aan een te ruime raming liggen.
+      </p>
       <p v-if="b.reeksen.samen" class="tekst">
         Personeel en inhuur samen: {{ PATROON_TEKST[b.reeksen.samen.patroon.soort] }}, gemiddeld
         {{ bedragLeesbaar(b.reeksen.samen.patroon.gemiddeld_laatste4, { plus: true }) }} per jaar ten opzichte van de
         begroting. Samen lezen: een vacature die niet wordt vervuld is een meevaller op salarissen en vaak een
-        tegenvaller op inhuur.
+        tegenvaller op inhuur. Hierin telt ook mee wat er op personeelskosten overbleef zonder dat het aan inhuur
+        opging, en wat de personeelskosten zelf hoger uitvielen.
       </p>
     </div>
 
@@ -138,6 +162,7 @@ watch(() => gemeente.actief, laad, { immediate: true });
               <th scope="col">Jaar</th>
               <th scope="col" class="num">Personeel begroot</th><th scope="col" class="num">rekening</th>
               <th scope="col" class="num">Inhuur begroot</th><th scope="col" class="num">rekening</th>
+              <th scope="col" class="num">op ruimte</th><th scope="col" class="num">boven budget</th>
               <th scope="col" class="num">Inhuur %</th><th scope="col" class="num">vergelijkbaar</th>
             </tr>
           </thead>
@@ -147,14 +172,20 @@ watch(() => gemeente.actief, laad, { immediate: true });
               <td class="num stil">{{ k(r.persPrim) }}</td>
               <td class="num" :class="afw(r.persPrim, r.persRek)">{{ k(r.persRek) }}</td>
               <td class="num stil">{{ k(r.inhPrim) }}</td>
-              <td class="num" :class="afw(r.inhPrim, r.inhRek)">{{ k(r.inhRek) }}</td>
+              <td class="num">{{ k(r.inhRek) }}</td>
+              <td class="num">{{ k(r.splits?.opRuimte) }}</td>
+              <td class="num" :class="{ boven: ruimBovenBudget(r.splits, r.inhPrim) }">{{ k(r.splits?.bovenBudget) }}</td>
               <td class="num sterk">{{ pct(r.pct) }}</td>
               <td class="num stil">{{ pct(r.mediaan) }}</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="tekst">Een rekening die meer dan 10% en € 75.000 boven de begroting uitkomt, staat in kleur.</p>
+      <p class="tekst">
+        Inhuur begroot + op ruimte + boven budget = rekening. Een min bij boven budget betekent minder inhuur dan begroot.
+        In kleur: personeelskosten die meer dan 10% en € 75.000 boven de begroting uitkomen, en inhuur die meer dan 10% van
+        de begrote inhuur en € 75.000 boven budget is.
+      </p>
     </div>
 
     <div v-if="pv?.buren.length" class="card blok">
