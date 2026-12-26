@@ -13,6 +13,7 @@ services:
     volumes:
       - ./nginx.conf.template:/etc/nginx/templates/default.conf.template:ro
       - ./cert:/cert:ro
+      - /var/log/begrotingsblik:/var/log/scanners
     ports:
       - "80:80"
       - "443:443"

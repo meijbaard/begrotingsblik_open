@@ -106,3 +106,36 @@ De site telt standaard niets. Heb je een eigen [Umami](https://umami.is), zet da
 (`STATISTIEK_ID`), en bouw opnieuw. De pagina Over legt dan uit wat er geteld wordt.
 Lees die tekst na: ze gaat uit van een Umami die de bezoekerscode elke dag ververst
 (`SALT_ROTATION: day`).
+
+## 7. Aanvallers blokkeren (mag, hoeft niet)
+
+`beveiliging/` blokkeert IP-adressen voordat ze de site of SSH bereiken:
+
+- **de lijst van [AbuseIPDB](https://www.abuseipdb.com)**, met adressen die elders al
+  aanvallen, elke nacht ververst. Hiervoor heb je een gratis sleutel nodig;
+- **Fail2Ban**, voor wie op deze server SSH probeert te kraken of naar `.env`,
+  `wp-login` en databasedumps zoekt. Dat levert een blokkade van een dag op.
+
+```bash
+sudo ./beveiliging/installeer.sh
+```
+
+Vul daarna de sleutel en je eigen adres in, en draai het script nog een keer:
+
+```bash
+sudo nano /etc/begrotingsblik/beveiliging.env
+```
+
+Zien wat er geblokkeerd is:
+
+```bash
+sudo begrotingsblik-blokkeer status
+```
+
+Een adres vrijgeven dat Fail2Ban heeft geblokkeerd:
+
+```bash
+sudo fail2ban-client unban 203.0.113.10
+```
+
+Sluit je jezelf buiten, dan kom je er nog in via de console van je VPS-aanbieder.

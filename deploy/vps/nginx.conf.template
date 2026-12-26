@@ -1,6 +1,15 @@
 # De site op een eigen server, met https en een subdomein per gemeente. Alle
 # subdomeinen krijgen dezelfde bestanden; de site leest de gemeente uit het adres.
 # ${BASISDOMEIN} wordt bij het starten ingevuld vanuit .env.
+
+# Verzoeken die alleen een scanner doet: de site heeft geen PHP, database of inlog.
+# Ze komen ook in een eigen logboek, dat Fail2Ban leest (beveiliging/).
+map $request_uri $verdacht {
+    default 0;
+    "~*(/\.(env|git|aws|ssh)|\.(php|sql|bak)|/wp-|xmlrpc|/dump|/backup)" 1;
+}
+access_log /var/log/scanners/scanners.log combined if=$verdacht;
+
 server {
     listen 80 default_server;
     server_name _;

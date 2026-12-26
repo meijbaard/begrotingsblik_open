@@ -1,0 +1,84 @@
+#!/usr/bin/env bash
+# Zet de IP-blokkade op deze server. Nog een keer draaien kan altijd; doe dat ook
+# na een wijziging in /etc/begrotingsblik/beveiliging.env of in deze map.
+#   sudo ./installeer.sh
+set -euo pipefail
+cd "$(dirname "$0")"
+[ "$(id -u)" -eq 0 ] || { echo "Start dit met sudo." >&2; exit 1; }
+INST=/etc/begrotingsblik/beveiliging.env
+
+apt-get install -y -q ipset iptables fail2ban logrotate curl
+
+install -d -m 700 /etc/begrotingsblik
+if [ ! -e "$INST" ]; then
+  install -m 600 /dev/null "$INST"
+  cat > "$INST" <<'I'
+# Sleutel van abuseipdb.com; leeg is zonder die lijst, alleen Fail2Ban.
+ABUSEIPDB_API_KEY=
+# Adressen die nooit geblokkeerd worden, met een spatie ertussen (je adres thuis).
+VERTROUWD=
+I
+fi
+vertrouwd=$(sed -nE 's/^VERTROUWD="?([0-9a-fA-F:.\/ ]*)"?[[:space:]]*$/\1/p' "$INST" | tail -1)
+
+install -m 755 blokkeer.sh /usr/local/sbin/begrotingsblik-blokkeer
+install -m 644 actie.conf /etc/fail2ban/action.d/begrotingsblik.conf
+install -m 644 filter.conf /etc/fail2ban/filter.d/begrotingsblik-scanner.conf
+sed "s#@VERTROUWD@#$vertrouwd#" jail.conf > /etc/fail2ban/jail.d/zz-begrotingsblik.local
+
+# Zonder logbestand start Fail2Ban niet.
+install -d -m 750 /var/log/begrotingsblik
+[ -e /var/log/begrotingsblik/scanners.log ] || install -m 640 /dev/null /var/log/begrotingsblik/scanners.log
+cat > /etc/logrotate.d/begrotingsblik <<'L'
+/var/log/begrotingsblik/scanners.log {
+    daily
+    rotate 7
+    maxsize 10M
+    compress
+    missingok
+    notifempty
+    copytruncate
+}
+L
+
+cat > /etc/systemd/system/begrotingsblik-blokkeer.service <<'U'
+[Unit]
+Description=IP-blokkade: regels en bewaarde lijst terugzetten
+Before=docker.service fail2ban.service
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/begrotingsblik-blokkeer regels
+[Install]
+WantedBy=multi-user.target
+U
+cat > /etc/systemd/system/begrotingsblik-lijst.service <<'U'
+[Unit]
+Description=IP-blokkade: de lijst van AbuseIPDB verversen
+Wants=network-online.target
+After=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/begrotingsblik-blokkeer lijst
+U
+cat > /etc/systemd/system/begrotingsblik-lijst.timer <<'U'
+[Unit]
+Description=IP-blokkade: elke nacht een nieuwe lijst
+[Timer]
+OnCalendar=*-*-* 03:40
+RandomizedDelaySec=20m
+Persistent=true
+[Install]
+WantedBy=timers.target
+U
+systemctl daemon-reload
+systemctl enable -q begrotingsblik-blokkeer.service begrotingsblik-lijst.timer fail2ban
+systemctl restart begrotingsblik-blokkeer.service
+fail2ban-client -t
+systemctl restart fail2ban
+systemctl start begrotingsblik-lijst.timer
+# AbuseIPDB staat maar een paar verzoeken per dag toe: alleen ophalen als er nog niets is.
+[ -s /var/lib/begrotingsblik/lijst4 ] || systemctl start begrotingsblik-lijst.service || echo "De lijst ophalen lukte niet: journalctl -u begrotingsblik-lijst" >&2
+sleep 3
+fail2ban-client status
+begrotingsblik-blokkeer status
