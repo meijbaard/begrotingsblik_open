@@ -68,7 +68,17 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
 
     <h2>Wie erachter zit</h2>
     <p>
-      Begrotingsblik is gemaakt door <strong>Mark Eijbaard</strong>. De code en de gegevens zijn openbaar:
+      Begrotingsblik is gemaakt door <strong>Mark Eijbaard</strong>. Hij is sinds 2 juli 2026 wethouder in Woudenberg, met in
+      zijn portefeuille het sociaal domein, afval en duurzaamheid, en een vitaal platteland. Daarvoor was hij in Baarn twaalf
+      jaar gemeenteraadslid en vier jaar wethouder.
+    </p>
+    <p>
+      Hij begon met Begrotingsblik als dashboard voor zichzelf, om grip te krijgen op de begroting en op de budgetten waar hij
+      als wethouder over gaat. Meer over hem lees je op
+      <a href="https://markeijbaard.nl/over/" rel="noopener">markeijbaard.nl</a>.
+    </p>
+    <p>
+      De code en de gegevens zijn openbaar:
       <a href="https://github.com/meijbaard/begrotingsblik_open" rel="noopener">begrotingsblik_open op GitHub</a>.
     </p>
 
