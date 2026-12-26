@@ -6,6 +6,7 @@
 #   blokkeer regels   zet de regels neer en de laatst bewaarde lijst terug (bij het opstarten)
 #   blokkeer lijst    haalt de nieuwste lijst op
 #   blokkeer status   laat zien wat er staat
+#   blokkeer meld <ip> <categorieën>   meldt een adres bij AbuseIPDB (doet Fail2Ban)
 #
 # De regels staan in de tabel raw. Daar komt al het verkeer langs, ook dat voor
 # Docker, dat ufw overslaat. `ufw reload` en een herstart van Docker raken ze niet.
@@ -25,14 +26,18 @@ regel() { # <iptables|ip6tables> <plek> <set> <ACCEPT|DROP>
     || "$1" -w -t raw -I PREROUTING "$2" -m set --match-set "$3" src -j "$4"
 }
 
+# Een set die al bestaat blijft zoals hij is: hij kan gevuld zijn.
+maak() { ipset list -t "$1" >/dev/null 2>&1 || ipset create "$@"; }
+
 regels() {
   local v fam ipt adres
   for v in 4 6; do
     [ "$v" = 4 ] && { fam=inet; ipt=iptables; } || { fam=inet6; ipt=ip6tables; }
-    ipset create -exist "bb-vertrouwd$v" hash:net family "$fam"
-    ipset create -exist "bb-lijst$v" hash:ip family "$fam"
-    ipset create -exist "bb-betrapt$v" hash:ip family "$fam" timeout 0
-    if [ "$(aantal "bb-lijst$v")" = 0 ] && [ -s "$BEWAAR/lijst$v" ]; then vul "$v" "$BEWAAR/lijst$v"; fi
+    maak "bb-vertrouwd$v" hash:net family "$fam"
+    maak "bb-lijst$v" hash:ip family "$fam" counters
+    maak "bb-betrapt$v" hash:ip family "$fam" timeout 0
+    # Leeg na een herstart, of nog zonder teller per adres: dan de bewaarde lijst terugzetten.
+    if [ -s "$BEWAAR/lijst$v" ] && { [ "$(aantal "bb-lijst$v")" = 0 ] || ! ipset list -t "bb-lijst$v" | grep -q counters; }; then vul "$v" "$BEWAAR/lijst$v"; fi
     regel "$ipt" 1 "bb-vertrouwd$v" ACCEPT
     regel "$ipt" 2 "bb-lijst$v" DROP
     regel "$ipt" 2 "bb-betrapt$v" DROP
@@ -48,8 +53,8 @@ regels() {
 # Gaat er iets mis, dan blijft de oude lijst staan.
 vul() { # <4|6> <bestand>
   local fam=inet; [ "$1" = 6 ] && fam=inet6
-  ipset create -exist "bb-nieuw$1" hash:ip family "$fam" \
-    && ipset flush "bb-nieuw$1" \
+  ipset destroy "bb-nieuw$1" 2>/dev/null || true
+  ipset create "bb-nieuw$1" hash:ip family "$fam" counters \
     && sed "s/^/add bb-nieuw$1 /" "$2" | ipset restore -exist \
     && ipset swap "bb-nieuw$1" "bb-lijst$1" \
     && ipset destroy "bb-nieuw$1"
@@ -78,6 +83,17 @@ lijst() {
   return "$mis"
 }
 
+meld() { # <ip> <categorieën>
+  [ "$(instelling ABUSEIPDB_MELDEN)" = ja ] || return 0
+  local sleutel; sleutel=$(instelling ABUSEIPDB_API_KEY)
+  [ -n "$sleutel" ] && [[ "$1" =~ ^[0-9a-fA-F:.]+$ ]] && [[ "$2" =~ ^[0-9,]+$ ]] || return 0
+  if printf 'header = "Key: %s"\n' "$sleutel" | curl -fsS --max-time 15 -K - -o /dev/null -H 'Accept: application/json' \
+      --data-urlencode "ip=$1" --data-urlencode "categories=$2" --data-urlencode "comment=Fail2Ban" \
+      "${ABUSEIPDB_MELDADRES:-https://api.abuseipdb.com/api/v2/report}"; then
+    echo "$(date '+%Y-%m-%d %H:%M:%S') $1" >> "${GEMELD:-/var/log/begrotingsblik/gemeld.log}"
+  fi
+}
+
 status() {
   local v
   for v in 4 6; do
@@ -91,5 +107,6 @@ case "${1:-}" in
   regels) regels ;;
   lijst) regels; lijst ;;
   status) status ;;
-  *) echo "Gebruik: $0 regels|lijst|status" >&2; exit 2 ;;
+  meld) meld "${2:-}" "${3:-}" ;;
+  *) echo "Gebruik: $0 regels|lijst|status|meld" >&2; exit 2 ;;
 esac

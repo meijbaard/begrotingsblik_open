@@ -82,7 +82,8 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
     <p>
       Er zijn geen accounts en geen cookies<template v-if="!telt">, en we houden geen bezoekstatistieken bij</template>. Voorkeuren, zoals een ingeklapt menu, blijven op je
       eigen apparaat. De webserver houdt een kort logboek bij met IP-adressen, om storingen en misbruik te herkennen. Een
-      adres dat de site aanvalt, kan een dag geblokkeerd worden. Oude regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
+      adres dat de site aanvalt, kan een dag geblokkeerd worden en gemeld worden bij AbuseIPDB, een lijst van aanvallers die
+      andere sites ook gebruiken. Oude regels vervallen vanzelf. Op pagina's met een kaart haalt je browser de achtergrond op bij PDOK, van het Kadaster.
     </p>
     <template v-if="telt">
       <p>

@@ -114,7 +114,8 @@ Lees die tekst na: ze gaat uit van een Umami die de bezoekerscode elke dag verve
 - **de lijst van [AbuseIPDB](https://www.abuseipdb.com)**, met adressen die elders al
   aanvallen, elke nacht ververst. Hiervoor heb je een gratis sleutel nodig;
 - **Fail2Ban**, voor wie op deze server SSH probeert te kraken of naar `.env`,
-  `wp-login` en databasedumps zoekt. Dat levert een blokkade van een dag op.
+  `wp-login` en databasedumps zoekt. Dat levert een blokkade van een dag op. Met
+  `ABUSEIPDB_MELDEN=ja` meld je die adressen ook bij AbuseIPDB.
 
 ```bash
 sudo ./beveiliging/installeer.sh
@@ -126,10 +127,11 @@ Vul daarna de sleutel en je eigen adres in, en draai het script nog een keer:
 sudo nano /etc/begrotingsblik/beveiliging.env
 ```
 
-Een rapport van blokkade, firewall, SSH, certificaat, updates en schijf:
+Een rapport met de geblokkeerde adressen, een overzicht per land, en de stand van
+firewall, SSH, certificaat, updates en schijf:
 
 ```bash
-sudo begrotingsblik-controle
+sudo check-security.sh
 ```
 
 Die controle draait ook elk uur. Zet het adres van een push-monitor van

@@ -2,8 +2,8 @@
 # Kijkt of de beveiliging van deze server nog werkt, en meldt alleen wat niet klopt
 # als probleem. Verandert niets.
 #
-#   sudo begrotingsblik-controle          het rapport
-#   sudo begrotingsblik-controle --meld   ook een melding naar Uptime Kuma (elk uur, via de timer)
+#   sudo check-security.sh          het rapport
+#   sudo check-security.sh --meld   ook een melding naar Uptime Kuma (elk uur, via de timer)
 #
 # Er is iets mis als de laatste regel met PROBLEEM begint; de exitcode is dan 1.
 set -uo pipefail
@@ -22,9 +22,76 @@ mis() { printf '  %sMIS%s   %s\n' "$R" "$N" "$1"; MIS+=("$1"); }
 instelling() { sed -nE "s/^$1=\"?([^\"]*)\"?[[:space:]]*\$/\1/p" "$INSTELLINGEN" 2>/dev/null | tail -1; }
 aantal() { ipset list -t "$1" 2>/dev/null | awk -F': ' '/Number of entries/{print $2}'; }
 
-echo "Beveiligingsrapport van $(hostname), $(date '+%d-%m-%Y %H:%M')"
+# Land van een adres, bijvoorbeeld "NL, Netherlands". Onthoudt wat al is opgezocht.
+declare -A LAND
+land() { # zet het antwoord in $L
+  if [ -z "${LAND[$1]:-}" ]; then
+    local p=geoiplookup; [[ "$1" == *:* ]] && p=geoiplookup6
+    local uit; uit=$("$p" "$1" 2>/dev/null | sed -n '1s/^[^:]*: //p')
+    [[ -n "$uit" && "$uit" != *"not found"* && "$uit" != *"resolve"* ]] || uit=Onbekend
+    LAND[$1]=$uit
+  fi
+  L=${LAND[$1]}
+}
 
-kop "Blokkade"
+echo "${B}--- [ BEVEILIGINGSRAPPORT: $(hostname) ] ---${N}"
+echo "Gemaakt op: $(date '+%d-%m-%Y %H:%M')"
+
+kop "[ FAIL2BAN ]"
+BETRAPT=()   # "adres jail"
+for jail in sshd begrotingsblik-scanner; do
+  if s=$(fail2ban-client status "$jail" 2>/dev/null); then
+    ips=$(sed -n 's/.*Banned IP list:[[:space:]]*//p' <<<"$s")
+    for ip in $ips; do BETRAPT+=("$ip $jail"); done
+    goed "$jail: $(wc -w <<<"$ips") nu geblokkeerd"
+  else mis "Fail2Ban bewaakt $jail niet"; fi
+done
+
+kop "[ GEMELD BIJ ABUSEIPDB ]"
+LOGMAP=${LOGMAP:-/var/log/begrotingsblik}
+if [ "$(instelling ABUSEIPDB_MELDEN)" = ja ]; then
+  gemeld=$(zcat -f "$LOGMAP"/gemeld.log* 2>/dev/null | sort)
+  if [ -z "$gemeld" ]; then echo "  Nog niemand gemeld."; else
+    echo "  Laatste 12 maanden:  $(wc -l <<<"$gemeld")"
+    echo "  Laatste 7 dagen:     $(awk -v d="$(date -d '7 days ago' +%Y-%m-%d)" '$1>=d' <<<"$gemeld" | wc -l)"
+    laatste=$(tail -1 <<<"$gemeld"); land "${laatste##* }"; echo "  Laatste melding:     ${laatste##* } [$L] op ${laatste% *}"
+  fi
+else echo "  Melden staat uit (ABUSEIPDB_MELDEN=ja in $INSTELLINGEN zet het aan)."; fi
+
+kop "[ NU GEBLOKKEERD ]"
+if [ "${#BETRAPT[@]}" -eq 0 ]; then echo "  Niemand."; else
+  echo "  ${#BETRAPT[@]} adressen op deze server betrapt:"
+  for r in "${BETRAPT[@]:0:50}"; do land "${r% *}"; printf '  • %-39s %s[%s]%s %s\n' "${r% *}" "$Y" "$L" "$N" "${r##* }"; done
+  [ "${#BETRAPT[@]}" -le 50 ] || echo "  … en nog $(( ${#BETRAPT[@]} - 50 ))"
+fi
+
+# Alle blokkades uit het logboek, zonder de blokkades die Fail2Ban na een herstart terugzet.
+bans=$(zcat -f "${F2BLOG:-/var/log/fail2ban.log}"* 2>/dev/null | sed -nE 's/.*\] Ban ([0-9a-fA-F:.]+).*/\1/p')
+# Adressen van de lijst die sinds de laatste verversing echt langskwamen.
+geklopt=$({ ipset list bb-lijst4; ipset list bb-lijst6; } 2>/dev/null | awk '$2=="packets" && $3>0 {print $3, $1}' | sort -rn)
+
+kop "[ PER LAND ]"
+if [ -z "$bans$geklopt" ]; then echo "  Nog niets te melden."; else
+  printf '  %-32s %9s %9s\n' "" "betrapt" "van lijst"
+  {
+    while read -r ip; do [ -z "$ip" ] || { land "$ip"; echo "b|$L"; }; done < <(sort -u <<<"$bans")
+    while read -r _ ip; do [ -z "$ip" ] || { land "$ip"; echo "l|$L"; }; done <<<"$geklopt"
+  } | awk -F'|' '{t[$2]++; if($1=="b") b[$2]++; else l[$2]++} END{for(x in t) printf "%d|%s|%d|%d\n",t[x],x,b[x],l[x]}' \
+    | sort -t'|' -k1,1nr -k2,2 | head -20 | while IFS='|' read -r _ naam b l; do printf '  %-32s %9s %9s\n' "${naam:0:32}" "$b" "$l"; done
+  echo "  betrapt: verschillende adressen in het logboek van Fail2Ban (ongeveer een maand)"
+  echo "  van lijst: adressen van AbuseIPDB die sinds de laatste verversing langskwamen"
+fi
+
+kop "[ TOP 5 AANVALLERS ]"
+if [ -z "$bans" ]; then echo "  Nog geen blokkades in het logboek."; else
+  while read -r n ip; do land "$ip"; echo "  ${n}x geblokkeerd - $ip - ${Y}[$L]${N}"; done < <(sort <<<"$bans" | uniq -c | sort -rn | head -5)
+fi
+if [ -n "$geklopt" ]; then
+  echo "  Van de lijst, op aantal pogingen:"
+  while read -r n ip; do land "$ip"; echo "  ${n}x tegengehouden - $ip - ${Y}[$L]${N}"; done < <(head -5 <<<"$geklopt")
+fi
+
+kop "[ FIREWALL, BLACKLIST EN SSH ]"
 for v in 4 6; do
   ipt=iptables; [ "$v" = 6 ] && ipt=ip6tables
   regels=$("$ipt" -w -t raw -S PREROUTING 2>/dev/null)
@@ -42,18 +109,6 @@ if [ -s "$BEWAAR/lijst4" ]; then
 fi
 systemctl is-active -q begrotingsblik-lijst.timer || mis "de nachtelijke verversing staat uit"
 
-kop "Fail2Ban"
-for jail in sshd begrotingsblik-scanner; do
-  if s=$(fail2ban-client status "$jail" 2>/dev/null); then
-    nu=$(awk -F: '/Currently banned/{gsub(/[ \t]/,"",$2);print $2}' <<<"$s")
-    totaal=$(awk -F: '/Total banned/{gsub(/[ \t]/,"",$2);print $2}' <<<"$s")
-    goed "$jail: $nu geblokkeerd, $totaal sinds de start"
-    ips=$(sed -n 's/.*Banned IP list:[[:space:]]*//p' <<<"$s")
-    [ -z "$ips" ] || tr ' ' '\n' <<<"$ips" | head -10 | sed 's/^/          /'
-  else mis "Fail2Ban bewaakt $jail niet"; fi
-done
-
-kop "Toegang"
 fw=$(ufw status verbose 2>/dev/null)
 if grep -q '^Status: active' <<<"$fw" && grep -q 'deny (incoming)' <<<"$fw"; then
   open=$(awk '/ALLOW IN/{print $1}' <<<"$fw" | sort -u | tr '\n' ' ')
@@ -69,7 +124,7 @@ for r in "passwordauthentication no" "kbdinteractiveauthentication no" "permitro
   grep -qx "$r" <<<"$ssh" && goed "ssh: $r" || mis "ssh: '$r' staat niet aan"
 done
 
-kop "Site"
+kop "[ SITE ]"
 naam=$(docker ps --filter publish=443 --format '{{.Names}}' 2>/dev/null | head -1)
 domein=
 [ -z "$naam" ] || domein=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$naam" | sed -n 's/^BASISDOMEIN=//p')
@@ -83,7 +138,7 @@ if [ -z "$domein" ]; then mis "de container van de site draait niet"; else
   else mis "geen certificaat gevonden"; fi
 fi
 
-kop "Systeem"
+kop "[ SYSTEEM ]"
 systemctl is-enabled -q unattended-upgrades 2>/dev/null && goed "beveiligingsupdates gaan vanzelf" || mis "automatische updates staan uit"
 open=$(apt-get -s -o Debug::NoLocking=true upgrade 2>/dev/null | grep '^Inst ')
 beveiliging=$(grep -c -- '-security' <<<"$open"); alle=$(grep -c '^Inst' <<<"$open")
