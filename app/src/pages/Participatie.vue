@@ -382,13 +382,13 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
 <style scoped>
 .blok { margin-bottom: 28px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0 20px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 22px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.kpi-sub { font-size: 12px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 
 .tabel td { padding: 6px 8px; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); vertical-align: top; }
 .tabel .somrij td { font-weight: 600; border-top: 1px solid var(--border); }
@@ -398,21 +398,21 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
 
 /* Het verdampingsblok is de kern van de pagina en mag opvallen. */
 .verdamping { border: 1px solid var(--border); border-radius: var(--hoek); padding: 16px 18px; margin-bottom: 20px; background: color-mix(in srgb, var(--border) 12%, transparent); }
-.verdamping h4 { font-size: 13px; font-weight: 600; margin: 0 0 10px; }
+.verdamping h4 { font-size: var(--letter-gewoon); font-weight: 600; margin: 0 0 10px; }
 /* Drie alinea's onder elkaar lezen op een breed scherm als een kolom lucht;
    naast elkaar vullen ze de breedte zonder dat de regel te lang wordt. */
 /* De kernregel is de enige tekst die altijd in beeld staat: één zin met het
    antwoord voor déze gemeente. Alles wat uitleg is, zit in een Toelichting. */
-.kernzin { font-size: 14px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
-.kern { font-size: 13px; color: var(--text); margin: 0 0 4px; max-width: var(--maat); text-wrap: pretty; }
+.kernzin { font-size: var(--letter-basis); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kern { font-size: var(--letter-gewoon); color: var(--text); margin: 0 0 4px; max-width: var(--maat); text-wrap: pretty; }
 .kern strong { font-weight: 600; }
-.waarschuwing { font-size: 12px; color: var(--text-muted); max-width: var(--maat);
+.waarschuwing { font-size: var(--letter-klein); color: var(--text-muted); max-width: var(--maat);
   margin: 12px 0 0; padding: 9px 12px; border-radius: var(--hoek);
   background: color-mix(in srgb, var(--orange) 10%, transparent); }
 .waarschuwing strong { color: var(--text); font-weight: 600; }
 
 .staffel { margin: 16px 0 10px; display: grid; gap: 6px; }
-.staffel-rij { display: grid; grid-template-columns: minmax(140px, 1fr) 90px minmax(180px, 2fr); gap: 12px; align-items: center; font-size: 11px; padding: 6px 8px; border-radius: var(--hoek); }
+.staffel-rij { display: grid; grid-template-columns: minmax(140px, 1fr) 90px minmax(180px, 2fr); gap: 12px; align-items: center; font-size: var(--letter-klein); padding: 6px 8px; border-radius: var(--hoek); }
 /* De drie kolommen vragen samen minstens 450px. Op een telefoon past dat
    niet en zou de hele pagina horizontaal gaan schuiven; dan liever onder
    elkaar. */
@@ -433,7 +433,7 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
 
 
 .uitklap { margin-top: 14px; }
-.uitklap summary { cursor: pointer; font-size: 12px; color: var(--text-muted); padding: 4px 0; }
+.uitklap summary { cursor: pointer; font-size: var(--letter-klein); color: var(--text-muted); padding: 4px 0; }
 
 /* De vier stappen staan onder elkaar als wegvouwbare regels: zo zie je in
    één blik welke stappen er zijn, en lees je alleen de stap die je nodig
@@ -443,30 +443,30 @@ const teken = (v: number) => (Math.round(v) === 0 ? '' : v > 0 ? 'pos' : 'neg');
 
 .velden { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px 28px; margin: 18px 0 12px; }
 .veld { display: flex; flex-direction: column; gap: 4px; }
-.veld-label { font-size: 12px; font-weight: 600; }
-.veld input[type="number"] { padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--hoek-sm); background: var(--bg, transparent); color: var(--text); font-size: 13px; font-variant-numeric: tabular-nums; width: 100%; }
-.veld-uitleg { font-size: 11px; color: var(--text-muted); }
+.veld-label { font-size: var(--letter-klein); font-weight: 600; }
+.veld input[type="number"] { padding: 6px 8px; border: 1px solid var(--border); border-radius: var(--hoek-sm); background: var(--bg, transparent); color: var(--text); font-size: var(--letter-gewoon); font-variant-numeric: tabular-nums; width: 100%; }
+.veld-uitleg { font-size: var(--letter-klein); color: var(--text-muted); }
 .veld.keuze { flex-direction: row; align-items: flex-start; gap: 8px; }
 .veld.keuze span { display: flex; flex-direction: column; gap: 2px; }
 .veld.keuze input { margin-top: 2px; }
 
-.knop-klein { font-size: 11px; padding: 4px 10px; border: 1px solid var(--border); border-radius: var(--hoek-sm); background: transparent; color: var(--text-muted); cursor: pointer; }
+.knop-klein { font-size: var(--letter-klein); padding: 4px 10px; border: 1px solid var(--border); border-radius: var(--hoek-sm); background: transparent; color: var(--text-muted); cursor: pointer; }
 .knop-klein:hover { color: var(--text); border-color: var(--text-muted); }
 
 .grafiek { height: 260px; margin: 18px 0 6px; }
 .benchmark { margin-top: 16px; }
-.bronregel { font-size: 11.5px; color: var(--text-muted); margin: 8px 0 0; }
+.bronregel { font-size: var(--letter-klein); color: var(--text-muted); margin: 8px 0 0; }
 
 /* De melding hoort op te vallen zonder de pagina te kapen: hij zegt dat je
    naar iets anders kijkt dan de bron. */
 .melding-afwijkend { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap;
-  font-size: 12px; color: var(--text-muted); margin: 4px 0 16px;
+  font-size: var(--letter-klein); color: var(--text-muted); margin: 4px 0 16px;
   padding: 10px 12px; border-radius: var(--hoek);
   background: color-mix(in srgb, var(--orange) 12%, transparent); }
-.knop-inline { font-size: 11px; padding: 2px 8px; margin-left: 6px; border: 1px solid var(--border);
+.knop-inline { font-size: var(--letter-klein); padding: 2px 8px; margin-left: 6px; border: 1px solid var(--border);
   border-radius: var(--hoek-sm); background: transparent; color: var(--text-muted); cursor: pointer; }
 .knop-inline:hover { color: var(--text); }
 
-.uitleg { font-size: 12px; color: var(--text-muted); margin: 12px 0; }
-.bronregel { font-size: 11px; color: var(--text-muted); margin-top: 14px; }
+.uitleg { font-size: var(--letter-klein); color: var(--text-muted); margin: 12px 0; }
+.bronregel { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 14px; }
 </style>

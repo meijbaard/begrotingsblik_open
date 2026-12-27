@@ -33,9 +33,27 @@ const gegevens = (): Plugin => ({
   configurePreviewServer(server) { server.middlewares.use(losseMappen); },
 });
 
+// Het beeld bij een gedeelde link. Dat vraagt een volledig adres, en dat is er
+// alleen met een basisdomein. Zonder basisdomein blijft het voorbeeld tekst.
+const deelbeeld = (): Plugin => ({
+  name: 'deelbeeld',
+  transformIndexHtml() {
+    const basis = process.env.VITE_BASISDOMEIN;
+    if (!basis) return [];
+    const meta = (attrs: Record<string, string>) => ({ tag: 'meta', attrs, injectTo: 'head' as const });
+    return [
+      meta({ property: 'og:image', content: `https://${basis}/assets/deelbeeld.png` }),
+      meta({ property: 'og:image:width', content: '1200' }),
+      meta({ property: 'og:image:height', content: '630' }),
+      meta({ property: 'og:image:alt', content: 'Begrotingsblik: waar gaat het geld van je gemeente naartoe?' }),
+      meta({ name: 'twitter:card', content: 'summary_large_image' }),
+    ];
+  },
+});
+
 export default defineConfig({
   base: '/',
-  plugins: [vue(), gegevens()],
+  plugins: [vue(), gegevens(), deelbeeld()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   build: {
     outDir: 'dist',

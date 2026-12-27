@@ -600,40 +600,40 @@ watch(() => gemeente.actief, laad, { immediate: true });
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .grafiek { height: 280px; }
 .grafiek.hoog { height: 360px; }
 .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.meta-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.meta-waarde { font-size: 22px; font-weight: 700; margin: 4px 0; }
-.meta-sub { font-size: 12px; color: var(--text-muted); }
+.meta-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.meta-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; }
+.meta-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .meta-waarde.pos { color: var(--green); }
 .meta-waarde.neg { color: var(--red); }
 .tabel-wrap { overflow-x: auto; margin-top: 14px; }
 .tabel .sterk { font-weight: 600; }
 .tabel td.stil { color: var(--text-muted); }
-.tabel tr.sub td { color: var(--text-muted); font-style: italic; font-size: 12px; }
+.tabel tr.sub td { color: var(--text-muted); font-style: italic; font-size: var(--letter-klein); }
 .tabel tr.rekening td { border-top: 2px solid var(--border); }
-.tabel tbody.dekking th { text-align: left; font-size: 11px; text-transform: uppercase; letter-spacing: .04em;
+.tabel tbody.dekking th { text-align: left; font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .04em;
   color: var(--text-muted); font-weight: 600; padding-top: 14px; }
-.voetnoot, .klein { color: var(--text-muted); font-size: 11.5px; }
-.fout-tekst { color: var(--text-muted); font-size: 13px; margin-top: 8px; }
+.voetnoot, .klein { color: var(--text-muted); font-size: var(--letter-klein); }
+.fout-tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 8px; }
 .punten { display: grid; grid-template-columns: 1fr; gap: 4px 32px; margin-top: 16px; }
 @media (min-width: 760px) { .punten { grid-template-columns: 1fr 1fr; } }
 .punten > div { padding: 8px 0; border-top: 1px solid var(--border); }
-.punten dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+.punten dt { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
-.punten dd { margin: 0; font-size: 12.5px; text-wrap: pretty; }
-.tekst { color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
+.punten dd { margin: 0; font-size: var(--letter-gewoon); text-wrap: pretty; }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
 .let-op { border-left: 2px solid var(--orange); padding: 2px 0 2px 12px; }
 .let-op strong { color: var(--orange); font-weight: 600; }
-.reeks-noot { font-size: 11.5px; color: var(--text-muted); max-width: 46ch; margin-top: 2px; text-wrap: pretty; }
+.reeks-noot { font-size: var(--letter-klein); color: var(--text-muted); max-width: 46ch; margin-top: 2px; text-wrap: pretty; }
 .tabel tr.samen td { border-bottom: 2px solid var(--border); font-weight: 600; }
 .tabel tr.totaal td { border-top: 2px solid var(--border); font-weight: 600; }
-.buren { margin-top: 12px; font-size: 12.5px; }
+.buren { margin-top: 12px; font-size: var(--letter-gewoon); }
 .buren summary { cursor: pointer; color: var(--text-muted); }
-.bronvermelding { margin: 8px 0 24px; font-size: 12px; color: var(--text-muted); }
-.bronvermelding .kop { font-weight: 600; text-transform: uppercase; font-size: 11px; letter-spacing: .04em; }
+.bronvermelding { margin: 8px 0 24px; font-size: var(--letter-klein); color: var(--text-muted); }
+.bronvermelding .kop { font-weight: 600; text-transform: uppercase; font-size: var(--letter-klein); letter-spacing: .04em; }
 .bronvermelding ul { margin: 6px 0 0; padding-left: 18px; }
 </style>

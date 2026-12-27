@@ -581,11 +581,11 @@ watch(jaar, () => { open.value = {}; });
 </template>
 
 <style scoped>
-.kernzin { font-size: 14px; line-height: var(--regel-ruim); margin: 0 0 4px; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-basis); line-height: var(--regel-ruim); margin: 0 0 4px; text-wrap: pretty; }
 .blok { margin-bottom: 16px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11.5px; font-weight: 400; color: var(--text-muted); margin-left: 8px; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); font-weight: 400; color: var(--text-muted); margin-left: 8px; }
 .grafiek { height: 300px; }
 .tabel .sterk { font-weight: 600; }
 .tabel tr.dekking td { color: var(--text-muted); }
@@ -601,27 +601,27 @@ watch(jaar, () => { open.value = {}; });
 .pijl.uit { transform: rotate(90deg); }
 .detailrij > td { background: var(--surface2); padding: 12px 14px 14px; }
 .stats { display: flex; flex-wrap: wrap; gap: 4px 28px; margin: 0 0 12px; }
-.stats dt { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em;
+.stats dt { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--text-muted); font-weight: 600; margin-bottom: 2px; }
-.stats dd { margin: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
-.geenposten { font-size: 12.5px; color: var(--text-muted); }
+.stats dd { margin: 0; font-size: var(--letter-gewoon); font-variant-numeric: tabular-nums; }
+.geenposten { font-size: var(--letter-gewoon); color: var(--text-muted); }
 .moment + .moment { margin-top: 12px; }
-.moment h4 { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+.moment h4 { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--text-muted); font-weight: 600; margin: 0 0 6px; }
 .momentsom { font-variant-numeric: tabular-nums; letter-spacing: 0; text-transform: none; }
 .posten { list-style: none; margin: 0; padding: 0; }
 .posten li { display: grid; grid-template-columns: 5.5em 1fr; gap: 2px 12px;
-  padding: 5px 0; border-top: 1px solid var(--border); font-size: 12.5px; }
+  padding: 5px 0; border-top: 1px solid var(--border); font-size: var(--letter-gewoon); }
 .postbedrag { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 .postnaam { line-height: var(--regel-strak); }
 .posttoelichting { grid-column: 2; color: var(--text-muted); text-wrap: pretty; }
-.deelcode { margin-left: 6px; font-size: 11px; color: var(--text-muted);
+.deelcode { margin-left: 6px; font-size: var(--letter-klein); color: var(--text-muted);
   font-variant-numeric: tabular-nums; }
-.soort { margin-left: 6px; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em;
+.soort { margin-left: 6px; font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--text-muted); }
-.reserveregel { margin: 8px 0 0; font-size: 12px; color: var(--text-muted); }
+.reserveregel { margin: 8px 0 0; font-size: var(--letter-klein); color: var(--text-muted); }
 .rapportageregel { margin-top: 0; margin-bottom: 12px; }
-.uitleg-cel { font-size: 12px; color: var(--text-muted); text-wrap: pretty; }
+.uitleg-cel { font-size: var(--letter-klein); color: var(--text-muted); text-wrap: pretty; }
 .pos { color: var(--green); }
 .mid { color: var(--orange); }
 .neg { color: var(--red); }
@@ -629,35 +629,35 @@ watch(jaar, () => { open.value = {}; });
    waardoor de toetsenbordpositie in deze schakelaar onzichtbaar was; de ronding
    staat daarom op de buitenste knoppen zelf. */
 .schakel { display: inline-flex; border: 1px solid var(--border); border-radius: var(--hoek-sm); }
-.schakel button { padding: 5px 11px; font-size: 12px; color: var(--text-muted);
+.schakel button { padding: 5px 11px; font-size: var(--letter-klein); color: var(--text-muted);
   background: var(--surface2); border: 0; cursor: pointer; }
 .schakel button:first-child { border-radius: var(--hoek-sm) 0 0 var(--hoek-sm); }
 .schakel button:last-child { border-radius: 0 var(--hoek-sm) var(--hoek-sm) 0; }
 .schakel button + button { border-left: 1px solid var(--border); }
 .schakel button.aan { background: var(--accent); color: var(--accent-contrast); font-weight: 600; }
-.chip { display: inline-block; padding: 2px 8px; border-radius: var(--hoek-sm); font-size: 11px; font-weight: 600; white-space: nowrap; }
+.chip { display: inline-block; padding: 2px 8px; border-radius: var(--hoek-sm); font-size: var(--letter-klein); font-weight: 600; white-space: nowrap; }
 .chip-raak { background: color-mix(in srgb, var(--green) 18%, transparent); color: var(--green); }
 .chip-gemist { background: color-mix(in srgb, var(--red) 18%, transparent); color: var(--red); }
 .chip-opgelopen { background: color-mix(in srgb, var(--red) 18%, transparent); color: var(--red); }
 .chip-teruim { background: color-mix(in srgb, var(--orange) 18%, transparent); color: var(--orange); }
 .chip-klein { background: var(--surface2); color: var(--text-muted); font-weight: 400; }
 .chip-uit { background: var(--surface2); color: var(--text-muted); font-weight: 400; }
-.keuze { padding: 5px 9px; font-size: 12.5px; color: var(--text); background: var(--surface2);
+.keuze { padding: 5px 9px; font-size: var(--letter-gewoon); color: var(--text); background: var(--surface2);
   border: 1px solid var(--border); border-radius: var(--hoek-sm); }
-.veldlabel { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--text-muted); }
+.veldlabel { display: flex; gap: 6px; align-items: center; font-size: var(--letter-klein); color: var(--text-muted); }
 .punten { display: grid; grid-template-columns: 1fr; gap: 4px 32px; margin-top: 16px; }
 @media (min-width: 760px) { .punten { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 760px) { .punten.vier { grid-template-columns: repeat(5, 1fr); } }
 .punten > div { padding: 8px 0; border-top: 1px solid var(--border); }
-.punten dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
-.punten dd { margin: 0; font-size: 12.5px; }
-.tekst { color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
+.punten dt { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
+.punten dd { margin: 0; font-size: var(--letter-gewoon); }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
 /* Twee leesaanwijzingen naast elkaar: los onder elkaar laten ze de halve
    kaartbreedte leeg, wat als een gat leest in plaats van als opmaak. */
 .duiding { display: grid; grid-template-columns: 1fr; gap: 14px 32px; margin-top: 16px; }
 @media (min-width: 760px) { .duiding { grid-template-columns: 1fr 1fr; } }
-.duiding p { margin: 0; color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim); text-wrap: pretty; }
+.duiding p { margin: 0; color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); text-wrap: pretty; }
 .waarschuwing { border-left: 2px solid var(--orange); padding: 2px 0 2px 12px; }
 .bronletop { margin: 0 2px 10px; }
-.bronregel { color: var(--text-muted); font-size: 11.5px; margin: 4px 2px 20px; }
+.bronregel { color: var(--text-muted); font-size: var(--letter-klein); margin: 4px 2px 20px; }
 </style>

@@ -293,19 +293,19 @@ const opbrengst = computed(() => !!k.value && k.value.totaal.rekening[k.value.la
 
 <style scoped>
 .blok { margin-bottom: 20px; }
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; }
-.eenheid { font-size: 12px; color: var(--text-muted); margin: 8px 0 0; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); margin: 8px 0 0; }
 .gedempt { color: var(--text-muted); }
 .apart td { font-weight: 400; }
-.kop2 { font-size: 17px; font-weight: 600; margin: 28px 0 10px; }
+.kop2 { font-size: var(--letter-groot); font-weight: 600; margin: 28px 0 10px; }
 .blok-kop { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
 .staven { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; max-width: 720px; }
 .staven li { display: grid; grid-template-columns: 9em 1fr 4em; align-items: center; gap: 4px 10px; }
-.staven .plaats { font-size: 13px; }
+.staven .plaats { font-size: var(--letter-gewoon); }
 .staven .staaf { height: 10px; background: var(--surface2); border-radius: 0 4px 4px 0; overflow: hidden; }
 .staven .staaf span { display: block; height: 100%; background: var(--serie-1); border-radius: 0 4px 4px 0; }
-.staven .getal { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 600; }
-.staven .instellingen { grid-column: 2 / 4; font-size: 11.5px; color: var(--text-muted); }
+.staven .getal { text-align: right; font-variant-numeric: tabular-nums; font-size: var(--letter-gewoon); font-weight: 600; }
+.staven .instellingen { grid-column: 2 / 4; font-size: var(--letter-klein); color: var(--text-muted); }
 tfoot th, .apart td { text-align: left; }
 </style>

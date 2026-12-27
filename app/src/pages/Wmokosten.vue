@@ -85,7 +85,7 @@ const THEMAS: Thema[] = [
 
 <style scoped>
 .blok { margin-bottom: 20px; }
-.verschil { font-size: 12px; color: var(--text-muted); margin: 0 0 12px; max-width: var(--maat); }
+.verschil { font-size: var(--letter-klein); color: var(--text-muted); margin: 0 0 12px; max-width: var(--maat); }
 .blok-kop { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
 </style>

@@ -29,7 +29,7 @@ defineProps<{
 summary {
   display: flex; align-items: baseline; gap: 8px;
   padding: 9px 0; cursor: pointer;
-  font-size: 12px; font-weight: 600; color: var(--text-muted);
+  font-size: var(--letter-klein); font-weight: 600; color: var(--text-muted);
   list-style: none;
 }
 summary::-webkit-details-marker { display: none; }
@@ -42,7 +42,7 @@ summary:hover { color: var(--text); }
   transition: transform .15s ease;
 }
 details[open] .pijl { transform: translateY(-1px) rotate(90deg); }
-.body { padding: 0 0 12px; font-size: 12px; line-height: var(--regel-ruim); color: var(--text-muted); }
+.body { padding: 0 0 12px; font-size: var(--letter-klein); line-height: var(--regel-ruim); color: var(--text-muted); }
 .body :deep(p) { margin: 0 0 10px; max-width: var(--maat); text-wrap: pretty; }
 .body :deep(p:last-child) { margin-bottom: 0; }
 .body :deep(strong) { color: var(--text); font-weight: 600; }

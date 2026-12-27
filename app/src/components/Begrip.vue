@@ -77,10 +77,10 @@ onBeforeUnmount(() => {
   padding: 10px 12px;
   background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek);
   box-shadow: 0 8px 24px rgb(0 0 0 / 28%);
-  font-size: 12px; color: var(--text-muted);
+  font-size: var(--letter-klein); color: var(--text-muted);
   text-align: left; white-space: normal;
 }
-.term { color: var(--text); font-size: 12.5px; }
+.term { color: var(--text); font-size: var(--letter-gewoon); }
 .letop { color: var(--text-muted); }
 .letop strong { color: var(--orange); }
 </style>

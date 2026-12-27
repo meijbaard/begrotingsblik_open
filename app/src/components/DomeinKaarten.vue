@@ -410,36 +410,36 @@ const zichtbaar = (k: Kaart<unknown>) => k.staat !== 'weg';
 
 <style scoped>
 .duiding, .noot, .samenvatting, .cijfer-sub { text-align: left; hyphens: manual; }
-.kop-sectie { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin: 8px 0 4px; }
-.kop-uitleg { font-size: 13px; color: var(--text-muted); max-width: 72ch; margin-bottom: 12px; text-wrap: pretty; }
+.kop-sectie { font-size: var(--letter-gewoon); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin: 8px 0 4px; }
+.kop-uitleg { font-size: var(--letter-gewoon); color: var(--text-muted); max-width: 72ch; margin-bottom: 12px; text-wrap: pretty; }
 
 .domeinen { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); gap: 16px; margin-bottom: 20px; }
 .domein { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
 .breed { grid-column: 1 / -1; }
 .domein-kop { display: flex; align-items: center; justify-content: space-between; gap: 8px 12px; flex-wrap: wrap; }
-.domein-kop h2 { font-size: 15px; font-weight: 600; }
-.duiding { font-size: 13.5px; line-height: var(--regel-ruim); text-wrap: pretty; }
-.stil { color: var(--text-muted); font-size: 13px; }
+.domein-kop h2 { font-size: var(--letter-groot); font-weight: 600; }
+.duiding { font-size: var(--letter-gewoon); line-height: var(--regel-ruim); text-wrap: pretty; }
+.stil { color: var(--text-muted); font-size: var(--letter-gewoon); }
 .stil-inline { color: var(--text-muted); }
-.noot { color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim); text-wrap: pretty; }
-.eenheid { font-size: 12px; color: var(--text-muted); font-weight: 400; }
+.noot { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); text-wrap: pretty; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 
 .cijfers { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 20px; }
-.cijfer-label { font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--text-muted); }
-.cijfer-waarde { font-size: 22px; font-weight: 700; margin: 2px 0; font-variant-numeric: tabular-nums; }
-.cijfer-sub { font-size: 12px; color: var(--text-muted); }
+.cijfer-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .4px; color: var(--text-muted); }
+.cijfer-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 2px 0; font-variant-numeric: tabular-nums; }
+.cijfer-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 
 /* Voet: bron en periode links, de doorklik rechts. Op smal scherm onder elkaar. */
 .voet { text-align: left; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--border); display: flex; justify-content: space-between;
-  align-items: baseline; gap: 6px 16px; flex-wrap: wrap; font-size: 12px; color: var(--text-muted); }
-.voet a { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  align-items: baseline; gap: 6px 16px; flex-wrap: wrap; font-size: var(--letter-klein); color: var(--text-muted); }
+.voet a { font-size: var(--letter-gewoon); font-weight: 600; color: var(--text); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .voet a::after { content: ' →'; }
 .links { display: flex; gap: 6px 18px; flex-wrap: wrap; }
 
 /* ── Staafjes ───────────────────────────────────────────────────────────── */
 .reeksen { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px 32px; }
 .reeks { margin: 0; min-width: 0; }
-.reeks figcaption { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.reeks figcaption { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 8px; }
 /* De labels krijgen ruimte boven en onder het tekenvlak, anders valt het
    bedrag bij de hoogste en de laagste staaf buiten de kaart. */
 .staafjes { position: relative; height: 150px; margin: 22px 0 20px; display: flex; gap: 6px; }
@@ -450,12 +450,12 @@ const zichtbaar = (k: Kaart<unknown>) => k.staat !== 'weg';
 /* Raming licht met rand, realisatie vol: hetzelfde onderscheid als op Meerjaren. */
 .pos-vlak.raming { background: color-mix(in srgb, var(--green) 30%, transparent); border: 1.5px solid var(--green); }
 .neg-vlak { background: var(--red); }
-.staaf-label { position: absolute; left: -4px; right: -4px; text-align: center; font-size: 11.5px; font-weight: 600;
+.staaf-label { position: absolute; left: -4px; right: -4px; text-align: center; font-size: var(--letter-klein); font-weight: 600;
   white-space: nowrap; font-variant-numeric: tabular-nums; }
-.jaren { display: flex; gap: 6px; font-size: 12px; color: var(--text-muted); text-align: center; line-height: var(--regel-strak); }
+.jaren { display: flex; gap: 6px; font-size: var(--letter-klein); color: var(--text-muted); text-align: center; line-height: var(--regel-strak); }
 .jaren span { flex: 1; min-width: 0; }
 .jaren .neg { font-weight: 600; }
-.samenvatting { font-size: 12.5px; color: var(--text-muted); margin-top: 8px; text-wrap: pretty; }
+.samenvatting { font-size: var(--letter-gewoon); color: var(--text-muted); margin-top: 8px; text-wrap: pretty; }
 
 .pos { color: var(--green); }
 .neg { color: var(--red); }
@@ -463,7 +463,7 @@ const zichtbaar = (k: Kaart<unknown>) => k.staat !== 'weg';
 
 @media (max-width: 600px) {
   .staafjes { height: 170px; gap: 4px; }
-  .staaf-label { font-size: 10.5px; }
-  .cijfer-waarde { font-size: 20px; }
+  .staaf-label { font-size: var(--letter-klein); }
+  .cijfer-waarde { font-size: var(--letter-kop); }
 }
 </style>

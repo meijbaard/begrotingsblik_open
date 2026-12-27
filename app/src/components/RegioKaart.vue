@@ -131,7 +131,7 @@ function teken(L: any) {
     onEachFeature: (f: any, lay: any) => {
       const w = waarden.value[f.properties.code];
       lay.bindTooltip(`<strong>${esc(f.properties.naam)}</strong><br>${esc(w == null ? 'geen cijfer' : toon(w, e))}`
-        + `<br><span style="opacity:.7">${esc(periodeLabel.value)}</span>`, { sticky: true });
+        + `<br><span>${esc(periodeLabel.value)}</span>`, { sticky: true });
     },
   }).addTo(kaart);
   if (props.eigen) laag.eachLayer((l: any) => { if (l.feature?.properties.code === props.eigen) l.bringToFront(); });
@@ -201,6 +201,7 @@ onBeforeUnmount(ruimKaartOp);
     <!-- De kaart als tabel voor wie hem niet kan zien. -->
     <details class="als-tabel">
       <summary>Toon als tabel</summary>
+      <div class="tabel-wrap">
       <table class="tabel">
         <thead><tr><th>Gemeente</th><th class="num">{{ veld?.label }} ({{ periodeLabel }})</th></tr></thead>
         <tbody>
@@ -210,21 +211,22 @@ onBeforeUnmount(ruimKaartOp);
           </tr>
         </tbody>
       </table>
+      </div>
     </details>
   </div>
 </template>
 
 <style scoped>
 .keuzes { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 10px; }
-.plek { font-size: 12px; color: var(--text-muted); }
+.plek { font-size: var(--letter-klein); color: var(--text-muted); }
 .kaart { width: 100%; border-radius: var(--hoek-s, 8px); overflow: hidden; background: var(--surface2); }
-.legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 11.5px; color: var(--text-muted); }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: var(--letter-klein); color: var(--text-muted); }
 .stap { display: inline-flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums; }
 .stap i { width: 14px; height: 10px; border-radius: 2px; display: inline-block; }
 .stap i.leeg { border: 1px dashed var(--text-muted); }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
-.fout { font-size: 12px; color: var(--red); }
-.als-tabel { margin-top: 8px; font-size: 12px; }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
+.fout { font-size: var(--letter-klein); color: var(--red); }
+.als-tabel { margin-top: 8px; font-size: var(--letter-klein); }
 .als-tabel summary { cursor: pointer; color: var(--text-muted); }
 .tabel tr.eigen td { font-weight: 600; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

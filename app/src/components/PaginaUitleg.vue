@@ -58,7 +58,7 @@ const domein = computed(() => PAGINAS.find((p) => p.id === id.value)?.domein ?? 
 /* De vraag: de kop beantwoordt "waar ben ik", deze regel "waarom kijk ik
    hier". Eén regel op een laptop, twee op een telefoon; de vraag vet, de
    gespreksvraag gewoon en iets gedempt, zodat het oog eerst de vraag pakt. */
-.pagina-vraag { margin: 2px 0 10px; font-size: 14px; line-height: var(--regel-ruim); text-wrap: pretty; }
+.pagina-vraag { max-width: var(--maat); margin: 2px 0 10px; font-size: var(--letter-basis); line-height: var(--regel-ruim); text-wrap: pretty; }
 .pagina-vraag strong { font-weight: 600; margin-right: 6px; }
 .gesprek { color: var(--text-muted); }
 .gesprek .label { font-weight: 600; }
@@ -70,7 +70,7 @@ summary {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 3px 7px; margin-left: -7px;
   border-radius: var(--hoek-sm);
-  color: var(--text-muted); font-size: 12px;
+  color: var(--text-muted); font-size: var(--letter-klein);
   cursor: pointer; list-style: none; user-select: none;
 }
 /* Het standaard driehoekje weg in beide motoren; de infoletter is de aanwijzing. */
@@ -84,7 +84,7 @@ summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 .pagina-uitleg p {
   margin: 10px 0 0;
-  font-size: 13px;
+  font-size: var(--letter-gewoon);
   color: var(--text-muted);
   /* Uitgevuld over de volle breedte, zoals alle lopende tekst — zie de regel
      in base.css. Hier geen bovengrens: juist deze alinea liet de lege

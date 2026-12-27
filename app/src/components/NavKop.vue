@@ -481,7 +481,7 @@ onBeforeUnmount(() => {
 .merkblok { display: flex; align-items: center; gap: 8px; flex-shrink: 0; color: var(--text); text-decoration: none; }
 .merkblok:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: var(--hoek-sm); }
 .merk { width: 26px; height: 26px; object-fit: contain; }
-.merknaam { font-weight: 600; font-size: 14px; white-space: nowrap; }
+.merknaam { font-weight: 600; font-size: var(--letter-basis); white-space: nowrap; }
 
 /* De secties staan gecentreerd. Past de rij niet (tablet), dan krimpt hij en scrolt
    hij: min-width 0 is wat flex dat laat doen in plaats van de kop te laten
@@ -490,7 +490,7 @@ onBeforeUnmount(() => {
 .sectie {
   display: flex; align-items: center; gap: 6px; flex-shrink: 0;
   padding: 6px 8px; border-radius: var(--hoek-sm);
-  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: 13px;
+  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: var(--letter-gewoon);
 }
 .sectie:hover { background: var(--hover); color: var(--text); }
 .sectie:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
@@ -523,14 +523,14 @@ onBeforeUnmount(() => {
 .rechts { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .zoekknop {
   display: flex; align-items: center; gap: 6px;
-  font: inherit; font-size: 12.5px;
+  font: inherit; font-size: var(--letter-gewoon);
   padding: 5px 8px; border: 1px solid var(--border); background: transparent; color: var(--text-muted);
   border-radius: var(--hoek-sm); cursor: pointer;
 }
 .zoekknop:hover { background: var(--hover); color: var(--text); }
 .zoekknop:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .sneltoets {
-  font: inherit; font-size: 11px; padding: 0 4px;
+  font: inherit; font-size: var(--letter-klein); padding: 0 4px;
   border: 1px solid var(--border); border-radius: var(--hoek-xs); color: var(--text-muted);
 }
 /* Alleen deze rij plakt: twee plakkende rijen kosten op een laptop te veel ruimte. */
@@ -556,14 +556,17 @@ onBeforeUnmount(() => {
 .tab {
   display: flex; align-items: center; gap: 7px; flex-shrink: 0;
   padding: 6px 9px; border-radius: var(--hoek-sm);
-  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: 13px;
+  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: var(--letter-gewoon);
 }
 .tab:hover { background: var(--hover); color: var(--text); }
 .tab:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
 /* De stand hangt niet aan kleur alleen: het actieve tabblad draagt ook een
    zwaardere achtergrond en een dikkere letter. */
 .tab-aan { background: var(--kies); color: var(--accent-light); font-weight: 600; }
-.tab.dof { opacity: 0.55; }
+/* Geen gegevens: het icoon wijkt en de naam staat cursief. De tekst zelf blijft
+   leesbaar; doorzichtig haalde ze 2,4:1. */
+.tab.dof { font-style: italic; }
+.tab.dof :deep(svg) { opacity: 0.45; }
 /* Tussen sociaal en fysiek domein: een lijn, geen ruimte die op een
    ontbrekend tabblad lijkt. */
 .cluster-scheiding {
@@ -601,7 +604,7 @@ onBeforeUnmount(() => {
   .mobiel-knop {
     display: flex; align-items: center; gap: 6px;
     min-height: 40px; min-width: 40px; justify-content: center;
-    font: inherit; font-size: 14px; font-weight: 600;
+    font: inherit; font-size: var(--letter-basis); font-weight: 600;
     padding: 6px 10px; border: 1px solid var(--border); background: transparent;
     color: var(--text); border-radius: var(--hoek-sm); cursor: pointer;
   }
@@ -621,7 +624,7 @@ onBeforeUnmount(() => {
   .paneel-sectie { padding-block: 8px; border-top: 1px solid var(--border); }
   .paneel-kop {
     display: flex; align-items: center; gap: 8px;
-    font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
+    font-size: var(--letter-klein); font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
     color: var(--text-muted); margin: 6px 0 4px;
   }
   /* De sectiekop is in het mobiele menu een knop over de volle breedte: 44px
@@ -630,7 +633,7 @@ onBeforeUnmount(() => {
   .paneel-klap {
     display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px;
     padding: 6px 10px 6px 2px; border: 0; background: transparent; cursor: pointer;
-    font: inherit; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
+    font: inherit; font-size: var(--letter-klein); font-weight: 600; text-transform: uppercase; letter-spacing: .06em;
     color: var(--text-muted); text-align: left; border-radius: var(--hoek-sm);
   }
   .paneel-klap:hover { background: var(--hover); color: var(--text); }
@@ -643,14 +646,14 @@ onBeforeUnmount(() => {
   .paneel-pijl { flex-shrink: 0; transition: transform .15s ease; }
   .paneel-klap[aria-expanded="true"] .paneel-pijl { transform: rotate(180deg); }
   @media (prefers-reduced-motion: reduce) { .paneel-pijl { transition: none; } }
-  .paneel-wie .paneel-kop { text-transform: none; letter-spacing: 0; font-size: 14px; color: var(--text); }
-  .paneel-tussenkop { font-size: 13px; font-weight: 600; margin: 10px 0 2px 2px; color: var(--text); }
-  .paneel-cluster { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin: 16px 0 0 2px; color: var(--text-muted); }
+  .paneel-wie .paneel-kop { text-transform: none; letter-spacing: 0; font-size: var(--letter-basis); color: var(--text); }
+  .paneel-tussenkop { font-size: var(--letter-gewoon); font-weight: 600; margin: 10px 0 2px 2px; color: var(--text); }
+  .paneel-cluster { font-size: var(--letter-klein); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; margin: 16px 0 0 2px; color: var(--text-muted); }
   .paneel-lijst { list-style: none; margin: 0; padding: 0; }
   /* 44px hoog: een vinger is geen muis. */
   .paneel-item {
     display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px;
-    font: inherit; font-size: 15px; text-align: left;
+    font: inherit; font-size: var(--letter-groot); text-align: left;
     padding: 8px 10px; border: 0; background: transparent;
     color: var(--text); text-decoration: none; border-radius: var(--hoek-sm); cursor: pointer;
   }
@@ -658,9 +661,9 @@ onBeforeUnmount(() => {
   .paneel-item:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
   .paneel-item.aan { background: var(--kies); font-weight: 600; }
   .paneel-item.dof { color: var(--text-muted); }
-  .dof-uitleg { margin-left: auto; font-size: 11.5px; color: var(--text-muted); text-align: right; }
+  .dof-uitleg { margin-left: auto; font-size: var(--letter-klein); color: var(--text-muted); text-align: right; }
   .paneel-zoek { border: 1px solid var(--border); margin-bottom: 8px; color: var(--text-muted); }
-  .paneel-kiezer :deep(select) { font-size: 15px; padding: 8px; margin: 4px 0 6px; }
+  .paneel-kiezer :deep(select) { font-size: var(--letter-groot); padding: 8px; margin: 4px 0 6px; }
 }
 .merkbeeld { display: contents; }
 </style>

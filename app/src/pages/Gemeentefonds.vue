@@ -152,16 +152,16 @@ watch(() => gemeente.actief, laad, { immediate: true });
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .grafiek { height: 300px; }
 .duiding { color: var(--text-muted); max-width: 380px; }
 .pos { color: var(--green); }
 .neg { color: var(--red); }
-.logregel { padding: 10px 0; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); font-size: 13px; }
+.logregel { padding: 10px 0; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); font-size: var(--letter-gewoon); }
 .verwerkt { font-style: italic; }
-.tekst { color: var(--text-muted); font-size: 13px; margin-top: 4px; }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 4px; }
 </style>

@@ -169,6 +169,7 @@ onBeforeUnmount(ruimKaartOp);
               <button class="pil" @click="gekozen = null">Sluiten</button>
             </div>
             <p class="sub" v-if="buurt.properties.inwoners">{{ buurt.properties.inwoners.toLocaleString('nl-NL') }} inwoners</p>
+            <div class="tabel-wrap">
             <table class="tabel">
               <thead><tr><th></th><th class="num">Buurt</th><th class="num">Gemeente</th></tr></thead>
               <tbody>
@@ -179,6 +180,7 @@ onBeforeUnmount(ruimKaartOp);
                 </tr>
               </tbody>
             </table>
+            </div>
           </template>
           <template v-else>
             <h4>Buurten op volgorde</h4>
@@ -205,16 +207,16 @@ onBeforeUnmount(ruimKaartOp);
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 12px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 12px; max-width: 72ch; text-wrap: pretty; }
 .keuzes { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-bottom: 10px; }
-.gem { font-size: 12.5px; color: var(--text-muted); }
+.gem { font-size: var(--letter-gewoon); color: var(--text-muted); }
 .raster { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 16px; }
 @media (max-width: 860px) { .raster { grid-template-columns: 1fr; } }
 .kaart { width: 100%; border-radius: var(--hoek-s, 8px); overflow: hidden; background: var(--surface2); }
-.paneel { font-size: 12.5px; max-height: 540px; overflow: auto; }
-.paneel h4 { font-size: 13.5px; font-weight: 600; margin-bottom: 4px; }
+.paneel { font-size: var(--letter-gewoon); max-height: 540px; overflow: auto; }
+.paneel h4 { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 4px; }
 .paneel-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.sub { font-size: 11.5px; color: var(--text-muted); margin-bottom: 8px; }
+.sub { font-size: var(--letter-klein); color: var(--text-muted); margin-bottom: 8px; }
 .lijst { list-style: decimal; padding-left: 22px; margin: 0; }
 .lijst li { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; border-bottom: 1px solid var(--border); }
 .lijst li::marker { color: var(--text-muted); }
@@ -222,11 +224,11 @@ onBeforeUnmount(ruimKaartOp);
 .link:hover, .link:focus-visible { text-decoration: underline; }
 .num { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap; }
 .tabel tr.eigen td { font-weight: 600; }
-.legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: 11.5px; color: var(--text-muted); }
+.legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 8px; font-size: var(--letter-klein); color: var(--text-muted); }
 .stap { display: inline-flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums; }
 .stap i { width: 14px; height: 10px; border-radius: 2px; display: inline-block; }
 .stap i.leeg { border: 1px dashed var(--text-muted); }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 </style>

@@ -128,8 +128,8 @@ const namen = computed(() => new Intl.ListFormat('nl').format(gemeente.lijst.map
 <style scoped>
 .over { max-width: 70ch; margin: 0 auto; }
 h1 { font-size: clamp(26px, 4vw, 38px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); margin: 0 0 8px; }
-h2 { font-size: 19px; margin: 28px 0 6px; }
-p, li { font-size: 15.5px; line-height: var(--regel-ruim); text-wrap: pretty; }
+h2 { font-size: var(--letter-kop); margin: 28px 0 6px; }
+p, li { font-size: var(--letter-groot); line-height: var(--regel-ruim); text-wrap: pretty; }
 p { margin: 0 0 12px; }
 ul { margin: 0 0 12px; padding-left: 20px; }
 </style>

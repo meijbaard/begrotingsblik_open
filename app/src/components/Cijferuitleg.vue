@@ -64,5 +64,5 @@ const band = computed(() => {
 /* De let-op-regel is het enige dat visueel uit de toelichting springt: dat is
    de zin die voorkomt dat een cijfer verkeerd wordt gebruikt. */
 .letop :deep(strong), .letop strong { color: var(--orange); }
-.bronregel { font-size: 11.5px; }
+.bronregel { font-size: var(--letter-klein); }
 </style>

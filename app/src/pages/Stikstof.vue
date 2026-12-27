@@ -645,37 +645,37 @@ onBeforeUnmount(ruimKaartOp);
 
 <style scoped>
 .balk { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 16px; }
-.filterlabel { font-size: 12px; color: var(--text-muted); }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2);
+.filterlabel { font-size: var(--letter-klein); color: var(--text-muted); }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2);
   border: 1px solid var(--border); border-radius: var(--hoek-sm); }
-.vink { font-size: 12px; color: var(--text-muted); display: flex; gap: 6px; align-items: center; }
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
-.gebiedsfeiten { font-size: 12px; color: var(--text-muted); margin: -8px 0 20px; max-width: var(--maat); }
+.vink { font-size: var(--letter-klein); color: var(--text-muted); display: flex; gap: 6px; align-items: center; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.gebiedsfeiten { font-size: var(--letter-klein); color: var(--text-muted); margin: -8px 0 20px; max-width: var(--maat); }
 .gebiedsfeiten strong { color: var(--text); font-weight: 600; }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 20px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 26px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.kpi-waarde.klein { font-size: 17px; line-height: var(--regel-cijfer); }
-.kpi-sub { font-size: 12px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.kpi-waarde.klein { font-size: var(--letter-groot); line-height: var(--regel-cijfer); }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .blok { margin-bottom: 20px; }
 .blok-kop { margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.groot { font-size: 32px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.groot { font-size: var(--letter-titel); font-weight: 700; font-variant-numeric: tabular-nums; }
 .grafiek { height: 300px; }
 .grafiek-smal { height: 220px; }
 .kaart { height: 420px; border-radius: var(--hoek-lg); }
-.legenda { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; font-size: 11.5px; color: var(--text-muted); }
+.legenda { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 12px; font-size: var(--letter-klein); color: var(--text-muted); }
 .legenda-item { display: flex; gap: 6px; align-items: center; }
 .vlak { width: 14px; height: 14px; border-radius: var(--hoek-xs); border: 1px solid var(--border); }
-.modelnoot { font-size: 11.5px; color: var(--text-muted); margin-top: 12px; max-width: var(--maat); }
+.modelnoot { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 12px; max-width: var(--maat); }
 .waarschuwing { margin-bottom: 18px; }
-.waarschuwing p { font-size: 12.5px; color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
-.waarschuwing .klein { font-size: 11.5px; }
-.vink.uit { opacity: .5; }
+.waarschuwing p { font-size: var(--letter-gewoon); color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
+.waarschuwing .klein { font-size: var(--letter-klein); }
+.vink.uit { font-style: italic; }
 .modelnoot strong { color: var(--orange); }
 .aandelen { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
-.chip { font-size: 11.5px; padding: 3px 10px; border-radius: var(--hoek-sm);
+.chip { font-size: var(--letter-klein); padding: 3px 10px; border-radius: var(--hoek-sm);
   background: color-mix(in srgb, var(--accent) 15%, transparent); color: var(--accent-light); }
 /* Alleen nowrap is hier eigen; de kapitalen komen uit de bodem in base.css.
    Deze kolomnamen komen ongefilterd uit de bron en zijn lang — afbreken
@@ -686,10 +686,10 @@ onBeforeUnmount(ruimKaartOp);
 .tabel tbody tr.actief { background: color-mix(in srgb, var(--accent) 14%, transparent); }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .klasse { font-weight: 600; }
-.gemeenten { display: block; font-size: 11px; color: var(--text-muted); }
+.gemeenten { display: block; font-size: var(--letter-klein); color: var(--text-muted); }
 .pos { color: var(--green); }
 .neg { color: var(--red); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

@@ -312,21 +312,21 @@ watch(() => gemeente.actief, laad, { immediate: true });
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.tussenkop { font-size: 14px; font-weight: 600; margin: 4px 0 12px; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.tussenkop { font-size: var(--letter-basis); font-weight: 600; margin: 4px 0 12px; }
 .grafiek { height: 260px; }
 .grafiek-mini { height: 150px; }
 .waarschuwing { border-color: color-mix(in srgb, var(--orange) 45%, transparent); }
 .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.meta-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.meta-waarde { font-size: 22px; font-weight: 700; margin: 4px 0; }
-.meta-sub { font-size: 12px; color: var(--text-muted); }
+.meta-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.meta-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; }
+.meta-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .kengetal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-bottom: 20px; }
-.fout-tekst { color: var(--text-muted); font-size: 13px; margin-top: 8px; }
+.fout-tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 8px; }
 .tabel-wrap { overflow-x: auto; margin-top: 14px; }
 .tabel .sterk { font-weight: 600; }
 .tabel tr.raming td { color: var(--text-muted); font-style: italic; }
@@ -343,10 +343,10 @@ watch(() => gemeente.actief, laad, { immediate: true });
    brede schermen 3+1, en die losse vierde onderaan oogt slordig. */
 @media (min-width: 760px) { .punten { grid-template-columns: 1fr 1fr; } }
 .punten > div { padding: 8px 0; border-top: 1px solid var(--border); }
-.punten dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+.punten dt { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   color: var(--text-muted); font-weight: 600; margin-bottom: 3px; }
-.punten dd { margin: 0; font-size: 12.5px; text-wrap: pretty; }
-.tekst { color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim);
+.punten dd { margin: 0; font-size: var(--letter-gewoon); text-wrap: pretty; }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim);
   margin-top: 14px; text-wrap: pretty; }
 /* De waarschuwing gaat over de betrouwbaarheid van de reeks, niet over de
    inhoud ervan — een eigen blokje scheelt de lezer het uitpluizen. */

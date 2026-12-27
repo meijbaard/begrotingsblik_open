@@ -69,12 +69,12 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
 <style scoped>
 .hefboom { margin-bottom: 20px; }
 .kopregel { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
-.kopregel h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.knop-link { background: none; border: 0; padding: 0; font-size: 12px; color: var(--text-muted); text-decoration: underline; cursor: pointer; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); max-width: var(--maat); text-align: left; }
-.sporen { padding-left: 20px; margin-top: 12px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; max-width: var(--maat); }
+.kopregel h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.knop-link { background: none; border: 0; padding: 0; font-size: var(--letter-klein); color: var(--text-muted); text-decoration: underline; cursor: pointer; }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); max-width: var(--maat); text-align: left; }
+.sporen { padding-left: 20px; margin-top: 12px; display: flex; flex-direction: column; gap: 10px; font-size: var(--letter-gewoon); max-width: var(--maat); }
 .sporen p { color: var(--text-muted); margin-top: 2px; }
-.bronregel { font-size: 11px; }
-.conclusie { font-size: 13px; margin-top: 14px; padding: 10px 12px; border-radius: var(--hoek); background: var(--surface2); max-width: var(--maat); }
+.bronregel { font-size: var(--letter-klein); }
+.conclusie { font-size: var(--letter-gewoon); margin-top: 14px; padding: 10px 12px; border-radius: var(--hoek); background: var(--surface2); max-width: var(--maat); }
 </style>

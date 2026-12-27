@@ -507,14 +507,14 @@ const heeftIets = computed(() =>
 <style scoped>
 .kpi-rij { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 20px; }
 .kpi { padding: 14px 16px; display: flex; flex-direction: column; gap: 4px; }
-.kpi-label { font-size: 11.5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 21px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.kpi-noot { font-size: 11px; color: var(--text-muted); }
-.meer { margin: -8px 0 20px; font-size: 12.5px; }
+.kpi-label { font-size: var(--letter-klein); color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-kop); font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpi-noot { font-size: var(--letter-klein); color: var(--text-muted); }
+.meer { margin: -8px 0 20px; font-size: var(--letter-gewoon); }
 .meer summary { cursor: pointer; color: var(--text-muted); }
 .meer-lijst { display: flex; flex-wrap: wrap; gap: 8px 32px; margin: 10px 0 0; }
-.meer-lijst dt { font-size: 11.5px; color: var(--text-muted); }
-.meer-lijst dd { margin: 2px 0 0; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.meer-lijst dt { font-size: var(--letter-klein); color: var(--text-muted); }
+.meer-lijst dd { margin: 2px 0 0; font-size: var(--letter-basis); font-weight: 600; font-variant-numeric: tabular-nums; }
 .meer-lijst .kpi-noot { font-weight: 400; margin-left: 4px; }
 .grafiek { height: 280px; margin-bottom: 18px; }
 /* Een verlooptabel heeft zes kolommen en past onder de 400px niet; hij
@@ -524,15 +524,15 @@ const heeftIets = computed(() =>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center;
   gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .categorie { margin-top: 20px; }
-.categorie-kop { font-size: 13px; font-weight: 600; margin-bottom: 8px; }
+.categorie-kop { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 8px; }
 .punten { margin-top: 14px; }
-.punten dt { font-size: 12.5px; font-weight: 600; margin-top: 10px; }
-.punten dd { font-size: 12.5px; color: var(--text-muted); margin: 2px 0 0; }
-.noot { font-size: 12px; color: var(--text-muted); margin-top: 12px; }
+.punten dt { font-size: var(--letter-gewoon); font-weight: 600; margin-top: 10px; }
+.punten dd { font-size: var(--letter-gewoon); color: var(--text-muted); margin: 2px 0 0; }
+.noot { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 12px; }
 .let-op { border-left: 2px solid var(--border-sterk); padding-left: 10px; }
-.tekst { color: var(--text-muted); font-size: 12px; }
-.bron { font-size: 11.5px; color: var(--text-muted); margin-top: 18px; }
+.tekst { color: var(--text-muted); font-size: var(--letter-klein); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 18px; }
 </style>

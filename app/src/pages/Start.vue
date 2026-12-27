@@ -204,8 +204,8 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
 </template>
 
 <style scoped>
-.conclusie { font-size: 15px; line-height: var(--regel-ruim); max-width: 72ch; margin: 4px 0 16px; text-wrap: pretty; }
-.kop-sectie { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin: 8px 0 10px; }
+.conclusie { font-size: var(--letter-groot); line-height: var(--regel-ruim); max-width: 72ch; margin: 4px 0 16px; text-wrap: pretty; }
+.kop-sectie { font-size: var(--letter-gewoon); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin: 8px 0 10px; }
 
 /* DE STAND
    Vier grijze tegels naast elkaar op een laptop, twee bij twee op een tablet,
@@ -225,15 +225,15 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
   transition: background-color .12s ease, border-color .12s ease;
 }
 .stand-tegel:hover { background: var(--hover); border-color: var(--border-sterk); }
-.stand-titel { font-size: 12px; text-transform: uppercase; letter-spacing: .4px; color: var(--text-muted); }
-.stand-waarde { font-size: 19px; font-weight: 700; line-height: var(--regel-strak); font-variant-numeric: tabular-nums; text-wrap: balance; }
-.stand-sub { font-size: 12.5px; color: var(--text-muted); line-height: var(--regel-ruim); text-wrap: pretty; }
+.stand-titel { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .4px; color: var(--text-muted); }
+.stand-waarde { font-size: var(--letter-kop); font-weight: 700; line-height: var(--regel-strak); font-variant-numeric: tabular-nums; text-wrap: balance; }
+.stand-sub { font-size: var(--letter-gewoon); color: var(--text-muted); line-height: var(--regel-ruim); text-wrap: pretty; }
 .signaal {
   align-self: flex-start; margin-top: 4px; padding: 2px 8px; border-radius: 999px;
-  font-size: 12px; font-weight: 600;
+  font-size: var(--letter-klein); font-weight: 600;
   color: var(--orange); background: color-mix(in srgb, var(--orange) 14%, transparent);
 }
-.bespreek { margin-top: 12px; font-size: 13.5px; line-height: var(--regel-ruim); max-width: 80ch; text-wrap: pretty; }
+.bespreek { margin-top: 12px; font-size: var(--letter-gewoon); line-height: var(--regel-ruim); max-width: 80ch; text-wrap: pretty; }
 
 .alle { margin-top: 8px; }
 .alle-kop {
@@ -242,7 +242,7 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
   border-top: 1px solid var(--border);
 }
 .alle-kop::-webkit-details-marker { display: none; }
-.alle-naam { font-size: 15px; font-weight: 600; }
+.alle-naam { font-size: var(--letter-groot); font-weight: 600; }
 .alle-kop:hover .alle-naam { color: var(--accent-light); }
 .alle[open] > .alle-kop > .pijl { transform: rotate(90deg); }
 
@@ -254,8 +254,8 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
 }
 .sectie:first-of-type > summary { border-top: 0; }
 .sectie > summary::-webkit-details-marker { display: none; }
-.sectie-naam { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
-.sectie-aantal { font-size: 11px; color: var(--text-muted); }
+.sectie-naam { font-size: var(--letter-gewoon); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.sectie-aantal { font-size: var(--letter-klein); color: var(--text-muted); }
 .pijl {
   width: 0; height: 0; flex: none;
   border-left: 5px solid var(--text-muted);
@@ -268,12 +268,12 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
 
 .domein {
   display: flex; align-items: center; gap: 6px;
-  font-size: 12px; font-weight: 600; color: var(--text-muted);
+  font-size: var(--letter-klein); font-weight: 600; color: var(--text-muted);
   margin: 4px 0 8px;
 }
 .groep + .groep .domein { margin-top: 6px; }
 .cluster {
-  font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+  font-size: var(--letter-klein); font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
   color: var(--text-muted); margin: 14px 0 4px;
 }
 .groep:first-child .cluster { margin-top: 2px; }
@@ -296,13 +296,16 @@ const aantalPaginas = computed(() => secties.value.reduce((n, s) => n + s.aantal
    tegels naast elkaar vooral blauw waren. */
 .tegel-icoon { margin-bottom: 8px; color: var(--text-muted); transition: color .12s ease; }
 .tegel:hover .tegel-icoon { color: var(--text); }
-.tegel-titel { font-weight: 600; font-size: 13px; }
-.tegel-sub { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+.tegel-titel { font-weight: 600; font-size: var(--letter-gewoon); }
+.tegel-sub { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 4px; }
 /* Gedimd = geen data voor deze gemeente — zelfde betekenis als
    het gedimde menu-item in de kop. De tegel blijft klikbaar: de pagina zelf
    legt uit wat er ontbreekt en hoe het erin komt. */
-.tegel.gedimd { opacity: .55; }
-.tegel.gedimd:hover { opacity: .8; }
+.tegel.gedimd { background: none; border-style: dashed; }
+.tegel.gedimd .tegel-titel { color: var(--text-muted); }
+.tegel.gedimd .tegel-icoon { opacity: .55; }
+.tegel.gedimd:hover { background: var(--hover); }
+.tegel.gedimd:hover .tegel-titel, .tegel.gedimd:hover .tegel-sub { color: var(--text); }
 
 /* Op een telefoon twee tegels naast elkaar in plaats van één per rij: de wand
    was daar bijna zesduizend pixels hoog, en een tegel is een naam met een icoon. */

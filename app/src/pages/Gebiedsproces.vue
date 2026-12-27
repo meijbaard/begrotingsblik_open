@@ -244,6 +244,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         </section>
         <section>
           <h3>Wat hier samenkomt</h3>
+          <div class="tabel-wrap">
           <table class="tabel">
             <thead><tr><th scope="col">Opgave</th><th scope="col" class="num">Landbouwgrond erin</th><th scope="col">Wat het vraagt</th></tr></thead>
             <tbody>
@@ -254,6 +255,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="voet">Ligt in: {{ beeld.gemeenten.map((g) => `${g.naam} (${getal(g.ha)} ha)`).join(', ') }}.</p>
         </section>
         <section>
@@ -263,6 +265,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         </section>
         <section>
           <h3>Regelingen en ondersteuning</h3>
+          <div class="tabel-wrap">
           <table class="tabel">
             <tbody>
               <tr v-for="r in gp.regelingen" :key="r.naam">
@@ -271,6 +274,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="voet">{{ gp.regelingen_let_op }}</p>
         </section>
         <footer class="voet">
@@ -451,6 +455,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         </div>
         <template v-if="structuur.length">
           <h4 class="subkop">De landbouw in {{ gemeente.huidige?.naam }} sinds 2019 <span class="eenheid">context, geen doel</span></h4>
+          <div class="tabel-wrap">
           <table class="tabel smal">
             <thead><tr><th scope="col"></th><th scope="col" class="num">2019</th><th scope="col" class="num">{{ structuur[0].jaar }}</th><th scope="col" class="num">Verschil</th></tr></thead>
             <tbody>
@@ -460,6 +465,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="voet">
             CBS-landbouwtelling. De kostencijfers van het {{ prog }} gaan alleen over melkvee; voor de
             intensieve veehouderij bestaat geen doorrekening.
@@ -481,6 +487,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         <div class="blok-kop"><h3>Wat het een bedrijf kost <span class="eenheid">{{ gp.economie.titel }}</span></h3></div>
         <div class="naast">
           <div>
+            <div class="tabel-wrap">
             <table class="tabel">
               <thead><tr><th scope="col">Maatregel</th><th scope="col" class="num">Per jaar</th></tr></thead>
               <tbody>
@@ -490,6 +497,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
                 </tr>
               </tbody>
             </table>
+            </div>
           </div>
           <div class="referentie">
             <h4>Het gemiddelde bedrijf</h4>
@@ -568,67 +576,67 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .twee { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 @media (max-width: 800px) { .twee { grid-template-columns: 1fr; } }
-.kop { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); margin-bottom: 6px; }
-.groot { font-size: 14px; line-height: var(--regel-ruim); max-width: var(--maat); text-wrap: pretty; }
+.kop { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); margin-bottom: 6px; }
+.groot { font-size: var(--letter-basis); line-height: var(--regel-ruim); max-width: var(--maat); text-wrap: pretty; }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 8px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 26px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.kpi-waarde.klein { font-size: 18px; }
-.kpi-sub { font-size: 12px; color: var(--text-muted); }
-.voet { font-size: 11.5px; color: var(--text-muted); margin: 6px 0 18px; max-width: var(--maat); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.kpi-waarde.klein { font-size: var(--letter-kop); }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin: 6px 0 18px; max-width: var(--maat); }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.naar-kaart { font-size: 12px; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); text-align: left; hyphens: manual; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.naar-kaart { font-size: var(--letter-klein); }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); text-align: left; hyphens: manual; }
 .kansen { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
-.kans { border: 1px solid var(--border); border-radius: var(--hoek); padding: 12px 14px; font-size: 12.5px; display: flex; flex-direction: column; gap: 6px; }
-.kans.afwezig { opacity: .75; border-style: dashed; }
+.kans { border: 1px solid var(--border); border-radius: var(--hoek); padding: 12px 14px; font-size: var(--letter-gewoon); display: flex; flex-direction: column; gap: 6px; }
+.kans.afwezig { border-style: dashed; }
 .kans-kop { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
-.kans-kop h4 { font-size: 13px; font-weight: 600; }
+.kans-kop h4 { font-size: var(--letter-gewoon); font-weight: 600; }
 .kans-ha { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .kans p { color: var(--text-muted); text-wrap: pretty; }
 .balk { height: 6px; background: var(--surface2); border-radius: 3px; overflow: hidden; }
 .balk span { display: block; height: 100%; background: var(--serie-6); }
-.wie { font-size: 12px; }
-.sporen { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: 12.5px; max-width: var(--maat); }
+.wie { font-size: var(--letter-klein); }
+.sporen { padding-left: 20px; display: flex; flex-direction: column; gap: 10px; font-size: var(--letter-gewoon); max-width: var(--maat); }
 .sporen p { color: var(--text-muted); margin-top: 2px; }
-.conclusie { font-size: 13px; margin-top: 14px; padding: 10px 12px; border-radius: var(--hoek); background: var(--surface2); max-width: var(--maat); }
+.conclusie { font-size: var(--letter-gewoon); margin-top: 14px; padding: 10px 12px; border-radius: var(--hoek); background: var(--surface2); max-width: var(--maat); }
 .gebieden { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
-.gebied { border: 1px solid var(--border); border-radius: var(--hoek); padding: 12px 14px; font-size: 12.5px; display: flex; flex-direction: column; gap: 8px; }
-.gebied h4 { font-size: 13px; font-weight: 600; }
+.gebied { border: 1px solid var(--border); border-radius: var(--hoek); padding: 12px 14px; font-size: var(--letter-gewoon); display: flex; flex-direction: column; gap: 8px; }
+.gebied h4 { font-size: var(--letter-gewoon); font-weight: 600; }
 .nr { display: inline-flex; width: 20px; height: 20px; align-items: center; justify-content: center; border-radius: 50%;
-  background: var(--surface2); border: 1px solid var(--border); font-size: 11px; margin-right: 4px; }
+  background: var(--surface2); border: 1px solid var(--border); font-size: var(--letter-klein); margin-right: 4px; }
 .gebied-sub { color: var(--text-muted); }
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-.chips li { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface2); }
+.chips li { font-size: var(--letter-klein); padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface2); }
 .gebied-knoppen { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .meetlat { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
-.maat { font-size: 12.5px; display: flex; flex-direction: column; gap: 5px; }
+.maat { font-size: var(--letter-gewoon); display: flex; flex-direction: column; gap: 5px; }
 .maat-kop { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
 .maat-kop span { font-variant-numeric: tabular-nums; white-space: nowrap; }
-.maat-doel { font-size: 11.5px; }
-.maat-uitleg { font-size: 11.5px; color: var(--text-muted); }
+.maat-doel { font-size: var(--letter-klein); }
+.maat-uitleg { font-size: var(--letter-klein); color: var(--text-muted); }
 .maat-uitleg .bronregel { display: block; }
-.subkop { font-size: 12.5px; font-weight: 600; margin: 18px 0 6px; }
+.subkop { font-size: var(--letter-gewoon); font-weight: 600; margin: 18px 0 6px; }
 .tabel.smal { max-width: 520px; }
 .toon-knop.primair { background: var(--text); color: var(--bg, #fff); border-color: var(--text); }
 .toon-knop:disabled { opacity: .6; cursor: default; }
 .beeld-balk { display: flex; gap: 10px; margin-bottom: 14px; }
 .gebiedsbeeld { background: var(--surface, #fff); border: 1px solid var(--border); border-radius: var(--hoek); padding: 28px 32px;
-  max-width: 900px; font-size: 13px; line-height: var(--regel-ruim); }
-.gebiedsbeeld h2 { font-size: 22px; font-weight: 700; margin: 2px 0 10px; }
-.gebiedsbeeld h3 { font-size: 14px; font-weight: 600; margin: 20px 0 8px; }
+  max-width: 900px; font-size: var(--letter-gewoon); line-height: var(--regel-ruim); }
+.gebiedsbeeld h2 { font-size: var(--letter-cijfer); font-weight: 700; margin: 2px 0 10px; }
+.gebiedsbeeld h3 { font-size: var(--letter-basis); font-weight: 600; margin: 20px 0 8px; }
 .gebiedsbeeld section p { margin-bottom: 6px; max-width: var(--maat); }
-.beeld-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.beeld-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
 .beeld-cijfers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 16px 0 4px; }
 .beeld-cijfers div { border: 1px solid var(--border); border-radius: var(--hoek); padding: 10px 12px; display: flex; flex-direction: column; }
-.beeld-cijfers strong { font-size: 20px; font-variant-numeric: tabular-nums; }
-.beeld-cijfers span { font-size: 11.5px; color: var(--text-muted); }
+.beeld-cijfers strong { font-size: var(--letter-kop); font-variant-numeric: tabular-nums; }
+.beeld-cijfers span { font-size: var(--letter-klein); color: var(--text-muted); }
 @media (max-width: 700px) { .beeld-cijfers { grid-template-columns: 1fr 1fr; } }
 @media print {
   .beeld-balk { display: none; }
@@ -637,32 +645,32 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
   .gebiedsbeeld tr, .gebiedsbeeld .kaart { break-inside: avoid; }
   .gebiedsbeeld h3 { break-after: avoid; }
 }
-.toon-knop { align-self: flex-start; margin-top: 4px; font-size: 12px; padding: 4px 10px; border-radius: var(--hoek-sm);
+.toon-knop { align-self: flex-start; margin-top: 4px; font-size: var(--letter-klein); padding: 4px 10px; border-radius: var(--hoek-sm);
   border: 1px solid var(--border); background: var(--surface2); color: var(--text); cursor: pointer; }
 .toon-knop:hover { border-color: var(--border-sterk); }
-.bronregel { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+.bronregel { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 4px; }
 .naast { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; align-items: start; }
 @media (max-width: 800px) { .naast { grid-template-columns: 1fr; } }
 .tabel th, .tabel td { text-align: left; padding: 8px 10px;
   border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); vertical-align: top; }
 .tabel .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .nvt td { color: var(--text-muted); }
-.noot-regel { display: block; font-size: 11.5px; margin-top: 2px; }
+.noot-regel { display: block; font-size: var(--letter-klein); margin-top: 2px; }
 .uitleg-cel { color: var(--text-muted); max-width: 46ch; }
-.referentie h4 { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
-.referentie dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 12.5px; }
+.referentie h4 { font-size: var(--letter-klein); font-weight: 600; margin-bottom: 6px; }
+.referentie dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: var(--letter-gewoon); }
 .referentie dt { color: var(--text-muted); }
 .referentie dd { margin: 0; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
-.kanttekeningen { font-size: 12px; color: var(--text-muted); margin: 12px 0 0; padding-left: 18px; max-width: var(--maat); }
+.kanttekeningen { font-size: var(--letter-klein); color: var(--text-muted); margin: 12px 0 0; padding-left: 18px; max-width: var(--maat); }
 .kanttekeningen li { margin-bottom: 4px; }
-.stappen { padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: 12.5px; max-width: var(--maat); }
+.stappen { padding-left: 20px; display: flex; flex-direction: column; gap: 12px; font-size: var(--letter-gewoon); max-width: var(--maat); }
 .stappen p { color: var(--text-muted); margin-top: 2px; }
-.stappen .wie { font-size: 11.5px; }
-.punten { font-size: 12.5px; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
-.vindplaats { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.stappen .wie { font-size: var(--letter-klein); }
+.punten { font-size: var(--letter-gewoon); padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+.vindplaats { font-size: var(--letter-klein); color: var(--text-muted); white-space: nowrap; }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>
 
 <!-- Niet gescopet: de kopregel en de scrollcontainer horen bij de schil. Zolang

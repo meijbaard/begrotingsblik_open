@@ -67,8 +67,8 @@ function haalWeg(code: string) {
 .groep { margin: 0 0 12px; }
 .pillen, .zelf { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .zelf { margin-top: 8px; }
-.pil { padding: 6px 14px; font-size: 12px; }
-.btn { font-size: 12px; padding: 5px 10px; }
-.veld { padding: 6px 8px; min-width: 260px; font: inherit; font-size: 12px; color: var(--text);
+.pil { padding: 6px 14px; font-size: var(--letter-klein); }
+.btn { font-size: var(--letter-klein); padding: 5px 10px; }
+.veld { padding: 6px 8px; min-width: 260px; font: inherit; font-size: var(--letter-klein); color: var(--text);
   background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
 </style>

@@ -728,14 +728,14 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
 .pillen { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
 /* Compacter dan de globale pil: alle regio's staan hier in één rij naast
    "Alle gemeenten". */
-.pil { padding: 6px 14px; font-size: 12px; }
+.pil { padding: 6px 14px; font-size: var(--letter-klein); }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 20px; }
-.kpi-label { font-size: 11px; color: var(--text-muted); }
-.kpi-waarde { font-size: 22px; font-weight: 700; margin: 6px 0 2px; }
-.kpi-sub { font-size: 11px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 6px 0 2px; }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .blok { margin-bottom: 20px; }
-.blok h3 { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok h3 { font-size: var(--letter-basis); font-weight: 600; margin-bottom: 14px; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .grafiek { height: 300px; }
 .scrollwrap { overflow-x: auto; }
 .eigenrij td { font-weight: 700; background: color-mix(in srgb, var(--accent) 8%, transparent); }
@@ -745,18 +745,18 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
 .mid { color: var(--orange); }
 .laden { color: var(--text-muted); }
 /* Het taakveldblok: bediening op één rij, tabel eronder, peer-keuze inklapbaar. */
-.uitleg { font-size: 13px; color: var(--text-muted); max-width: var(--maat); margin-bottom: 14px; }
+.uitleg { font-size: var(--letter-gewoon); color: var(--text-muted); max-width: var(--maat); margin-bottom: 14px; }
 .keuzes-rij { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin-bottom: 14px; }
 .pillen-strak { margin-bottom: 0; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
-.keuze-label { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-muted); }
-.subkop { font-size: 13px; font-weight: 600; margin: 4px 0 10px; }
-.noot { font-size: 12px; color: var(--text-muted); max-width: var(--maat); margin: 10px 0; }
+.keuze { min-width: 0; max-width: 100%; padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
+.keuze-label { max-width: 100%; display: inline-flex; align-items: center; gap: 8px; font-size: var(--letter-klein); color: var(--text-muted); }
+.subkop { font-size: var(--letter-gewoon); font-weight: 600; margin: 4px 0 10px; }
+.noot { font-size: var(--letter-klein); color: var(--text-muted); max-width: var(--maat); margin: 10px 0; }
 .gemiddelde td { color: var(--text-muted); font-style: italic; }
-.peers { margin-top: 14px; font-size: 12px; }
+.peers { margin-top: 14px; font-size: var(--letter-klein); }
 .peers summary { cursor: pointer; color: var(--text-muted); }
 .peer-groep { margin-top: 10px; }
-.peer-kop { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
+.peer-kop { font-size: var(--letter-klein); color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
 .peer { display: inline-flex; align-items: center; gap: 6px; margin: 0 14px 6px 0; }
 .peer.vast { font-weight: 600; }
 </style>

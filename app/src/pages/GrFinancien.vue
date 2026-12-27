@@ -135,19 +135,19 @@ const fmtTabel = (v: number | null | undefined) => (v == null ? '–' : bedragK(
 </template>
 
 <style scoped>
-.kernzin { font-size: 14px; line-height: var(--regel-ruim); margin: 0 0 14px; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-basis); line-height: var(--regel-ruim); margin: 0 0 14px; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .kpis { display: flex; gap: 28px; flex-wrap: wrap; margin: 12px 0; }
-.kpi-label { display: block; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
-.kpi-waarde { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
-.omschrijving { font-size: 12.5px; margin-bottom: 12px; }
+.kpi-label { display: block; font-size: var(--letter-klein); color: var(--text-muted); text-transform: uppercase; letter-spacing: .04em; }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; font-variant-numeric: tabular-nums; }
+.omschrijving { font-size: var(--letter-gewoon); margin-bottom: 12px; }
 /* Alleen de afwijking van base.css: deze uitklapknop staat onder de lopende
    tekst van een kaart en blijft daarom een maat kleiner. */
-.pil { padding: 5px 12px; font-size: 12px; }
+.pil { padding: 5px 12px; font-size: var(--letter-klein); }
 .tabel-wrap { overflow-x: auto; margin-top: 12px; }
-.gr-tabel { border-collapse: collapse; font-size: 12.5px; min-width: 420px; }
+.gr-tabel { border-collapse: collapse; font-size: var(--letter-gewoon); min-width: 420px; }
 .gr-tabel th { text-align: left; color: var(--text-muted); font-weight: 600; padding: 6px 14px 6px 0;
   border-bottom: 1px solid var(--border); }
 .gr-tabel td { padding: 4px 14px 4px 0; border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); }
@@ -155,6 +155,6 @@ const fmtTabel = (v: number | null | undefined) => (v == null ? '–' : bedragK(
 .gr-tabel tr.eigen td { font-weight: 700; color: var(--accent-light); }
 .gr-tabel tr.totaal td { font-weight: 700; border-top: 2px solid var(--border); border-bottom: none; }
 .bronregel { margin-top: 10px; }
-.tekst { color: var(--text-muted); font-size: 11.5px; }
-.leeg { font-size: 13px; }
+.tekst { color: var(--text-muted); font-size: var(--letter-klein); }
+.leeg { font-size: var(--letter-gewoon); }
 </style>

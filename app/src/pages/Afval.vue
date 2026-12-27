@@ -109,12 +109,12 @@ const restNu = (d: SociaalData, code: string) => laatste(d, code, 'afval_restafv
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.tekst { font-size: 13px; margin-bottom: 10px; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.tekst { font-size: var(--letter-gewoon); margin-bottom: 10px; }
 .balken { position: relative; height: 34px; background: var(--surface2); border-radius: var(--hoek-xs, 4px); margin: 26px 0 8px; }
 .balk { height: 100%; background: var(--serie-1); border-radius: var(--hoek-xs, 4px); display: flex; align-items: center; justify-content: flex-end; padding-right: 6px; }
-.balk span { color: #fff; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.balk span { color: #fff; font-size: var(--letter-klein); font-weight: 600; font-variant-numeric: tabular-nums; }
 .streep { position: absolute; top: -22px; bottom: 0; border-left: 2px dashed var(--text); }
-.streep span { position: absolute; top: 0; left: 4px; font-size: 11px; white-space: nowrap; color: var(--text-muted); }
-.voet { font-size: 11px; color: var(--text-muted); max-width: var(--maat); }
+.streep span { position: absolute; top: 0; left: 4px; font-size: var(--letter-klein); white-space: nowrap; color: var(--text-muted); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); max-width: var(--maat); }
 </style>

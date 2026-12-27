@@ -103,3 +103,20 @@ test('geen component schrijft een lettertype-stack opnieuw uit', () => {
     + '`font-family: inherit` is sinds de globale regel in base.css overbodig:\n  '
     + fouten.join('\n  '));
 });
+
+test('elke lettermaat komt uit de letterschaal', () => {
+  // clamp() is er voor de koppen van de voorpagina. VoorpaginaLens tekent in een
+  // svg, waar een maat meeschaalt met de tekening.
+  const fouten = [];
+  for (const pad of [...vueBestanden, 'app/src/assets/base.css']) {
+    if (pad.endsWith('VoorpaginaLens.vue')) continue;
+    const bron = readFileSync(new URL(pad, wortel), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    for (const m of bron.matchAll(/font-size:\s*([^;}"]+)/g)) {
+      if (!/^(var\(--letter-|clamp\(|inherit|[\d.]+em)/.test(m[1].trim())) fouten.push(`${pad}: ${m[1].trim()}`);
+    }
+  }
+  assert.deepEqual(fouten, [], 'kies een --letter-token uit base.css; zie docs/stijl.md');
+  const maten = [...base.matchAll(/--letter-[a-z]+:\s*(\d+)px/g)].map((m) => Number(m[1]));
+  assert.equal(maten.length, 7);
+  assert.ok(Math.min(...maten) >= 12, 'kleiner dan 12px is op een telefoon niet te lezen');
+});

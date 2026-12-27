@@ -672,16 +672,16 @@ onBeforeUnmount(ruimKaartOp);
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px;
   flex-wrap: wrap; margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.vink { font-size: 12px; color: var(--text-muted); display: flex; gap: 6px; align-items: center; }
-.vink.uit { opacity: .5; }
-.noot { font-size: 11.5px; color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); }
-.tabel { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 12.5px; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.vink { font-size: var(--letter-klein); color: var(--text-muted); display: flex; gap: 6px; align-items: center; }
+.vink.uit { font-style: italic; }
+.noot { font-size: var(--letter-klein); color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); }
+.tabel { width: 100%; border-collapse: separate; border-spacing: 0; font-size: var(--letter-gewoon); }
 /* Kapitalen en kleur komen uit de bodem; hier alleen wat deze tabel extra
    nodig heeft. De koprij blijft staan bij verticaal schuiven en de kolomnamen
    uit het Waterkwaliteitsportaal ("Algemeen fysisch-chemische parameters")
@@ -704,7 +704,7 @@ onBeforeUnmount(ruimKaartOp);
 .dun { color: var(--text-muted); }
 /* "afgeleid" hoort bij het oordeel te staan en niet in een voetnoot: wie het
    cijfer overneemt moet meteen zien dat het een gevolgtrekking is. */
-.afgeleid { font-size: 9.5px; text-transform: uppercase; letter-spacing: .3px;
+.afgeleid { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .3px;
   color: var(--text-muted); border: 1px solid var(--border); border-radius: var(--hoek-sm);
   padding: 0 4px; margin-left: 5px; vertical-align: 1px; }
 .klapper { background: none; border: 0; padding: 0; font: inherit; color: inherit;
@@ -712,17 +712,17 @@ onBeforeUnmount(ruimKaartOp);
 .pijl { display: inline-block; transition: transform .12s; color: var(--text-muted); }
 .pijl.uit { transform: rotate(90deg); }
 .detail td { background: color-mix(in srgb, var(--surface2) 50%, transparent);
-  font-size: 11.5px; line-height: var(--regel-ruim); }
+  font-size: var(--letter-klein); line-height: var(--regel-ruim); }
 /* Ook de uitklap schuift niet mee weg: bij tientallen kolommen zou de lijst
    met stoffen anders buiten beeld staan zodra je naar rechts scrolt. */
 /* De rij die een waterbeheerder aankondigt. Blijft net als de naamkolom
    staan bij horizontaal schuiven: bij tientallen kolommen wil je niet kwijt
    zijn onder wie de rijen hangen. */
 .beheerder th { background: var(--surface2); padding: 6px 10px; text-transform: none;
-  letter-spacing: 0; font-size: 12px; color: var(--text); position: sticky; left: 0; }
+  letter-spacing: 0; font-size: var(--letter-klein); color: var(--text); position: sticky; left: 0; }
 .beheerder .klapper { gap: 10px; flex-wrap: wrap; }
-.telling { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.chip { font-size: 10.5px; font-weight: 500; padding: 1px 7px; border-radius: var(--hoek-sm);
+.telling { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.chip { font-size: var(--letter-klein); font-weight: 500; padding: 1px 7px; border-radius: var(--hoek-sm);
   background: color-mix(in srgb, var(--border) 45%, transparent); }
 .detail .groep, .detail p { position: sticky; left: 10px; width: fit-content; }
 .groep { display: flex; gap: 10px; align-items: baseline; max-width: 120ch; }
@@ -732,14 +732,14 @@ onBeforeUnmount(ruimKaartOp);
 .mid { color: var(--orange); }
 .neg { color: var(--red); }
 .kaart { height: 420px; border-radius: var(--hoek-lg); }
-.legenda { display: flex; gap: 12px; flex-wrap: wrap; font-size: 11px; color: var(--text-muted); }
+.legenda { display: flex; gap: 12px; flex-wrap: wrap; font-size: var(--letter-klein); color: var(--text-muted); }
 .legenda span { display: flex; align-items: center; gap: 5px; }
 .legenda i { width: 11px; height: 11px; border-radius: var(--hoek-xs); display: inline-block; }
 /* De rij waar je vanaf de kaart naartoe springt: zonder markering weet je na
    het scrollen niet meer welke rij het antwoord was. */
 .tabel tr.gemarkeerd th, .tabel tr.gemarkeerd td {
   background: color-mix(in srgb, var(--accent) 16%, transparent); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

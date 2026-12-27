@@ -117,6 +117,7 @@ Bij twijfel: niet opnemen, en het eerst vragen in een issue.
   lettertypen of tellers van een andere host. `scripts/openbaar.test.mjs` bewaakt dat.
 - Rekenwerk staat in `app/src/lib/`, met een toets ernaast. Een pagina toont
   alleen uitkomsten.
+- Kleur, letters en knoppen volgen [docs/stijl.md](docs/stijl.md).
 - Bij elk cijfer op het scherm staat de bron en het jaar.
 - Schrijf teksten in gewoon Nederlands, en zeg het erbij als iets een schatting
   of een afgeleide is.
