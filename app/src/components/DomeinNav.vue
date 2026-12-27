@@ -184,7 +184,7 @@ onBeforeUnmount(() => ro?.disconnect());
 .domein-naam {
   display: flex; align-items: center; gap: 6px; flex-shrink: 0;
   margin: 0; padding-right: 12px; border-right: 1px solid var(--border);
-  font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em;
+  font-size: var(--letter-klein); font-weight: 600; text-transform: uppercase; letter-spacing: .05em;
   color: var(--text-muted); white-space: nowrap;
 }
 /* Naast de tabs, op een tablet, zou de aanwijzing zelf de ruimte opeten waar ze
@@ -212,7 +212,7 @@ onBeforeUnmount(() => ro?.disconnect());
 .domein-tab {
   display: flex; align-items: center; gap: 7px; min-height: 34px;
   padding: 6px 10px; border-radius: var(--hoek-sm);
-  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: 13px;
+  color: var(--text-muted); text-decoration: none; white-space: nowrap; font-size: var(--letter-gewoon);
 }
 .domein-tab:hover { background: var(--hover); color: var(--text); }
 /* Binnen het item, zodat het masker en de overflow de focusrand niet afknippen. */
@@ -224,7 +224,7 @@ onBeforeUnmount(() => ro?.disconnect());
    tekst nodig heeft. Wat "hier is niets" zegt, is de zichtbare tekst erachter;
    het icoon mag wijken, want dat is versiering (aria-hidden). */
 .domein-tab.dof :deep(svg) { opacity: 0.45; }
-.dof-uitleg { font-size: 12px; font-weight: 400; }
+.dof-uitleg { font-size: var(--letter-klein); font-weight: 400; }
 
 /* Op een telefoon de naam boven de rij en niet ernaast: naast elkaar blijft er
    voor de tabs zelf een derde van de breedte over. De tabs worden 44px hoog —

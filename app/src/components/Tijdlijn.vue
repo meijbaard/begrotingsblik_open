@@ -82,12 +82,12 @@ const STATUSTEKST: Record<BeleidItem['status'], string> = {
 .tijdlijn { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 18px; }
 .tijdlijn > li { border-left: 2px solid var(--border); padding-left: 14px; }
 .tijd-kop { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 4px; }
-.tijd-datum { font-size: 11.5px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-.tijd-controle { font-size: 11px; color: var(--orange); }
-.tijdlijn h4 { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
-.tijdlijn p { font-size: 12.5px; color: var(--text-muted); max-width: var(--maat); }
+.tijd-datum { font-size: var(--letter-klein); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.tijd-controle { font-size: var(--letter-klein); color: var(--orange); }
+.tijdlijn h4 { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 4px; }
+.tijdlijn p { font-size: var(--letter-gewoon); color: var(--text-muted); max-width: var(--maat); }
 .tijd-gevolg { margin-top: 6px; }
 .tijd-gevolg strong { color: var(--text); }
-.tijd-doelen { margin: 6px 0 0 18px; font-size: 12.5px; color: var(--text-muted); }
-.tijd-bron { margin-top: 6px; font-size: 11.5px; }
+.tijd-doelen { margin: 6px 0 0 18px; font-size: var(--letter-gewoon); color: var(--text-muted); }
+.tijd-bron { margin-top: 6px; font-size: var(--letter-klein); }
 </style>

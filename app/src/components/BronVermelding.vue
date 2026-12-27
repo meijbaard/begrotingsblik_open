@@ -46,9 +46,8 @@ const rijen = computed(() => props.sleutels.map((s) => ({
 </template>
 
 <style scoped>
-.bronvermelding { margin-top: 18px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 11.5px; color: var(--text-muted); }
-.kop { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; }
+.bronvermelding { margin-top: 18px; padding-top: 10px; border-top: 1px solid var(--border); font-size: var(--letter-klein); color: var(--text-muted); }
+.kop { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; }
 ul { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-direction: column; gap: 3px; }
 a { color: var(--accent); }
-.licentie { opacity: .85; }
 </style>

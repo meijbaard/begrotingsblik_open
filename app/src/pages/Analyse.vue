@@ -121,21 +121,21 @@ watch(() => gemeente.actief, laad, { immediate: true });
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
 .duiding { color: var(--text-muted); max-width: 420px; }
 .pos { color: var(--green); }
 .mid { color: var(--orange); }
 .neg { color: var(--red); }
-.tekst { color: var(--text-muted); font-size: 12px; margin-top: 10px; }
-.uitleg { color: var(--text-muted); font-size: 13px; max-width: var(--maat); margin-bottom: 14px; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.tekst { color: var(--text-muted); font-size: var(--letter-klein); margin-top: 10px; }
+.uitleg { color: var(--text-muted); font-size: var(--letter-gewoon); max-width: var(--maat); margin-bottom: 14px; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .code { display: inline-block; min-width: 3.2em; color: var(--text-muted); font-variant-numeric: tabular-nums; }
-.subkop { font-size: 13px; font-weight: 600; margin: 18px 0 4px; }
-.structureel { margin: 8px 0 0 18px; font-size: 12.5px; line-height: var(--regel-ruim); }
+.subkop { font-size: var(--letter-gewoon); font-weight: 600; margin: 18px 0 4px; }
+.structureel { margin: 8px 0 0 18px; font-size: var(--letter-gewoon); line-height: var(--regel-ruim); }
 .totaalrij td { font-weight: 600; border-top: 1px solid var(--border); }
 .noot { max-width: var(--maat); }
 </style>

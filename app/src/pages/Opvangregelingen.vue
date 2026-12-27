@@ -333,20 +333,20 @@ watch(() => gemeente.actief, async (slug) => {
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 10px; margin-bottom: 10px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.sub { font-size: 11px; color: var(--text-muted); margin-left: 8px; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.sub { font-size: var(--letter-klein); color: var(--text-muted); margin-left: 8px; }
 .reserve { margin-bottom: 18px; }
-.reserve h4 { font-size: 13px; font-weight: 600; margin-bottom: 4px; }
-.reserve p { font-size: 12.5px; color: var(--text-muted); max-width: var(--maat); margin-bottom: 8px; }
+.reserve h4 { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 4px; }
+.reserve p { font-size: var(--letter-gewoon); color: var(--text-muted); max-width: var(--maat); margin-bottom: 8px; }
 .letop { color: var(--orange); }
 .tabel tr.eigen td { font-weight: 600; }
-.tabel tfoot th { font-size: 12.5px; font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
+.tabel tfoot th { font-size: var(--letter-gewoon); font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
 .tabel tfoot th.num { text-align: right; font-variant-numeric: tabular-nums; }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

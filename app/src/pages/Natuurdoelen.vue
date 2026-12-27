@@ -231,16 +231,19 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
             natuurbeheer kunnen doen (ANLb). De hectares zijn de omvang van de zone waarin dat kan, niet
             wat er al gebeurt; de zones overlappen.
           </p>
+          <div class="tabel-wrap">
           <table class="tabel">
             <tbody>
               <tr v-for="l in natuur.leefgebieden" :key="l.soort"><td>{{ l.soort }}</td><td class="num">{{ getal(l.ha) }} ha</td></tr>
             </tbody>
           </table>
+          </div>
           <p v-if="natuur.anlb_gebieden.length" class="voet">ANLb-gebieden: {{ natuur.anlb_gebieden.join(', ') }}.</p>
         </section>
 
         <section class="card blok">
           <div class="blok-kop"><h3>Natura 2000 in de buurt <span class="eenheid">afstand tot de gemeentegrens</span></h3></div>
+          <div class="tabel-wrap">
           <table class="tabel">
             <thead><tr><th scope="col">Gebied</th><th scope="col">Bescherming</th><th scope="col" class="num">Afstand</th></tr></thead>
             <tbody>
@@ -251,6 +254,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="voet">
             <template v-if="natuur.natura2000.length && natuur.natura2000[0].afstand_km > 0">Geen Natura 2000-gebied binnen de gemeente. </template>Depositie en kritische depositiewaarde per gebied
             staan op <RouterLink to="/stikstof">Stikstof &amp; natuur</RouterLink>.
@@ -301,40 +305,40 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
 
 <style scoped>
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin-bottom: 18px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 26px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.kpi-sub { font-size: 12px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .blok { margin-bottom: 20px; }
 .blok-kop { margin-bottom: 8px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); text-align: left; hyphens: manual; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); text-align: left; hyphens: manual; }
 .tabel th, .tabel td { text-align: left; padding: 7px 10px;
   border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); vertical-align: top; }
 .tabel .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.code { font-size: 11px; color: var(--text-muted); font-variant-numeric: tabular-nums; margin-right: 4px; }
+.code { font-size: var(--letter-klein); color: var(--text-muted); font-variant-numeric: tabular-nums; margin-right: 4px; }
 .nadruk td:first-child { font-weight: 600; }
-.kernzin-klein { font-size: 14px; margin: 0 0 10px; }
-.knop-link { background: none; border: 0; padding: 0; margin-top: 8px; font-size: 12px; color: var(--text-muted);
+.kernzin-klein { font-size: var(--letter-basis); margin: 0 0 10px; }
+.knop-link { background: none; border: 0; padding: 0; margin-top: 8px; font-size: var(--letter-klein); color: var(--text-muted);
   text-decoration: underline; cursor: pointer; }
-.voet { font-size: 11.5px; color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 8px; max-width: var(--maat); }
 .prio-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
-.prio-grid h4 { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
-.prio { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 12.5px; margin: 0; }
+.prio-grid h4 { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 6px; }
+.prio { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: var(--letter-gewoon); margin: 0; }
 .prio dt { color: var(--text-muted); white-space: nowrap; }
 .prio dd { margin: 0; }
 .doelen { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-.doelen li { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; border: 1px solid var(--border);
+.doelen li { display: flex; flex-direction: column; gap: 4px; font-size: var(--letter-gewoon); border: 1px solid var(--border);
   border-radius: var(--hoek); padding: 10px 12px; }
 .badges { display: flex; gap: 6px; }
 .waarde { font-weight: 600; font-variant-numeric: tabular-nums; }
 .uitleg { color: var(--text-muted); }
-.bronregel { font-size: 11px; color: var(--text-muted); }
+.bronregel { font-size: var(--letter-klein); color: var(--text-muted); }
 .twee { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 @media (max-width: 800px) { .twee { grid-template-columns: 1fr; } }
 .badge-rood { background: color-mix(in srgb, var(--red) 18%, transparent); color: var(--red); }
 .badge-grijs { background: color-mix(in srgb, var(--border) 60%, transparent); color: var(--text-muted); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

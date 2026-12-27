@@ -19,6 +19,6 @@ const p = computed(() => PAGINAS.find((x) => x.id === props.pagina) ?? null);
 </template>
 
 <style scoped>
-.zie-ook { font-size: 13px; color: var(--text-muted); margin: 10px 0 0; }
-.label { text-transform: uppercase; letter-spacing: .04em; font-size: 11px; font-weight: 600; margin-right: 6px; }
+.zie-ook { font-size: var(--letter-gewoon); color: var(--text-muted); margin: 10px 0 0; }
+.label { text-transform: uppercase; letter-spacing: .04em; font-size: var(--letter-klein); font-weight: 600; margin-right: 6px; }
 </style>

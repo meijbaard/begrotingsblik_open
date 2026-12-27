@@ -193,7 +193,7 @@ export function pasGrafiekthemaToe(): void {
   const zet = Chart.defaults.set.bind(Chart.defaults);
 
   zet({
-    font: { family: letters(), size: 11 },
+    font: { family: letters(), size: 12 },
     color: gedempt,
     borderColor: rand,
     // De ingebouwde animatie is kort en subtiel; bij "verminder beweging" uit.

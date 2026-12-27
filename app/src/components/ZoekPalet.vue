@@ -222,7 +222,7 @@ function opTab(e: KeyboardEvent) {
   padding: 12px;
 }
 .kopregel { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-.kop { font-size: 14px; font-weight: 600; margin: 0 4px; }
+.kop { font-size: var(--letter-basis); font-weight: 600; margin: 0 4px; }
 .sluit {
   display: flex; padding: 6px; border: 0; background: transparent; color: var(--text-muted);
   border-radius: var(--hoek-sm); cursor: pointer;
@@ -230,7 +230,7 @@ function opTab(e: KeyboardEvent) {
 .sluit:hover { background: var(--hover); color: var(--text); }
 .sluit:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .veld {
-  width: 100%; font: inherit; font-size: 15px;
+  width: 100%; font: inherit; font-size: var(--letter-groot);
   padding: 9px 11px; color: var(--text);
   background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm);
 }
@@ -238,19 +238,19 @@ function opTab(e: KeyboardEvent) {
 .lijst { list-style: none; margin: 8px 0 0; padding: 0; overflow-y: auto; min-height: 0; }
 .optie {
   display: flex; align-items: center; gap: 10px;
-  padding: 8px 10px; border-radius: var(--hoek-sm); cursor: pointer; font-size: 13.5px;
+  padding: 8px 10px; border-radius: var(--hoek-sm); cursor: pointer; font-size: var(--letter-gewoon);
 }
 /* De keuze hangt niet aan kleur alleen: achtergrond plus een rand links. */
 .optie.gekozen { background: var(--kies); box-shadow: inset 3px 0 0 var(--focus); }
 .optie.dof .titel { color: var(--text-muted); }
 .icoon { flex-shrink: 0; color: var(--text-muted); }
 .titel { font-weight: 500; }
-.plek { margin-left: auto; font-size: 11.5px; color: var(--text-muted); text-align: right; }
-.status { margin: 8px 4px 0; font-size: 12.5px; color: var(--text-muted); min-height: 1em; }
+.plek { margin-left: auto; font-size: var(--letter-klein); color: var(--text-muted); text-align: right; }
+.status { margin: 8px 4px 0; font-size: var(--letter-gewoon); color: var(--text-muted); min-height: 1em; }
 .status:empty { display: none; }
-.hulp { margin: 6px 4px 0; font-size: 11.5px; color: var(--text-muted); }
+.hulp { margin: 6px 4px 0; font-size: var(--letter-klein); color: var(--text-muted); }
 kbd {
-  font: inherit; font-size: 11px; padding: 0 4px; margin-right: 2px;
+  font: inherit; font-size: var(--letter-klein); padding: 0 4px; margin-right: 2px;
   border: 1px solid var(--border); border-radius: var(--hoek-xs);
 }
 .onzichtbaar {

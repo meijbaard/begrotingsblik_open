@@ -450,25 +450,25 @@ watch([data, canvas], () => tekenGrafiek());
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); margin-bottom: 14px; max-width: var(--maat); }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 14px; max-width: var(--maat); }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; margin: 14px 0 20px; }
 .kpi { display: flex; flex-direction: column; gap: 2px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
-.kpi-waarde { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.kpi-noot { font-size: 11.5px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpi-noot { font-size: var(--letter-klein); color: var(--text-muted); }
 /* Twee tabellen naast elkaar en niet onder elkaar: onder elkaar leest de
    tweede als een vervolg op de eerste, terwijl het twee uitsplitsingen van
    hetzelfde totaal zijn. */
 .naast-elkaar { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start; margin-bottom: 8px; }
 @media (max-width: 900px) { .naast-elkaar { grid-template-columns: 1fr; } }
-.naast-elkaar h4 { font-size: 12px; font-weight: 600; margin-bottom: 6px; }
+.naast-elkaar h4 { font-size: var(--letter-klein); font-weight: 600; margin-bottom: 6px; }
 .grafiek { height: 260px; margin-bottom: 16px; }
 .tabel tr.eigen td { font-weight: 600; }
-.tabel tfoot th { font-size: 12.5px; font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
+.tabel tfoot th { font-size: var(--letter-gewoon); font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
 .tabel tfoot th.num { text-align: right; font-variant-numeric: tabular-nums; }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

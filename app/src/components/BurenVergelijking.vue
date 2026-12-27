@@ -444,22 +444,22 @@ const SIGNAAL_KLASSE: Record<string, string> = {
 
 <style scoped>
 .blok { margin-bottom: 20px; }
-.blok h3 { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.uitleg, .buren, .samenvatting { font-size: 13px; max-width: var(--maat); margin-bottom: 12px; }
+.blok h3 { font-size: var(--letter-basis); font-weight: 600; margin-bottom: 14px; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.uitleg, .buren, .samenvatting { font-size: var(--letter-gewoon); max-width: var(--maat); margin-bottom: 12px; }
 .uitleg { color: var(--text-muted); }
-.noot { font-size: 12px; color: var(--text-muted); max-width: var(--maat); margin: 10px 0; }
+.noot { font-size: var(--letter-klein); color: var(--text-muted); max-width: var(--maat); margin: 10px 0; }
 .laden { color: var(--text-muted); }
 .scrollwrap { overflow-x: auto; }
-.subkop { font-size: 13px; font-weight: 600; margin: 18px 0 10px; }
-.legenda { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; color: var(--text-muted); margin: 6px 0 8px; }
+.subkop { font-size: var(--letter-gewoon); font-weight: 600; margin: 18px 0 10px; }
+.legenda { display: flex; flex-wrap: wrap; gap: 16px; font-size: var(--letter-klein); color: var(--text-muted); margin: 6px 0 8px; }
 .punt { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
 .punt.eigen { background: var(--accent); }
 .punt.buur { background: var(--text-muted); opacity: .55; }
 .streep { display: inline-block; width: 2px; height: 12px; background: var(--text); margin-right: 6px; vertical-align: -2px; }
 .strip { display: block; width: 100%; max-width: 820px; min-width: 560px; height: auto; margin-bottom: 12px; }
-.strip .as { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
-.strip .label { fill: var(--text); font-size: 12px; }
+.strip .as { fill: var(--text-muted); font-size: var(--letter-klein); font-variant-numeric: tabular-nums; }
+.strip .label { fill: var(--text); font-size: var(--letter-klein); }
 .strip .raster { stroke: var(--border); stroke-width: 1; }
 .strip .raster.nul { stroke: var(--border-sterk); stroke-width: 1.5; }
 .strip .mediaan { stroke: var(--text); stroke-width: 2; }
@@ -476,19 +476,19 @@ const SIGNAAL_KLASSE: Record<string, string> = {
 .link { background: none; border: 0; padding: 0; font: inherit; color: var(--text); text-align: left; cursor: pointer;
   text-decoration: underline; text-decoration-color: var(--link-onder); text-underline-offset: 3px; }
 .link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.signaal { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 99px; border: 1px solid currentColor; }
+.signaal { display: inline-block; font-size: var(--letter-klein); font-weight: 600; padding: 1px 8px; border-radius: 99px; border: 1px solid currentColor; }
 /* Neutraal: een verschil met de buren is geen oordeel. Rood en groen zouden
    "lager = goed" suggereren, en dat zegt dit blok juist niet. */
 .sig-buiten { color: var(--accent-contrast); background: var(--accent); border-color: var(--accent); }
 .sig-afwijkend { color: var(--accent); }
 .sig-wisselend { color: var(--text-muted); border-style: dashed; }
 .sig-binnen { color: var(--text-muted); border-color: transparent; }
-.dekking-noot { font-size: 11px; color: var(--text-muted); }
+.dekking-noot { font-size: var(--letter-klein); color: var(--text-muted); }
 .code { font-variant-numeric: tabular-nums; color: var(--text-muted); margin-right: 4px; }
 .detail { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 4px; }
 .totaal td { font-weight: 600; border-top: 2px solid var(--border-sterk); }
-.verspreid { font-size: 13px; max-width: var(--maat); margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
-.soorten { margin-top: 10px; font-size: 12px; }
+.verspreid { font-size: var(--letter-gewoon); max-width: var(--maat); margin: 0 0 10px; padding: 8px 12px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.soorten { margin-top: 10px; font-size: var(--letter-klein); }
 .soorten summary { cursor: pointer; color: var(--text-muted); }
 .soorten dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 8px 0 0; }
 .soorten dt { font-weight: 600; }

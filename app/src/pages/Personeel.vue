@@ -232,13 +232,13 @@ watch(() => gemeente.actief, laad, { immediate: true });
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.antwoord { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; text-wrap: pretty; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.antwoord { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; text-wrap: pretty; }
 .meta-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
-.meta-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.meta-waarde { font-size: 22px; font-weight: 700; margin: 4px 0; }
-.meta-sub { font-size: 12px; color: var(--text-muted); }
+.meta-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.meta-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; }
+.meta-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .signaal { color: color-mix(in srgb, var(--orange) 80%, var(--text)); }
 .tabel-wrap { overflow-x: auto; }
 .tabel .sterk { font-weight: 600; }
@@ -247,9 +247,9 @@ watch(() => gemeente.actief, laad, { immediate: true });
 .tabel .groepen td { border-bottom: 0; }
 /* Op een smal scherm blijft het jaar staan als je de tabel opzij schuift. */
 .per-jaar tr > :first-child { position: sticky; left: 0; background: var(--surface); }
-.voorbeeld { font-size: 13.5px; line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
+.voorbeeld { font-size: var(--letter-gewoon); line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
 .tabel td.stil { color: var(--text-muted); }
 .tabel td.boven { color: color-mix(in srgb, var(--orange) 80%, var(--text)); font-weight: 600; }
 .tabel tr.eigen td { font-weight: 600; }
-.tekst { color: var(--text-muted); font-size: 12.5px; line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); margin-top: 14px; text-wrap: pretty; }
 </style>

@@ -553,18 +553,18 @@ laad();
 
 <style scoped>
 .blok { margin-bottom: 20px; }
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center;
   gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.jaarkiezer { font-size: 12px; color: var(--text-muted); display: flex; gap: 8px; align-items: center; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2);
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.jaarkiezer { font-size: var(--letter-klein); color: var(--text-muted); display: flex; gap: 8px; align-items: center; }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2);
   border: 1px solid var(--border); border-radius: var(--hoek-sm); }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 18px; margin-bottom: 16px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 26px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
-.kpi-sub { font-size: 12px; color: var(--text-muted); }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+.kpi-sub { font-size: var(--letter-klein); color: var(--text-muted); }
 .tabel th, .tabel td { text-align: left; padding: 8px 10px;
   border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); vertical-align: top; }
 /* Alleen nowrap is hier eigen; de kapitalen komen uit de bodem in base.css.
@@ -575,12 +575,12 @@ laad();
    bij het getal en niet alleen in de uitleg eronder — twee kolommen die uit
    verschillende velden komen moeten dat zelf zeggen. */
 .kop-sub { display: block; text-transform: none; letter-spacing: 0; font-weight: 400;
-  font-size: 10px; opacity: .75; margin-top: 2px; }
+  font-size: var(--letter-klein); margin-top: 2px; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
-.sub { display: block; font-size: 11px; font-weight: 400; color: var(--text-muted); }
+.sub { display: block; font-size: var(--letter-klein); font-weight: 400; color: var(--text-muted); }
 .sub-cel { color: var(--text-muted); max-width: 44ch; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); }
-.voetnoot { font-size: 11.5px; color: var(--text-muted); margin-top: 10px; }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 12px; max-width: var(--maat); }
+.voetnoot { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 10px; }
 .badge-rood { background: color-mix(in srgb, var(--red) 18%, transparent); color: var(--red); }
 /* De verdeling als gestapelde balk: één balk is het hele areaal, de delen
    tellen zichtbaar op tot 100%. Ordinale tint per band — groen is onder de
@@ -592,13 +592,13 @@ laad();
 .verdeling-cel { min-width: 220px; }
 .staaf { display: flex; width: 100%; height: 20px; border-radius: var(--hoek-sm); overflow: hidden; }
 .segment { display: flex; align-items: center; justify-content: center;
-  font-size: 10px; font-weight: 600; color: var(--text); min-width: 0; overflow: hidden; }
+  font-size: var(--letter-klein); font-weight: 600; color: var(--text); min-width: 0; overflow: hidden; }
 .segment + .segment { margin-left: 2px; }
-.staaf-legenda { display: flex; gap: 14px; flex-wrap: wrap; font-size: 11px;
+.staaf-legenda { display: flex; gap: 14px; flex-wrap: wrap; font-size: var(--letter-klein);
   color: var(--text-muted); margin-bottom: 10px; }
 .staaf-legenda span { display: flex; align-items: center; gap: 6px; }
 .staaf-legenda i { width: 12px; height: 12px; border-radius: var(--hoek-xs); flex-shrink: 0; }
-.noot { font-size: 11.5px; color: var(--text-muted); margin-top: 12px;
+.noot { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 12px;
   max-width: var(--maat); }
 .band-0 { background: color-mix(in srgb, var(--green) 38%, var(--surface)); }
 .band-1 { background: color-mix(in srgb, var(--red) 14%, var(--surface)); }
@@ -606,11 +606,11 @@ laad();
 .band-3 { background: color-mix(in srgb, var(--red) 36%, var(--surface)); }
 .band-4 { background: color-mix(in srgb, var(--red) 46%, var(--surface)); }
 .band-5 { background: color-mix(in srgb, var(--red) 55%, var(--surface)); }
-.waarschuwing { font-size: 11.5px; color: var(--text-muted); margin-top: 12px; max-width: var(--maat); }
+.waarschuwing { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 12px; max-width: var(--maat); }
 .waarschuwing strong { color: var(--orange); }
 .pos { color: var(--green); }
 .neg { color: var(--red); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

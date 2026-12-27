@@ -141,21 +141,21 @@ h2 { font-size: clamp(23px, 3.2vw, 34px); font-weight: 800; letter-spacing: -.02
 .onbekend { margin: 0 0 12px; }
 .zoek { max-width: 520px; margin: 0 auto 36px; }
 .waarom { max-width: 680px; }
-.waarom p { font-size: 17.5px; line-height: var(--regel-ruim); margin: 0 0 14px; text-wrap: pretty; }
-.tekst { font-size: 16.5px; color: var(--text-muted); max-width: 66ch; margin: 0 auto 24px; line-height: var(--regel-ruim); text-wrap: pretty; }
+.waarom p { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 14px; text-wrap: pretty; }
+.tekst { font-size: var(--letter-groot); color: var(--text-muted); max-width: 66ch; margin: 0 auto 24px; line-height: var(--regel-ruim); text-wrap: pretty; }
 figure { margin: 0; }
 img { display: block; max-width: 100%; }
 .platen { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .platen img, .scherm img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 12px; }
-figcaption { font-size: 13.5px; color: var(--text-muted); margin-top: 8px; }
+figcaption { font-size: var(--letter-gewoon); color: var(--text-muted); margin-top: 8px; }
 .domeinen { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 20px 40px; text-align: left; grid-template-columns: 1fr 1fr; }
 .domeinen li { display: flex; gap: 14px; }
-.icoon { color: #ca8a04; flex: none; margin-top: 2px; }
-h3 { font-size: 16px; margin: 0 0 2px; }
-.domeinen p { font-size: 15px; color: var(--text-muted); margin: 0; line-height: var(--regel-ruim); }
+.icoon { color: var(--goud); flex: none; margin-top: 2px; }
+h3 { font-size: var(--letter-groot); margin: 0 0 2px; }
+.domeinen p { font-size: var(--letter-groot); color: var(--text-muted); margin: 0; line-height: var(--regel-ruim); }
 .scherm { margin-bottom: 24px; }
 .wapens { list-style: none; margin: 0 0 34px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-.wapens button { display: grid; justify-items: center; gap: 8px; width: 112px; padding: 12px 6px; font: inherit; font-size: 14px; color: var(--text);
+.wapens button { display: grid; justify-items: center; gap: 8px; width: 112px; padding: 12px 6px; font: inherit; font-size: var(--letter-basis); color: var(--text);
   background: none; border: 1px solid transparent; border-radius: 10px; cursor: pointer; }
 .wapens button:hover { background: var(--surface); border-color: var(--border-sterk); }
 .wapens img { height: 56px; width: auto; }

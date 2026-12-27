@@ -48,7 +48,7 @@ const bijeen = (t: string) => t.replace(/−€ /g, '−⁠€ ').replace(/€ 
 </template>
 
 <style scoped>
-.domein-geld { margin: 0 0 10px; font-size: 14px; line-height: var(--regel-ruim); color: var(--text-muted); text-wrap: pretty; }
+.domein-geld { margin: 0 0 10px; font-size: var(--letter-basis); line-height: var(--regel-ruim); color: var(--text-muted); text-wrap: pretty; }
 .label { font-weight: 600; color: var(--text); margin-right: 4px; }
 .signaal { color: color-mix(in srgb, var(--orange) 80%, var(--text)); font-weight: 600; margin-right: 8px; }
 a { white-space: nowrap; }

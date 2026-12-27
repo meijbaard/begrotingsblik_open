@@ -31,5 +31,5 @@ const STANDAARD = {
 </template>
 
 <style scoped>
-.terugval-tekst { color: var(--text-muted); font-size: 13px; margin-top: 8px; max-width: var(--maat); }
+.terugval-tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 8px; max-width: var(--maat); }
 </style>

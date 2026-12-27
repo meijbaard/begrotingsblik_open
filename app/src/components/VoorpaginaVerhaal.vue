@@ -125,24 +125,23 @@ const topBuur = Math.max(1, ...buren.map((b) => b.bedrag));
 </template>
 
 <style scoped>
-.verhaal { --goud: #ca8a04; }
 .stap { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 52px; align-items: center; max-width: 1040px; margin: 0 auto; padding: 40px 0; }
 .om .tekst { order: 2; }
 h2 { font-size: clamp(22px, 2.8vw, 30px); font-weight: 800; letter-spacing: -.02em; line-height: var(--regel-strak); margin: 0 0 12px; }
-.tekst p { text-align: left; font-size: 16.5px; line-height: var(--regel-ruim); margin: 0 0 12px; hyphens: manual; text-wrap: pretty; }
+.tekst p { text-align: left; font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 12px; hyphens: manual; text-wrap: pretty; }
 figure { margin: 0; padding: 22px; min-width: 0; }
-figcaption { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; }
+figcaption { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 16px; }
 ul, ol { list-style: none; margin: 0; padding: 0; }
-.balken li { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; font-size: 14px; margin-bottom: 11px; }
+.balken li { display: grid; grid-template-columns: 1fr auto; gap: 3px 12px; font-size: var(--letter-basis); margin-bottom: 11px; }
 .balken i { grid-column: 1 / -1; height: 10px; border-radius: 3px; background: var(--border-sterk); }
 .balken b, .staven b { font-variant-numeric: tabular-nums; }
 .balken i.eigen, .staven i, .blokje.eigen { background: var(--goud); }
 .staven { display: flex; gap: 8px; }
 .staven li { flex: 1; min-width: 0; text-align: center; }
-.staven small { display: block; font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border-sterk); padding-top: 5px; }
+.staven small { display: block; font-size: var(--letter-klein); color: var(--text-muted); border-top: 1px solid var(--border-sterk); padding-top: 5px; }
 .vak { height: 190px; display: flex; align-items: flex-end; justify-content: center; gap: 2px; }
 .saldo .vak { flex-direction: column; justify-content: flex-end; align-items: center; }
-.saldo b { font-size: 13px; margin-bottom: 4px; }
+.saldo b { font-size: var(--letter-gewoon); margin-bottom: 4px; }
 .staven i { display: block; width: 100%; max-width: 34px; border-radius: 3px 3px 0 0; }
 .staven i.raming, .blokje.raming { background: none; box-shadow: inset 0 0 0 1.5px var(--goud); }
 .staven i.tekort, .blokje.tekort { background: var(--red); box-shadow: none; }
@@ -150,7 +149,7 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
 .staven i.begroot, .blokje.begroot { background: var(--border-sterk); }
 .onzichtbaar { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .staven li { position: relative; }
-.sleutel { font-size: 13px; color: var(--text-muted); margin: 14px 0 0; }
+.sleutel { font-size: var(--letter-gewoon); color: var(--text-muted); margin: 14px 0 0; }
 .blokje { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin: 0 3px 0 10px; vertical-align: -1px; }
 .blokje:first-child { margin-left: 0; }
 @media (max-width: 760px) {
@@ -158,6 +157,6 @@ ul, ol { list-style: none; margin: 0; padding: 0; }
   .om .tekst { order: 0; }
   figure { padding: 16px; }
   .staven { gap: 5px; }
-  .paar small { font-size: 10.5px; }
+  .paar small { font-size: var(--letter-klein); }
 }
 </style>

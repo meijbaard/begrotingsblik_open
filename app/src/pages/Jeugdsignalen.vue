@@ -457,29 +457,29 @@ watch([data, index, thema, () => k.code.value, () => k.groepen.value, canvassen]
 </template>
 
 <style scoped>
-.raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px; margin-bottom: 20px; }
+.raster { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 20px; margin-bottom: 20px; }
 .raster .blok { margin-bottom: 0; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
 .kpi { display: flex; flex-direction: column; gap: 2px; margin: 8px 0 12px; }
-.kpi-waarde { font-size: 22px; font-weight: 600; font-variant-numeric: tabular-nums; }
-.kpi-noot { font-size: 11.5px; color: var(--text-muted); }
-.kpi-interval { font-size: 13px; font-weight: 400; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpi-noot { font-size: var(--letter-klein); color: var(--text-muted); }
+.kpi-interval { font-size: var(--letter-gewoon); font-weight: 400; color: var(--text-muted); }
 .naast { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px 14px; margin: 0 0 12px; }
-.naast div { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; border-bottom: 1px solid var(--border); padding-bottom: 3px; }
+.naast div { display: flex; justify-content: space-between; gap: 8px; font-size: var(--letter-klein); border-bottom: 1px solid var(--border); padding-bottom: 3px; }
 .naast dt { color: var(--text-muted); }
 .naast dd { font-variant-numeric: tabular-nums; font-weight: 600; }
 .grafiek { height: 220px; margin-bottom: 8px; }
-.kernzin { font-size: 14px; line-height: var(--regel-ruim); margin: 0 0 8px; max-width: 72ch; text-wrap: pretty; }
-.sub-zin { display: block; font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
+.kernzin { font-size: var(--letter-basis); line-height: var(--regel-ruim); margin: 0 0 8px; max-width: 72ch; text-wrap: pretty; }
+.sub-zin { display: block; font-size: var(--letter-klein); color: var(--text-muted); margin-top: 2px; }
 .pillen { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
 .tabel tr.eigen td { font-weight: 600; }
 .tabel .sub { font-weight: 400; text-transform: none; letter-spacing: 0; }
-.tabel tfoot th { font-size: 12.5px; font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
+.tabel tfoot th { font-size: var(--letter-gewoon); font-weight: 500; padding: 6px 8px; border-top: 1px solid var(--border); text-align: left; }
 .tabel tfoot th.num { text-align: right; font-variant-numeric: tabular-nums; }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>

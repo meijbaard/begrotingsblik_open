@@ -7,9 +7,9 @@ const { naam } = VOORBEELD;
 const lens = maakLens(VOORBEELD.fin, 2026);
 
 // Goud, in de tinten van het beeldmerk. Overhead is grijs: dat is geen programma.
-const GOUD = ['#ca8a04', '#a16207', '#dcae4a', '#e8cd8a', '#ddc9a0'];
+const GOUD = ['var(--goud)', 'var(--goud-2)', 'var(--goud-3)', 'var(--goud-4)', 'var(--goud-5)'];
 let i = 0;
-const kleuren = (lens?.bogen ?? []).map((b) => (b.naam === 'Overhead' ? '#a8a29e' : GOUD[i++ % GOUD.length]));
+const kleuren = (lens?.bogen ?? []).map((b) => (b.naam === 'Overhead' ? 'var(--goud-rest)' : GOUD[i++ % GOUD.length]));
 const mln = (k: number) => (k / 1000).toLocaleString('nl-NL', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const uitleg = (() => {
   const l = lens;
@@ -24,7 +24,7 @@ const uitleg = (() => {
   <figure class="lens">
     <svg v-if="lens" viewBox="28 28 744 744" role="img" :aria-label="uitleg">
       <g fill="none" stroke-width="24">
-        <path v-for="(b, i) in lens.bogen" :key="b.naam" :d="b.pad" :stroke="kleuren[i]">
+        <path v-for="(b, i) in lens.bogen" :key="b.naam" :d="b.pad" :style="{ stroke: kleuren[i] }">
           <title>{{ b.naam }}: {{ Math.round(b.deel) }}% van de lasten</title>
         </path>
       </g>
@@ -39,7 +39,8 @@ const uitleg = (() => {
         <text v-if="i === 0 || i === lens.staven.length - 1 || (s.raming && !lens.staven[i - 1].raming)"
               class="jaar" :x="s.x + 13" :y="GRONDLIJN + 36">{{ s.jaar }}</text>
       </template>
-      <text class="bij" x="400" :y="GRONDLIJN + 78">saldo per jaar · vol is realisatie, omlijnd is raming</text>
+      <text class="bij" x="400" :y="GRONDLIJN + 74">saldo per jaar
+        <tspan x="400" dy="1.3em">vol is realisatie, omlijnd is raming</tspan></text>
     </svg>
     <figcaption>Een voorbeeld, met de verzonnen gemeente Lindehoeve.</figcaption>
   </figure>
@@ -48,12 +49,14 @@ const uitleg = (() => {
 <style scoped>
 .lens { width: min(100%, 440px); margin: 0 auto; }
 svg { display: block; width: 100%; aspect-ratio: 1; }
-figcaption { font-size: 13.5px; color: var(--text-muted); margin-top: 10px; }
+figcaption { font-size: var(--letter-gewoon); color: var(--text-muted); margin-top: 10px; }
 text { text-anchor: middle; fill: var(--text-muted); }
-.label { font-size: 16px; font-weight: 700; letter-spacing: 3px; }
+/* Deze maten zijn eenheden van de tekening en schalen mee: 744 is de volle breedte. */
+.label { font-size: 22px; font-weight: 700; letter-spacing: 2px; }
 .cijfer { font-size: 50px; font-weight: 800; letter-spacing: -.02em; fill: var(--text); }
-.jaar { font-size: 20px; font-weight: 600; }
-.bij { font-size: 18px; }
+.jaar { font-size: 22px; font-weight: 600; }
+.bij { font-size: 22px; }
+@media (max-width: 480px) { .label, .jaar, .bij { font-size: 26px; } .label { letter-spacing: 1px; } }
 .staaf { fill: var(--text); }
 .staaf.raming { fill: none; stroke: var(--text); stroke-width: 2; opacity: .6; }
 .grond { stroke: var(--border-sterk); stroke-width: 2; }

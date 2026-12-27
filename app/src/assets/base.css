@@ -137,7 +137,14 @@
   --hoek-sm: 4px;   /* alles wat bedienbaar is: knoppen, pillen, velden, badges */
   --hoek: 6px;      /* vlakken: kaarten, tegels, menu-items, meldingen */
   --hoek-lg: 10px;  /* grote containers: het chatpaneel, logo's, foto's */
-  --sidebar-w: 240px;
+  /* Goud, de tinten van het beeldmerk. Alleen op de voorpagina en alleen voor
+     vlakken en iconen: als tekstkleur is het te licht. In beide thema's gelijk. */
+  --goud: #ca8a04;
+  --goud-2: #a16207;
+  --goud-3: #dcae4a;
+  --goud-4: #e8cd8a;
+  --goud-5: #ddc9a0;
+  --goud-rest: #a8a29e;
 }
 
 :root[data-theme="light"] {
@@ -215,6 +222,21 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
+/* ── De letterschaal ──────────────────────────────────────────────────────
+   Zeven treden, en 12px is de ondergrens. Er stonden ruim 25 maten door elkaar,
+   van 9,5 tot 50px. Alleen de koppen van de voorpagina schalen met clamp(), en
+   de tekst in de tekening daar telt in eenheden van die tekening.
+   scripts/typografie.test.mjs bewaakt dat er geen losse maat bij komt. */
+:root {
+  --letter-klein: 12px;   /* labels, bijschriften, bronnen */
+  --letter-gewoon: 13px;  /* tabellen, knoppen, uitleg */
+  --letter-basis: 14px;   /* lopende tekst, staat op body */
+  --letter-groot: 16px;   /* kernzinnen, en elk invoerveld op een telefoon */
+  --letter-kop: 20px;     /* paginakoppen */
+  --letter-cijfer: 24px;  /* kerncijfers */
+  --letter-titel: 32px;
+}
+
 /* ── Typografie ───────────────────────────────────────────────────────────
    De ontwerptaal legde kleur, hoeken en helderheidstreden vast, maar niet de
    letter. Dat is te zien: er staan tien verschillende `line-height`-waarden in
@@ -251,26 +273,17 @@
      Eén maat, in tekens en niet in pixels, zodat elk blok dezelfde regellengte
      leest ongeacht zijn lettergrootte.
 
-     UIT, EN DIT IS DE SCHAKELAAR.
-     Veertig plekken in de schil schrijven `max-width: var(--maat)`. Ze doen
-     allemaal hetzelfde: een alinea afknijpen op ongeveer zeshonderd pixels,
-     terwijl de inhoud eronder tot 1280 loopt. Dat
-     las als halflege kaarten.
-
-     `none` zet ze in één keer uit — de eigenschap wordt dan letterlijk
-     `max-width: none`. Geen veertig bewerkingen, en één regel terug als lange
-     regels in de praktijk tegenvallen: zet er weer `72ch` neer en de hele schil
-     staat terug zoals hij was. Dat is de reden dat het token blijft staan in
-     plaats van dat de veertig regels zijn weggehaald.
-
-     De naam klopt daarmee niet meer helemaal — een maat die `none` is. Dat is
-     een kleine prijs voor een schakelaar die op één plek zit. */
-  --maat: none;
+     Tabellen, kaarten en grafieken houden de volle breedte; alleen leestekst
+     stopt hier. De maat stond een tijd uit (`none`). Regels liepen toen op een
+     breed scherm door tot 190 tekens, naast kernzinnen die wel op 72 stopten.
+     Veertig plekken schrijven `max-width: var(--maat)`, dus dit is de enige
+     regel die je hoeft te wijzigen. */
+  --maat: 72ch;
 }
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-size: 14px;
+  font-size: var(--letter-basis);
   line-height: var(--regel);
   background: var(--bg);
   color: var(--text);
@@ -323,7 +336,7 @@ a:where(:not([class])):hover {
   padding: 20px;
 }
 
-.section-title { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+.section-title { font-size: var(--letter-kop); font-weight: 700; margin-bottom: 4px; }
 
 /* Tabellen — de basislaag.
 
@@ -342,13 +355,13 @@ a:where(:not([class])):hover {
    een regel, en volgt hij dezelfde behandeling als de sectiekoppen in de
    zijbalk. Een pagina mag nog steeds afwijken, maar dan als bewust besluit
    en niet omdat er niets stond. */
-.tabel { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.tabel { width: 100%; border-collapse: collapse; font-size: var(--letter-gewoon); }
 /* Nadrukkelijk `thead th` en niet `th`: een <th> in de body is een RIJkop —
    Water & bodem zet de naam van het waterlichaam zo neer — en die hoort niet
    in kapitalen. Alle twintig tabellen in de schil gebruiken een <thead>, dus
    dit anker dekt ze allemaal en kan nooit een rijkop raken. */
 .tabel thead th {
-  font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em;
+  font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: 0.04em;
   text-align: left; padding: 6px 8px; font-weight: 500;
   color: var(--text-muted); border-bottom: 1px solid var(--border);
 }
@@ -387,13 +400,13 @@ a:where(:not([class])):hover {
   outline-offset: 2px;
   box-shadow: 0 0 0 2px var(--focus-tegen);
 }
-.section-sub { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; }
+.section-sub { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 20px; }
 
 .badge {
   display: inline-block;
   padding: 3px 10px;
   border-radius: var(--hoek-sm);
-  font-size: 11px;
+  font-size: var(--letter-klein);
   font-weight: 600;
 }
 /* .badge-blue heet zo sinds het accent blauw was; het is nu de neutrale badge.
@@ -433,7 +446,7 @@ a:where(:not([class])):hover {
   color: var(--text);
   border-radius: var(--hoek-sm);
   padding: 8px 14px;
-  font-size: 13px;
+  font-size: var(--letter-gewoon);
   cursor: pointer;
   transition: background-color .12s ease, border-color .12s ease, color .12s ease;
 }
@@ -485,26 +498,9 @@ a:where(:not([class])):hover {
   }
 }
 
-/* Lopende tekst: uitgevuld over de volle breedte.
-   DRIE VORMEN, EN DE DERDE IS DEZE.
-   Eerst krantenkolommen, om te voorkomen dat een korte alinea op een breed
-   scherm halverwege ophoudt. Verworpen: kolommen in een pagina die verticaal
-   scrollt laten je per kolom naar beneden en weer omhoog lezen.
-   Daarna een begrensde tekstkolom van 72ch, met de redenering dat de ruimte
-   ernaast marge is en geen gat. Dat las als
-   halflege kaarten.
-   Dus: geen bovengrens meer, en uitgevuld — allebei de randen recht, zodat de
-   volle breedte ook als een keuze leest en niet als een regel die toevallig
-   ver doorloopt.
-   `hyphens: auto` hoort daarbij en is geen versiering: uitvullen zonder
-   afbreken duwt de spaties uit elkaar en trekt witte rivieren door de tekst,
-   en dat is bij een lange regel het meest zichtbaar. Het werkt omdat
-   index.html `lang="nl"` draagt; zonder die taal weet de browser niet waar een
-   Nederlands woord mag breken.
-   WAT DIT KOST, EN DAT IS BEWUST: op 1280px is een regel van 13px ongeveer
-   190 tekens. Dat leest zwaarder dan tachtig. De uitleg op een pagina staat
-   daarom sinds vandaag achter een knop (PaginaUitleg.vue) — je krijgt de lange
-   regels alleen als je erom vraagt. */
+/* Lopende tekst: hooguit 72 tekens breed (--maat) en uitgevuld.
+   `hyphens: auto` hoort daarbij: uitvullen zonder afbreken duwt de spaties uit
+   elkaar. Het werkt omdat index.html `lang="nl"` draagt. */
 .tekst, .uitleg, .omschrijving, .hulp, .bronregel, .section-sub, .bron, .iv3-noot {
   text-wrap: pretty;
 }
@@ -534,7 +530,35 @@ a:where(:not([class])):hover {
 .skip-link {
   position: absolute; left: 8px; top: -48px; z-index: 100;
   background: var(--accent); color: var(--accent-contrast); padding: 8px 14px;
-  border-radius: var(--hoek-sm); text-decoration: none; font-size: 14px;
+  border-radius: var(--hoek-sm); text-decoration: none; font-size: var(--letter-basis);
   transition: top .15s ease;
 }
 .skip-link:focus { top: 8px; }
+
+/* ── Telefoon ──────────────────────────────────────────────────────────────
+   Een vinger is geen muis: knoppen en velden zijn hier 44px hoog. Wat in een
+   lijst of tabel staat krijgt 32px, anders wordt een lijst van zestig gemeenten
+   onbruikbaar lang. Een begrip midden in een zin (Begrip.vue) blijft tekst.
+
+   De velden zijn 16px, want bij een kleinere letter zoomt een iPhone in zodra
+   je tikt. De !important is nodig omdat de velden hun maat in de pagina's zelf
+   zetten, en een regel daar wint anders van deze. */
+@media (max-width: 768px) {
+  input:not([type="checkbox"], [type="radio"], [type="range"]), select, textarea {
+    font-size: var(--letter-groot) !important;
+    min-height: 44px;
+    max-width: 100%;
+  }
+  /* Een lange keuze maakt een veld breder dan het scherm; laat het krimpen. */
+  .inhoud select { min-width: 0; }
+  .inhoud :is(label, div):has(> select) { min-width: 0; max-width: 100%; }
+  .inhoud div:has(> select) { flex-wrap: wrap; }
+  .btn, .pil, .inhoud .toon-knop { min-height: 44px; }
+  .inhoud summary { padding-block: 10px; }
+  /* Uitvullen trekt op een smal scherm gaten in de regel. */
+  .tekst, .uitleg, .omschrijving, .hulp, .section-sub, .noot, .inleiding, .voet, .waarschuwing,
+  .samenvatting, .modelnoot, .catalogus-intro, .schaalnoot, .terugval-tekst { text-align: start; }
+  .inhoud :is(.link, .klap, .klapper, .knop-link) { min-height: 32px; }
+  .inhoud label:has(> input[type="checkbox"]) { min-height: 32px; }
+  .inhoud input[type="checkbox"] { width: 18px; height: 18px; flex: none; }
+}

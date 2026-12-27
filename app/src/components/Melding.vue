@@ -28,7 +28,7 @@ const emit = defineEmits<{ sluit: [] }>();
 <style scoped>
 .melding {
   display: flex; align-items: baseline; gap: 10px;
-  font-size: 12.5px;
+  font-size: var(--letter-gewoon);
   padding: 8px 12px; border-radius: var(--hoek); margin: 10px 0;
   max-width: var(--maat);
 }
@@ -36,6 +36,6 @@ const emit = defineEmits<{ sluit: [] }>();
 .mis { color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); }
 .dicht {
   margin-left: auto; border: 0; background: none; cursor: pointer;
-  color: inherit; font-size: 12px; padding: 2px 4px;
+  color: inherit; font-size: var(--letter-klein); padding: 2px 4px;
 }
 </style>

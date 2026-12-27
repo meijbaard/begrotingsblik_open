@@ -248,17 +248,17 @@ onBeforeUnmount(ruimKaartOp);
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .keuzes { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
-.veld { padding: 8px 10px; font-size: 13px; color: var(--text); background: var(--surface2);
+.veld { padding: 8px 10px; font-size: var(--letter-gewoon); color: var(--text); background: var(--surface2);
   border: 1px solid var(--border); border-radius: var(--hoek-sm); max-width: 320px; }
 .veld-klein { max-width: 110px; }
 .legenda { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .legenda .balk { width: 140px; height: 10px; border-radius: var(--hoek-xs); }
 .legenda .zwak { color: var(--text-muted); }
 .kaart { height: 440px; border-radius: var(--hoek-lg); }
-.kop { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+.kop { font-size: var(--letter-basis); font-weight: 600; margin-bottom: 12px; }
 .grafiek { height: 240px; }
-.tekst { color: var(--text-muted); font-size: 12.5px; }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); }
 </style>

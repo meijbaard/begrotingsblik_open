@@ -354,6 +354,7 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
       </div>
       <p v-if="brugZin" class="brugzin">{{ brugZin }}</p>
       <div class="grafiek"><canvas ref="progCanvas"></canvas></div>
+      <div class="tabel-wrap">
       <table class="tabel">
         <thead><tr><th scope="col">Programma</th><th scope="col" class="num">Lasten</th><th scope="col" class="num">Baten</th><th scope="col" class="num">Saldo</th></tr></thead>
         <tbody>
@@ -385,6 +386,7 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
           </template>
         </tbody>
       </table>
+      </div>
     </div>
 
     <div v-if="saldoJaren.length" class="card blok">
@@ -399,6 +401,7 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
            rij zegt dat, zodat "wij zitten in het oranje volgens de VNG" nooit
            op de eigen streefwaarde gebaseerd wordt. -->
       <div class="blok-kop"><h3>BBV-kengetallen <span class="eenheid">VNG-signalering</span></h3></div>
+      <div class="tabel-wrap">
       <table class="tabel">
         <thead><tr><th scope="col">Kengetal</th><th scope="col" class="num">Laatste realisatie</th><th scope="col" class="num">Laatste raming</th><th scope="col">Duiding</th></tr></thead>
         <tbody>
@@ -425,6 +428,7 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
           </tr>
         </tbody>
       </table>
+      </div>
     </div>
     <div v-if="toonIv3" class="card blok">
       <div class="blok-kop">
@@ -453,26 +457,26 @@ onBeforeUnmount(() => { iv3Chart?.destroy(); });
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
-.brugzin { font-size: 13px; color: var(--text-muted); margin: 0 0 12px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.brugzin { font-size: var(--letter-gewoon); color: var(--text-muted); margin: 0 0 12px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .keuzes { display: flex; gap: 8px; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
 .grafiek { height: 260px; margin-bottom: 14px; }
 .totaalrij td { font-weight: 700; border-top: 2px solid var(--border); }
-.brugrij td { color: var(--text-muted); font-size: 12px; }
+.brugrij td { color: var(--text-muted); font-size: var(--letter-klein); }
 .neg { color: var(--red); }
 .mid { color: var(--orange); }
 .duiding { color: var(--text-muted); max-width: 420px; }
-.fout-tekst { color: var(--text-muted); font-size: 13px; margin-top: 8px; }
-@media (max-width: 768px) { .duiding { max-width: none; } .tabel { display: block; overflow-x: auto; } }
+.fout-tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 8px; }
+@media (max-width: 768px) { .duiding { max-width: none; } }
 
 /* Toegevoegd voor de Iv3-benchmark (13-08): hogere grafiek + bronnoot. */
 .grafiek-hoog { height: 420px; }
-.iv3-noot { font-size: 11px; color: var(--text-muted); margin-top: 10px; }
+.iv3-noot { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 10px; }
 
 /* ── Een bedrag bijstellen ──────────────────────────────────────────────── */
 </style>

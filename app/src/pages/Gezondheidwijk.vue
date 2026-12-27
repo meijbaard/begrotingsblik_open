@@ -46,5 +46,5 @@ const VELDEN = ['goed_ervaren', 'angst_depressie', 'stress', 'overgewicht', 'rok
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
 </style>

@@ -515,40 +515,40 @@ laad();
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
 .grafiek { height: 280px; }
 .grafiek-smal { height: 220px; }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 20px; }
-.kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.kpi-waarde { font-size: 26px; font-weight: 700; margin: 4px 0; }
-.kpi-delta { font-size: 12px; }
+.kpi-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.kpi-waarde { font-size: var(--letter-cijfer); font-weight: 700; margin: 4px 0; }
+.kpi-delta { font-size: var(--letter-klein); }
 .flits-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 16px; }
 .flits-kpi { display: flex; flex-direction: column; gap: 2px; }
-.flits-label { font-size: 11px; text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
-.flits-waarde { font-size: 24px; font-weight: 700; }
-.flits-sub { font-size: 12px; color: var(--text-muted); margin: 2px 0; }
+.flits-label { font-size: var(--letter-klein); text-transform: uppercase; letter-spacing: .5px; color: var(--text-muted); }
+.flits-waarde { font-size: var(--letter-cijfer); font-weight: 700; }
+.flits-sub { font-size: var(--letter-klein); color: var(--text-muted); margin: 2px 0; }
 .druk { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin: 6px 0 16px; }
-.druk-kolom h4 { font-size: 12.5px; font-weight: 600; margin-bottom: 8px; }
+.druk-kolom h4 { font-size: var(--letter-gewoon); font-weight: 600; margin-bottom: 8px; }
 .druk-rij { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0;
-  border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); font-size: 12.5px; }
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent); font-size: var(--letter-gewoon); }
 .druk-pct { font-variant-numeric: tabular-nums; font-weight: 600; }
 .druk-pct.neg { color: var(--red); }
 /* Een daling krijgt geen kleur: kleur alleen waar iets aandacht vraagt. */
-.kansrijk strong { font-size: 12.5px; }
+.kansrijk strong { font-size: var(--letter-gewoon); }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
-.chip { font-size: 12px; padding: 3px 10px; border-radius: var(--hoek-sm);
+.chip { font-size: var(--letter-klein); padding: 3px 10px; border-radius: var(--hoek-sm);
   background: color-mix(in srgb, var(--green) 15%, transparent); color: var(--green); }
 .neg { color: var(--red); }
-.fout-tekst { color: var(--text-muted); font-size: 13px; margin-top: 8px; }
-.bron { font-size: 11px; color: var(--text-muted); }
-.spanning { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 4px 0 6px; }
+.fout-tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin-top: 8px; }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+.spanning { width: 100%; border-collapse: collapse; font-size: var(--letter-gewoon); margin: 4px 0 6px; }
 .spanning th, .spanning td { padding: 4px 8px 4px 0; text-align: left; border-bottom: 1px solid var(--border); }
-.spanning thead th { font-size: 11px; font-weight: 600; color: var(--text-muted); }
+.spanning thead th { font-size: var(--letter-klein); font-weight: 600; color: var(--text-muted); }
 .spanning tbody th { font-weight: 400; white-space: nowrap; }
 .spanning .r { text-align: right; }
 .spanning .getal { font-variant-numeric: tabular-nums; font-weight: 600; width: 4em; }
@@ -557,5 +557,5 @@ laad();
 .spanning .streep { position: absolute; top: 2px; bottom: 2px; width: 2px; background: var(--text); opacity: .55; }
 .spanning .typering { color: var(--text-muted); white-space: nowrap; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-.tussen { font-size: 13px; font-weight: 600; margin: 18px 0 6px; }
+.tussen { font-size: var(--letter-gewoon); font-weight: 600; margin: 18px 0 6px; }
 </style>

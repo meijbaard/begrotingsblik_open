@@ -79,7 +79,7 @@ const nu = (d: SociaalData, code: string, sleutel: string) => laatste(d, code, s
 <style scoped>
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; align-items: baseline; gap: 8px; margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.kernzin { font-size: 14px; line-height: var(--regel-ruim); margin: 0 0 6px; max-width: 72ch; text-wrap: pretty; }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.kernzin { font-size: var(--letter-basis); line-height: var(--regel-ruim); margin: 0 0 6px; max-width: 72ch; text-wrap: pretty; }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 6px; max-width: var(--maat); }
 </style>

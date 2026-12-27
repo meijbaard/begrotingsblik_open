@@ -58,6 +58,7 @@
              andere bestanden, dus dan begint ze opnieuw. -->
         <component :is="Component" :key="gemeente.landelijk ? `${r.path}-${gemeente.actief}` : r.path" />
       </RouterView>
+      <TabelDownload v-if="gemeente.huidige && route.name !== 'over'" :gemeente="gemeente.huidige.naam" />
       <footer v-if="gemeente.geladen" class="voetregel">
         Alleen openbare gegevens, uit begrotingen, jaarstukken en rijksbronnen; de bron staat op elke pagina.
         Een fout gezien?
@@ -85,6 +86,7 @@ import { voorpaginaAdres } from '@/lib/adres';
 import { isLandelijk } from '@/lib/paginas';
 import NavKop from '@/components/NavKop.vue';
 import GemeenteKiezer from '@/components/GemeenteKiezer.vue';
+import TabelDownload from '@/components/TabelDownload.vue';
 
 const Voorpagina = defineAsyncComponent(() => import('@/pages/Voorpagina.vue'));
 const Over = defineAsyncComponent(() => import('@/pages/Over.vue'));
@@ -149,8 +151,8 @@ watch(() => gemeente.huidige?.naam, (naam) => zetTitel(route.name, naam));
 }
 .laden { color: var(--text-muted); }
 .kiezen { max-width: 560px; margin: 10vh auto 0; text-align: center; }
-.kiezen h1 { font-size: 20px; margin: 0 0 8px; }
-.kiezen p { color: var(--text-muted); font-size: 14px; margin-bottom: 18px; }
+.kiezen h1 { font-size: var(--letter-kop); margin: 0 0 8px; }
+.kiezen p { color: var(--text-muted); font-size: var(--letter-basis); margin-bottom: 18px; }
 
 @media (max-width: 768px) {
   .schil { flex-direction: column; height: auto; min-height: 100dvh; overflow: visible; }
@@ -160,20 +162,20 @@ watch(() => gemeente.huidige?.naam, (naam) => zetTitel(route.name, naam));
 /* Geen rood: er is niets kapot aan jouw kant, er is een versie langsgekomen.
    Wel opvallend genoeg om niet voor een gewone lege staat te worden aangezien. */
 .laadfout { max-width: 56ch; }
-.laadfout h1 { font-size: 17px; margin: 8px 0 6px; }
-.laadfout p { color: var(--text-muted); font-size: 13px; line-height: var(--regel-ruim); margin: 0 0 8px; }
+.laadfout h1 { font-size: var(--letter-groot); margin: 8px 0 6px; }
+.laadfout p { color: var(--text-muted); font-size: var(--letter-gewoon); line-height: var(--regel-ruim); margin: 0 0 8px; }
 .laadfout .melding code {
   display: block; background: var(--surface2); border: 1px solid var(--border);
-  border-radius: var(--hoek-sm); padding: 8px 10px; font-size: 12px;
+  border-radius: var(--hoek-sm); padding: 8px 10px; font-size: var(--letter-klein);
   white-space: pre-wrap; word-break: break-word;
 }
 .laadfout kbd {
   background: var(--surface2); border: 1px solid var(--border);
-  border-radius: var(--hoek-xs); padding: 1px 5px; font-size: 12px;
+  border-radius: var(--hoek-xs); padding: 1px 5px; font-size: var(--letter-klein);
 }
 
 .voetregel {
   margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--border);
-  font-size: 12.5px; color: var(--text-muted); line-height: var(--regel-ruim);
+  font-size: var(--letter-gewoon); color: var(--text-muted); line-height: var(--regel-ruim);
 }
 </style>

@@ -81,11 +81,11 @@ function escape(e: KeyboardEvent) {
 <style scoped>
 .kies { position: relative; width: 100%; }
 .veld {
-  width: 100%; padding: 6px 8px; font: inherit; font-size: 12px; color: var(--text);
+  width: 100%; padding: 6px 8px; font: inherit; font-size: var(--letter-klein); color: var(--text);
   background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm);
 }
 .veld::placeholder { color: var(--text-muted); opacity: 1; }
-.groot .veld { padding: 12px 14px; font-size: 16px; }
+.groot .veld { padding: 12px 14px; font-size: var(--letter-groot); }
 .paneel {
   position: absolute; z-index: 30; right: 0; top: calc(100% + 4px); width: max(100%, 280px); max-width: 92vw;
   background: var(--surface); border: 1px solid var(--border-sterk); border-radius: var(--hoek-sm);
@@ -95,10 +95,10 @@ function escape(e: KeyboardEvent) {
 ul { list-style: none; margin: 0; padding: 4px; }
 .regel {
   display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
-  padding: 8px; font-size: 13px; border-radius: var(--hoek-xs); cursor: pointer;
+  padding: 8px; font-size: var(--letter-gewoon); border-radius: var(--hoek-xs); cursor: pointer;
 }
 .regel.wijst { background: var(--hover); }
-.bij { font-size: 11.5px; color: var(--text-muted); white-space: nowrap; }
-.tip { margin: 0; padding: 8px 12px 2px; font-size: 12px; color: var(--text-muted); }
-@media (max-width: 768px) { .veld { font-size: 16px; padding: 10px; } .paneel { left: 0; right: auto; width: 100%; } }
+.bij { font-size: var(--letter-klein); color: var(--text-muted); white-space: nowrap; }
+.tip { margin: 0; padding: 8px 12px 2px; font-size: var(--letter-klein); color: var(--text-muted); }
+@media (max-width: 768px) { .veld { font-size: var(--letter-groot); padding: 10px; } .paneel { left: 0; right: auto; width: 100%; } }
 </style>

@@ -150,18 +150,18 @@ laad();
 </template>
 
 <style scoped>
-.zin { font-size: 17px; line-height: var(--regel-ruim); max-width: 68ch; margin: 0 0 18px; text-wrap: pretty; }
+.zin { font-size: var(--letter-groot); line-height: var(--regel-ruim); max-width: 68ch; margin: 0 0 18px; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-.blok-kop h2 { font-size: 14px; font-weight: 600; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
+.blok-kop h2 { font-size: var(--letter-basis); font-weight: 600; }
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2); border: 1px solid var(--border); border-radius: var(--hoek-sm); }
 .balkkolom { width: 22%; min-width: 80px; }
 .balk { display: block; height: 10px; background: var(--serie-1); border-radius: 2px; }
 .totaal td { font-weight: 600; border-top: 1px solid var(--border-sterk); }
-.tekst { color: var(--text-muted); font-size: 12.5px; margin: 10px 0 0; max-width: var(--maat); }
+.tekst { color: var(--text-muted); font-size: var(--letter-gewoon); margin: 10px 0 0; max-width: var(--maat); }
 .verder { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .verder-kaart { display: flex; flex-direction: column; gap: 4px; color: var(--text); text-decoration: none; }
 .verder-kaart:hover { background: var(--hover); }
-.verder-kaart span { font-size: 12.5px; color: var(--text-muted); }
+.verder-kaart span { font-size: var(--letter-gewoon); color: var(--text-muted); }
 .onzichtbaar { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 </style>

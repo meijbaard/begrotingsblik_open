@@ -287,12 +287,12 @@ watch([gekozen, weergave, () => props.data, () => props.hoofdgebied],
 .blok { margin-bottom: 20px; }
 .blok-kop { display: flex; justify-content: space-between; align-items: center; gap: 12px;
   flex-wrap: wrap; margin-bottom: 14px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.eenheid { font-size: 11px; color: var(--text-muted); font-weight: 400; }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.eenheid { font-size: var(--letter-klein); color: var(--text-muted); font-weight: 400; }
 .knoppen { display: flex; gap: 8px; flex-wrap: wrap; }
-.keuze { padding: 6px 8px; font-size: 12px; color: var(--text); background: var(--surface2);
+.keuze { padding: 6px 8px; font-size: var(--letter-klein); color: var(--text); background: var(--surface2);
   border: 1px solid var(--border); border-radius: var(--hoek-sm); max-width: 100%; }
-.schaalnoot { font-size: 11.5px; color: var(--text-muted);
+.schaalnoot { font-size: var(--letter-klein); color: var(--text-muted);
   margin: 10px 0 16px; max-width: var(--maat); }
 .schaalnoot strong { color: var(--text); }
 .grafiek { height: 280px; margin-bottom: 16px; }
@@ -302,8 +302,8 @@ watch([gekozen, weergave, () => props.data, () => props.hoofdgebied],
 .tabel th { white-space: nowrap; }
 .tabel tr.hoofd { font-weight: 600; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
-.sinds { display: block; font-size: 10.5px; font-weight: 400; color: var(--text-muted); }
-.soort { font-size: 10.5px; font-weight: 400; color: var(--text-muted); margin-left: 6px; }
+.sinds { display: block; font-size: var(--letter-klein); font-weight: 400; color: var(--text-muted); }
+.soort { font-size: var(--letter-klein); font-weight: 400; color: var(--text-muted); margin-left: 6px; }
 .pos { color: var(--green); }
 .neg { color: var(--red); }
 </style>

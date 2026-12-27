@@ -370,24 +370,24 @@ laad();
 </template>
 
 <style scoped>
-.kernzin { font-size: 15px; line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
+.kernzin { font-size: var(--letter-groot); line-height: var(--regel-ruim); margin: 0 0 16px; max-width: 72ch; text-wrap: pretty; }
 .blok { margin-bottom: 20px; }
 .blok-kop { margin-bottom: 6px; }
-.blok-kop h3 { font-size: 14px; font-weight: 600; }
-.inleiding { font-size: 12.5px; color: var(--text-muted); margin-bottom: 14px; max-width: var(--maat); }
+.blok-kop h3 { font-size: var(--letter-basis); font-weight: 600; }
+.inleiding { font-size: var(--letter-gewoon); color: var(--text-muted); margin-bottom: 14px; max-width: var(--maat); }
 /* De twee blokken staan náást elkaar omdat ze naast elkaar gelézen moeten
    worden: onder elkaar leest de tweede tabel als een vervolg op de eerste, en
    dat is precies het verband dat er niet is. */
 .naast-elkaar { display: grid; grid-template-columns: 1.6fr 1fr; gap: 20px; align-items: start; }
-@media (max-width: 900px) { .naast-elkaar { grid-template-columns: 1fr; } }
+@media (max-width: 900px) { .naast-elkaar { grid-template-columns: minmax(0, 1fr); } }
 .naast-elkaar h4 {
-  font-size: 12px; font-weight: 600; margin-bottom: 6px;
+  font-size: var(--letter-klein); font-weight: 600; margin-bottom: 6px;
   display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline;
 }
-.kop-noot { font-size: 11px; font-weight: 400; color: var(--text-muted); }
-.voet { font-size: 11px; color: var(--text-muted); margin-top: 6px; }
+.kop-noot { font-size: var(--letter-klein); font-weight: 400; color: var(--text-muted); }
+.voet { font-size: var(--letter-klein); color: var(--text-muted); margin-top: 6px; }
 .blok-bron { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); }
-.leeg { font-size: 12.5px; color: var(--text-muted); }
-.bron { font-size: 11px; color: var(--text-muted); }
-code { font-size: 11.5px; background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
+.leeg { font-size: var(--letter-gewoon); color: var(--text-muted); }
+.bron { font-size: var(--letter-klein); color: var(--text-muted); }
+code { font-size: var(--letter-klein); background: var(--surface2); padding: 1px 5px; border-radius: var(--hoek-xs); }
 </style>
