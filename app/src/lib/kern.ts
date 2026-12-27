@@ -20,7 +20,7 @@
 //                            en SPUK_DATA G2, zoals het blok "Wat er nu omgaat"
 //                            op Participatie.vue
 //     Landelijk gebied       landbouw.json en uplg/<slug>.json, zoals de
-//                            structuur en de opgaven op Gebiedsproces.vue: wat
+//                            structuur en de opgaven op Kansgebieden.vue: wat
 //                            er op eigen grond ligt en waar de gemeente een rol
 //                            heeft. Alleen zonder die bestanden de oude telling
 //                            uit depositie.json (stikstofKern), zoals Stikstof.vue

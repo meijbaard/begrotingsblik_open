@@ -164,7 +164,7 @@ test('de domeinpagina\'s volgen het afgesproken contract', () => {
     'Participatie en inkomen': ['participatie', 'arbeidsmarkt', 'buurten'],
     Jeugd: ['jeugdlokaal', 'jeugdzorg', 'jeugdtrajecten', 'jeugdzwaar', 'jeugdkosten', 'jeugdsignalen'],
     'Opvang & nieuwkomers': ['huisvesting', 'asielopvang', 'oekraine', 'opvangregelingen'],
-    'Landelijk gebied': ['stikstof', 'waterbodem', 'landbouw', 'landbouwkaart', 'natuurdoelen', 'ontwikkelruimte', 'uplg', 'gebiedsproces'],
+    'Landelijk gebied': ['stikstof', 'waterbodem', 'landbouw', 'landbouwkaart', 'natuurdoelen', 'ontwikkelruimte', 'uplg', 'kansgebieden'],
     Wmo: ['wmogebruik', 'wmokosten', 'wmowijk'],
     Gezondheid: ['gezondheid', 'gezondheidwijk', 'zorgnabij', 'inclusie', 'inclusiewijk'],
     Onderwijs: ['onderwijs'],

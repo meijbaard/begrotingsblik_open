@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // De kaart van het landelijk gebied, als één onderdeel voor drie pagina's:
-// Gebiedskaart (landbouw voorop), Gebiedsproces (de opgaven) en Natuurdoelen
+// Gebiedskaart (landbouw voorop), Kansrijke gebieden (de opgaven) en Natuurdoelen
 // (natuur voorop). Welke lagen aan staan, kiest de pagina; de rest kan de
 // lezer zelf aanzetten.
 //
@@ -168,7 +168,7 @@ const groepen = computed(() => {
         ...(buurNamen.value ? [{ sleutel: 'buren', label: `Percelen buurgemeenten (${buurNamen.value})`, token: '--serie-3' }] : []),
       ] });
       if (kansGeo.value) uit.push({ kop: 'Analyse', opties: [
-        { sleutel: 'kansgebied', label: 'Kansrijke gebieden', token: '--text', rand: true, uitleg: 'Waar drie of meer opgaven samenvallen op landbouwgrond' },
+        { sleutel: 'kansgebied', label: 'Kansrijke gebieden', token: '--text', rand: true, uitleg: `Waar ${kans.value?.methode.min_opgaven ?? 3} of meer opgaven samenvallen op landbouwgrond` },
         { sleutel: 'samenloop', label: 'Samenloop van opgaven (raster 500 m)', token: '--serie-5', uitleg: 'Hoe donkerder, hoe meer opgaven in de cel. Een klein gebied waar veel samenkomt, is weggelaten: dat kan over een enkel bedrijf gaan' },
       ] });
     }

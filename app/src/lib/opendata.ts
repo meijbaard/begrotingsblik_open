@@ -212,7 +212,9 @@ export interface Kansgebied {
 }
 export interface KansgebiedenData {
   metadata: Metadata & { gemeente: string };
-  methode: { cel_m: number; min_landbouw_ha: number; min_opgaven: number; min_eigen_ha: number; min_deelbaar_ha: number;
+  methode: { cel_m: number; min_landbouw_ha: number; min_opgaven: number;
+    /** Alleen als deze gemeente een lagere drempel heeft dan de gewone. */
+    min_opgaven_standaard?: number; min_eigen_ha: number; min_deelbaar_ha: number;
     opgaven: Record<string, string>; niet_meegeteld: string[] };
   regio: Array<{ slug: string; naam: string; uplg: boolean }>;
   gebieden: Kansgebied[];

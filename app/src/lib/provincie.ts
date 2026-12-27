@@ -3,7 +3,7 @@
 // ZH-PLG), en welke provinciale bestanden en bronnen erbij horen.
 //
 // WAAROM
-//   Kaag en Braassem kreeg op Gebiedsproces, Natuurdoelen en de Gebiedskaart
+//   Kaag en Braassem kreeg op Kansrijke gebieden, Natuurdoelen en de Gebiedskaart
 //   het Utrechtse verhaal: 'UPLG', het juridisch advies over het UPLG, de
 //   Utrechtse doelen per soort grond. Nu komt dat per provincie uit het
 //   profiel. Een bestand dat voor een provincie null is, bestaat nog niet;

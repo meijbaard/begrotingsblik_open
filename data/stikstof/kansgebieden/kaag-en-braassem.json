@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-12-22",
+    "gegenereerd_op": "2026-12-27",
     "gemeente": "Kaag en Braassem",
     "bron": "Eigen analyse op de ZH-PLG-kaarten van de provincie Zuid-Holland en de BRP-gewaspercelen (RVO, via PDOK)",
-    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Kaag en Braassem, Aalsmeer, Alphen aan den Rijn, Haarlemmermeer, Leiderdorp, Nieuwkoop, Teylingen, Uithoorn. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Kaag en Braassem, Aalsmeer, Alphen aan den Rijn, Haarlemmermeer, Leiderdorp, Nieuwkoop, Teylingen, Uithoorn. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 2 of meer opgaven vormen een kansrijk gebied. Met 3 opgaven was er in Kaag en Braassem geen gebied van 40 ha of meer. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
     "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Zuid-Holland (Aalsmeer (Noord-Holland), Haarlemmermeer (Noord-Holland), Uithoorn (Noord-Holland)) bestaan de ZH-PLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
   },
   "methode": {
@@ -19,7 +19,8 @@
       "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
     },
     "min_landbouw_ha": 2.0,
-    "min_opgaven": 3,
+    "min_opgaven": 2,
+    "min_opgaven_standaard": 3,
     "min_eigen_ha": 5.0,
     "min_deelbaar_ha": 40.0,
     "opgaven": {
@@ -76,5 +77,102 @@
       "uplg": false
     }
   ],
-  "gebieden": []
+  "gebieden": [
+    {
+      "naam": "Verspreide huizen Oudendijkse polder en Verspreide huizen Veenderpolder",
+      "cellen": 8,
+      "landbouw_ha": 77.5,
+      "grasland_ha": 74.6,
+      "bouwland_ha": 2.4,
+      "deelbaar": true,
+      "opgaven": [
+        "nnn",
+        "weidevogel"
+      ],
+      "meeste_opgaven_in_een_cel": 2,
+      "landbouw_in_opgave_ha": {
+        "nnn": 9.2,
+        "nnn_te_verwerven": 0,
+        "weidevogel": 49.9,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "kaag-en-braassem",
+          "naam": "Kaag en Braassem",
+          "ha": 77.5
+        }
+      ],
+      "id": "gebied-1"
+    },
+    {
+      "naam": "Overige verspreide huizen en Rijpwetering",
+      "cellen": 6,
+      "landbouw_ha": 65.5,
+      "grasland_ha": 64.1,
+      "bouwland_ha": 0.0,
+      "deelbaar": true,
+      "opgaven": [
+        "nnn",
+        "weidevogel"
+      ],
+      "meeste_opgaven_in_een_cel": 2,
+      "landbouw_in_opgave_ha": {
+        "nnn": 13.3,
+        "nnn_te_verwerven": 0,
+        "weidevogel": 52.1,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "kaag-en-braassem",
+          "naam": "Kaag en Braassem",
+          "ha": 64.3
+        },
+        {
+          "slug": "teylingen",
+          "naam": "Teylingen",
+          "ha": 1.2
+        }
+      ],
+      "id": "gebied-2"
+    },
+    {
+      "naam": "Overige verspreide huizen en Buitengebied",
+      "cellen": 11,
+      "landbouw_ha": 198.6,
+      "grasland_ha": 192.2,
+      "bouwland_ha": 6.2,
+      "deelbaar": true,
+      "opgaven": [
+        "nnn",
+        "weidevogel"
+      ],
+      "meeste_opgaven_in_een_cel": 2,
+      "landbouw_in_opgave_ha": {
+        "nnn": 30.7,
+        "nnn_te_verwerven": 0,
+        "weidevogel": 156.0,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "leiderdorp",
+          "naam": "Leiderdorp",
+          "ha": 172.1
+        },
+        {
+          "slug": "alphen-aan-den-rijn",
+          "naam": "Alphen aan den Rijn",
+          "ha": 14.5
+        },
+        {
+          "slug": "kaag-en-braassem",
+          "naam": "Kaag en Braassem",
+          "ha": 12.0
+        }
+      ],
+      "id": "gebied-3"
+    }
+  ]
 }

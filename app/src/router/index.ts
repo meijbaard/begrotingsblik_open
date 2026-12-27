@@ -47,7 +47,9 @@ export const router = createRouter({
     { path: '/natuurdoelen', name: 'natuurdoelen', redirect: { name: 'landbouwkaart', query: { deel: 'natuurdoelen' } } },
     { path: '/ontwikkelruimte', name: 'ontwikkelruimte', redirect: { name: 'stikstof', query: { deel: 'ontwikkelruimte' } } },
     { path: '/uplg', name: 'uplg', component: () => import('@/pages/Uplg.vue') },
-    { path: '/gebiedsproces', name: 'gebiedsproces', component: () => import('@/pages/Gebiedsproces.vue') },
+    { path: '/kansgebieden', name: 'kansgebieden', component: () => import('@/pages/Kansgebieden.vue') },
+    // De oude naam: wie een bewaarde of gedeelde link opent, komt goed uit.
+    { path: '/gebiedsproces', redirect: { name: 'kansgebieden' } },
     { path: '/wmogebruik', name: 'wmogebruik', component: () => import('@/pages/Wmogebruik.vue') },
     { path: '/wmokosten', name: 'wmokosten', component: () => import('@/pages/Wmokosten.vue') },
     { path: '/wmowijk', name: 'wmowijk', redirect: { name: 'gezondheidwijk', query: { deel: 'wmowijk' } } },

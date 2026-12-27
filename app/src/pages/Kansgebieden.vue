@@ -1,5 +1,7 @@
 <script setup lang="ts">
-// Gebiedsproces: het startpunt voor een gesprek in de gemeente. Waarom en wat
+// Kansrijke gebieden (tot 27-12-2026: Gebiedsproces). Een gebiedsproces begint in
+// een gebied, met de mensen daar; deze pagina laat zien waar opgaven liggen en
+// samenkomen. Het startpunt voor een gesprek in de gemeente. Waarom en wat
 // bovenaan, dan de opgaven die op het eigen grondgebied liggen (uit de
 // UPLG-kaarten, met de landbouwgrond erin), wat het een bedrijf kost, welke
 // regelingen er zijn, en wat de gemeente zelf kan doen.
@@ -191,14 +193,15 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
   <div>
     <template v-if="!beeld">
     <DomeinNav />
-    <h1 class="section-title">Gebiedsproces — {{ gemeente.huidige?.naam }}</h1>
+    <h1 class="section-title">Kansrijke gebieden — {{ gemeente.huidige?.naam }}</h1>
     <p class="section-sub">
-      Waar beginnen, met wie, met welke middelen — en wat de gemeente zelf kan doen
+      Waar water, natuur en landbouw samenkomen, en wat de gemeente daar kan doen
     </p>
 
     <PaginaUitleg>
-      Deze pagina bundelt wat er nodig is om een gebiedsproces te starten waarin boeren en
-      natuurbeheerders aan de doelen van het <Begrip :sleutel="profiel?.programma.begrip ?? 'uplg'">{{ prog }}</Begrip> werken. De opgaven
+      Deze pagina laat zien welke opgaven van het <Begrip :sleutel="profiel?.programma.begrip ?? 'uplg'">{{ prog }}</Begrip> in de gemeente
+      liggen, en waar ze samenkomen. Dat is nog geen gebiedsproces: dat begint in het gebied zelf, met boeren,
+      natuurbeheerders en bewoners. Deze pagina helpt kiezen waar je dat gesprek begint. De opgaven
       komen uit de kaarten van de provincie, met de hectares landbouwgrond die erin liggen; de
       kosten, regelingen en kanttekeningen uit de stukken onderaan, met de pagina erbij. De
       <strong>stappen voor de gemeente zijn een voorstel</strong> om het gesprek te beginnen, geen
@@ -213,7 +216,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
       zijn er nog niet.
     </Terugval>
     <Terugval v-else-if="ontbreekt" soort="ontbreekt">
-      Het startpunt voor het gebiedsproces ontbreekt nog.
+      De gegevens over kansrijke gebieden ontbreken nog.
     </Terugval>
 
     <!-- GEBIEDSBEELD: één kansrijk gebied op een pagina die je kunt printen
@@ -221,7 +224,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
          Alleen openbare gegevens; geen namen, geen bedrijven. -->
     <template v-else-if="gp && beeld">
       <div class="beeld-balk">
-        <button type="button" class="toon-knop" @click="sluitBeeld">← Terug naar Gebiedsproces</button>
+        <button type="button" class="toon-knop" @click="sluitBeeld">← Terug naar Kansrijke gebieden</button>
         <button type="button" class="toon-knop primair" @click="print">Print of bewaar als pdf</button>
       </div>
       <article class="gebiedsbeeld">
@@ -303,10 +306,64 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         <template v-if="kans?.gebieden.length">
           {{ kans.gebieden.length === 1 ? 'Eén gebied is' : `${kans.gebieden.length} gebieden zijn` }} kansrijk om te
           beginnen, met <strong>{{ kans.gebieden[0].naam }}</strong> voorop. </template>
+        <template v-else-if="kans">
+          Een gebied van {{ kans.methode.min_deelbaar_ha }} ha of meer waar {{ kans.methode.min_opgaven }} of meer opgaven
+          samenkomen, is hier niet gevonden. De opgaven zelf staan hieronder per kaart. </template>
         <template v-if="gp.stappen.length">
           Hieronder {{ gp.stappen.length === 1 ? 'staat de stap' : `staan ${gp.stappen.length} stappen` }} die de gemeente
           zelf kan zetten.</template>
       </p>
+
+      <!-- Waar de pagina naar heet, staat vooraan: de gebieden en de kaart. -->
+      <section v-if="kans?.gebieden.length" class="card blok">
+        <div class="blok-kop">
+          <h3>De gebieden <span class="eenheid">waar {{ kans.methode.min_opgaven }} of meer opgaven samenvallen op landbouwgrond</span></h3>
+        </div>
+        <p class="inleiding">
+          Berekend met een raster van {{ kans.methode.cel_m }} meter over
+          {{ kans.regio.map((g) => g.naam).join(', ') }}: per cel het aantal opgaven op of tegen landbouwgrond.
+          Aaneengesloten cellen vormen een gebied; de volgorde is opgaven maal hectares in de eigen gemeente.
+          Het is een rekenregel om te kiezen waar je begint, geen begrenzing van de provincie.
+          <template v-if="kans.methode.min_opgaven_standaard">
+            In de meeste gemeenten tellen we vanaf {{ kans.methode.min_opgaven_standaard }} opgaven. Dat levert in
+            {{ gemeente.huidige?.naam }} geen gebied van {{ kans.methode.min_deelbaar_ha }} ha of meer op, daarom tellen we
+            hier vanaf {{ kans.methode.min_opgaven }}.
+          </template>
+        </p>
+        <div class="gebieden">
+          <article v-for="(g, n) in kans.gebieden" :key="g.id" class="gebied">
+            <div class="kans-kop">
+              <h4><span class="nr">{{ n + 1 }}</span> {{ g.naam }}</h4>
+              <span class="kans-ha">{{ getal(g.landbouw_ha) }} ha</span>
+            </div>
+            <p class="gebied-sub">
+              {{ getal(g.grasland_ha) }} ha gras · {{ getal(g.bouwland_ha) }} ha bouwland ·
+              {{ g.gemeenten.map((x) => `${x.naam} ${getal(x.ha)} ha`).join(', ') }}
+            </p>
+            <ul class="chips">
+              <li v-for="o in g.opgaven" :key="o">
+                {{ opgaveLabel(o) }}<span v-if="g.landbouw_in_opgave_ha[o]"> · {{ getal(g.landbouw_in_opgave_ha[o]) }} ha</span>
+              </li>
+            </ul>
+            <div class="gebied-knoppen">
+              <button type="button" class="toon-knop" @click="kaart?.toonGebied(g.id)">Toon op de kaart</button>
+              <button type="button" class="toon-knop" @click="openBeeld(g)">Gebiedsbeeld om te delen</button>
+            </div>
+          </article>
+        </div>
+        <p class="voet">{{ kans.metadata.let_op }} Gebieden kleiner dan {{ kans.methode.min_deelbaar_ha }} ha zijn zo groot als
+          een paar bedrijven en staan daarom niet op deze site.</p>
+      </section>
+
+      <section class="card blok">
+        <div class="blok-kop">
+          <h3>Het gebied op de kaart <span class="eenheid">landbouw, natuur en de opgaven uit het {{ prog }}</span></h3>
+          <RouterLink to="/natuurdoelen" class="naar-kaart">Natuurdoelen →</RouterLink>
+        </div>
+        <GebiedKaart ref="kaart"
+                     :standaard="['percelen', 'natura', 'kansgebied', 'uplg_waterberging', 'uplg_nnn', 'uplg_groene_contour']"
+                     :volgorde="['uplg', 'natuur', 'landbouw']" />
+      </section>
 
       <div class="twee">
         <section v-if="provinciaal" class="card blok">
@@ -360,52 +417,6 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
             <p class="wie">{{ s.wie }}</p>
           </li>
         </ol>
-      </section>
-
-
-      <section class="card blok">
-        <div class="blok-kop">
-          <h3>Het gebied op de kaart <span class="eenheid">landbouw, natuur en de opgaven uit het {{ prog }}</span></h3>
-          <RouterLink to="/natuurdoelen" class="naar-kaart">Natuurdoelen →</RouterLink>
-        </div>
-        <GebiedKaart ref="kaart"
-                     :standaard="['percelen', 'natura', 'kansgebied', 'uplg_waterberging', 'uplg_nnn', 'uplg_groene_contour']"
-                     :volgorde="['uplg', 'natuur', 'landbouw']" />
-      </section>
-
-      <section v-if="kans?.gebieden.length" class="card blok">
-        <div class="blok-kop">
-          <h3>Kansrijke gebieden <span class="eenheid">waar {{ kans.methode.min_opgaven }} of meer opgaven samenvallen op landbouwgrond</span></h3>
-        </div>
-        <p class="inleiding">
-          Berekend met een raster van {{ kans.methode.cel_m }} meter over
-          {{ kans.regio.map((g) => g.naam).join(', ') }}: per cel het aantal opgaven op of tegen landbouwgrond.
-          Aaneengesloten cellen vormen een gebied; de volgorde is opgaven maal hectares in de eigen gemeente.
-          Het is een rekenregel om te kiezen waar je begint, geen begrenzing van de provincie.
-        </p>
-        <div class="gebieden">
-          <article v-for="(g, n) in kans.gebieden" :key="g.id" class="gebied">
-            <div class="kans-kop">
-              <h4><span class="nr">{{ n + 1 }}</span> {{ g.naam }}</h4>
-              <span class="kans-ha">{{ getal(g.landbouw_ha) }} ha</span>
-            </div>
-            <p class="gebied-sub">
-              {{ getal(g.grasland_ha) }} ha gras · {{ getal(g.bouwland_ha) }} ha bouwland ·
-              {{ g.gemeenten.map((x) => `${x.naam} ${getal(x.ha)} ha`).join(', ') }}
-            </p>
-            <ul class="chips">
-              <li v-for="o in g.opgaven" :key="o">
-                {{ opgaveLabel(o) }}<span v-if="g.landbouw_in_opgave_ha[o]"> · {{ getal(g.landbouw_in_opgave_ha[o]) }} ha</span>
-              </li>
-            </ul>
-            <div class="gebied-knoppen">
-              <button type="button" class="toon-knop" @click="kaart?.toonGebied(g.id)">Toon op de kaart</button>
-              <button type="button" class="toon-knop" @click="openBeeld(g)">Gebiedsbeeld om te delen</button>
-            </div>
-          </article>
-        </div>
-        <p class="voet">{{ kans.metadata.let_op }} Gebieden kleiner dan {{ kans.methode.min_deelbaar_ha }} ha zijn zo groot als
-          een paar bedrijven en staan daarom niet op deze site.</p>
       </section>
 
       <section class="card blok">

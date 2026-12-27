@@ -125,8 +125,8 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
       <Begrip sleutel="bouwvlak">bouwvlakken</Begrip>, en het aantal landbouwbedrijven per buurt.
       Klik op een perceel om te zien in welke gebieden van het {{ prog }} het ligt en welke doelen daar gelden — met
       hun status. Een doel geldt nooit voor één bedrijf op deze kaart: rijksdoelen gelden voor de
-      sector of per bedrijf, het {{ prog }} werkt per gebied. De kaart is het vertrekpunt voor het
-      <RouterLink to="/gebiedsproces">gebiedsproces</RouterLink>.
+      sector of per bedrijf, het {{ prog }} werkt per gebied. Waar opgaven samenkomen, staat op
+      <RouterLink to="/kansgebieden">Kansrijke gebieden</RouterLink>.
     </PaginaUitleg>
 
     <Terugval v-if="fout" soort="fout">{{ fout }}</Terugval>

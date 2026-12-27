@@ -43,7 +43,7 @@ const getal = (v: number, cijfers = 0) =>
   v.toLocaleString('nl-NL', { minimumFractionDigits: cijfers, maximumFractionDigits: cijfers });
 
 /** De kernzin bovenaan: bedrijven en dieren 2019 naast de laatste telling.
- *  Dezelfde berekening als de tabel op Gebiedsproces (lib/stikstof.ts). */
+ *  Dezelfde berekening als de tabel op Kansrijke gebieden (lib/stikstof.ts). */
 const structuur = computed(() => landbouwStructuur(data.value?.gebieden[gemeente.actief]?.tijdreeksen));
 const structuurBedrijven = computed(() => structuur.value.find((r) => r.sleutel === 'bedrijven') ?? null);
 const structuurDieren = computed(() => structuur.value.filter((r) => r.sleutel !== 'bedrijven'));

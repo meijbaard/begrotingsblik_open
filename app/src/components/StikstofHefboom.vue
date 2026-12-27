@@ -4,7 +4,7 @@
 // natuur gaat. Eén tekst (data/stikstof/gebiedsproces.json, `hefboom`) op
 // meerdere pagina's, zodat de uitleg overal dezelfde is.
 //
-// Op Gebiedsproces staat hij open; elders ingeklapt, want daar is het een
+// Op Kansrijke gebieden staat hij open; elders ingeklapt, want daar is het een
 // toelichting bij de pagina en niet het onderwerp.
 import { ref, watch } from 'vue';
 import { useGemeente } from '@/stores/gemeente';
@@ -61,7 +61,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
       </ol>
       <p class="conclusie">{{ hefboom.conclusie }}
         <RouterLink v-if="hefboom.woningbouw_link" :to="hefboom.woningbouw_link">Naar Ontwikkelruimte →</RouterLink>
-        · <RouterLink to="/gebiedsproces">Naar Gebiedsproces →</RouterLink></p>
+        · <RouterLink to="/kansgebieden">Naar Kansrijke gebieden →</RouterLink></p>
     </div>
   </section>
 </template>

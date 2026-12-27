@@ -52,7 +52,7 @@ const VEREIST: Record<string, (m: ManifestLite) => boolean> = {
   waterbodem: (m) => m.capabilities.includes('landelijk_gebied'),
   landbouw: (m) => m.capabilities.includes('landelijk_gebied'),
   landbouwkaart: (m) => m.capabilities.includes('landelijk_gebied'),
-  gebiedsproces: (m) => m.capabilities.includes('landelijk_gebied'),
+  kansgebieden: (m) => m.capabilities.includes('landelijk_gebied'),
   natuurdoelen: (m) => m.capabilities.includes('landelijk_gebied'),
   ontwikkelruimte: (m) => m.capabilities.includes('landelijk_gebied'),
   uplg: (m) => m.capabilities.includes('landelijk_gebied') && m.capabilities.includes('uplg'),
@@ -191,5 +191,5 @@ export const PAGINAS: Pagina[] = [
   { id: 'natuurdoelen',  titel: 'Natuurdoelen',             icoon: 'Trees', sectie: 'Domeinen', domein: 'Landelijk gebied', verbergZonderData: true, deelVan: 'landbouwkaart', deel: 'Natuurdoelen' },
   { id: 'ontwikkelruimte', titel: 'Ontwikkelruimte',        icoon: 'Construction', sectie: 'Domeinen', domein: 'Landelijk gebied', verbergZonderData: true, deelVan: 'stikstof', deel: 'Wat er nog kan' },
   { id: 'uplg',          titel: 'Programma & beleid',       icoon: 'Scroll', sectie: 'Domeinen', domein: 'Landelijk gebied', verbergZonderData: true },
-  { id: 'gebiedsproces', titel: 'Gebiedsproces',            icoon: 'Handshake', sectie: 'Domeinen', domein: 'Landelijk gebied', verbergZonderData: true },
+  { id: 'kansgebieden',  titel: 'Kansrijke gebieden',        icoon: 'Compass', sectie: 'Domeinen', domein: 'Landelijk gebied', verbergZonderData: true },
 ];

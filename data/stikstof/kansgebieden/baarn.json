@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "gegenereerd_op": "2026-12-22",
+    "gegenereerd_op": "2026-12-27",
     "gemeente": "Baarn",
     "bron": "Eigen analyse op de UPLG-kaarten van de provincie Utrecht en de BRP-gewaspercelen (RVO, via PDOK)",
-    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Baarn, Amersfoort, Bunschoten, De Bilt, Eemnes, Hilversum, Laren, Soest, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over Baarn, Amersfoort, Bunschoten, De Bilt, Eemnes, Hilversum, Laren, Soest, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 2 of meer opgaven vormen een kansrijk gebied. Met 3 opgaven was er in Baarn geen gebied van 40 ha of meer. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
     "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Utrecht (Hilversum (Noord-Holland), Laren (Noord-Holland)) bestaan de UPLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
   },
   "methode": {
@@ -19,7 +19,8 @@
       "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
     },
     "min_landbouw_ha": 2.0,
-    "min_opgaven": 3,
+    "min_opgaven": 2,
+    "min_opgaven_standaard": 3,
     "min_eigen_ha": 5.0,
     "min_deelbaar_ha": 40.0,
     "opgaven": {
@@ -82,5 +83,86 @@
       "uplg": true
     }
   ],
-  "gebieden": []
+  "gebieden": [
+    {
+      "naam": "Eemland waaronder Eembrugge en Eemdal-Zuid",
+      "cellen": 27,
+      "landbouw_ha": 430.1,
+      "grasland_ha": 389.9,
+      "bouwland_ha": 40.2,
+      "deelbaar": true,
+      "opgaven": [
+        "nnn",
+        "groene_contour",
+        "verdroging"
+      ],
+      "meeste_opgaven_in_een_cel": 2,
+      "landbouw_in_opgave_ha": {
+        "beekdal": 0,
+        "nnn": 161.5,
+        "groene_contour": 3.8,
+        "essentieel": 0,
+        "verdroging": 121.2,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "amersfoort",
+          "naam": "Amersfoort",
+          "ha": 286.3
+        },
+        {
+          "slug": "soest",
+          "naam": "Soest",
+          "ha": 101.5
+        },
+        {
+          "slug": "baarn",
+          "naam": "Baarn",
+          "ha": 42.3
+        }
+      ],
+      "id": "gebied-1"
+    },
+    {
+      "naam": "Eemland waaronder Eembrugge en Eempolder",
+      "cellen": 32,
+      "landbouw_ha": 547.9,
+      "grasland_ha": 523.0,
+      "bouwland_ha": 22.1,
+      "deelbaar": true,
+      "opgaven": [
+        "nnn",
+        "groene_contour",
+        "verdroging"
+      ],
+      "meeste_opgaven_in_een_cel": 3,
+      "landbouw_in_opgave_ha": {
+        "beekdal": 0,
+        "nnn": 292.6,
+        "groene_contour": 6.4,
+        "essentieel": 0,
+        "verdroging": 270.1,
+        "drinkwater": 0
+      },
+      "gemeenten": [
+        {
+          "slug": "eemnes",
+          "naam": "Eemnes",
+          "ha": 475.7
+        },
+        {
+          "slug": "bunschoten",
+          "naam": "Bunschoten",
+          "ha": 65.0
+        },
+        {
+          "slug": "baarn",
+          "naam": "Baarn",
+          "ha": 7.2
+        }
+      ],
+      "id": "gebied-3"
+    }
+  ]
 }

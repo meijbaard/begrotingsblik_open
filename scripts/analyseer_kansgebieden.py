@@ -7,7 +7,9 @@ De eerste vraag bij een gebiedsproces is niet "welke opgaven zijn er" maar
 "waar beginnen we". Dit script legt een raster van 500 bij 500 meter over de
 gemeente en haar buren en telt per cel hoeveel verschillende opgaven er op of
 tegen landbouwgrond liggen. Aaneengesloten cellen met drie of meer opgaven
-vormen samen een kansrijk gebied.
+vormen samen een kansrijk gebied. Levert dat in een gemeente geen gebied op dat
+groot genoeg is om te tonen, dan rekent het script daar met twee opgaven; de
+gebruikte drempel staat in de uitvoer.
 
     python3 scripts/analyseer_kansgebieden.py
     python3 scripts/analyseer_kansgebieden.py --gemeente de-bilt
@@ -86,6 +88,7 @@ CEL_M = 500                   # celgrootte in meters, in RD New (EPSG:28992)
 RASTER_OORSPRONG_RD = (0, 0)  # cellen op veelvouden van CEL_M vanaf RD 0,0
 MIN_LANDBOUW_HA = 2.0
 MIN_OPGAVEN = 3
+DREMPELS = (MIN_OPGAVEN, 2)    # de tweede alleen als de eerste in de gemeente geen toonbaar gebied oplevert
 STEEK = 5                     # 5 × 5 steekpunten per cel
 MAX_GEBIEDEN = 6
 MIN_DEELBAAR_HA = 40.0        # daaronder is een gebied zo groot als een paar bedrijven: niet om buiten te delen
@@ -246,6 +249,43 @@ def provinciale_laag(provincie: str, laag: str, env: tuple) -> list[dict]:
     return feats
 
 
+def groepeer(kern: set) -> list[list[tuple[int, int]]]:
+    """Aaneengesloten cellen (ook schuin) als groepen."""
+    gezien, groepen = set(), []
+    for k in kern:
+        if k in gezien:
+            continue
+        stapel, groep = [k], []
+        gezien.add(k)
+        while stapel:
+            i, j = stapel.pop()
+            groep.append((i, j))
+            for di in (-1, 0, 1):
+                for dj in (-1, 0, 1):
+                    n = (i + di, j + dj)
+                    if n in kern and n not in gezien:
+                        gezien.add(n); stapel.append(n)
+        groepen.append(groep)
+    return groepen
+
+
+def kies_drempel(cellen: dict, slug: str) -> tuple[int, list, set]:
+    """De drempel voor deze gemeente, haar groepen en de cellen die niet in de
+    uitvoer mogen. Een groep onder MIN_DEELBAAR_HA blijft verborgen, ook als hij
+    bij een lagere drempel in een groter gebied zou opgaan: een gat in dat gebied
+    zou hem anders verraden, dus hij doet daar niet mee."""
+    verborgen: set = set()
+    eerste = None
+    for drempel in DREMPELS:
+        groepen = groepeer({k for k, c in cellen.items() if len(c["opgaven"]) >= drempel and k not in verborgen})
+        klein = {k for g in groepen if sum(cellen[k]["ha"] for k in g) < MIN_DEELBAAR_HA for k in g}
+        if any(not klein.intersection(g) and sum(cellen[k]["gem"].get(slug, 0) for k in g) >= MIN_EIGEN_HA for g in groepen):
+            return drempel, groepen, verborgen | klein
+        eerste = eerste or (drempel, groepen, klein)
+        verborgen |= klein
+    return eerste
+
+
 def verwerk(slug: str, naam: str) -> None:
     eigen = gemeente_pdok(naam)
     provincie = eigen["provincie"]
@@ -326,22 +366,7 @@ def verwerk(slug: str, naam: str) -> None:
                 c["opgaven"].append(sleutel)
 
     # Aaneengesloten cellen met genoeg opgaven → een gebied.
-    kern = {k for k, c in cellen.items() if len(c["opgaven"]) >= MIN_OPGAVEN}
-    gezien, groepen = set(), []
-    for k in kern:
-        if k in gezien:
-            continue
-        stapel, groep = [k], []
-        gezien.add(k)
-        while stapel:
-            i, j = stapel.pop()
-            groep.append((i, j))
-            for di in (-1, 0, 1):
-                for dj in (-1, 0, 1):
-                    n = (i + di, j + dj)
-                    if n in kern and n not in gezien:
-                        gezien.add(n); stapel.append(n)
-        groepen.append(groep)
+    drempel, groepen, verborgen = kies_drempel(cellen, slug)
 
     def buurt_van(lon, lat, gemeente):
         for bn, g, polys in buurten:
@@ -414,7 +439,6 @@ def verwerk(slug: str, naam: str) -> None:
     # De cellen van een te klein gebied staan ook niet in het raster: daaruit
     # was het gebied anders alsnog na te tekenen. Een lege cel kan net zo goed
     # te weinig landbouwgrond hebben.
-    verborgen = {k for g in groepen if sum(cellen[k]["ha"] for k in g) < MIN_DEELBAAR_HA for k in g}
     features = []
     for (i, j), c in cellen.items():
         if c["opgaven"] and (i, j) not in verborgen:
@@ -457,8 +481,11 @@ def verwerk(slug: str, naam: str) -> None:
                      "en de BRP-gewaspercelen (RVO, via PDOK)"),
             "toelichting": f"Vast raster van {CEL_M} bij {CEL_M} meter in RD New (EPSG:28992), cellen op veelvouden van "
                            f"{CEL_M} m vanaf RD 0,0, over {', '.join(namen[g][0] for g in regio)}. Per cel het "
-                           f"aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met {MIN_OPGAVEN} of meer "
-                           "opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
+                           f"aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met {drempel} of meer "
+                           "opgaven vormen een kansrijk gebied. "
+                           + (f"Met {MIN_OPGAVEN} opgaven was er in {naam} geen gebied van {MIN_DEELBAAR_HA:.0f} ha of meer. "
+                              if drempel != MIN_OPGAVEN else "") +
+                           "Gerangschikt op opgaven maal hectares in de eigen gemeente.",
             "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. "
                       + (f"De set opgaven voor {provincie} is een voorstel dat nog bevestigd moet worden. "
                          if OPGAVENSET_STATUS.get(provincie) else "")
@@ -472,7 +499,8 @@ def verwerk(slug: str, naam: str) -> None:
                                "uitleg": f"Cel (i, j) beslaat RD x {CEL_M}·i tot {CEL_M}·(i+1) en y {CEL_M}·j tot {CEL_M}·(j+1), "
                                          "onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
                                "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"},
-                    "min_landbouw_ha": MIN_LANDBOUW_HA, "min_opgaven": MIN_OPGAVEN,
+                    "min_landbouw_ha": MIN_LANDBOUW_HA, "min_opgaven": drempel,
+                    **({"min_opgaven_standaard": MIN_OPGAVEN} if drempel != MIN_OPGAVEN else {}),
                     "min_eigen_ha": MIN_EIGEN_HA, "min_deelbaar_ha": MIN_DEELBAAR_HA,
                     "opgaven": {s: lab for s, (lab, _b) in OPGAVEN.items()},
                     **({"opgavenset": {"status": "voorstel", "toelichting": OPGAVENSET_STATUS[provincie]}}
@@ -481,7 +509,7 @@ def verwerk(slug: str, naam: str) -> None:
         "regio": [{"slug": g, "naam": namen[g][0], "uplg": met_uplg[g]} for g in regio],
         "gebieden": eigen,
     }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  {len(kern)} cellen met {MIN_OPGAVEN}+ opgaven, {len(groepen)} gebieden, {len(eigen)} bewaard", file=sys.stderr)
+    print(f"  drempel {drempel} opgaven, {len(groepen)} gebieden, {len(eigen)} bewaard", file=sys.stderr)
     for g in eigen:
         print(f"   {g['id']}: {g['naam']} — {g['landbouw_ha']} ha, opgaven {g['opgaven']}", file=sys.stderr)
 
@@ -552,6 +580,20 @@ def zelftest() -> None:
         dlat, dlon = CEL_M / 111_320, CEL_M / (111_320 * math.cos(math.radians(lat0)))
         return [(int((p[0] - x0) / dlon), int((p[1] - y0) / dlat)) for p in pp]
     toets(oud(regio) != oud(regio + buur)[:len(regio)], "de oude indeling schuift niet: de toets onderscheidt niets")
+
+    # 4. De drempel per gemeente: drie opgaven als dat een toonbaar gebied geeft,
+    #    anders twee. Een te klein gebied met drie opgaven blijft dan verborgen.
+    def cel(n, ha=25.0, g="a"):
+        return {"opgaven": ["x"] * n, "ha": ha, "gem": {g: ha}}
+    d, gr, weg = kies_drempel({(0, 0): cel(3), (1, 0): cel(3), (5, 5): cel(2), (6, 5): cel(2)}, "a")
+    toets((d, len(gr), weg) == (3, 1, set()), "drie opgaven op 50 ha hoort drempel 3 te geven")
+    d, gr, weg = kies_drempel({(0, 0): cel(3), (1, 0): cel(2), (2, 0): cel(2)}, "a")
+    toets(d == 2 and gr and (0, 0) in weg and all((0, 0) not in g for g in gr),
+          "een klein gebied met drie opgaven hoort bij drempel 2 verborgen te blijven")
+    d, gr, weg = kies_drempel({(0, 0): cel(3, g="b"), (1, 0): cel(3, g="b"), (5, 5): cel(2), (6, 5): cel(2)}, "a")
+    toets(d == 2, "een gebied dat alleen bij de buren ligt, telt niet als eigen gebied")
+    d, gr, weg = kies_drempel({(0, 0): cel(2)}, "a")
+    toets(d == 3, "zonder toonbaar gebied blijft de standaarddrempel staan")
 
     if fout:
         for f in fout:

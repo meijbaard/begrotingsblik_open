@@ -381,7 +381,7 @@ const zichtbaar = (k: Kaart<unknown>) => k.staat !== 'weg';
           </div>
           <div class="voet">
             <span>CBS-landbouwtelling · kaarten {{ landelijk.kern.gebied.opgave?.programma ?? 'provincie' }}</span>
-            <RouterLink :to="{ name: 'gebiedsproces' }">Naar het gebiedsproces</RouterLink>
+            <RouterLink :to="{ name: 'kansgebieden' }">Naar de kansrijke gebieden</RouterLink>
           </div>
         </template>
         <template v-else-if="landelijk.staat === 'ok' && landelijk.kern.stikstof">

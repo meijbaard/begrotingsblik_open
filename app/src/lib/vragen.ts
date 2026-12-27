@@ -198,9 +198,9 @@ export const VRAGEN: Record<string, PaginaVraag> = {
     vraag: 'Wat is er vastgesteld in het rijks- en provinciale programma, en wat niet?',
     gesprek: 'Op welke onzekere afspraak bouwen we nu plannen, en wat als die anders uitvalt?',
   },
-  gebiedsproces: {
-    vraag: 'Wat is er nodig om een gebiedsproces te starten?',
-    gesprek: 'Wie trekt het gebiedsproces, en welke partijen ontbreken nog aan tafel?',
+  kansgebieden: {
+    vraag: 'Waar komen opgaven voor water, natuur en landbouw samen?',
+    gesprek: 'In welk gebied beginnen we een gebiedsproces, en wie nodigen we daarvoor uit?',
   },
   // Afval
   afval: {

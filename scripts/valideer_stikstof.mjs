@@ -187,10 +187,10 @@ if (existsSync(`${DIR}natuur/`)) {
 // ── Kansrijke gebieden ────────────────────────────────────────────────────
 // Een eigen analyse: de uitvoer moet zeggen dat het een rekenregel is, en er
 // mag niets in staan dat naar een bedrijf of eigenaar leidt.
-/** Aaneengesloten rastercellen met drie of meer opgaven, met hun hectares. Cellen
+/** Aaneengesloten rastercellen met minstens `drempel` opgaven, met hun hectares. Cellen
  *  grenzen aan elkaar als hun middens hooguit anderhalve cel uit elkaar liggen. */
-function rasterGebieden(features) {
-  const over = features.filter((f) => f.properties?.laag === 'samenloop' && f.properties.opgaven >= 3).map((f) => {
+function rasterGebieden(features, drempel) {
+  const over = features.filter((f) => f.properties?.laag === 'samenloop' && f.properties.opgaven >= drempel).map((f) => {
     const [a, , c] = f.geometry.coordinates[0];
     return { x: (a[0] + c[0]) / 2 * 68300, y: (a[1] + c[1]) / 2 * 111250, ha: f.properties.ha };
   });
@@ -218,7 +218,9 @@ if (existsSync(`${DIR}kansgebieden/`)) {
       if (vreemd.size) meld(bestand, 'properties', `velden buiten de witte lijst: ${[...vreemd].join(', ')}`);
       // Een gebied onder de 40 ha staat niet in het bestand, en is ook niet uit
       // het raster na te tekenen.
-      for (const g of rasterGebieden(d.features ?? [])) {
+      // Met de drempel van deze gemeente, en altijd ook met de gewone van drie.
+      const eigen = lees(bestand.replace('.geojson', '.json'))?.methode?.min_opgaven ?? 3;
+      for (const g of [...new Set([eigen, 3])].flatMap((n) => rasterGebieden(d.features ?? [], n))) {
         if (g.ha < 40) meld(bestand, 'samenloop', `een gebied van ${g.ha.toFixed(1)} ha is uit het raster af te leiden`);
       }
     } else {
@@ -231,6 +233,9 @@ if (existsSync(`${DIR}kansgebieden/`)) {
       if (r?.crs !== 'EPSG:28992' || r?.oorsprong_rd?.[0] !== 0 || r?.oorsprong_rd?.[1] !== 0 || r?.cel_m !== d.methode?.cel_m) {
         meld(bestand, 'methode.raster', 'geen vast RD-raster (EPSG:28992, oorsprong 0,0): draai scripts/analyseer_kansgebieden.py opnieuw');
       }
+      // Elke gemeente in dit domein hoort minstens één gebied te hebben: een lege
+      // pagina Kansrijke gebieden zegt niets.
+      if (!d.gebieden?.length) meld(bestand, 'gebieden', 'geen enkel gebied: kijk naar DREMPELS in scripts/analyseer_kansgebieden.py');
       for (const g of d.gebieden ?? []) {
         for (const o of g.opgaven ?? []) if (!(o in (d.methode?.opgaven ?? {}))) meld(bestand, g.id, `onbekende opgave '${o}'`);
       }

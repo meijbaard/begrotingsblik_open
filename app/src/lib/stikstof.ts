@@ -132,7 +132,7 @@ export type Tijdreeksen = Record<string, Record<string, number>>;
 
 /** De landbouw in een gemeente: 2019 naast de laatste telling, voor
  *  bedrijven, melkkoeien, varkens en kippen. Context, geen doel. Eén functie
- *  voor Gebiedsproces (de tabel) en Landbouw (de kernzin), zodat beide
+ *  voor Kansrijke gebieden (de tabel) en Landbouw (de kernzin), zodat beide
  *  pagina's hetzelfde getal tonen. Een reeks zonder 2019 valt weg: een
  *  verloop vanaf een ander beginjaar is niet vergelijkbaar. */
 export interface StructuurRij { sleutel: string; label: string; van: number; naar: number; jaar: string; pct: number }

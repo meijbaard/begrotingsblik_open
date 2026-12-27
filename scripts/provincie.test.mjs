@@ -17,7 +17,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const lees = (pad) => readFileSync(new URL(`../${pad}`, import.meta.url), 'utf8');
 const BESTANDEN = [
-  'app/src/pages/Uplg.vue', 'app/src/pages/Gebiedsproces.vue', 'app/src/pages/Natuurdoelen.vue', 'app/src/pages/Landbouwkaart.vue',
+  'app/src/pages/Uplg.vue', 'app/src/pages/Kansgebieden.vue', 'app/src/pages/Natuurdoelen.vue', 'app/src/pages/Landbouwkaart.vue',
   'app/src/pages/Waterbodem.vue', 'app/src/pages/Ontwikkelruimte.vue', 'app/src/pages/Stikstof.vue',
   'app/src/pages/Landbouw.vue', 'app/src/components/GebiedKaart.vue', 'app/src/components/StikstofHefboom.vue',
 ];
