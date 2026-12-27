@@ -1,0 +1,332 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Peel en Maas",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 7856.5,
+ "in_opgave_ha": 1816.5,
+ "gestapeld_ha": 40.3,
+ "per_type_ha": {
+  "natura2000": 436.2,
+  "beekdal": 1417.9,
+  "grondwater": 0.0,
+  "veenweide": 2.7
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-aef-bovenloopjes-noord-limburg",
+   "naam": "AEF-bovenloopjes Noord-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 708.1,
+   "grasland_ha": 136.0,
+   "bouwland_ha": 570.9,
+   "gestapeld_ha": 1.8,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 1.3
+    },
+    {
+     "type": "veenweide",
+     "ha": 0.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 708.1
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 1613.3
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 869.3
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 94.3
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 33.9
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 4.8
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 3.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-peelkanalen",
+   "naam": "Peelkanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 467.9,
+   "grasland_ha": 144.0,
+   "bouwland_ha": 324.0,
+   "gestapeld_ha": 38.5,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 38.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 467.9
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 254.8
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 253.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 244.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 154.8
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 93.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 11.1
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 6.7
+    },
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-groote-peel",
+   "naam": "Groote Peel",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 243.9,
+   "grasland_ha": 94.0,
+   "bouwland_ha": 149.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 243.9
+    },
+    {
+     "slug": "asten",
+     "naam": "Asten",
+     "ha": 756.1
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 390.0
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 84.4
+    },
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 18.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-deurnsche-peel-mariapeel",
+   "naam": "Deurnsche Peel & Mariapeel",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 192.3,
+   "grasland_ha": 48.3,
+   "bouwland_ha": 144.0,
+   "gestapeld_ha": 39.9,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 39.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 192.3
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 1606.8
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 975.4
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 387.4
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 137.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-kwistbeek",
+   "naam": "Kwistbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 140.0,
+   "grasland_ha": 29.1,
+   "bouwland_ha": 110.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 140.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-groote-molenbeek",
+   "naam": "Groote Molenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 115.8,
+   "grasland_ha": 66.9,
+   "bouwland_ha": 49.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 115.8
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 587.2
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 322.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-roggelsebeek",
+   "naam": "Roggelsebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 36.8,
+   "grasland_ha": 16.4,
+   "bouwland_ha": 20.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 36.8
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 260.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 52.8
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Peel en Maas",
+   "type": "veenweide",
+   "landbouw_ha": 2.7,
+   "grasland_ha": 2.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.4,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 0.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 2.7
+    }
+   ]
+  }
+ ]
+}

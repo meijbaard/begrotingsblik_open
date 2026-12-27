@@ -234,22 +234,58 @@
       "toelichting": "Aandeel groene en blauwe landschapselementen in het landelijk gebied."
     },
     {
-      "sleutel": "kansgebieden_analyse",
-      "naam": "Eigen analyse: samenloop van UPLG-opgaven op landbouwgrond",
-      "instantie": "Begrotingsblik, op UPLG-kaarten (provincie Utrecht) en BRP (RVO)",
-      "url": "https://gis.provincie-utrecht.nl/server/rest/services/Opendata/Utrechts_Programma_Landelijk_Gebied/MapServer",
-      "wijze": "analyse",
-      "licentie": "Afgeleid van open data",
-      "toelichting": "Raster van 500 m; per cel het aantal opgaven op of tegen landbouwgrond. Een rekenregel om het gesprek te richten, geen beleid. Zie scripts/analyseer_kansgebieden.py."
+      "sleutel": "kamerbrief_ve_bijlage",
+      "naam": "Inzet in en rond kwetsbare natuur- en watergebieden (26 juni 2026)",
+      "instantie": "Ministerie van LVVN",
+      "url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief, met de voorlopige lijsten van Natura 2000-gebieden, beken en grondwaterbeschermingsgebieden."
     },
     {
-      "sleutel": "kansgebieden_analyse_zh",
-      "naam": "Eigen analyse: samenloop van ZH-PLG-opgaven op landbouwgrond",
-      "instantie": "Begrotingsblik, op ZH-PLG-kaarten (provincie Zuid-Holland) en BRP (RVO)",
-      "url": "https://geodata.zuid-holland.nl/geoserver/ogc/features/v1",
+      "sleutel": "kamerbrief_ve_november",
+      "naam": "Vervolguitwerking kwetsbare natuur- en watergebieden (3 november 2026)",
+      "instantie": "Ministerie van LVVN",
+      "url": "https://open.overheid.nl/documenten/4a4c026d-a92b-4f3f-8ef2-bc2f4f3923a7",
+      "wijze": "handmatig",
+      "licentie": "Openbaar",
+      "toelichting": "Bijlage III bij de Kamerbrief: welke regels het kabinet voor deze gebieden uitwerkt, en wanneer de definitieve lijsten komen."
+    },
+    {
+      "sleutel": "krw_geometrie",
+      "naam": "KRW-oppervlaktewaterlichamen, ligging 2025",
+      "instantie": "Waterkwaliteitsportaal / Informatiehuis Water",
+      "url": "https://www.waterkwaliteitsportaal.nl/download-data",
+      "wijze": "download",
+      "licentie": "Voorwaarden: zie de bron",
+      "toelichting": "De ligging van de beken uit de brief."
+    },
+    {
+      "sleutel": "rivm_grondwater",
+      "naam": "Grondwaterbeschermingsgebieden drinkwater",
+      "instantie": "RIVM (Atlas Natuurlijk Kapitaal)",
+      "url": "https://data.rivm.nl/geo/ank/wfs?service=WFS&request=GetCapabilities",
+      "wijze": "wfs",
+      "licentie": "Open data",
+      "toelichting": "De begrenzing van de grondwaterbeschermingsgebieden, landelijk samengevoegd uit de provinciale kaarten."
+    },
+    {
+      "sleutel": "bodemkaart",
+      "naam": "Bodemkaart van Nederland",
+      "instantie": "TNO / BRO, via PDOK",
+      "url": "https://service.pdok.nl/tno/bro-bodemkaart/atom/index.xml",
+      "wijze": "download",
+      "licentie": "Open data",
+      "toelichting": "Waar veengrond ligt."
+    },
+    {
+      "sleutel": "kansgebieden_analyse",
+      "naam": "Eigen berekening: landbouwgrond in de gebieden uit de brief van Van Essen",
+      "instantie": "Begrotingsblik, op kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+      "url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
       "wijze": "analyse",
       "licentie": "Afgeleid van open data",
-      "toelichting": "Raster van 500 m; per cel het aantal opgaven op of tegen landbouwgrond. De Zuid-Hollandse opgavenset is voorlopig. Een rekenregel om het gesprek te richten, geen beleid."
+      "toelichting": "Voor elke gemeente dezelfde regel: de zones, beken, grondwatergebieden en veenweiden uit de brief, met de hectares landbouwgrond erin. Zie scripts/analyseer_kansgebieden.py."
     },
     {
       "sleutel": "wkp_krw",

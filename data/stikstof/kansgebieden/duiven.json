@@ -1,0 +1,228 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Duiven",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1731.2,
+ "in_opgave_ha": 302.7,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 302.7,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-rijntakken",
+   "naam": "Rijntakken",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 302.7,
+   "grasland_ha": 216.0,
+   "bouwland_ha": 86.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "duiven",
+     "naam": "Duiven",
+     "ha": 302.7
+    },
+    {
+     "slug": "zevenaar",
+     "naam": "Zevenaar",
+     "ha": 2403.8
+    },
+    {
+     "slug": "kampen",
+     "naam": "Kampen",
+     "ha": 1422.3
+    },
+    {
+     "slug": "olst-wijhe",
+     "naam": "Olst-Wijhe",
+     "ha": 1418.9
+    },
+    {
+     "slug": "neder-betuwe",
+     "naam": "Neder-Betuwe",
+     "ha": 1349.5
+    },
+    {
+     "slug": "rheden",
+     "naam": "Rheden",
+     "ha": 1282.9
+    },
+    {
+     "slug": "lingewaard",
+     "naam": "Lingewaard",
+     "ha": 1116.5
+    },
+    {
+     "slug": "buren",
+     "naam": "Buren",
+     "ha": 1038.3
+    },
+    {
+     "slug": "overbetuwe",
+     "naam": "Overbetuwe",
+     "ha": 1025.0
+    },
+    {
+     "slug": "bronckhorst",
+     "naam": "Bronckhorst",
+     "ha": 947.8
+    },
+    {
+     "slug": "voorst",
+     "naam": "Voorst",
+     "ha": 922.2
+    },
+    {
+     "slug": "brummen",
+     "naam": "Brummen",
+     "ha": 865.6
+    },
+    {
+     "slug": "berg-en-dal",
+     "naam": "Berg en Dal",
+     "ha": 802.0
+    },
+    {
+     "slug": "west-betuwe",
+     "naam": "West Betuwe",
+     "ha": 787.5
+    },
+    {
+     "slug": "heerde",
+     "naam": "Heerde",
+     "ha": 684.8
+    },
+    {
+     "slug": "lochem",
+     "naam": "Lochem",
+     "ha": 601.2
+    },
+    {
+     "slug": "maasdriel",
+     "naam": "Maasdriel",
+     "ha": 595.6
+    },
+    {
+     "slug": "west-maas-en-waal",
+     "naam": "West Maas en Waal",
+     "ha": 562.2
+    },
+    {
+     "slug": "zwolle",
+     "naam": "Zwolle",
+     "ha": 555.9
+    },
+    {
+     "slug": "hattem",
+     "naam": "Hattem",
+     "ha": 555.3
+    },
+    {
+     "slug": "deventer",
+     "naam": "Deventer",
+     "ha": 462.0
+    },
+    {
+     "slug": "utrechtse-heuvelrug",
+     "naam": "Utrechtse Heuvelrug",
+     "ha": 428.8
+    },
+    {
+     "slug": "doesburg",
+     "naam": "Doesburg",
+     "ha": 383.3
+    },
+    {
+     "slug": "beuningen",
+     "naam": "Beuningen",
+     "ha": 369.7
+    },
+    {
+     "slug": "wageningen",
+     "naam": "Wageningen",
+     "ha": 307.5
+    },
+    {
+     "slug": "druten",
+     "naam": "Druten",
+     "ha": 298.0
+    },
+    {
+     "slug": "zutphen",
+     "naam": "Zutphen",
+     "ha": 251.5
+    },
+    {
+     "slug": "wijk-bij-duurstede",
+     "naam": "Wijk bij Duurstede",
+     "ha": 204.5
+    },
+    {
+     "slug": "westervoort",
+     "naam": "Westervoort",
+     "ha": 166.0
+    },
+    {
+     "slug": "arnhem",
+     "naam": "Arnhem",
+     "ha": 126.1
+    },
+    {
+     "slug": "renkum",
+     "naam": "Renkum",
+     "ha": 125.1
+    },
+    {
+     "slug": "tiel",
+     "naam": "Tiel",
+     "ha": 105.5
+    },
+    {
+     "slug": "rhenen",
+     "naam": "Rhenen",
+     "ha": 87.8
+    },
+    {
+     "slug": "epe",
+     "naam": "Epe",
+     "ha": 81.2
+    },
+    {
+     "slug": "zaltbommel",
+     "naam": "Zaltbommel",
+     "ha": 69.2
+    },
+    {
+     "slug": "nijmegen",
+     "naam": "Nijmegen",
+     "ha": 52.8
+    },
+    {
+     "slug": "dronten",
+     "naam": "Dronten",
+     "ha": 7.9
+    }
+   ]
+  }
+ ]
+}

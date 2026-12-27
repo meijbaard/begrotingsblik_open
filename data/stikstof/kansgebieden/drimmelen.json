@@ -1,0 +1,154 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Drimmelen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5565.0,
+ "in_opgave_ha": 811.9,
+ "gestapeld_ha": 6.0,
+ "per_type_ha": {
+  "natura2000": 573.7,
+  "beekdal": 95.7,
+  "grondwater": 0.0,
+  "veenweide": 148.5
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-biesbosch",
+   "naam": "Biesbosch",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 573.7,
+   "grasland_ha": 363.8,
+   "bouwland_ha": 210.0,
+   "gestapeld_ha": 6.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 6.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 573.7
+    },
+    {
+     "slug": "altena",
+     "naam": "Altena",
+     "ha": 1972.8
+    },
+    {
+     "slug": "dordrecht",
+     "naam": "Dordrecht",
+     "ha": 900.5
+    },
+    {
+     "slug": "moerdijk",
+     "naam": "Moerdijk",
+     "ha": 37.3
+    },
+    {
+     "slug": "geertruidenberg",
+     "naam": "Geertruidenberg",
+     "ha": 35.6
+    },
+    {
+     "slug": "hardinxveld-giessendam",
+     "naam": "Hardinxveld-Giessendam",
+     "ha": 0.3
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Drimmelen",
+   "type": "veenweide",
+   "landbouw_ha": 148.5,
+   "grasland_ha": 148.5,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 6.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 6.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 148.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-mark-en-vliet",
+   "naam": "Mark en Vliet",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 95.7,
+   "grasland_ha": 48.9,
+   "bouwland_ha": 46.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 95.7
+    },
+    {
+     "slug": "steenbergen",
+     "naam": "Steenbergen",
+     "ha": 628.9
+    },
+    {
+     "slug": "moerdijk",
+     "naam": "Moerdijk",
+     "ha": 392.7
+    },
+    {
+     "slug": "halderberge",
+     "naam": "Halderberge",
+     "ha": 218.4
+    },
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 110.8
+    },
+    {
+     "slug": "etten-leur",
+     "naam": "Etten-Leur",
+     "ha": 77.2
+    },
+    {
+     "slug": "roosendaal",
+     "naam": "Roosendaal",
+     "ha": 35.3
+    },
+    {
+     "slug": "oosterhout",
+     "naam": "Oosterhout",
+     "ha": 22.6
+    }
+   ]
+  }
+ ]
+}

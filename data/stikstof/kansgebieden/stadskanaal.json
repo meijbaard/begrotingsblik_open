@@ -1,0 +1,189 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Stadskanaal",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 7655.6,
+ "in_opgave_ha": 1159.9,
+ "gestapeld_ha": 14.8,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 985.5,
+  "grondwater": 0.0,
+  "veenweide": 189.2
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-kanalen-hunze-veenkolonien",
+   "naam": "Kanalen Hunze / Veenkoloniën",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 477.8,
+   "grasland_ha": 75.5,
+   "bouwland_ha": 402.1,
+   "gestapeld_ha": 3.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 3.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "stadskanaal",
+     "naam": "Stadskanaal",
+     "ha": 477.8
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 1044.4
+    },
+    {
+     "slug": "midden-groningen",
+     "naam": "Midden-Groningen",
+     "ha": 649.2
+    },
+    {
+     "slug": "westerwolde",
+     "naam": "Westerwolde",
+     "ha": 405.5
+    },
+    {
+     "slug": "veendam",
+     "naam": "Veendam",
+     "ha": 375.2
+    },
+    {
+     "slug": "pekela",
+     "naam": "Pekela",
+     "ha": 241.5
+    },
+    {
+     "slug": "oldambt",
+     "naam": "Oldambt",
+     "ha": 93.0
+    },
+    {
+     "slug": "aa-en-hunze",
+     "naam": "Aa en Hunze",
+     "ha": 92.1
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 27.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-kanalen-westerwolde",
+   "naam": "Kanalen Westerwolde",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 424.6,
+   "grasland_ha": 77.2,
+   "bouwland_ha": 346.1,
+   "gestapeld_ha": 10.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 10.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "stadskanaal",
+     "naam": "Stadskanaal",
+     "ha": 424.6
+    },
+    {
+     "slug": "westerwolde",
+     "naam": "Westerwolde",
+     "ha": 1665.2
+    },
+    {
+     "slug": "oldambt",
+     "naam": "Oldambt",
+     "ha": 293.7
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Stadskanaal",
+   "type": "veenweide",
+   "landbouw_ha": 189.2,
+   "grasland_ha": 189.2,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 14.8,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 14.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "stadskanaal",
+     "naam": "Stadskanaal",
+     "ha": 189.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-westerwoldse-aa-zuid-ruiten-aa-runde",
+   "naam": "Westerwoldse Aa Zuid / Ruiten Aa / Runde",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 91.6,
+   "grasland_ha": 47.6,
+   "bouwland_ha": 43.9,
+   "gestapeld_ha": 0.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 0.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "stadskanaal",
+     "naam": "Stadskanaal",
+     "ha": 91.6
+    },
+    {
+     "slug": "westerwolde",
+     "naam": "Westerwolde",
+     "ha": 1482.0
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 485.0
+    },
+    {
+     "slug": "oldambt",
+     "naam": "Oldambt",
+     "ha": 0.7
+    }
+   ]
+  }
+ ]
+}

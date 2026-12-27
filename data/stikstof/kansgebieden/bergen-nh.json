@@ -1,0 +1,81 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Bergen (NH.)",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3105.1,
+ "in_opgave_ha": 470.0,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 470.0,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-noordhollands-duinreservaat",
+   "naam": "Noordhollands Duinreservaat",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 372.7,
+   "grasland_ha": 211.1,
+   "bouwland_ha": 161.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "bergen-nh",
+     "naam": "Bergen (NH.)",
+     "ha": 372.7
+    },
+    {
+     "slug": "castricum",
+     "naam": "Castricum",
+     "ha": 138.8
+    },
+    {
+     "slug": "heemskerk",
+     "naam": "Heemskerk",
+     "ha": 71.6
+    },
+    {
+     "slug": "beverwijk",
+     "naam": "Beverwijk",
+     "ha": 5.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-schoorlse-duinen",
+   "naam": "Schoorlse Duinen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 107.1,
+   "grasland_ha": 106.0,
+   "bouwland_ha": 1.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "bergen-nh",
+     "naam": "Bergen (NH.)",
+     "ha": 107.1
+    }
+   ]
+  }
+ ]
+}

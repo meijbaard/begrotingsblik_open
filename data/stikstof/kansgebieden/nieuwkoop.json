@@ -1,0 +1,95 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Nieuwkoop",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4570.0,
+ "in_opgave_ha": 1650.0,
+ "gestapeld_ha": 810.7,
+ "per_type_ha": {
+  "natura2000": 1095.4,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 1365.4
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Nieuwkoop",
+   "type": "veenweide",
+   "landbouw_ha": 1365.4,
+   "grasland_ha": 1365.4,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 810.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 810.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "nieuwkoop",
+     "naam": "Nieuwkoop",
+     "ha": 1365.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-nieuwkoopse-plassen-de-haeck",
+   "naam": "Nieuwkoopse Plassen & De Haeck",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 1095.4,
+   "grasland_ha": 1092.3,
+   "bouwland_ha": 3.0,
+   "gestapeld_ha": 810.7,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 810.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "nieuwkoop",
+     "naam": "Nieuwkoop",
+     "ha": 1095.4
+    },
+    {
+     "slug": "woerden",
+     "naam": "Woerden",
+     "ha": 394.1
+    },
+    {
+     "slug": "bodegraven-reeuwijk",
+     "naam": "Bodegraven-Reeuwijk",
+     "ha": 362.6
+    },
+    {
+     "slug": "alphen-aan-den-rijn",
+     "naam": "Alphen aan den Rijn",
+     "ha": 306.7
+    },
+    {
+     "slug": "de-ronde-venen",
+     "naam": "De Ronde Venen",
+     "ha": 60.8
+    }
+   ]
+  }
+ ]
+}

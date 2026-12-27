@@ -1,0 +1,234 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Enschede",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4560.0,
+ "in_opgave_ha": 293.9,
+ "gestapeld_ha": 15.0,
+ "per_type_ha": {
+  "natura2000": 225.4,
+  "beekdal": 83.6,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-aamsveen",
+   "naam": "Aamsveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 117.1,
+   "grasland_ha": 84.0,
+   "bouwland_ha": 33.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 117.1
+    }
+   ]
+  },
+  {
+   "id": "beekdal-hagmolenbeek",
+   "naam": "Hagmolenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 66.8,
+   "grasland_ha": 42.4,
+   "bouwland_ha": 24.4,
+   "gestapeld_ha": 12.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 12.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 66.8
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 147.9
+    },
+    {
+     "slug": "hof-van-twente",
+     "naam": "Hof van Twente",
+     "ha": 123.6
+    },
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 54.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-lonnekermeer",
+   "naam": "Lonnekermeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 67.7,
+   "grasland_ha": 47.0,
+   "bouwland_ha": 20.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 67.7
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 36.5
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 2.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-buurserzand-haaksbergerveen",
+   "naam": "Buurserzand & Haaksbergerveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 37.1,
+   "grasland_ha": 28.4,
+   "bouwland_ha": 8.8,
+   "gestapeld_ha": 12.7,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 12.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 37.1
+    },
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 766.5
+    },
+    {
+     "slug": "berkelland",
+     "naam": "Berkelland",
+     "ha": 35.4
+    }
+   ]
+  },
+  {
+   "id": "beekdal-elsbeek",
+   "naam": "Elsbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 9.7,
+   "grasland_ha": 9.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 9.7
+    },
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 101.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-glanerbeek",
+   "naam": "Glanerbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 7.1,
+   "grasland_ha": 4.7,
+   "bouwland_ha": 2.4,
+   "gestapeld_ha": 2.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 7.1
+    },
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 64.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-dinkelland",
+   "naam": "Dinkelland",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 3.4,
+   "grasland_ha": 0.4,
+   "bouwland_ha": 3.0,
+   "gestapeld_ha": 2.4,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 2.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 3.4
+    },
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 1880.2
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 79.9
+    }
+   ]
+  }
+ ]
+}

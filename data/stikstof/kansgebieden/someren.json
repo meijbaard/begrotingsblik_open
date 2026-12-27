@@ -1,0 +1,214 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Someren",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3864.1,
+ "in_opgave_ha": 529.6,
+ "gestapeld_ha": 8.4,
+ "per_type_ha": {
+  "natura2000": 240.3,
+  "beekdal": 273.2,
+  "grondwater": 0.0,
+  "veenweide": 24.6
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-aa-eeuwselse-loop-en-kievitsloop",
+   "naam": "Aa, Eeuwselse Loop en Kievitsloop",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 243.9,
+   "grasland_ha": 86.8,
+   "bouwland_ha": 157.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 243.9
+    },
+    {
+     "slug": "asten",
+     "naam": "Asten",
+     "ha": 180.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 18.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-weerter-en-budelerbergen-ringselven",
+   "naam": "Weerter- en Budelerbergen & Ringselven",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 184.0,
+   "grasland_ha": 39.8,
+   "bouwland_ha": 144.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 184.0
+    },
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 847.1
+    },
+    {
+     "slug": "cranendonck",
+     "naam": "Cranendonck",
+     "ha": 639.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 620.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-aa-vanaf-eeuwselse-loop-tot-helmond",
+   "naam": "Aa vanaf Eeuwselse Loop tot Helmond",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 36.9,
+   "grasland_ha": 28.1,
+   "bouwland_ha": 8.8,
+   "gestapeld_ha": 8.4,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 8.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 36.9
+    },
+    {
+     "slug": "asten",
+     "naam": "Asten",
+     "ha": 224.2
+    },
+    {
+     "slug": "helmond",
+     "naam": "Helmond",
+     "ha": 21.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-strabrechtse-heide-beuven",
+   "naam": "Strabrechtse Heide & Beuven",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 37.7,
+   "grasland_ha": 16.9,
+   "bouwland_ha": 20.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 37.7
+    },
+    {
+     "slug": "heeze-leende",
+     "naam": "Heeze-Leende",
+     "ha": 187.9
+    },
+    {
+     "slug": "geldrop-mierlo",
+     "naam": "Geldrop-Mierlo",
+     "ha": 72.1
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Someren",
+   "type": "veenweide",
+   "landbouw_ha": 24.6,
+   "grasland_ha": 24.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 8.4,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 8.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 24.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-groote-peel",
+   "naam": "Groote Peel",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 18.5,
+   "grasland_ha": 1.1,
+   "bouwland_ha": 17.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 18.5
+    },
+    {
+     "slug": "asten",
+     "naam": "Asten",
+     "ha": 756.1
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 390.0
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 243.9
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 84.4
+    }
+   ]
+  }
+ ]
+}

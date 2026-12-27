@@ -1,0 +1,245 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Voerendaal",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2119.2,
+ "in_opgave_ha": 1193.5,
+ "gestapeld_ha": 43.2,
+ "per_type_ha": {
+  "natura2000": 688.4,
+  "beekdal": 0.0,
+  "grondwater": 546.4,
+  "veenweide": 2.0
+ },
+ "gebieden": [
+  {
+   "id": "grondwater-craubeek",
+   "naam": "Craubeek",
+   "type": "grondwater",
+   "landbouw_ha": 418.3,
+   "grasland_ha": 81.2,
+   "bouwland_ha": 337.1,
+   "gestapeld_ha": 12.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 12.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 418.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 267.3,
+   "grasland_ha": 107.3,
+   "bouwland_ha": 160.0,
+   "gestapeld_ha": 41.3,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 41.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-kunderberg",
+   "naam": "Kunderberg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 259.2,
+   "grasland_ha": 113.1,
+   "bouwland_ha": 146.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 259.2
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 110.8
+    },
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 28.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geleenbeekdal",
+   "naam": "Geleenbeekdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 161.9,
+   "grasland_ha": 32.3,
+   "bouwland_ha": 129.7,
+   "gestapeld_ha": 2.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 2.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 161.9
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 571.1
+    },
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 223.5
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 7.9
+    },
+    {
+     "slug": "beek",
+     "naam": "Beek",
+     "ha": 7.4
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 2.8
+    }
+   ]
+  },
+  {
+   "id": "grondwater-roodborn",
+   "naam": "Roodborn",
+   "type": "grondwater",
+   "landbouw_ha": 128.0,
+   "grasland_ha": 30.9,
+   "bouwland_ha": 97.1,
+   "gestapeld_ha": 29.3,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 29.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 128.0
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 914.1
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 210.4
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Voerendaal",
+   "type": "veenweide",
+   "landbouw_ha": 2.0,
+   "grasland_ha": 2.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 2.0
+    }
+   ]
+  }
+ ]
+}

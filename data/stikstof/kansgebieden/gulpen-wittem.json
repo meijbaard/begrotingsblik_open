@@ -1,0 +1,222 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Gulpen-Wittem",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4803.9,
+ "in_opgave_ha": 3565.5,
+ "gestapeld_ha": 558.6,
+ "per_type_ha": {
+  "natura2000": 3083.1,
+  "beekdal": 131.7,
+  "grondwater": 939.3,
+  "veenweide": 6.8
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 3083.1,
+   "grasland_ha": 1866.1,
+   "bouwland_ha": 1211.4,
+   "gestapeld_ha": 558.6,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 102.6
+    },
+    {
+     "type": "grondwater",
+     "ha": 486.1
+    },
+    {
+     "type": "veenweide",
+     "ha": 6.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  },
+  {
+   "id": "grondwater-roodborn",
+   "naam": "Roodborn",
+   "type": "grondwater",
+   "landbouw_ha": 914.1,
+   "grasland_ha": 306.0,
+   "bouwland_ha": 601.9,
+   "gestapeld_ha": 486.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 486.1
+    },
+    {
+     "type": "beekdal",
+     "ha": 35.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 1.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 914.1
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 210.4
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 128.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-selzerbeek",
+   "naam": "Selzerbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 131.7,
+   "grasland_ha": 98.3,
+   "bouwland_ha": 33.4,
+   "gestapeld_ha": 102.6,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 102.6
+    },
+    {
+     "type": "grondwater",
+     "ha": 35.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 131.7
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 83.6
+    }
+   ]
+  },
+  {
+   "id": "grondwater-de-dommel",
+   "naam": "De Dommel",
+   "type": "grondwater",
+   "landbouw_ha": 25.2,
+   "grasland_ha": 2.1,
+   "bouwland_ha": 23.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 25.2
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 1045.7
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Gulpen-Wittem",
+   "type": "veenweide",
+   "landbouw_ha": 6.8,
+   "grasland_ha": 6.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 6.8,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 6.8
+    },
+    {
+     "type": "grondwater",
+     "ha": 1.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 6.8
+    }
+   ]
+  }
+ ]
+}

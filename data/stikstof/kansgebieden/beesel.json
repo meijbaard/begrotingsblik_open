@@ -1,0 +1,112 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Beesel",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1332.0,
+ "in_opgave_ha": 62.7,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 62.0,
+  "beekdal": 0.7,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-swalmdal",
+   "naam": "Swalmdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 62.0,
+   "grasland_ha": 18.5,
+   "bouwland_ha": 43.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 62.0
+    },
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 301.3
+    }
+   ]
+  },
+  {
+   "id": "beekdal-peelkanalen",
+   "naam": "Peelkanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 0.7,
+   "grasland_ha": 0.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 0.7
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 467.9
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 254.8
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 253.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 244.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 154.8
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 93.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 11.1
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 6.7
+    }
+   ]
+  }
+ ]
+}

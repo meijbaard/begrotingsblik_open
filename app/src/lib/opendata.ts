@@ -200,24 +200,31 @@ export interface NatuurData {
   natura2000: Array<{ naam: string; bescherming: string | null; afstand_km: number }>;
 }
 
-/** Kansrijke gebieden: waar opgaven samenvallen (data/stikstof/kansgebieden/). */
+/** Kansrijke gebieden: de vier gebiedstypen uit de brief van Van Essen, met de
+ *  landbouwgrond erin (data/stikstof/kansgebieden/, voor elke gemeente). */
+export type KansType = 'natura2000' | 'beekdal' | 'grondwater' | 'veenweide';
 export interface Kansgebied {
-  id: string; naam: string; cellen: number;
+  id: string; naam: string; type: KansType;
+  /** Breedte van de zone; bij een beek aan weerszijden. */
+  zone_m?: number;
+  /** Alleen bij een beek: noemt de brief deze breedte zelf? Anders volgt een eigen uitwerking. */
+  vaste_zone?: boolean;
+  /** Hectares in de eigen gemeente. */
   landbouw_ha: number; grasland_ha: number; bouwland_ha: number;
-  /** Groot genoeg om als gebiedsbeeld buiten de gemeente te delen. */
-  deelbaar: boolean;
-  opgaven: string[]; meeste_opgaven_in_een_cel: number;
-  landbouw_in_opgave_ha: Record<string, number>;
+  /** Daarvan ook in een ander gebiedstype. */
+  gestapeld_ha: number;
+  samen_met: Array<{ type: KansType; ha: number }>;
   gemeenten: Array<{ slug: string; naam: string; ha: number }>;
 }
 export interface KansgebiedenData {
-  metadata: Metadata & { gemeente: string };
-  methode: { cel_m: number; min_landbouw_ha: number; min_opgaven: number;
-    /** Alleen als deze gemeente een lagere drempel heeft dan de gewone. */
-    min_opgaven_standaard?: number; min_eigen_ha: number; min_deelbaar_ha: number;
-    opgaven: Record<string, string>; niet_meegeteld: string[] };
-  regio: Array<{ slug: string; naam: string; uplg: boolean }>;
+  metadata: Metadata & { gemeente: string; peiljaar_brp: number };
+  methode: { typen: Record<KansType, string>; beek_m: number };
+  /** Alle landbouwgrond in de gemeente, en het deel in minstens één of in meer gebiedstypen. */
+  landbouw_ha: number; in_opgave_ha: number; gestapeld_ha: number;
+  per_type_ha: Record<KansType, number>;
   gebieden: Kansgebied[];
+  /** De gemeente en haar buren; alleen bij gemeenten met verwerkte jaarstukken. */
+  regio?: Array<{ slug: string; naam: string }>;
 }
 
 /** Het landschap van één gemeente in het UPLG (alleen in het gemeentedeel). */

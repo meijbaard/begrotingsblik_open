@@ -1,0 +1,69 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Borne",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1157.4,
+ "in_opgave_ha": 199.5,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 199.5,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-oude-bornschebeek",
+   "naam": "Oude Bornschebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 199.5,
+   "grasland_ha": 120.8,
+   "bouwland_ha": 78.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "borne",
+     "naam": "Borne",
+     "ha": 199.5
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 167.1
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 44.5
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 34.2
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 6.6
+    }
+   ]
+  }
+ ]
+}

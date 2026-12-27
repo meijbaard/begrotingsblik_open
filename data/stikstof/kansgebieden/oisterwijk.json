@@ -1,0 +1,210 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Oisterwijk",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3663.9,
+ "in_opgave_ha": 1302.5,
+ "gestapeld_ha": 1.1,
+ "per_type_ha": {
+  "natura2000": 1300.2,
+  "beekdal": 2.3,
+  "grondwater": 0.0,
+  "veenweide": 1.1
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-kampina-oisterwijkse-vennen",
+   "naam": "Kampina & Oisterwijkse Vennen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 1081.4,
+   "grasland_ha": 709.1,
+   "bouwland_ha": 372.4,
+   "gestapeld_ha": 1.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 1.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 1081.4
+    },
+    {
+     "slug": "boxtel",
+     "naam": "Boxtel",
+     "ha": 593.8
+    },
+    {
+     "slug": "oirschot",
+     "naam": "Oirschot",
+     "ha": 214.1
+    },
+    {
+     "slug": "tilburg",
+     "naam": "Tilburg",
+     "ha": 86.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-loonse-en-drunense-duinen-leemkuilen",
+   "naam": "Loonse en Drunense Duinen & Leemkuilen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 193.1,
+   "grasland_ha": 49.9,
+   "bouwland_ha": 142.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 193.1
+    },
+    {
+     "slug": "tilburg",
+     "naam": "Tilburg",
+     "ha": 1275.3
+    },
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 757.1
+    },
+    {
+     "slug": "heusden",
+     "naam": "Heusden",
+     "ha": 465.5
+    },
+    {
+     "slug": "loon-op-zand",
+     "naam": "Loon op Zand",
+     "ha": 353.9
+    },
+    {
+     "slug": "waalwijk",
+     "naam": "Waalwijk",
+     "ha": 14.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-kempenland-west",
+   "naam": "Kempenland-West",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 25.7,
+   "grasland_ha": 21.9,
+   "bouwland_ha": 3.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 25.7
+    },
+    {
+     "slug": "hilvarenbeek",
+     "naam": "Hilvarenbeek",
+     "ha": 1719.4
+    },
+    {
+     "slug": "bladel",
+     "naam": "Bladel",
+     "ha": 1253.9
+    },
+    {
+     "slug": "oirschot",
+     "naam": "Oirschot",
+     "ha": 1067.8
+    },
+    {
+     "slug": "eersel",
+     "naam": "Eersel",
+     "ha": 787.7
+    },
+    {
+     "slug": "reusel-de-mierden",
+     "naam": "Reusel-De Mierden",
+     "ha": 755.4
+    },
+    {
+     "slug": "veldhoven",
+     "naam": "Veldhoven",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-beekse-bergen",
+   "naam": "Beekse Bergen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 2.3,
+   "grasland_ha": 0.0,
+   "bouwland_ha": 2.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 2.3
+    },
+    {
+     "slug": "hilvarenbeek",
+     "naam": "Hilvarenbeek",
+     "ha": 2.2
+    },
+    {
+     "slug": "tilburg",
+     "naam": "Tilburg",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Oisterwijk",
+   "type": "veenweide",
+   "landbouw_ha": 1.1,
+   "grasland_ha": 1.1,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 1.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 1.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 1.1
+    }
+   ]
+  }
+ ]
+}

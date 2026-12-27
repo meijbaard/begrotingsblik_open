@@ -1,0 +1,213 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Gennep",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2217.3,
+ "in_opgave_ha": 689.4,
+ "gestapeld_ha": 73.3,
+ "per_type_ha": {
+  "natura2000": 560.1,
+  "beekdal": 101.7,
+  "grondwater": 0.0,
+  "veenweide": 101.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-maasduinen",
+   "naam": "Maasduinen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 300.6,
+   "grasland_ha": 99.3,
+   "bouwland_ha": 201.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 300.6
+    },
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 2886.9
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 704.5
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 248.4
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 114.9
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 76.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-zeldersche-driessen",
+   "naam": "Zeldersche Driessen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 161.1,
+   "grasland_ha": 89.1,
+   "bouwland_ha": 72.1,
+   "gestapeld_ha": 52.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 52.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 161.1
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Gennep",
+   "type": "veenweide",
+   "landbouw_ha": 101.0,
+   "grasland_ha": 101.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 52.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 52.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 101.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tielebeek",
+   "naam": "Tielebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 101.7,
+   "grasland_ha": 46.7,
+   "bouwland_ha": 55.0,
+   "gestapeld_ha": 21.3,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 21.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 101.7
+    },
+    {
+     "slug": "mook-en-middelaar",
+     "naam": "Mook en Middelaar",
+     "ha": 2.5
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 2.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-oeffelter-meent",
+   "naam": "Oeffelter Meent",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 65.0,
+   "grasland_ha": 59.6,
+   "bouwland_ha": 5.4,
+   "gestapeld_ha": 1.1,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 1.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 65.0
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 196.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-sint-jansberg",
+   "naam": "Sint Jansberg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 33.4,
+   "grasland_ha": 23.5,
+   "bouwland_ha": 9.9,
+   "gestapeld_ha": 20.2,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 20.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 33.4
+    },
+    {
+     "slug": "berg-en-dal",
+     "naam": "Berg en Dal",
+     "ha": 118.6
+    },
+    {
+     "slug": "mook-en-middelaar",
+     "naam": "Mook en Middelaar",
+     "ha": 72.2
+    }
+   ]
+  }
+ ]
+}

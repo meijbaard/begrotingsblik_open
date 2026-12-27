@@ -30,7 +30,7 @@ import type {
 
 export type {
   Duiding, Cijfer, Bron, Begrip, Begrippen, Bronnen, Metadata,
-  BeleidItem, BeleidData, DataMap, Doel, DoelenData, PercelenData, UplgLaag, UplgData, GebiedsprocesData, StukkenManifest, NatuurData, Kansgebied, KansgebiedenData,
+  BeleidItem, BeleidData, DataMap, Doel, DoelenData, PercelenData, UplgLaag, UplgData, GebiedsprocesData, StukkenManifest, NatuurData, Kansgebied, KansType, KansgebiedenData,
   GebiedsprocesGemeente, GebiedsprocesProvinciaal, BeleidGemeente,
 } from './opendata.ts';
 export { OntbrekendeData, _wisCache } from './opendata.ts';
@@ -767,13 +767,11 @@ export function bronnenVoorProvincie(
 ): string[] {
   const uplg = bron.uplg ?? 'uplg_kaarten';
   const natuur = bron.natuur ?? 'natuurbeheerplan';
-  const utrecht = uplg === 'uplg_kaarten';
   return [...new Set(sleutels.flatMap((s) => {
     if (s === 'uplg_kaarten') return [uplg];
     if (s === 'natuurbeheerplan') return [natuur];
     // De groenblauwe dooradering per ULG-deelgebied is een Utrechtse kaart.
     if (s === 'gbda_provincie') return natuur === 'natuurbeheerplan' ? [s] : [];
-    if (s === 'kansgebieden_analyse') return [utrecht ? s : 'kansgebieden_analyse_zh'];
     return [s];
   }))];
 }

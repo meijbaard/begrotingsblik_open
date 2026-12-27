@@ -1,0 +1,229 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Gemert-Bakel",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5896.3,
+ "in_opgave_ha": 657.0,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 137.9,
+  "beekdal": 519.2,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-peelse-loop",
+   "naam": "Peelse Loop",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 278.5,
+   "grasland_ha": 156.3,
+   "bouwland_ha": 122.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 278.5
+    },
+    {
+     "slug": "meierijstad",
+     "naam": "Meierijstad",
+     "ha": 1.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-bakelse-aa-oude-aa-en-kaweise-loop",
+   "naam": "Bakelse Aa, Oude Aa en Kaweise Loop",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 147.1,
+   "grasland_ha": 34.3,
+   "bouwland_ha": 112.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 147.1
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 460.8
+    },
+    {
+     "slug": "helmond",
+     "naam": "Helmond",
+     "ha": 78.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-deurnsche-peel-mariapeel",
+   "naam": "Deurnsche Peel & Mariapeel",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 137.9,
+   "grasland_ha": 38.0,
+   "bouwland_ha": 99.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 137.9
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 1606.8
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 975.4
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 387.4
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 192.3
+    }
+   ]
+  },
+  {
+   "id": "beekdal-peelkanalen",
+   "naam": "Peelkanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 93.6,
+   "grasland_ha": 51.7,
+   "bouwland_ha": 41.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 93.6
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 467.9
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 254.8
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 253.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 244.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 154.8
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 11.1
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 6.7
+    },
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-aef-bovenloopjes-noord-limburg",
+   "naam": "AEF-bovenloopjes Noord-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 3.0,
+   "grasland_ha": 3.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 3.0
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 1613.3
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 869.3
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 708.1
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 94.3
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 33.9
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 4.8
+    }
+   ]
+  }
+ ]
+}

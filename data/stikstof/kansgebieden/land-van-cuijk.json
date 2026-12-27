@@ -1,0 +1,465 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Land van Cuijk",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 19738.3,
+ "in_opgave_ha": 1982.0,
+ "gestapeld_ha": 2.2,
+ "per_type_ha": {
+  "natura2000": 328.7,
+  "beekdal": 1612.9,
+  "grondwater": 0.0,
+  "veenweide": 42.7
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-sambeeksche-uitwatering",
+   "naam": "Sambeeksche Uitwatering",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 311.4,
+   "grasland_ha": 128.6,
+   "bouwland_ha": 182.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 311.4
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oploosche-molenbeek",
+   "naam": "Oploosche Molenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 301.8,
+   "grasland_ha": 95.8,
+   "bouwland_ha": 206.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 301.8
+    }
+   ]
+  },
+  {
+   "id": "beekdal-st-jansbeek",
+   "naam": "St Jansbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 285.1,
+   "grasland_ha": 135.8,
+   "bouwland_ha": 149.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 285.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-oeffelter-meent",
+   "naam": "Oeffelter Meent",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 196.4,
+   "grasland_ha": 145.4,
+   "bouwland_ha": 51.0,
+   "gestapeld_ha": 2.2,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 2.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 196.4
+    },
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 65.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tochtsloot",
+   "naam": "Tochtsloot",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 198.1,
+   "grasland_ha": 115.5,
+   "bouwland_ha": 82.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 198.1
+    },
+    {
+     "slug": "heumen",
+     "naam": "Heumen",
+     "ha": 2.1
+    }
+   ]
+  },
+  {
+   "id": "beekdal-halsche-beek-en-hooge-raam",
+   "naam": "Halsche Beek en Hooge Raam",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 187.2,
+   "grasland_ha": 116.5,
+   "bouwland_ha": 70.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 187.2
+    },
+    {
+     "slug": "maashorst",
+     "naam": "Maashorst",
+     "ha": 38.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tovensche-beek",
+   "naam": "Tovensche Beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 167.0,
+   "grasland_ha": 41.7,
+   "bouwland_ha": 125.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 167.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-loobeek-en-molenbeek",
+   "naam": "Loobeek en Molenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 119.8,
+   "grasland_ha": 40.8,
+   "bouwland_ha": 78.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 119.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 444.5
+    },
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 2.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-aef-bovenloopjes-noord-limburg",
+   "naam": "AEF-bovenloopjes Noord-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 94.3,
+   "grasland_ha": 32.3,
+   "bouwland_ha": 62.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 94.3
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 1613.3
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 869.3
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 708.1
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 33.9
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 4.8
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 3.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-maasduinen",
+   "naam": "Maasduinen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 76.2,
+   "grasland_ha": 23.9,
+   "bouwland_ha": 52.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 76.2
+    },
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 2886.9
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 704.5
+    },
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 300.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 248.4
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 114.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-boschhuizerbergen",
+   "naam": "Boschhuizerbergen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 56.1,
+   "grasland_ha": 15.5,
+   "bouwland_ha": 40.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 56.1
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 106.9
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Land van Cuijk",
+   "type": "veenweide",
+   "landbouw_ha": 42.7,
+   "grasland_ha": 42.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 42.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-peelkanalen",
+   "naam": "Peelkanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 6.7,
+   "grasland_ha": 2.1,
+   "bouwland_ha": 4.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 6.7
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 467.9
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 254.8
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 253.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 244.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 154.8
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 93.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 11.1
+    },
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tielebeek",
+   "naam": "Tielebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 2.2,
+   "grasland_ha": 1.7,
+   "bouwland_ha": 0.6,
+   "gestapeld_ha": 2.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 2.2
+    },
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 101.7
+    },
+    {
+     "slug": "mook-en-middelaar",
+     "naam": "Mook en Middelaar",
+     "ha": 2.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oostrumsche-beek",
+   "naam": "Oostrumsche Beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 2.0,
+   "grasland_ha": 0.0,
+   "bouwland_ha": 2.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 2.0
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 178.8
+    },
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 1.9
+    }
+   ]
+  }
+ ]
+}

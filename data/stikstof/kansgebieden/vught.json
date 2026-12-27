@@ -1,0 +1,199 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Vught",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2420.9,
+ "in_opgave_ha": 1378.5,
+ "gestapeld_ha": 59.3,
+ "per_type_ha": {
+  "natura2000": 1351.2,
+  "beekdal": 17.0,
+  "grondwater": 59.3,
+  "veenweide": 10.3
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-loonse-en-drunense-duinen-leemkuilen",
+   "naam": "Loonse en Drunense Duinen & Leemkuilen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 757.1,
+   "grasland_ha": 532.2,
+   "bouwland_ha": 223.0,
+   "gestapeld_ha": 59.3,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 59.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 757.1
+    },
+    {
+     "slug": "tilburg",
+     "naam": "Tilburg",
+     "ha": 1275.3
+    },
+    {
+     "slug": "heusden",
+     "naam": "Heusden",
+     "ha": 465.5
+    },
+    {
+     "slug": "loon-op-zand",
+     "naam": "Loon op Zand",
+     "ha": 353.9
+    },
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 193.1
+    },
+    {
+     "slug": "waalwijk",
+     "naam": "Waalwijk",
+     "ha": 14.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-vlijmens-ven-moerputten-bossche-broek",
+   "naam": "Vlijmens Ven, Moerputten & Bossche Broek",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 639.3,
+   "grasland_ha": 393.5,
+   "bouwland_ha": 245.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 639.3
+    },
+    {
+     "slug": "heusden",
+     "naam": "Heusden",
+     "ha": 315.0
+    },
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 31.4
+    },
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 14.9
+    }
+   ]
+  },
+  {
+   "id": "grondwater-helvoirt",
+   "naam": "Helvoirt",
+   "type": "grondwater",
+   "landbouw_ha": 59.3,
+   "grasland_ha": 29.3,
+   "bouwland_ha": 29.9,
+   "gestapeld_ha": 59.3,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 59.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 59.3
+    }
+   ]
+  },
+  {
+   "id": "beekdal-midden-en-beneden-dommel",
+   "naam": "Midden- en Beneden Dommel",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 17.0,
+   "grasland_ha": 12.4,
+   "bouwland_ha": 4.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 17.0
+    },
+    {
+     "slug": "meierijstad",
+     "naam": "Meierijstad",
+     "ha": 404.4
+    },
+    {
+     "slug": "boxtel",
+     "naam": "Boxtel",
+     "ha": 239.3
+    },
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 163.0
+    },
+    {
+     "slug": "son-en-breugel",
+     "naam": "Son en Breugel",
+     "ha": 74.8
+    },
+    {
+     "slug": "nuenen-gerwen-en-nederwetten",
+     "naam": "Nuenen, Gerwen en Nederwetten",
+     "ha": 50.7
+    },
+    {
+     "slug": "eindhoven",
+     "naam": "Eindhoven",
+     "ha": 19.3
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Vught",
+   "type": "veenweide",
+   "landbouw_ha": 10.3,
+   "grasland_ha": 10.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 10.3
+    }
+   ]
+  }
+ ]
+}

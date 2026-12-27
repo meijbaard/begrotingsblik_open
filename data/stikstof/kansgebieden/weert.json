@@ -1,0 +1,184 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Weert",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4001.9,
+ "in_opgave_ha": 1837.0,
+ "gestapeld_ha": 165.1,
+ "per_type_ha": {
+  "natura2000": 847.1,
+  "beekdal": 1127.6,
+  "grondwater": 0.0,
+  "veenweide": 27.5
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-weerter-en-budelerbergen-ringselven",
+   "naam": "Weerter- en Budelerbergen & Ringselven",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 847.1,
+   "grasland_ha": 510.3,
+   "bouwland_ha": 336.3,
+   "gestapeld_ha": 148.5,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 146.1
+    },
+    {
+     "type": "veenweide",
+     "ha": 2.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 847.1
+    },
+    {
+     "slug": "cranendonck",
+     "naam": "Cranendonck",
+     "ha": 639.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 620.5
+    },
+    {
+     "slug": "someren",
+     "naam": "Someren",
+     "ha": 184.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tungelroysebeek",
+   "naam": "Tungelroysebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 673.5,
+   "grasland_ha": 205.2,
+   "bouwland_ha": 468.3,
+   "gestapeld_ha": 65.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 61.3
+    },
+    {
+     "type": "veenweide",
+     "ha": 4.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 673.5
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 438.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 85.9
+    },
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 2.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-aef-bovenloopjes-midden-limburg",
+   "naam": "AEF-bovenloopjes Midden-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 474.6,
+   "grasland_ha": 228.5,
+   "bouwland_ha": 244.5,
+   "gestapeld_ha": 97.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 84.8
+    },
+    {
+     "type": "veenweide",
+     "ha": 12.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 474.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 577.7
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 446.0
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 35.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Weert",
+   "type": "veenweide",
+   "landbouw_ha": 27.5,
+   "grasland_ha": 27.5,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 19.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.4
+    },
+    {
+     "type": "beekdal",
+     "ha": 16.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 27.5
+    }
+   ]
+  }
+ ]
+}

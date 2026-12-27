@@ -22,7 +22,8 @@ test('de sectie Landelijk gebied hangt aan één capability; UPLG & beleid ook a
   for (const p of sectie) {
     assert.equal(p.verbergZonderData, true, `${p.id} moet zich verbergen zonder data`);
     assert.equal(beschikbaar(p.id, manifest('landelijk_gebied', 'uplg')), true);
-    assert.equal(beschikbaar(p.id, manifest('basefin')), false);
+    // Kansrijke gebieden volgen een landelijke regel en zijn er voor elke gemeente.
+    assert.equal(beschikbaar(p.id, manifest('basefin')), p.id === 'kansgebieden', p.id);
   }
   // Het Utrechtse programma alleen met 'uplg': Kaag en
   // Braassem heeft landelijk gebied, maar geen UPLG.
@@ -33,9 +34,10 @@ test('de sectie Landelijk gebied hangt aan één capability; UPLG & beleid ook a
   }
 });
 
-test('zonder de capability staat de hele sectie niet in het menu', () => {
+test('zonder de capability staan alleen de kansrijke gebieden in het menu', () => {
   const m = manifest('basefin', 'tv_data', 'bestuur');
-  assert.equal(inSectie('stikstof').some((p) => toonInMenu(p, m)), false);
+  assert.deepEqual(inSectie('stikstof').filter((p) => toonInMenu(p, m)).map((p) => p.id), ['kansgebieden']);
+  assert.ok(LANDELIJKE_PAGINAS.includes('kansgebieden'));
 });
 
 test('met de capability staat de sectie er wel', () => {
@@ -183,9 +185,7 @@ test('de domeinpagina\'s volgen het afgesproken contract', () => {
 });
 
 test('een domein zonder zichtbare pagina verdwijnt, de rest blijft in volgorde', () => {
-  // De regel "geen data": Landelijk gebied buiten Woudenberg is er niet,
-  // ook niet als gedimde tab.
-  const zonder = PAGINAS.filter((p) => toonInMenu(p, manifest('basefin', 'tv_data')));
+  const zonder = PAGINAS.filter((p) => p.domein !== 'Landelijk gebied' && toonInMenu(p, manifest('basefin', 'tv_data')));
   assert.deepEqual(zichtbareDomeinen(zonder).map((d) => d.naam),
     ['Participatie en inkomen', 'Jeugd', 'Wmo', 'Gezondheid', 'Opvang & nieuwkomers',
       'Onderwijs', 'Vrije tijd', 'Wonen', 'Buitenruimte']);

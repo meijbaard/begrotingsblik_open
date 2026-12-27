@@ -1,0 +1,58 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "'s-Gravenhage",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 87.8,
+ "in_opgave_ha": 19.9,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 19.9,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-solleveld-kapittelduinen",
+   "naam": "Solleveld & Kapittelduinen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 19.9,
+   "grasland_ha": 19.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "den-haag",
+     "naam": "'s-Gravenhage",
+     "ha": 19.9
+    },
+    {
+     "slug": "rotterdam",
+     "naam": "Rotterdam",
+     "ha": 82.8
+    },
+    {
+     "slug": "westland",
+     "naam": "Westland",
+     "ha": 26.4
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Oudewater",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2824.2,
+ "in_opgave_ha": 1676.2,
+ "gestapeld_ha": 8.4,
+ "per_type_ha": {
+  "natura2000": 11.9,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 1672.7
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Oudewater",
+   "type": "veenweide",
+   "landbouw_ha": 1672.7,
+   "grasland_ha": 1672.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 8.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 8.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oudewater",
+     "naam": "Oudewater",
+     "ha": 1672.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-broekvelden-vettenbroek-polder-stein",
+   "naam": "Broekvelden, Vettenbroek & Polder Stein",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 11.9,
+   "grasland_ha": 11.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 8.4,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 8.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oudewater",
+     "naam": "Oudewater",
+     "ha": 11.9
+    },
+    {
+     "slug": "bodegraven-reeuwijk",
+     "naam": "Bodegraven-Reeuwijk",
+     "ha": 550.3
+    },
+    {
+     "slug": "krimpenerwaard",
+     "naam": "Krimpenerwaard",
+     "ha": 116.5
+    }
+   ]
+  }
+ ]
+}

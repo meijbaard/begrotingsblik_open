@@ -1,0 +1,114 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Oost Gelre",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 7239.1,
+ "in_opgave_ha": 415.2,
+ "gestapeld_ha": 2.1,
+ "per_type_ha": {
+  "natura2000": 214.5,
+  "beekdal": 200.7,
+  "grondwater": 0.0,
+  "veenweide": 2.1
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-korenburgerveen",
+   "naam": "Korenburgerveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 214.5,
+   "grasland_ha": 177.7,
+   "bouwland_ha": 36.8,
+   "gestapeld_ha": 2.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 2.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oost-gelre",
+     "naam": "Oost Gelre",
+     "ha": 214.5
+    },
+    {
+     "slug": "winterswijk",
+     "naam": "Winterswijk",
+     "ha": 197.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-groenlose-slinge",
+   "naam": "Groenlose Slinge",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 200.7,
+   "grasland_ha": 131.2,
+   "bouwland_ha": 69.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "oost-gelre",
+     "naam": "Oost Gelre",
+     "ha": 200.7
+    },
+    {
+     "slug": "berkelland",
+     "naam": "Berkelland",
+     "ha": 446.6
+    },
+    {
+     "slug": "winterswijk",
+     "naam": "Winterswijk",
+     "ha": 408.3
+    },
+    {
+     "slug": "lochem",
+     "naam": "Lochem",
+     "ha": 22.4
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Oost Gelre",
+   "type": "veenweide",
+   "landbouw_ha": 2.1,
+   "grasland_ha": 2.1,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "oost-gelre",
+     "naam": "Oost Gelre",
+     "ha": 2.1
+    }
+   ]
+  }
+ ]
+}

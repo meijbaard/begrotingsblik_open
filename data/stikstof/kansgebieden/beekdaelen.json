@@ -1,0 +1,187 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Beekdaelen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4332.7,
+ "in_opgave_ha": 677.2,
+ "gestapeld_ha": 1.1,
+ "per_type_ha": {
+  "natura2000": 637.1,
+  "beekdal": 38.3,
+  "grondwater": 0.0,
+  "veenweide": 2.9
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-geleenbeekdal",
+   "naam": "Geleenbeekdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 571.1,
+   "grasland_ha": 217.8,
+   "bouwland_ha": 353.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 571.1
+    },
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 223.5
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 161.9
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 7.9
+    },
+    {
+     "slug": "beek",
+     "naam": "Beek",
+     "ha": 7.4
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 2.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 66.0,
+   "grasland_ha": 32.5,
+   "bouwland_ha": 33.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  },
+  {
+   "id": "beekdal-rode-beek-brunssum",
+   "naam": "Rode Beek Brunssum",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 38.3,
+   "grasland_ha": 33.1,
+   "bouwland_ha": 5.2,
+   "gestapeld_ha": 1.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 1.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 38.3
+    },
+    {
+     "slug": "echt-susteren",
+     "naam": "Echt-Susteren",
+     "ha": 106.4
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 14.3
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Beekdaelen",
+   "type": "veenweide",
+   "landbouw_ha": 2.9,
+   "grasland_ha": 2.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 1.1,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 1.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 2.9
+    }
+   ]
+  }
+ ]
+}

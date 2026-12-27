@@ -1,0 +1,113 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Leeuwarden",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 15522.3,
+ "in_opgave_ha": 1685.2,
+ "gestapeld_ha": 653.4,
+ "per_type_ha": {
+  "natura2000": 680.3,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 1658.3
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Leeuwarden",
+   "type": "veenweide",
+   "landbouw_ha": 1658.3,
+   "grasland_ha": 1658.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 653.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 653.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leeuwarden",
+     "naam": "Leeuwarden",
+     "ha": 1658.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-alde-feanen",
+   "naam": "Alde Feanen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 454.8,
+   "grasland_ha": 454.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 444.4,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 444.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leeuwarden",
+     "naam": "Leeuwarden",
+     "ha": 454.8
+    },
+    {
+     "slug": "smallingerland",
+     "naam": "Smallingerland",
+     "ha": 470.9
+    },
+    {
+     "slug": "tytsjerksteradiel",
+     "naam": "Tytsjerksteradiel",
+     "ha": 374.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-groote-wielen",
+   "naam": "Groote Wielen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 225.5,
+   "grasland_ha": 222.0,
+   "bouwland_ha": 3.4,
+   "gestapeld_ha": 209.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 209.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leeuwarden",
+     "naam": "Leeuwarden",
+     "ha": 225.5
+    },
+    {
+     "slug": "tytsjerksteradiel",
+     "naam": "Tytsjerksteradiel",
+     "ha": 399.0
+    }
+   ]
+  }
+ ]
+}

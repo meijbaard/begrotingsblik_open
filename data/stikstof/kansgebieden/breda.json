@@ -1,0 +1,231 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Breda",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3468.2,
+ "in_opgave_ha": 630.6,
+ "gestapeld_ha": 20.5,
+ "per_type_ha": {
+  "natura2000": 58.2,
+  "beekdal": 347.8,
+  "grondwater": 0.0,
+  "veenweide": 245.1
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Breda",
+   "type": "veenweide",
+   "landbouw_ha": 245.1,
+   "grasland_ha": 245.1,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 19.7,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 19.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 245.1
+    }
+   ]
+  },
+  {
+   "id": "beekdal-bijloop-turfvaart",
+   "naam": "Bijloop - Turfvaart",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 182.2,
+   "grasland_ha": 78.6,
+   "bouwland_ha": 103.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 182.2
+    },
+    {
+     "slug": "zundert",
+     "naam": "Zundert",
+     "ha": 474.4
+    },
+    {
+     "slug": "etten-leur",
+     "naam": "Etten-Leur",
+     "ha": 20.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-mark-en-vliet",
+   "naam": "Mark en Vliet",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 110.8,
+   "grasland_ha": 97.9,
+   "bouwland_ha": 12.9,
+   "gestapeld_ha": 19.7,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 19.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 110.8
+    },
+    {
+     "slug": "steenbergen",
+     "naam": "Steenbergen",
+     "ha": 628.9
+    },
+    {
+     "slug": "moerdijk",
+     "naam": "Moerdijk",
+     "ha": 392.7
+    },
+    {
+     "slug": "halderberge",
+     "naam": "Halderberge",
+     "ha": 218.4
+    },
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 95.7
+    },
+    {
+     "slug": "etten-leur",
+     "naam": "Etten-Leur",
+     "ha": 77.2
+    },
+    {
+     "slug": "roosendaal",
+     "naam": "Roosendaal",
+     "ha": 35.3
+    },
+    {
+     "slug": "oosterhout",
+     "naam": "Oosterhout",
+     "ha": 22.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-ulvenhoutse-bos",
+   "naam": "Ulvenhoutse Bos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 58.2,
+   "grasland_ha": 41.2,
+   "bouwland_ha": 17.0,
+   "gestapeld_ha": 0.9,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 0.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 58.2
+    },
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 5.4
+    }
+   ]
+  },
+  {
+   "id": "beekdal-chaamse-beken",
+   "naam": "Chaamse beken",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 43.5,
+   "grasland_ha": 32.2,
+   "bouwland_ha": 11.3,
+   "gestapeld_ha": 0.9,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 0.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 43.5
+    },
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 930.3
+    },
+    {
+     "slug": "gilze-en-rijen",
+     "naam": "Gilze en Rijen",
+     "ha": 13.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-galdersche-beek",
+   "naam": "Galdersche beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 11.4,
+   "grasland_ha": 7.4,
+   "bouwland_ha": 4.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 11.4
+    },
+    {
+     "slug": "zundert",
+     "naam": "Zundert",
+     "ha": 165.4
+    },
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 92.3
+    }
+   ]
+  }
+ ]
+}

@@ -52,7 +52,7 @@ test('geen vaste programmanaam in tekstwaarden van het script (labels, koppen)',
 test('geen vaste provinciale bronsleutel buiten de lijsten van bronnenVoorProvincie', () => {
   // 'Natuurbeheerplan 2027 provincie Utrecht' stond nog onder de kaart van
   // Kaag en Braassem: bronNaam('natuurbeheerplan') vast.
-  const vast = /(bronNaam|bronVan)\('(natuurbeheerplan|uplg_kaarten|kansgebieden_analyse|gbda_provincie)'\)|bron: '(natuurbeheerplan|uplg_kaarten|kansgebieden_analyse|gbda_provincie)'/;
+  const vast = /(bronNaam|bronVan)\('(natuurbeheerplan|uplg_kaarten|gbda_provincie)'\)|bron: '(natuurbeheerplan|uplg_kaarten|gbda_provincie)'/;
   for (const f of BESTANDEN) {
     const regels = lees(f).split('\n').filter((r) => vast.test(r));
     assert.deepEqual(regels, [], `${f} noemt een provinciale bron vast; neem hem uit het profiel of metadata.bron_sleutel`);

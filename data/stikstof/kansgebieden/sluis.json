@@ -1,0 +1,66 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Sluis",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 21873.0,
+ "in_opgave_ha": 289.8,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 289.8,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-groote-gat",
+   "naam": "Groote Gat",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 224.2,
+   "grasland_ha": 64.2,
+   "bouwland_ha": 160.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "sluis",
+     "naam": "Sluis",
+     "ha": 224.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-zwin-kievittepolder",
+   "naam": "Zwin & Kievittepolder",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 65.7,
+   "grasland_ha": 45.8,
+   "bouwland_ha": 19.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "sluis",
+     "naam": "Sluis",
+     "ha": 65.7
+    }
+   ]
+  }
+ ]
+}

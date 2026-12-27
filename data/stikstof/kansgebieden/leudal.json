@@ -1,0 +1,308 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Leudal",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 8800.0,
+ "in_opgave_ha": 2098.2,
+ "gestapeld_ha": 212.9,
+ "per_type_ha": {
+  "natura2000": 298.8,
+  "beekdal": 1379.7,
+  "grondwater": 630.2,
+  "veenweide": 2.3
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-aef-bovenloopjes-midden-limburg",
+   "naam": "AEF-bovenloopjes Midden-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 577.7,
+   "grasland_ha": 138.9,
+   "bouwland_ha": 426.3,
+   "gestapeld_ha": 124.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 17.9
+    },
+    {
+     "type": "grondwater",
+     "ha": 106.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 577.7
+    },
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 474.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 446.0
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 35.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tungelroysebeek",
+   "naam": "Tungelroysebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 438.6,
+   "grasland_ha": 192.6,
+   "bouwland_ha": 246.1,
+   "gestapeld_ha": 70.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 68.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 2.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 438.6
+    },
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 673.5
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 85.9
+    },
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 2.7
+    }
+   ]
+  },
+  {
+   "id": "grondwater-heel",
+   "naam": "Heel",
+   "type": "grondwater",
+   "landbouw_ha": 374.2,
+   "grasland_ha": 99.3,
+   "bouwland_ha": 274.8,
+   "gestapeld_ha": 62.2,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 62.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 374.2
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 62.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-leudal",
+   "naam": "Leudal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 298.8,
+   "grasland_ha": 116.6,
+   "bouwland_ha": 182.2,
+   "gestapeld_ha": 104.6,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 104.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 298.8
+    }
+   ]
+  },
+  {
+   "id": "grondwater-beegden",
+   "naam": "Beegden",
+   "type": "grondwater",
+   "landbouw_ha": 255.9,
+   "grasland_ha": 61.1,
+   "bouwland_ha": 193.5,
+   "gestapeld_ha": 44.1,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 44.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 255.9
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 30.6
+    }
+   ]
+  },
+  {
+   "id": "beekdal-roggelsebeek",
+   "naam": "Roggelsebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 260.6,
+   "grasland_ha": 55.9,
+   "bouwland_ha": 204.7,
+   "gestapeld_ha": 38.8,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 38.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 260.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 52.8
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 36.8
+    }
+   ]
+  },
+  {
+   "id": "beekdal-peelkanalen",
+   "naam": "Peelkanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 154.8,
+   "grasland_ha": 59.1,
+   "bouwland_ha": 95.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 154.8
+    },
+    {
+     "slug": "peel-en-maas",
+     "naam": "Peel en Maas",
+     "ha": 467.9
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 254.8
+    },
+    {
+     "slug": "deurne",
+     "naam": "Deurne",
+     "ha": 253.8
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 244.6
+    },
+    {
+     "slug": "gemert-bakel",
+     "naam": "Gemert-Bakel",
+     "ha": 93.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 11.1
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 6.7
+    },
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Leudal",
+   "type": "veenweide",
+   "landbouw_ha": 2.3,
+   "grasland_ha": 2.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.0,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 2.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 2.3
+    }
+   ]
+  }
+ ]
+}

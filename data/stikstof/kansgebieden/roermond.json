@@ -1,0 +1,194 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Roermond",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1866.1,
+ "in_opgave_ha": 480.4,
+ "gestapeld_ha": 2.7,
+ "per_type_ha": {
+  "natura2000": 478.6,
+  "beekdal": 3.7,
+  "grondwater": 0.0,
+  "veenweide": 0.9
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-swalmdal",
+   "naam": "Swalmdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 301.3,
+   "grasland_ha": 97.1,
+   "bouwland_ha": 204.2,
+   "gestapeld_ha": 2.7,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 2.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 301.3
+    },
+    {
+     "slug": "beesel",
+     "naam": "Beesel",
+     "ha": 62.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-roerdal",
+   "naam": "Roerdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 117.3,
+   "grasland_ha": 107.1,
+   "bouwland_ha": 10.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 117.3
+    },
+    {
+     "slug": "roerdalen",
+     "naam": "Roerdalen",
+     "ha": 1429.2
+    },
+    {
+     "slug": "echt-susteren",
+     "naam": "Echt-Susteren",
+     "ha": 28.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-meinweg",
+   "naam": "Meinweg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 59.9,
+   "grasland_ha": 17.1,
+   "bouwland_ha": 42.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 59.9
+    },
+    {
+     "slug": "roerdalen",
+     "naam": "Roerdalen",
+     "ha": 354.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-tungelroysebeek",
+   "naam": "Tungelroysebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 2.7,
+   "grasland_ha": 2.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 2.7
+    },
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 673.5
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 438.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 85.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vlootbeek-benedenloop",
+   "naam": "Vlootbeek Benedenloop",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 1.0,
+   "grasland_ha": 1.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 1.0
+    },
+    {
+     "slug": "roerdalen",
+     "naam": "Roerdalen",
+     "ha": 100.5
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 93.0
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Roermond",
+   "type": "veenweide",
+   "landbouw_ha": 0.9,
+   "grasland_ha": 0.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 0.9
+    }
+   ]
+  }
+ ]
+}

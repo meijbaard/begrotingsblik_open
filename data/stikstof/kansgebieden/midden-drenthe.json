@@ -1,0 +1,449 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Midden-Drenthe",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 21620.1,
+ "in_opgave_ha": 4242.3,
+ "gestapeld_ha": 141.1,
+ "per_type_ha": {
+  "natura2000": 3413.1,
+  "beekdal": 175.7,
+  "grondwater": 0.0,
+  "veenweide": 798.7
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-mantingerzand",
+   "naam": "Mantingerzand",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 975.2,
+   "grasland_ha": 668.6,
+   "bouwland_ha": 306.6,
+   "gestapeld_ha": 37.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 37.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 975.2
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 11.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Midden-Drenthe",
+   "type": "veenweide",
+   "landbouw_ha": 798.7,
+   "grasland_ha": 798.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 121.5,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 119.0
+    },
+    {
+     "type": "beekdal",
+     "ha": 6.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 798.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-drents-friese-wold-leggelderveld",
+   "naam": "Drents-Friese Wold & Leggelderveld",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 746.5,
+   "grasland_ha": 253.7,
+   "bouwland_ha": 492.7,
+   "gestapeld_ha": 51.4,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 1.2
+    },
+    {
+     "type": "veenweide",
+     "ha": 50.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 746.5
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 3451.7
+    },
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 1477.5
+    },
+    {
+     "slug": "weststellingwerf",
+     "naam": "Weststellingwerf",
+     "ha": 424.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-elperstroomgebied",
+   "naam": "Elperstroomgebied",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 542.5,
+   "grasland_ha": 139.9,
+   "bouwland_ha": 402.6,
+   "gestapeld_ha": 8.5,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 8.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 542.5
+    },
+    {
+     "slug": "aa-en-hunze",
+     "naam": "Aa en Hunze",
+     "ha": 36.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-dwingelderveld",
+   "naam": "Dwingelderveld",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 377.2,
+   "grasland_ha": 223.3,
+   "bouwland_ha": 153.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 377.2
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 1256.5
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 848.7
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 122.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-fochteloerveen",
+   "naam": "Fochteloërveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 216.2,
+   "grasland_ha": 38.8,
+   "bouwland_ha": 177.4,
+   "gestapeld_ha": 40.0,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 22.4
+    },
+    {
+     "type": "veenweide",
+     "ha": 21.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 216.2
+    },
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 393.7
+    },
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 295.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-witterveld",
+   "naam": "Witterveld",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 204.8,
+   "grasland_ha": 69.1,
+   "bouwland_ha": 135.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 204.8
+    },
+    {
+     "slug": "assen",
+     "naam": "Assen",
+     "ha": 164.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-mantingerbos",
+   "naam": "Mantingerbos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 196.0,
+   "grasland_ha": 116.5,
+   "bouwland_ha": 79.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 196.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-drentsche-aa-gebied",
+   "naam": "Drentsche Aa-gebied",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 154.6,
+   "grasland_ha": 120.1,
+   "bouwland_ha": 34.5,
+   "gestapeld_ha": 1.6,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 1.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 154.6
+    },
+    {
+     "slug": "aa-en-hunze",
+     "naam": "Aa en Hunze",
+     "ha": 4878.2
+    },
+    {
+     "slug": "tynaarlo",
+     "naam": "Tynaarlo",
+     "ha": 1331.2
+    },
+    {
+     "slug": "assen",
+     "naam": "Assen",
+     "ha": 655.4
+    },
+    {
+     "slug": "groningen",
+     "naam": "Groningen",
+     "ha": 164.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vechtstromen-kanalen",
+   "naam": "Vechtstromen kanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 124.6,
+   "grasland_ha": 81.3,
+   "bouwland_ha": 43.3,
+   "gestapeld_ha": 1.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 1.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 124.6
+    },
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1420.6
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1134.4
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 838.2
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 310.6
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 300.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 261.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 242.1
+    },
+    {
+     "slug": "almelo",
+     "naam": "Almelo",
+     "ha": 26.4
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 8.4
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 2.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-kanalen-dg-hellend-gestuwd",
+   "naam": "Kanalen-DG hellend-gestuwd",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 49.9,
+   "grasland_ha": 7.8,
+   "bouwland_ha": 42.1,
+   "gestapeld_ha": 23.5,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 22.4
+    },
+    {
+     "type": "veenweide",
+     "ha": 5.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 49.9
+    },
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 348.5
+    },
+    {
+     "slug": "westerkwartier",
+     "naam": "Westerkwartier",
+     "ha": 318.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-achterste-plas",
+   "naam": "Achterste Plas",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 1.2,
+   "grasland_ha": 0.1,
+   "bouwland_ha": 1.1,
+   "gestapeld_ha": 1.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 1.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 1.2
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 6.5
+    }
+   ]
+  }
+ ]
+}

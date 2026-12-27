@@ -1,0 +1,249 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Hardenberg",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 21065.0,
+ "in_opgave_ha": 2819.5,
+ "gestapeld_ha": 86.4,
+ "per_type_ha": {
+  "natura2000": 271.3,
+  "beekdal": 1486.7,
+  "grondwater": 0.0,
+  "veenweide": 1147.8
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Hardenberg",
+   "type": "veenweide",
+   "landbouw_ha": 1147.8,
+   "grasland_ha": 1147.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 86.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 9.2
+    },
+    {
+     "type": "beekdal",
+     "ha": 77.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1147.8
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vechtstromen-kanalen",
+   "naam": "Vechtstromen kanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 1134.4,
+   "grasland_ha": 656.2,
+   "bouwland_ha": 478.2,
+   "gestapeld_ha": 43.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 43.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1134.4
+    },
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1420.6
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 838.2
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 310.6
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 300.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 261.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 242.1
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 124.6
+    },
+    {
+     "slug": "almelo",
+     "naam": "Almelo",
+     "ha": 26.4
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 8.4
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 2.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-bruchterbeek",
+   "naam": "Bruchterbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 251.1,
+   "grasland_ha": 148.5,
+   "bouwland_ha": 102.6,
+   "gestapeld_ha": 0.9,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 0.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 251.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-vecht-en-beneden-reggegebied",
+   "naam": "Vecht- en Beneden-Reggegebied",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 157.7,
+   "grasland_ha": 89.4,
+   "bouwland_ha": 68.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 157.7
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 3276.6
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 492.2
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 138.0
+    },
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 57.4
+    }
+   ]
+  },
+  {
+   "id": "beekdal-molengoot",
+   "naam": "Molengoot",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 115.2,
+   "grasland_ha": 97.2,
+   "bouwland_ha": 18.0,
+   "gestapeld_ha": 33.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 33.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 115.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-engbertsdijksvenen",
+   "naam": "Engbertsdijksvenen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 113.7,
+   "grasland_ha": 48.5,
+   "bouwland_ha": 65.2,
+   "gestapeld_ha": 9.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 9.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 113.7
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 502.0
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 31.5
+    }
+   ]
+  }
+ ]
+}

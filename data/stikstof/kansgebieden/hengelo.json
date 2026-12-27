@@ -1,0 +1,131 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Hengelo",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1684.6,
+ "in_opgave_ha": 194.7,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 2.2,
+  "beekdal": 192.4,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-hagmolenbeek",
+   "naam": "Hagmolenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 147.9,
+   "grasland_ha": 112.3,
+   "bouwland_ha": 35.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 147.9
+    },
+    {
+     "slug": "hof-van-twente",
+     "naam": "Hof van Twente",
+     "ha": 123.6
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 66.8
+    },
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 54.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oude-bornschebeek",
+   "naam": "Oude Bornschebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 44.5,
+   "grasland_ha": 38.6,
+   "bouwland_ha": 5.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 44.5
+    },
+    {
+     "slug": "borne",
+     "naam": "Borne",
+     "ha": 199.5
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 167.1
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 34.2
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 6.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-lonnekermeer",
+   "naam": "Lonnekermeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 2.2,
+   "grasland_ha": 1.1,
+   "bouwland_ha": 1.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 2.2
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 67.7
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 36.5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Sint-Michielsgestel",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2976.8,
+ "in_opgave_ha": 200.8,
+ "gestapeld_ha": 3.9,
+ "per_type_ha": {
+  "natura2000": 14.9,
+  "beekdal": 163.0,
+  "grondwater": 0.0,
+  "veenweide": 26.8
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-midden-en-beneden-dommel",
+   "naam": "Midden- en Beneden Dommel",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 163.0,
+   "grasland_ha": 117.8,
+   "bouwland_ha": 45.2,
+   "gestapeld_ha": 3.9,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 3.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 163.0
+    },
+    {
+     "slug": "meierijstad",
+     "naam": "Meierijstad",
+     "ha": 404.4
+    },
+    {
+     "slug": "boxtel",
+     "naam": "Boxtel",
+     "ha": 239.3
+    },
+    {
+     "slug": "son-en-breugel",
+     "naam": "Son en Breugel",
+     "ha": 74.8
+    },
+    {
+     "slug": "nuenen-gerwen-en-nederwetten",
+     "naam": "Nuenen, Gerwen en Nederwetten",
+     "ha": 50.7
+    },
+    {
+     "slug": "eindhoven",
+     "naam": "Eindhoven",
+     "ha": 19.3
+    },
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 17.0
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Sint-Michielsgestel",
+   "type": "veenweide",
+   "landbouw_ha": 26.8,
+   "grasland_ha": 26.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 26.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-vlijmens-ven-moerputten-bossche-broek",
+   "naam": "Vlijmens Ven, Moerputten & Bossche Broek",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 14.9,
+   "grasland_ha": 11.9,
+   "bouwland_ha": 3.0,
+   "gestapeld_ha": 3.9,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 3.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 14.9
+    },
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 639.3
+    },
+    {
+     "slug": "heusden",
+     "naam": "Heusden",
+     "ha": 315.0
+    },
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 31.4
+    }
+   ]
+  }
+ ]
+}

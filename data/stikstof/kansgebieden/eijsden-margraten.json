@@ -1,0 +1,241 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Eijsden-Margraten",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4894.0,
+ "in_opgave_ha": 2459.8,
+ "gestapeld_ha": 486.2,
+ "per_type_ha": {
+  "natura2000": 1679.3,
+  "beekdal": 0.0,
+  "grondwater": 1266.7,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "grondwater-de-dommel",
+   "naam": "De Dommel",
+   "type": "grondwater",
+   "landbouw_ha": 1045.7,
+   "grasland_ha": 400.5,
+   "bouwland_ha": 645.2,
+   "gestapeld_ha": 455.5,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 455.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 1045.7
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 25.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-savelsbos",
+   "naam": "Savelsbos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 930.2,
+   "grasland_ha": 302.7,
+   "bouwland_ha": 627.4,
+   "gestapeld_ha": 427.3,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 427.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 930.2
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 78.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bemelerberg-schiepersberg",
+   "naam": "Bemelerberg & Schiepersberg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 420.0,
+   "grasland_ha": 166.3,
+   "bouwland_ha": 253.8,
+   "gestapeld_ha": 14.8,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 14.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 420.0
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 168.7
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 106.1
+    }
+   ]
+  },
+  {
+   "id": "grondwater-ijzeren-kuilen",
+   "naam": "IJzeren Kuilen",
+   "type": "grondwater",
+   "landbouw_ha": 221.1,
+   "grasland_ha": 66.0,
+   "bouwland_ha": 155.0,
+   "gestapeld_ha": 30.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 30.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 221.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 298.2
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 65.2
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 24.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-noorbeemden-hoogbos",
+   "naam": "Noorbeemden & Hoogbos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 215.0,
+   "grasland_ha": 117.7,
+   "bouwland_ha": 97.2,
+   "gestapeld_ha": 28.2,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 28.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 215.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 142.9,
+   "grasland_ha": 44.0,
+   "bouwland_ha": 99.0,
+   "gestapeld_ha": 16.0,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 16.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  }
+ ]
+}

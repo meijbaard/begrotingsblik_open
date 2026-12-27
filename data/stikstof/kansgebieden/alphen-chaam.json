@@ -1,0 +1,175 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Alphen-Chaam",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5124.8,
+ "in_opgave_ha": 1377.4,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 10.7,
+  "beekdal": 1360.0,
+  "grondwater": 0.0,
+  "veenweide": 6.8
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-chaamse-beken",
+   "naam": "Chaamse beken",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 930.3,
+   "grasland_ha": 592.2,
+   "bouwland_ha": 338.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 930.3
+    },
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 43.5
+    },
+    {
+     "slug": "gilze-en-rijen",
+     "naam": "Gilze en Rijen",
+     "ha": 13.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-strijbeekse-beek",
+   "naam": "Strijbeekse beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 337.4,
+   "grasland_ha": 135.4,
+   "bouwland_ha": 202.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 337.4
+    },
+    {
+     "slug": "baarle-nassau",
+     "naam": "Baarle-Nassau",
+     "ha": 87.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-galdersche-beek",
+   "naam": "Galdersche beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 92.3,
+   "grasland_ha": 56.2,
+   "bouwland_ha": 36.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 92.3
+    },
+    {
+     "slug": "zundert",
+     "naam": "Zundert",
+     "ha": 165.4
+    },
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 11.4
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Alphen-Chaam",
+   "type": "veenweide",
+   "landbouw_ha": 6.8,
+   "grasland_ha": 6.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 6.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-ulvenhoutse-bos",
+   "naam": "Ulvenhoutse Bos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 5.4,
+   "grasland_ha": 4.3,
+   "bouwland_ha": 1.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 5.4
+    },
+    {
+     "slug": "breda",
+     "naam": "Breda",
+     "ha": 58.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-regte-heide-riels-laag",
+   "naam": "Regte Heide & Riels Laag",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 5.3,
+   "grasland_ha": 1.1,
+   "bouwland_ha": 4.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 5.3
+    },
+    {
+     "slug": "goirle",
+     "naam": "Goirle",
+     "ha": 373.2
+    }
+   ]
+  }
+ ]
+}

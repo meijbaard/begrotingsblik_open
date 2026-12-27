@@ -1,149 +1,120 @@
 {
-  "metadata": {
-    "gegenereerd_op": "2026-12-22",
-    "gemeente": "De Bilt",
-    "bron": "Eigen analyse op de UPLG-kaarten van de provincie Utrecht en de BRP-gewaspercelen (RVO, via PDOK)",
-    "toelichting": "Vast raster van 500 bij 500 meter in RD New (EPSG:28992), cellen op veelvouden van 500 m vanaf RD 0,0, over De Bilt, Baarn, Hilversum, Stichtse Vecht, Utrecht, Wijdemeren, Zeist. Per cel het aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met 3 of meer opgaven vormen een kansrijk gebied. Gerangschikt op opgaven maal hectares in de eigen gemeente.",
-    "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. Buiten de provincie Utrecht (Hilversum (Noord-Holland), Wijdemeren (Noord-Holland)) bestaan de UPLG-kaarten niet; nul opgaven betekent daar 'niet gekarteerd'. Zegt niets over wie de grond gebruikt of bezit."
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "De Bilt",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
   },
-  "methode": {
-    "cel_m": 500,
-    "raster": {
-      "crs": "EPSG:28992",
-      "oorsprong_rd": [
-        0,
-        0
-      ],
-      "cel_m": 500,
-      "uitleg": "Cel (i, j) beslaat RD x 500·i tot 500·(i+1) en y 500·j tot 500·(j+1), onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
-      "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"
+  "beek_m": 250
+ },
+ "landbouw_ha": 2398.8,
+ "in_opgave_ha": 487.8,
+ "gestapeld_ha": 148.2,
+ "per_type_ha": {
+  "natura2000": 354.0,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 282.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-oostelijke-vechtplassen",
+   "naam": "Oostelijke Vechtplassen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 354.0,
+   "grasland_ha": 312.7,
+   "bouwland_ha": 41.2,
+   "gestapeld_ha": 148.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 148.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "de-bilt",
+     "naam": "De Bilt",
+     "ha": 354.0
     },
-    "min_landbouw_ha": 2.0,
-    "min_opgaven": 3,
-    "min_eigen_ha": 5.0,
-    "min_deelbaar_ha": 40.0,
-    "opgaven": {
-      "beekdal": "Beekdal en waterberging",
-      "nnn": "Natuurnetwerk (NNN)",
-      "groene_contour": "Groene contour",
-      "essentieel": "Essentiële percelen natuur",
-      "verdroging": "Verdrogingsgevoelige natuur",
-      "drinkwater": "Drinkwaterbescherming"
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 1253.7
     },
-    "niet_meegeteld": [
-      "Toestroomgebied beken (beslaat vrijwel alles)",
-      "Kansenkaart VHR (te grofmazig)"
-    ]
+    {
+     "slug": "stichtse-vecht",
+     "naam": "Stichtse Vecht",
+     "ha": 967.5
+    },
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 111.2
+    }
+   ]
   },
-  "regio": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in De Bilt",
+   "type": "veenweide",
+   "landbouw_ha": 282.0,
+   "grasland_ha": 282.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 148.2,
+   "samen_met": [
     {
-      "slug": "de-bilt",
-      "naam": "De Bilt",
-      "uplg": true
-    },
-    {
-      "slug": "baarn",
-      "naam": "Baarn",
-      "uplg": true
-    },
-    {
-      "slug": "hilversum",
-      "naam": "Hilversum",
-      "uplg": false
-    },
-    {
-      "slug": "stichtse-vecht",
-      "naam": "Stichtse Vecht",
-      "uplg": true
-    },
-    {
-      "slug": "utrecht",
-      "naam": "Utrecht",
-      "uplg": true
-    },
-    {
-      "slug": "wijdemeren",
-      "naam": "Wijdemeren",
-      "uplg": false
-    },
-    {
-      "slug": "zeist",
-      "naam": "Zeist",
-      "uplg": true
+     "type": "natura2000",
+     "ha": 148.2
     }
-  ],
-  "gebieden": [
+   ],
+   "gemeenten": [
     {
-      "naam": "Westbroek Buitengebied en Hollandsche Rading Buitengebied",
-      "cellen": 34,
-      "landbouw_ha": 445.1,
-      "grasland_ha": 382.3,
-      "bouwland_ha": 19.4,
-      "deelbaar": true,
-      "opgaven": [
-        "nnn",
-        "groene_contour",
-        "essentieel",
-        "verdroging",
-        "drinkwater"
-      ],
-      "meeste_opgaven_in_een_cel": 4,
-      "landbouw_in_opgave_ha": {
-        "beekdal": 0,
-        "nnn": 380.1,
-        "groene_contour": 5.6,
-        "essentieel": 53.5,
-        "verdroging": 187.3,
-        "drinkwater": 104.0
-      },
-      "gemeenten": [
-        {
-          "slug": "stichtse-vecht",
-          "naam": "Stichtse Vecht",
-          "ha": 227.1
-        },
-        {
-          "slug": "de-bilt",
-          "naam": "De Bilt",
-          "ha": 218.1
-        }
-      ],
-      "id": "gebied-1"
-    },
-    {
-      "naam": "Groenekan Buitengebied en Westbroek Buitengebied",
-      "cellen": 8,
-      "landbouw_ha": 125.2,
-      "grasland_ha": 111.7,
-      "bouwland_ha": 3.7,
-      "deelbaar": true,
-      "opgaven": [
-        "nnn",
-        "verdroging",
-        "drinkwater"
-      ],
-      "meeste_opgaven_in_een_cel": 3,
-      "landbouw_in_opgave_ha": {
-        "beekdal": 0,
-        "nnn": 31.4,
-        "groene_contour": 0,
-        "essentieel": 0,
-        "verdroging": 31.4,
-        "drinkwater": 72.6
-      },
-      "gemeenten": [
-        {
-          "slug": "de-bilt",
-          "naam": "De Bilt",
-          "ha": 112.9
-        },
-        {
-          "slug": "utrecht",
-          "naam": "Utrecht",
-          "ha": 12.2
-        }
-      ],
-      "id": "gebied-2"
+     "slug": "de-bilt",
+     "naam": "De Bilt",
+     "ha": 282.0
     }
-  ]
+   ]
+  }
+ ],
+ "regio": [
+  {
+   "slug": "de-bilt",
+   "naam": "De Bilt"
+  },
+  {
+   "slug": "baarn",
+   "naam": "Baarn"
+  },
+  {
+   "slug": "hilversum",
+   "naam": "Hilversum"
+  },
+  {
+   "slug": "stichtse-vecht",
+   "naam": "Stichtse Vecht"
+  },
+  {
+   "slug": "utrecht",
+   "naam": "Utrecht"
+  },
+  {
+   "slug": "wijdemeren",
+   "naam": "Wijdemeren"
+  },
+  {
+   "slug": "zeist",
+   "naam": "Zeist"
+  }
+ ]
 }

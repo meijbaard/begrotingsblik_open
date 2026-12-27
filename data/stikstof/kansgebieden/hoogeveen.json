@@ -1,0 +1,172 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Hoogeveen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 6626.2,
+ "in_opgave_ha": 794.0,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 133.8,
+  "beekdal": 2.9,
+  "grondwater": 0.0,
+  "veenweide": 657.3
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Hoogeveen",
+   "type": "veenweide",
+   "landbouw_ha": 657.3,
+   "grasland_ha": 657.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 657.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-dwingelderveld",
+   "naam": "Dwingelderveld",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 122.6,
+   "grasland_ha": 107.6,
+   "bouwland_ha": 15.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 122.6
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 1256.5
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 848.7
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 377.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-mantingerzand",
+   "naam": "Mantingerzand",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 11.2,
+   "grasland_ha": 0.2,
+   "bouwland_ha": 11.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 11.2
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 975.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vechtstromen-kanalen",
+   "naam": "Vechtstromen kanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 2.9,
+   "grasland_ha": 0.0,
+   "bouwland_ha": 2.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 2.9
+    },
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1420.6
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1134.4
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 838.2
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 310.6
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 300.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 261.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 242.1
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 124.6
+    },
+    {
+     "slug": "almelo",
+     "naam": "Almelo",
+     "ha": 26.4
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 8.4
+    }
+   ]
+  }
+ ]
+}

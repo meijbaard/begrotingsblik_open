@@ -1,0 +1,73 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Dordrecht",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2016.0,
+ "in_opgave_ha": 900.5,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 900.5,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-biesbosch",
+   "naam": "Biesbosch",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 900.5,
+   "grasland_ha": 517.4,
+   "bouwland_ha": 383.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dordrecht",
+     "naam": "Dordrecht",
+     "ha": 900.5
+    },
+    {
+     "slug": "altena",
+     "naam": "Altena",
+     "ha": 1972.8
+    },
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 573.7
+    },
+    {
+     "slug": "moerdijk",
+     "naam": "Moerdijk",
+     "ha": 37.3
+    },
+    {
+     "slug": "geertruidenberg",
+     "naam": "Geertruidenberg",
+     "ha": 35.6
+    },
+    {
+     "slug": "hardinxveld-giessendam",
+     "naam": "Hardinxveld-Giessendam",
+     "ha": 0.3
+    }
+   ]
+  }
+ ]
+}

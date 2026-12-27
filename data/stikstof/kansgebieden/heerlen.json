@@ -1,0 +1,124 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Heerlen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 419.6,
+ "in_opgave_ha": 241.4,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 241.4,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-geleenbeekdal",
+   "naam": "Geleenbeekdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 223.5,
+   "grasland_ha": 144.6,
+   "bouwland_ha": 78.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 223.5
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 571.1
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 161.9
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 7.9
+    },
+    {
+     "slug": "beek",
+     "naam": "Beek",
+     "ha": 7.4
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 2.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-kunderberg",
+   "naam": "Kunderberg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 28.7,
+   "grasland_ha": 27.9,
+   "bouwland_ha": 0.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 28.7
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 259.2
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 110.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-brunssummerheide",
+   "naam": "Brunssummerheide",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 5.9,
+   "grasland_ha": 5.8,
+   "bouwland_ha": 0.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 5.9
+    },
+    {
+     "slug": "landgraaf",
+     "naam": "Landgraaf",
+     "ha": 56.8
+    }
+   ]
+  }
+ ]
+}

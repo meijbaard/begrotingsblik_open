@@ -1,0 +1,100 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Baarle-Nassau",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5138.5,
+ "in_opgave_ha": 346.5,
+ "gestapeld_ha": 5.9,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 344.2,
+  "grondwater": 0.0,
+  "veenweide": 8.3
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-merkske",
+   "naam": "Merkske",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": true,
+   "landbouw_ha": 256.5,
+   "grasland_ha": 166.1,
+   "bouwland_ha": 90.3,
+   "gestapeld_ha": 5.9,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 5.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "baarle-nassau",
+     "naam": "Baarle-Nassau",
+     "ha": 256.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-strijbeekse-beek",
+   "naam": "Strijbeekse beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 87.7,
+   "grasland_ha": 57.4,
+   "bouwland_ha": 30.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "baarle-nassau",
+     "naam": "Baarle-Nassau",
+     "ha": 87.7
+    },
+    {
+     "slug": "alphen-chaam",
+     "naam": "Alphen-Chaam",
+     "ha": 337.4
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Baarle-Nassau",
+   "type": "veenweide",
+   "landbouw_ha": 8.3,
+   "grasland_ha": 8.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 5.9,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 5.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "baarle-nassau",
+     "naam": "Baarle-Nassau",
+     "ha": 8.3
+    }
+   ]
+  }
+ ]
+}

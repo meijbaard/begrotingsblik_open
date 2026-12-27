@@ -1,0 +1,113 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "De Fryske Marren",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 25440.2,
+ "in_opgave_ha": 11795.0,
+ "gestapeld_ha": 276.1,
+ "per_type_ha": {
+  "natura2000": 507.5,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 11563.6
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in De Fryske Marren",
+   "type": "veenweide",
+   "landbouw_ha": 11563.6,
+   "grasland_ha": 11563.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 276.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 276.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "de-fryske-marren",
+     "naam": "De Fryske Marren",
+     "ha": 11563.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-oudegaasterbrekken-fluessen-en-omgeving",
+   "naam": "Oudegaasterbrekken, Fluessen en omgeving",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 417.4,
+   "grasland_ha": 365.2,
+   "bouwland_ha": 52.1,
+   "gestapeld_ha": 189.9,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 189.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "de-fryske-marren",
+     "naam": "De Fryske Marren",
+     "ha": 417.4
+    },
+    {
+     "slug": "sudwest-fryslan",
+     "naam": "Súdwest-Fryslân",
+     "ha": 2797.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-rottige-meenthe-brandemeer",
+   "naam": "Rottige Meenthe & Brandemeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 90.2,
+   "grasland_ha": 86.6,
+   "bouwland_ha": 3.6,
+   "gestapeld_ha": 86.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 86.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "de-fryske-marren",
+     "naam": "De Fryske Marren",
+     "ha": 90.2
+    },
+    {
+     "slug": "weststellingwerf",
+     "naam": "Weststellingwerf",
+     "ha": 841.8
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 112.8
+    }
+   ]
+  }
+ ]
+}

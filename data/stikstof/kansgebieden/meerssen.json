@@ -1,0 +1,223 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Meerssen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1090.4,
+ "in_opgave_ha": 650.9,
+ "gestapeld_ha": 79.2,
+ "per_type_ha": {
+  "natura2000": 432.2,
+  "beekdal": 0.0,
+  "grondwater": 297.8,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "grondwater-waterval",
+   "naam": "Waterval",
+   "type": "grondwater",
+   "landbouw_ha": 273.8,
+   "grasland_ha": 95.1,
+   "bouwland_ha": 178.6,
+   "gestapeld_ha": 60.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 60.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 273.8
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 74.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bunder-en-elslooerbos",
+   "naam": "Bunder- en Elslooërbos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 226.3,
+   "grasland_ha": 92.9,
+   "bouwland_ha": 133.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 226.3
+    },
+    {
+     "slug": "stein",
+     "naam": "Stein",
+     "ha": 66.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 122.6,
+   "grasland_ha": 18.8,
+   "bouwland_ha": 103.8,
+   "gestapeld_ha": 79.2,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 79.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-grensmaas",
+   "naam": "Grensmaas",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 93.6,
+   "grasland_ha": 28.1,
+   "bouwland_ha": 65.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 93.6
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 218.9
+    },
+    {
+     "slug": "echt-susteren",
+     "naam": "Echt-Susteren",
+     "ha": 194.5
+    },
+    {
+     "slug": "stein",
+     "naam": "Stein",
+     "ha": 187.7
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 109.8
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 63.4
+    }
+   ]
+  },
+  {
+   "id": "grondwater-ijzeren-kuilen",
+   "naam": "IJzeren Kuilen",
+   "type": "grondwater",
+   "landbouw_ha": 24.0,
+   "grasland_ha": 9.5,
+   "bouwland_ha": 14.5,
+   "gestapeld_ha": 19.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 19.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 24.0
+    },
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 298.2
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 221.1
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 65.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Altena",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 12308.7,
+ "in_opgave_ha": 2682.0,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 2604.1,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 78.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-biesbosch",
+   "naam": "Biesbosch",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1972.8,
+   "grasland_ha": 463.9,
+   "bouwland_ha": 1508.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "altena",
+     "naam": "Altena",
+     "ha": 1972.8
+    },
+    {
+     "slug": "dordrecht",
+     "naam": "Dordrecht",
+     "ha": 900.5
+    },
+    {
+     "slug": "drimmelen",
+     "naam": "Drimmelen",
+     "ha": 573.7
+    },
+    {
+     "slug": "moerdijk",
+     "naam": "Moerdijk",
+     "ha": 37.3
+    },
+    {
+     "slug": "geertruidenberg",
+     "naam": "Geertruidenberg",
+     "ha": 35.6
+    },
+    {
+     "slug": "hardinxveld-giessendam",
+     "naam": "Hardinxveld-Giessendam",
+     "ha": 0.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-loevestein-pompveld-kornsche-boezem",
+   "naam": "Loevestein, Pompveld & Kornsche Boezem",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 631.3,
+   "grasland_ha": 385.8,
+   "bouwland_ha": 245.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "altena",
+     "naam": "Altena",
+     "ha": 631.3
+    },
+    {
+     "slug": "zaltbommel",
+     "naam": "Zaltbommel",
+     "ha": 329.5
+    },
+    {
+     "slug": "west-betuwe",
+     "naam": "West Betuwe",
+     "ha": 14.0
+    },
+    {
+     "slug": "gorinchem",
+     "naam": "Gorinchem",
+     "ha": 2.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Altena",
+   "type": "veenweide",
+   "landbouw_ha": 78.0,
+   "grasland_ha": 78.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "altena",
+     "naam": "Altena",
+     "ha": 78.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Maasgouw",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1668.3,
+ "in_opgave_ha": 422.8,
+ "gestapeld_ha": 17.1,
+ "per_type_ha": {
+  "natura2000": 218.9,
+  "beekdal": 128.3,
+  "grondwater": 92.7,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-grensmaas",
+   "naam": "Grensmaas",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 218.9,
+   "grasland_ha": 147.8,
+   "bouwland_ha": 71.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 218.9
+    },
+    {
+     "slug": "echt-susteren",
+     "naam": "Echt-Susteren",
+     "ha": 194.5
+    },
+    {
+     "slug": "stein",
+     "naam": "Stein",
+     "ha": 187.7
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 109.8
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 93.6
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 63.4
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vlootbeek-benedenloop",
+   "naam": "Vlootbeek Benedenloop",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 93.0,
+   "grasland_ha": 55.4,
+   "bouwland_ha": 37.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 93.0
+    },
+    {
+     "slug": "roerdalen",
+     "naam": "Roerdalen",
+     "ha": 100.5
+    },
+    {
+     "slug": "roermond",
+     "naam": "Roermond",
+     "ha": 1.0
+    }
+   ]
+  },
+  {
+   "id": "grondwater-heel",
+   "naam": "Heel",
+   "type": "grondwater",
+   "landbouw_ha": 62.1,
+   "grasland_ha": 26.0,
+   "bouwland_ha": 36.1,
+   "gestapeld_ha": 17.1,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 17.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 62.1
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 374.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-aef-bovenloopjes-midden-limburg",
+   "naam": "AEF-bovenloopjes Midden-Limburg",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 35.2,
+   "grasland_ha": 10.0,
+   "bouwland_ha": 25.2,
+   "gestapeld_ha": 17.1,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 17.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 35.2
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 577.7
+    },
+    {
+     "slug": "weert",
+     "naam": "Weert",
+     "ha": 474.6
+    },
+    {
+     "slug": "nederweert",
+     "naam": "Nederweert",
+     "ha": 446.0
+    }
+   ]
+  },
+  {
+   "id": "grondwater-beegden",
+   "naam": "Beegden",
+   "type": "grondwater",
+   "landbouw_ha": 30.6,
+   "grasland_ha": 0.4,
+   "bouwland_ha": 30.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 30.6
+    },
+    {
+     "slug": "leudal",
+     "naam": "Leudal",
+     "ha": 255.9
+    }
+   ]
+  }
+ ]
+}

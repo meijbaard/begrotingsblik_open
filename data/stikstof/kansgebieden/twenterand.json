@@ -1,0 +1,235 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Twenterand",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 6329.3,
+ "in_opgave_ha": 1955.3,
+ "gestapeld_ha": 154.7,
+ "per_type_ha": {
+  "natura2000": 994.1,
+  "beekdal": 400.2,
+  "grondwater": 0.0,
+  "veenweide": 715.8
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Twenterand",
+   "type": "veenweide",
+   "landbouw_ha": 715.8,
+   "grasland_ha": 715.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 65.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 42.1
+    },
+    {
+     "type": "beekdal",
+     "ha": 23.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 715.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-vecht-en-beneden-reggegebied",
+   "naam": "Vecht- en Beneden-Reggegebied",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 492.2,
+   "grasland_ha": 385.8,
+   "bouwland_ha": 106.4,
+   "gestapeld_ha": 89.6,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 89.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 492.2
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 3276.6
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 157.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 138.0
+    },
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 57.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-engbertsdijksvenen",
+   "naam": "Engbertsdijksvenen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 502.0,
+   "grasland_ha": 227.2,
+   "bouwland_ha": 274.8,
+   "gestapeld_ha": 42.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 42.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 502.0
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 113.7
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 31.5
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vechtstromen-kanalen",
+   "naam": "Vechtstromen kanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 310.6,
+   "grasland_ha": 181.5,
+   "bouwland_ha": 129.1,
+   "gestapeld_ha": 23.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 23.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 310.6
+    },
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1420.6
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1134.4
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 838.2
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 300.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 261.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 242.1
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 124.6
+    },
+    {
+     "slug": "almelo",
+     "naam": "Almelo",
+     "ha": 26.4
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 8.4
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 2.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-hammerwetering",
+   "naam": "Hammerwetering",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 89.6,
+   "grasland_ha": 78.4,
+   "bouwland_ha": 11.2,
+   "gestapeld_ha": 89.6,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 89.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 89.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 14.9
+    }
+   ]
+  }
+ ]
+}

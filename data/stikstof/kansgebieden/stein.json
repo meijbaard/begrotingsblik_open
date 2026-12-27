@@ -1,0 +1,96 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Stein",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 609.3,
+ "in_opgave_ha": 251.5,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 251.5,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-grensmaas",
+   "naam": "Grensmaas",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 187.7,
+   "grasland_ha": 137.8,
+   "bouwland_ha": 50.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "stein",
+     "naam": "Stein",
+     "ha": 187.7
+    },
+    {
+     "slug": "maasgouw",
+     "naam": "Maasgouw",
+     "ha": 218.9
+    },
+    {
+     "slug": "echt-susteren",
+     "naam": "Echt-Susteren",
+     "ha": 194.5
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 109.8
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 93.6
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 63.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bunder-en-elslooerbos",
+   "naam": "Bunder- en Elslooërbos",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 66.3,
+   "grasland_ha": 21.2,
+   "bouwland_ha": 45.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "stein",
+     "naam": "Stein",
+     "ha": 66.3
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 226.3
+    }
+   ]
+  }
+ ]
+}

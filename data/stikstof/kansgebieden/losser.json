@@ -1,0 +1,149 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Losser",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5431.4,
+ "in_opgave_ha": 2670.5,
+ "gestapeld_ha": 154.4,
+ "per_type_ha": {
+  "natura2000": 2661.9,
+  "beekdal": 163.1,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-dinkelland",
+   "naam": "Dinkelland",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1880.2,
+   "grasland_ha": 1449.6,
+   "bouwland_ha": 430.6,
+   "gestapeld_ha": 154.4,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 154.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 1880.2
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 79.9
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 3.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-landgoederen-oldenzaal",
+   "naam": "Landgoederen Oldenzaal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 836.7,
+   "grasland_ha": 706.3,
+   "bouwland_ha": 130.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 836.7
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 22.7
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 10.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-elsbeek",
+   "naam": "Elsbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 101.5,
+   "grasland_ha": 81.4,
+   "bouwland_ha": 20.1,
+   "gestapeld_ha": 92.9,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 92.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 101.5
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 9.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-glanerbeek",
+   "naam": "Glanerbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 64.0,
+   "grasland_ha": 32.9,
+   "bouwland_ha": 31.0,
+   "gestapeld_ha": 64.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 64.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 64.0
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 7.1
+    }
+   ]
+  }
+ ]
+}

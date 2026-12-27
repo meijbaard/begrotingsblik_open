@@ -1,0 +1,85 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Veenendaal",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 126.6,
+ "in_opgave_ha": 6.6,
+ "gestapeld_ha": 3.2,
+ "per_type_ha": {
+  "natura2000": 6.6,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 3.2
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-binnenveld",
+   "naam": "Binnenveld",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 6.6,
+   "grasland_ha": 6.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 3.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 3.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "veenendaal",
+     "naam": "Veenendaal",
+     "ha": 6.6
+    },
+    {
+     "slug": "ede",
+     "naam": "Ede",
+     "ha": 103.9
+    },
+    {
+     "slug": "rhenen",
+     "naam": "Rhenen",
+     "ha": 51.6
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Veenendaal",
+   "type": "veenweide",
+   "landbouw_ha": 3.2,
+   "grasland_ha": 3.2,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 3.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 3.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "veenendaal",
+     "naam": "Veenendaal",
+     "ha": 3.2
+    }
+   ]
+  }
+ ]
+}

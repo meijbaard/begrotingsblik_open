@@ -1,16 +1,15 @@
 <script setup lang="ts">
 // Kansrijke gebieden (tot 27-12-2026: Gebiedsproces). Een gebiedsproces begint in
-// een gebied, met de mensen daar; deze pagina laat zien waar opgaven liggen en
-// samenkomen. Het startpunt voor een gesprek in de gemeente. Waarom en wat
-// bovenaan, dan de opgaven die op het eigen grondgebied liggen (uit de
-// UPLG-kaarten, met de landbouwgrond erin), wat het een bedrijf kost, welke
-// regelingen er zijn, en wat de gemeente zelf kan doen.
+// een gebied, met de mensen daar; deze pagina laat zien waar de opgaven liggen.
 //
-// TWEE DINGEN DIE HIER BEWUST NIET STAAN
-//   Geen lijst van bedrijven of eigenaren: wie uitgenodigd wordt, loopt via
-//   de collectieven, LTO en de natuurbeheerders, niet via een dashboard met
-//   brede toegang. En geen taakverdeling: de stappen zijn een voorstel om het
-//   gesprek te beginnen, en de pagina zegt dat bij de stappen zelf.
+// De gebieden volgen voor elke gemeente dezelfde landelijke regel: de vier
+// gebiedstypen uit de brief van minister Van Essen (scripts/analyseer_kansgebieden.py).
+// Heeft de gemeente ook kaarten en stukken van haar provincie, dan staan die
+// eronder: de provinciale opgaven, de kosten, de regelingen en de stappen.
+//
+// WAT HIER BEWUST NIET STAAT
+//   Een taakverdeling: de stappen zijn een voorstel om het gesprek te beginnen,
+//   en de pagina zegt dat bij de stappen zelf.
 import { ref, computed, watch, onBeforeUnmount } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useGemeente } from '@/stores/gemeente';
@@ -18,7 +17,7 @@ import { laadFinData } from '@/lib/findata';
 import { bronnenVoorProvincie,
   laadStikstof, laadGebiedsproces, OntbrekendeData, landbouwStructuur,
   type GebiedsprocesData, type UplgData, type PercelenData, type IndicatorData,
-  type Bron, type Bronnen, type KansgebiedenData, type Kansgebied,
+  type Bron, type Bronnen, type KansgebiedenData, type Kansgebied, type KansType,
   type NatuurData, type ExcretieData, type DepositieData,
 } from '@/lib/stikstof';
 import PaginaUitleg from '@/components/PaginaUitleg.vue';
@@ -57,10 +56,36 @@ const router = useRouter();
 // ── Gebiedsbeeld: één gebied, om te printen of als pdf te delen ───────────
 const beeld = computed(() => {
   const id = typeof route.query.beeld === 'string' ? route.query.beeld : '';
-  // Een klein gebied heeft geen deelbaar beeld, ook niet via een zelfgetypte link.
-  return id ? kans.value?.gebieden.find((g) => g.id === id && g.deelbaar) ?? null : null;
+  return id ? kans.value?.gebieden.find((g) => g.id === id) ?? null : null;
 });
-const opgaveLabel = (o: string) => kans.value?.methode.opgaven[o] ?? o;
+const typeLabel = (t: KansType) => kans.value?.methode.typen[t] ?? t;
+/** Wat de brief en de uitwerking van 3 november per gebiedstype vragen. Voornemens, geen regels. */
+const VRAAGT: Record<KansType, string> = {
+  natura2000: 'Minder stikstof en meer water voor de natuur. Voorgenomen: hooguit 170 kg stikstof uit mest per hectare per jaar, eens in de drie jaar een rustgewas en regels voor grondwater.',
+  beekdal: 'Schoner beekwater. Voorgenomen: hooguit 170 kg stikstof uit mest per hectare per jaar, eens in de drie jaar een rustgewas en een strook van 5 meter zonder mest langs de beek.',
+  grondwater: 'Minder nitraat in het grondwater waar drinkwater van komt. Voorgenomen: hooguit 170 kg stikstof uit mest per hectare per jaar en eens in de drie jaar een rustgewas.',
+  veenweide: 'Hoger grondwater, zodat de bodem minder daalt. De provincie heeft hier de regie; het Rijk noemt geen vaste regels.',
+};
+function omschrijving(g: Kansgebied): string {
+  if (g.type === 'natura2000') return `In dit Natura 2000-gebied en tot ${getal(g.zone_m ?? 0)} meter eromheen`;
+  if (g.type === 'beekdal') return g.vaste_zone ? `${g.zone_m} meter aan weerszijden van de beek`
+    : `Deze beek krijgt een eigen uitwerking; hier getekend met ${g.zone_m} meter aan weerszijden`;
+  if (g.type === 'grondwater') return 'Grondwaterbeschermingsgebied voor drinkwater';
+  return 'Grasland op veengrond';
+}
+/** Lange lijsten beginnen met de belangrijkste; de rest achter één knop. */
+const EERSTE = 6;
+const grond = (g: Kansgebied) => [[g.grasland_ha, 'gras'], [g.bouwland_ha, 'bouwland']]
+  .filter(([v]) => (v as number) > 0).map(([v, wat]) => `${ha(v as number)} ${wat}`).join(', ');
+const KANS_BRONNEN = ['kamerbrief_ve_bijlage', 'kamerbrief_ve_november', 'pdok_n2000', 'krw_geometrie', 'rivm_grondwater',
+  'bodemkaart', 'brp_gewaspercelen'];
+const alles = ref(false);
+const getoond = computed(() => (alles.value ? kans.value?.gebieden : kans.value?.gebieden.slice(0, EERSTE)) ?? []);
+const aandeel = computed(() => (kans.value?.landbouw_ha ? (kans.value.in_opgave_ha / kans.value.landbouw_ha) * 100 : 0));
+const aanwezig = computed(() => (Object.keys(kans.value?.methode.typen ?? {}) as KansType[])
+  .filter((t) => kans.value!.gebieden.some((g) => g.type === t)));
+/** Tienden alleen onder de tien hectare. */
+const ha = (v: number) => `${getal(v, v < 10 ? 1 : 0)} ha`;
 function openBeeld(g: Kansgebied) { router.push({ query: { beeld: g.id } }); }
 function sluitBeeld() { router.push({ query: {} }); }
 function print() { window.print(); }
@@ -153,13 +178,15 @@ const kansen = computed(() => (gp.value?.kansen ?? []).map((k) => {
 }));
 
 async function laad() {
-  ontbreekt.value = false; fout.value = '';
+  ontbreekt.value = false; fout.value = ''; alles.value = false;
+  gp.value = null; kans.value = null;
   // Wacht op de gemeentenaam: zonder naam is de provincie onbekend.
   const naam = gemeente.huidige?.naam;
   if (!naam) return;
   try {
+    kans.value = await laadStikstof<KansgebiedenData>(`kansgebieden/${gemeente.actief}.json`);
     profiel.value = await laadProvincieProfiel(naam);
-    const m = await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
+    const m = gemeente.landelijk ? null : await laadFinData(gemeente.actief).then((d) => d.manifest).catch(() => null);
     heeftSectie.value = !!m?.capabilities.includes('landelijk_gebied');
     if (!heeftSectie.value) return;
     // Het provinciale deel met het gemeentedeel eroverheen, als deze gemeente
@@ -168,22 +195,21 @@ async function laad() {
     gp.value = await laadGebiedsproces(gemeente.actief,
       profiel.value ? profiel.value.bestanden.gebiedsproces : 'gebiedsproces.json');
   } catch (e) {
-    if (e instanceof OntbrekendeData) ontbreekt.value = true;
+    if (e instanceof OntbrekendeData) ontbreekt.value = !kans.value;
     else fout.value = e instanceof Error ? e.message : String(e);
     return;
   }
   // Alles hieronder is aanvulling: ontbreekt het, dan valt alleen dat deel weg.
-  const [u, p, l, b, k, nt, ex, dp] = await Promise.all([
+  const [u, p, l, b, nt, ex, dp] = await Promise.all([
     laadStikstof<UplgData>(`uplg/${gemeente.actief}.json`).catch(() => null),
     laadStikstof<PercelenData>(`percelen/${gemeente.actief}.json`).catch(() => null),
     laadStikstof<IndicatorData>('landbouw.json').catch(() => null),
     laadStikstof<Bronnen>('bronnen.json').catch(() => null),
-    laadStikstof<KansgebiedenData>(`kansgebieden/${gemeente.actief}.json`).catch(() => null),
     laadStikstof<NatuurData>(`natuur/${gemeente.actief}.json`).catch(() => null),
     laadStikstof<ExcretieData>('excretie.json').catch(() => null),
     laadStikstof<DepositieData>('depositie.json').catch(() => null),
   ]);
-  kans.value = k; natuur.value = nt; excretie.value = ex; depositie.value = dp;
+  natuur.value = nt; excretie.value = ex; depositie.value = dp;
   uplg.value = u; percelen.value = p; landbouw.value = l; bronnen.value = b?.bronnen ?? [];
 }
 watch(() => gemeente.huidige?.naam, laad, { immediate: true });
@@ -195,26 +221,19 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
     <DomeinNav />
     <h1 class="section-title">Kansrijke gebieden — {{ gemeente.huidige?.naam }}</h1>
     <p class="section-sub">
-      Waar water, natuur en landbouw samenkomen, en wat de gemeente daar kan doen
+      Waar landbouw, natuur en water samen een opgave hebben
     </p>
 
     <PaginaUitleg>
-      Deze pagina laat zien welke opgaven van het <Begrip :sleutel="profiel?.programma.begrip ?? 'uplg'">{{ prog }}</Begrip> in de gemeente
-      liggen, en waar ze samenkomen. Dat is nog geen gebiedsproces: dat begint in het gebied zelf, met boeren,
-      natuurbeheerders en bewoners. Deze pagina helpt kiezen waar je dat gesprek begint. De opgaven
-      komen uit de kaarten van de provincie, met de hectares landbouwgrond die erin liggen; de
-      kosten, regelingen en kanttekeningen uit de stukken onderaan, met de pagina erbij. De
-      <strong>stappen voor de gemeente zijn een voorstel</strong> om het gesprek te beginnen, geen
-      besluit. Wie er aan tafel komt, staat hier bewust niet: dat loopt via de collectieven, LTO en
-      de natuurbeheerders, niet via een lijst uit een dashboard.
+      Minister Van Essen (LVVN) wijst vier soorten kwetsbare gebieden aan: de zones rond Natura 2000,
+      beekdalen, grondwaterbeschermingsgebieden en veenweiden. Deze pagina laat zien welke daarvan in de gemeente
+      liggen en hoeveel landbouwgrond erin valt. Dat is nog geen gebiedsproces: dat begint in het gebied zelf, met
+      boeren, natuurbeheerders en bewoners. Deze pagina helpt kiezen waar je dat gesprek begint.
+      Voor elke gemeente geldt dezelfde regel, met openbare kaarten.
     </PaginaUitleg>
     </template>
 
     <Terugval v-if="fout" soort="fout">{{ fout }}</Terugval>
-    <Terugval v-else-if="!heeftSectie" soort="ontbreekt">
-      Landelijk gebied staat voor {{ gemeente.huidige?.naam ?? 'deze gemeente' }} nog niet aan: de gegevens voor deze gemeente
-      zijn er nog niet.
-    </Terugval>
     <Terugval v-else-if="ontbreekt" soort="ontbreekt">
       De gegevens over kansrijke gebieden ontbreken nog.
     </Terugval>
@@ -222,7 +241,7 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
     <!-- GEBIEDSBEELD: één kansrijk gebied op een pagina die je kunt printen
          of als pdf kunt delen met boeren, natuurbeheerders en de provincie.
          Alleen openbare gegevens; geen namen, geen bedrijven. -->
-    <template v-else-if="gp && beeld">
+    <template v-else-if="kans && beeld">
       <div class="beeld-balk">
         <button type="button" class="toon-knop" @click="sluitBeeld">← Terug naar Kansrijke gebieden</button>
         <button type="button" class="toon-knop primair" @click="print">Print of bewaar als pdf</button>
@@ -231,42 +250,38 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         <header>
           <p class="beeld-label">Gebiedsbeeld · {{ gemeente.huidige?.naam }} · {{ vandaag }}</p>
           <h2>{{ beeld.naam }}</h2>
-          <p class="groot">{{ gp.waarom }}</p>
+          <p class="groot">{{ typeLabel(beeld.type) }}. {{ omschrijving(beeld) }}.</p>
         </header>
         <div class="beeld-cijfers">
-          <div><strong>{{ getal(beeld.landbouw_ha) }} ha</strong><span>landbouwgrond in het gebied</span></div>
-          <div><strong>{{ getal(beeld.grasland_ha) }} ha</strong><span>grasland</span></div>
-          <div><strong>{{ getal(beeld.bouwland_ha) }} ha</strong><span>bouwland</span></div>
-          <div><strong>{{ beeld.opgaven.length }}</strong><span>opgaven die hier samenkomen</span></div>
+          <div><strong>{{ ha(beeld.landbouw_ha) }}</strong><span>landbouwgrond in {{ gemeente.huidige?.naam }}</span></div>
+          <div><strong>{{ ha(beeld.grasland_ha) }}</strong><span>grasland</span></div>
+          <div><strong>{{ ha(beeld.bouwland_ha) }}</strong><span>bouwland</span></div>
+          <div><strong>{{ ha(beeld.gestapeld_ha) }}</strong><span>ook onder een andere opgave</span></div>
         </div>
         <section>
           <h3>Het gebied</h3>
           <GebiedKaart ref="kaart" :hoogte="430" compact
-                       :standaard="['percelen', 'kansgebied', 'uplg_waterberging', 'uplg_nnn', 'uplg_groene_contour', 'buren']"
-                       :volgorde="['uplg', 'natuur', 'landbouw']" />
+                       :standaard="[`kans_${beeld.type}`, 'gestapeld']"
+                       :volgorde="['kans', 'uplg', 'natuur', 'landbouw']" />
         </section>
         <section>
-          <h3>Wat hier samenkomt</h3>
+          <h3>Wat hier de opgave is</h3>
           <div class="tabel-wrap">
           <table class="tabel">
-            <thead><tr><th scope="col">Opgave</th><th scope="col" class="num">Landbouwgrond erin</th><th scope="col">Wat het vraagt</th></tr></thead>
+            <thead><tr><th scope="col">Opgave</th><th scope="col" class="num">Landbouwgrond</th><th scope="col">Wat het vraagt</th></tr></thead>
             <tbody>
-              <tr v-for="o in beeld.opgaven" :key="o">
-                <td><strong>{{ opgaveLabel(o) }}</strong></td>
-                <td class="num">{{ beeld.landbouw_in_opgave_ha[o] ? `${getal(beeld.landbouw_in_opgave_ha[o])} ha` : 'grenst eraan' }}</td>
-                <td class="uitleg-cel">{{ kansen.find((k) => k.laag === ({ beekdal: 'waterberging', drinkwater: 'grondwaterbescherming' } as Record<string, string>)[o] || k.laag === o)?.wat ?? '' }}</td>
+              <tr v-for="o in [{ type: beeld.type, ha: beeld.landbouw_ha }, ...beeld.samen_met]" :key="o.type">
+                <td><strong>{{ typeLabel(o.type) }}</strong></td>
+                <td class="num">{{ ha(o.ha) }}</td>
+                <td class="uitleg-cel">{{ VRAAGT[o.type] }}</td>
               </tr>
             </tbody>
           </table>
           </div>
-          <p class="voet">Ligt in: {{ beeld.gemeenten.map((g) => `${g.naam} (${getal(g.ha)} ha)`).join(', ') }}.</p>
+          <p class="voet">Landbouwgrond in dit gebied: {{ beeld.gemeenten.map((g) => `${g.naam} (${ha(g.ha)})`).join(', ') }}.
+            De regels zijn voornemens uit de Kamerbrieven van 26 juni en 3 november 2026.</p>
         </section>
-        <section>
-          <h3>Waar het over kan gaan</h3>
-          <p>{{ gp.wat }}</p>
-          <p v-if="gp.gebied">Focus van het {{ prog }} voor dit landschap: {{ gp.gebied.focus }}.</p>
-        </section>
-        <section>
+        <section v-if="gp?.regelingen.length">
           <h3>Regelingen en ondersteuning</h3>
           <div class="tabel-wrap">
           <table class="tabel">
@@ -283,88 +298,109 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
         <footer class="voet">
           <p>
             Dit gebiedsbeeld is een hulpmiddel om het gesprek te beginnen, geen besluit en geen begrenzing.
-            Het gebied is berekend: een raster van {{ kans?.methode.cel_m }} meter, waar
-            {{ kans?.methode.min_opgaven }} of meer opgaven op of tegen landbouwgrond liggen. De provincie heeft
-            het niet aangewezen. Er staat niet in wie de grond gebruikt of bezit.
+            {{ kans.metadata.let_op }}
           </p>
           <p>
-            Bronnen: kaarten van het {{ prog }} en het Natuurbeheerplan (provincie {{ profiel?.provincie ?? '' }}),
-            BRP-gewaspercelen {{ percelen?.metadata.peiljaar_brp }} (RVO, via PDOK)<template v-if="provinciaal">, {{ gp.metadata.bron }}</template>.
+            Bronnen: {{ kans.metadata.bron }}. BRP-gewaspercelen {{ kans.metadata.peiljaar_brp }}<template v-if="gp?.regelingen.length && provinciaal">; regelingen: {{ gp.metadata.bron }}</template>.
             Samengesteld met Begrotingsblik uit openbare stukken; geen stuk van de gemeente.
           </p>
         </footer>
       </article>
     </template>
 
-    <template v-else-if="gp">
-      <!-- Het antwoord eerst: waar het om gaat in deze gemeente, in één zin,
-           met alleen getallen die verderop op de pagina ook staan. -->
-      <p v-if="percelen || kans?.gebieden.length || gp.stappen.length" class="kernzin">
-        <template v-if="percelen">In {{ gemeente.huidige?.naam }} ligt
-          <strong>{{ getal(percelen.totaal_ha) }} ha landbouwgrond</strong><template v-if="bedrijven">;
-          er zijn {{ getal(bedrijven.aantal) }} landbouwbedrijven ({{ bedrijven.jaar }})</template>. </template>
-        <template v-if="kans?.gebieden.length">
-          {{ kans.gebieden.length === 1 ? 'Eén gebied is' : `${kans.gebieden.length} gebieden zijn` }} kansrijk om te
-          beginnen, met <strong>{{ kans.gebieden[0].naam }}</strong> voorop. </template>
-        <template v-else-if="kans">
-          Een gebied van {{ kans.methode.min_deelbaar_ha }} ha of meer waar {{ kans.methode.min_opgaven }} of meer opgaven
-          samenkomen, is hier niet gevonden. De opgaven zelf staan hieronder per kaart. </template>
-        <template v-if="gp.stappen.length">
-          Hieronder {{ gp.stappen.length === 1 ? 'staat de stap' : `staan ${gp.stappen.length} stappen` }} die de gemeente
-          zelf kan zetten.</template>
+    <template v-else-if="kans">
+      <!-- Het antwoord eerst, met alleen getallen die verderop ook staan. -->
+      <p v-if="kans.gebieden.length" class="kernzin">
+        Van de <strong>{{ ha(kans.landbouw_ha) }} landbouwgrond</strong> in {{ gemeente.huidige?.naam }} ligt
+        <strong>{{ ha(kans.in_opgave_ha) }}</strong> ({{ aandeel < 1 ? 'minder dan 1' : getal(aandeel) }}%) in een kwetsbaar gebied uit de brief van
+        minister Van Essen.
+        <template v-if="kans.gestapeld_ha > 0">Op {{ ha(kans.gestapeld_ha) }} komen meerdere van die opgaven samen.</template>
+        <template v-else>Nergens in de gemeente liggen twee van die opgaven op dezelfde landbouwgrond.</template>
+      </p>
+      <p v-else class="kernzin">
+        In {{ gemeente.huidige?.naam }} ligt geen landbouwgrond in een van de vier kwetsbare gebieden uit de brief van
+        minister Van Essen. Dat sluit andere opgaven in de gemeente niet uit.
       </p>
 
       <!-- Waar de pagina naar heet, staat vooraan: de gebieden en de kaart. -->
-      <section v-if="kans?.gebieden.length" class="card blok">
+      <section v-if="kans.gebieden.length" class="card blok">
         <div class="blok-kop">
-          <h3>De gebieden <span class="eenheid">waar {{ kans.methode.min_opgaven }} of meer opgaven samenvallen op landbouwgrond</span></h3>
+          <h3>De gebieden <span class="eenheid">landbouwgrond in {{ gemeente.huidige?.naam }}</span></h3>
         </div>
         <p class="inleiding">
-          Berekend met een raster van {{ kans.methode.cel_m }} meter over
-          {{ kans.regio.map((g) => g.naam).join(', ') }}: per cel het aantal opgaven op of tegen landbouwgrond.
-          Aaneengesloten cellen vormen een gebied; de volgorde is opgaven maal hectares in de eigen gemeente.
-          Het is een rekenregel om te kiezen waar je begint, geen begrenzing van de provincie.
-          <template v-if="kans.methode.min_opgaven_standaard">
-            In de meeste gemeenten tellen we vanaf {{ kans.methode.min_opgaven_standaard }} opgaven. Dat levert in
-            {{ gemeente.huidige?.naam }} geen gebied van {{ kans.methode.min_deelbaar_ha }} ha of meer op, daarom tellen we
-            hier vanaf {{ kans.methode.min_opgaven }}.
-          </template>
+          <template v-if="kans.gebieden.length > 1">De volgorde is hectares maal opgaven: grond die onder twee opgaven valt,
+            telt dubbel.</template>
+          {{ kans.metadata.let_op }}
         </p>
         <div class="gebieden">
-          <article v-for="(g, n) in kans.gebieden" :key="g.id" class="gebied">
+          <article v-for="(g, n) in getoond" :key="g.id" class="gebied">
+            <p class="soort">{{ typeLabel(g.type) }}</p>
             <div class="kans-kop">
               <h4><span class="nr">{{ n + 1 }}</span> {{ g.naam }}</h4>
-              <span class="kans-ha">{{ getal(g.landbouw_ha) }} ha</span>
+              <span class="kans-ha">{{ ha(g.landbouw_ha) }}</span>
             </div>
-            <p class="gebied-sub">
-              {{ getal(g.grasland_ha) }} ha gras · {{ getal(g.bouwland_ha) }} ha bouwland ·
-              {{ g.gemeenten.map((x) => `${x.naam} ${getal(x.ha)} ha`).join(', ') }}
-            </p>
-            <ul class="chips">
-              <li v-for="o in g.opgaven" :key="o">
-                {{ opgaveLabel(o) }}<span v-if="g.landbouw_in_opgave_ha[o]"> · {{ getal(g.landbouw_in_opgave_ha[o]) }} ha</span>
-              </li>
+            <p class="gebied-sub">{{ omschrijving(g) }}.<template v-if="g.type !== 'veenweide'"> {{ grond(g) }}.</template></p>
+            <ul v-if="g.samen_met.length" class="chips" aria-label="Komt samen met">
+              <li v-for="o in g.samen_met" :key="o.type">ook {{ typeLabel(o.type).toLowerCase().replace('natura', 'Natura') }} · {{ ha(o.ha) }}</li>
             </ul>
+            <p v-if="g.gemeenten.length > 1" class="wie">Loopt door in
+              {{ g.gemeenten.slice(1, 5).map((x) => x.naam).join(', ') }}{{ g.gemeenten.length > 5 ? ` en ${g.gemeenten.length - 5} andere` : '' }}</p>
             <div class="gebied-knoppen">
               <button type="button" class="toon-knop" @click="kaart?.toonGebied(g.id)">Toon op de kaart</button>
               <button type="button" class="toon-knop" @click="openBeeld(g)">Gebiedsbeeld om te delen</button>
             </div>
           </article>
         </div>
-        <p class="voet">{{ kans.metadata.let_op }} Gebieden kleiner dan {{ kans.methode.min_deelbaar_ha }} ha zijn zo groot als
-          een paar bedrijven en staan daarom niet op deze site.</p>
+        <button v-if="kans.gebieden.length > EERSTE" type="button" class="toon-knop meer" :aria-expanded="alles" @click="alles = !alles">
+          {{ alles ? 'Toon minder' : `Toon alle ${kans.gebieden.length} gebieden` }}
+        </button>
       </section>
 
       <section class="card blok">
         <div class="blok-kop">
-          <h3>Het gebied op de kaart <span class="eenheid">landbouw, natuur en de opgaven uit het {{ prog }}</span></h3>
-          <RouterLink to="/natuurdoelen" class="naar-kaart">Natuurdoelen →</RouterLink>
+          <h3>Het gebied op de kaart</h3>
+          <RouterLink v-if="gp" to="/natuurdoelen" class="naar-kaart">Natuurdoelen →</RouterLink>
         </div>
         <GebiedKaart ref="kaart"
-                     :standaard="['percelen', 'natura', 'kansgebied', 'uplg_waterberging', 'uplg_nnn', 'uplg_groene_contour']"
-                     :volgorde="['uplg', 'natuur', 'landbouw']" />
+                     :standaard="['kans_natura2000', 'kans_beekdal', 'kans_grondwater', 'kans_veenweide', 'gestapeld']"
+                     :volgorde="['kans', 'uplg', 'natuur', 'landbouw']" />
       </section>
 
+      <section v-if="aanwezig.length" class="card blok">
+        <div class="blok-kop"><h3>Wat het Rijk hier wil <span class="eenheid">voornemens, nog geen regels</span></h3></div>
+        <div class="tabel-wrap">
+        <table class="tabel">
+          <thead><tr><th scope="col">Opgave</th><th scope="col" class="num">Landbouwgrond</th><th scope="col">Wat het vraagt</th></tr></thead>
+          <tbody>
+            <tr v-for="t in aanwezig" :key="t">
+              <td><strong>{{ typeLabel(t) }}</strong></td>
+              <td class="num">{{ ha(kans.per_type_ha[t]) }}</td>
+              <td class="uitleg-cel">{{ VRAAGT[t] }}</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="voet">Uit de Kamerbrieven van 26 juni en 3 november 2026. Grond in meer dan één gebied telt in elke rij mee.</p>
+      </section>
+
+      <Toelichting kop="Zo is dit berekend">
+        <ul class="punten">
+          <li>Natura 2000: 120 gebieden uit de brief, met een zone van 500 meter vanaf de rand; bij 15 gebieden 1.000 meter. Landbouwgrond in het natuurgebied zelf telt mee.</li>
+          <li>Beekdalen: 65 beken waar de landbouw een opgave heeft. Voor 17 beken noemt de brief 250 meter aan weerszijden.
+            De andere 48 krijgen een eigen uitwerking; die tekenen wij met dezelfde breedte.</li>
+          <li>Grondwater: de 26 beschermingsgebieden uit de brief. Andere beschermingsgebieden tellen niet mee.</li>
+          <li>Veenweiden: de brief geeft geen lijst of kaart. Wij tellen grasland op veengrond volgens de Bodemkaart.</li>
+          <li>Landbouwgrond is grasland, bouwland en braakland uit de gewaspercelen van {{ kans.metadata.peiljaar_brp }}. Er is geen
+            ondergrens: ook kleine gebieden staan erin.</li>
+        </ul>
+      </Toelichting>
+    </template>
+
+    <p v-else class="leeg">Laden…</p>
+
+    <!-- Alleen met kaarten en stukken van de eigen provincie. -->
+    <template v-if="gp && kans && !beeld && !fout">
+      <h2 class="deelkop">Wat de provincie erbij heeft</h2>
       <div class="twee">
         <section v-if="provinciaal" class="card blok">
           <h3 class="kop">Waarom</h3>
@@ -388,9 +424,9 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
           <div class="kpi-sub">{{ gp.gebied?.focus ?? 'nog geen uitwerking voor deze gemeente' }}</div>
         </div>
         <div class="card kpi">
-          <div class="kpi-label">Landbouwgrond</div>
+          <div class="kpi-label">Alle percelen</div>
           <div class="kpi-waarde">{{ percelen ? `${getal(percelen.totaal_ha)} ha` : '—' }}</div>
-          <div class="kpi-sub">BRP {{ percelen?.metadata.peiljaar_brp }}, {{ percelen ? getal(percelen.percelen) : '' }} percelen</div>
+          <div class="kpi-sub">BRP {{ percelen?.metadata.peiljaar_brp }}, {{ percelen ? getal(percelen.percelen) : '' }} percelen, met natuurterrein en landschapselementen</div>
         </div>
         <div class="card kpi">
           <div class="kpi-label">Landbouwbedrijven</div>
@@ -578,11 +614,10 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
       </p>
     </template>
 
-    <p v-else-if="heeftSectie" class="leeg">Laden…</p>
     <!-- De bronnen van deze pagina met link, altijd zichtbaar: wie de pagina
          doorstuurt of print, ziet zonder klikken waar de cijfers vandaan komen. -->
-    <BronVermelding :sleutels="bronnenVoorProvincie(['uplg_kaarten', 'natuurbeheerplan', 'brp_gewaspercelen', 'kansgebieden_analyse', 'cbs_landbouw', 'cbs_mest', 'aerius_depositie'],
-      { uplg: uplg?.metadata.bron_sleutel, natuur: natuur?.metadata.bron_sleutel })" />
+    <BronVermelding :sleutels="[...KANS_BRONNEN, ...(gp ? bronnenVoorProvincie(['uplg_kaarten', 'natuurbeheerplan', 'cbs_landbouw', 'cbs_mest', 'aerius_depositie'],
+      { uplg: uplg?.metadata.bron_sleutel, natuur: natuur?.metadata.bron_sleutel }) : [])]" />
   </div>
 </template>
 
@@ -623,6 +658,9 @@ watch(() => gemeente.huidige?.naam, laad, { immediate: true });
 .nr { display: inline-flex; width: 20px; height: 20px; align-items: center; justify-content: center; border-radius: 50%;
   background: var(--surface2); border: 1px solid var(--border); font-size: var(--letter-klein); margin-right: 4px; }
 .gebied-sub { color: var(--text-muted); }
+.soort { font-size: var(--letter-klein); color: var(--text-muted); }
+.toon-knop.meer { margin-top: 14px; }
+.deelkop { font-size: var(--letter-kop); font-weight: 700; margin: 28px 0 12px; }
 .chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .chips li { font-size: var(--letter-klein); padding: 2px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface2); }
 .gebied-knoppen { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }

@@ -1,0 +1,190 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Valkenburg aan de Geul",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1931.7,
+ "in_opgave_ha": 1565.4,
+ "gestapeld_ha": 272.1,
+ "per_type_ha": {
+  "natura2000": 1465.3,
+  "beekdal": 0.0,
+  "grondwater": 372.2,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-geuldal",
+   "naam": "Geuldal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1329.0,
+   "grasland_ha": 656.9,
+   "bouwland_ha": 672.1,
+   "gestapeld_ha": 169.7,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 169.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 1329.0
+    },
+    {
+     "slug": "gulpen-wittem",
+     "naam": "Gulpen-Wittem",
+     "ha": 3083.1
+    },
+    {
+     "slug": "vaals",
+     "naam": "Vaals",
+     "ha": 635.2
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 267.3
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 142.9
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 122.6
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 66.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 43.6
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 13.6
+    }
+   ]
+  },
+  {
+   "id": "grondwater-ijzeren-kuilen",
+   "naam": "IJzeren Kuilen",
+   "type": "grondwater",
+   "landbouw_ha": 298.2,
+   "grasland_ha": 111.0,
+   "bouwland_ha": 187.2,
+   "gestapeld_ha": 214.9,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 214.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 298.2
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 221.1
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 65.2
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 24.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bemelerberg-schiepersberg",
+   "naam": "Bemelerberg & Schiepersberg",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 168.7,
+   "grasland_ha": 85.7,
+   "bouwland_ha": 83.0,
+   "gestapeld_ha": 117.7,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 117.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 168.7
+    },
+    {
+     "slug": "eijsden-margraten",
+     "naam": "Eijsden-Margraten",
+     "ha": 420.0
+    },
+    {
+     "slug": "maastricht",
+     "naam": "Maastricht",
+     "ha": 106.1
+    }
+   ]
+  },
+  {
+   "id": "grondwater-waterval",
+   "naam": "Waterval",
+   "type": "grondwater",
+   "landbouw_ha": 74.0,
+   "grasland_ha": 52.3,
+   "bouwland_ha": 21.8,
+   "gestapeld_ha": 57.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 57.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "valkenburg-aan-de-geul",
+     "naam": "Valkenburg aan de Geul",
+     "ha": 74.0
+    },
+    {
+     "slug": "meerssen",
+     "naam": "Meerssen",
+     "ha": 273.8
+    }
+   ]
+  }
+ ]
+}

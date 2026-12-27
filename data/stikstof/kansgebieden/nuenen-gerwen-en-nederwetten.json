@@ -1,0 +1,140 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Nuenen, Gerwen en Nederwetten",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 1319.2,
+ "in_opgave_ha": 204.8,
+ "gestapeld_ha": 12.2,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 202.6,
+  "grondwater": 0.0,
+  "veenweide": 14.5
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-hooidonksche-beek",
+   "naam": "Hooidonksche Beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 153.2,
+   "grasland_ha": 121.4,
+   "bouwland_ha": 31.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "nuenen-gerwen-en-nederwetten",
+     "naam": "Nuenen, Gerwen en Nederwetten",
+     "ha": 153.2
+    },
+    {
+     "slug": "geldrop-mierlo",
+     "naam": "Geldrop-Mierlo",
+     "ha": 42.2
+    },
+    {
+     "slug": "son-en-breugel",
+     "naam": "Son en Breugel",
+     "ha": 23.4
+    },
+    {
+     "slug": "eindhoven",
+     "naam": "Eindhoven",
+     "ha": 0.3
+    }
+   ]
+  },
+  {
+   "id": "beekdal-midden-en-beneden-dommel",
+   "naam": "Midden- en Beneden Dommel",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 50.7,
+   "grasland_ha": 29.4,
+   "bouwland_ha": 21.3,
+   "gestapeld_ha": 12.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 12.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "nuenen-gerwen-en-nederwetten",
+     "naam": "Nuenen, Gerwen en Nederwetten",
+     "ha": 50.7
+    },
+    {
+     "slug": "meierijstad",
+     "naam": "Meierijstad",
+     "ha": 404.4
+    },
+    {
+     "slug": "boxtel",
+     "naam": "Boxtel",
+     "ha": 239.3
+    },
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 163.0
+    },
+    {
+     "slug": "son-en-breugel",
+     "naam": "Son en Breugel",
+     "ha": 74.8
+    },
+    {
+     "slug": "eindhoven",
+     "naam": "Eindhoven",
+     "ha": 19.3
+    },
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 17.0
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Nuenen, Gerwen en Nederwetten",
+   "type": "veenweide",
+   "landbouw_ha": 14.5,
+   "grasland_ha": 14.5,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 12.2,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 12.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "nuenen-gerwen-en-nederwetten",
+     "naam": "Nuenen, Gerwen en Nederwetten",
+     "ha": 14.5
+    }
+   ]
+  }
+ ]
+}

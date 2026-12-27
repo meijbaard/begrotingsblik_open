@@ -1,0 +1,95 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Reusel-De Mierden",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3818.2,
+ "in_opgave_ha": 755.9,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 755.4,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.4
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-kempenland-west",
+   "naam": "Kempenland-West",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 755.4,
+   "grasland_ha": 395.2,
+   "bouwland_ha": 359.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "reusel-de-mierden",
+     "naam": "Reusel-De Mierden",
+     "ha": 755.4
+    },
+    {
+     "slug": "hilvarenbeek",
+     "naam": "Hilvarenbeek",
+     "ha": 1719.4
+    },
+    {
+     "slug": "bladel",
+     "naam": "Bladel",
+     "ha": 1253.9
+    },
+    {
+     "slug": "oirschot",
+     "naam": "Oirschot",
+     "ha": 1067.8
+    },
+    {
+     "slug": "eersel",
+     "naam": "Eersel",
+     "ha": 787.7
+    },
+    {
+     "slug": "oisterwijk",
+     "naam": "Oisterwijk",
+     "ha": 25.7
+    },
+    {
+     "slug": "veldhoven",
+     "naam": "Veldhoven",
+     "ha": 0.7
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Reusel-De Mierden",
+   "type": "veenweide",
+   "landbouw_ha": 0.4,
+   "grasland_ha": 0.4,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "reusel-de-mierden",
+     "naam": "Reusel-De Mierden",
+     "ha": 0.4
+    }
+   ]
+  }
+ ]
+}

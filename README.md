@@ -128,7 +128,7 @@ dan geldt het stuk.
 ## 📚 Bronnen
 
 Onder meer CBS (StatLine en de Iv3-leveringen), PDOK en het Kadaster, RIVM en
-AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK en SZW, Findo, BIJ12 en
+AERIUS, de GGD'en, DUO, UWV, COA, de ministeries van BZK, SZW en LVVN, Findo, BIJ12 en
 de provincies Utrecht en Zuid-Holland. De volledige lijst, met de voorwaarden per
 bron, staat in:
 

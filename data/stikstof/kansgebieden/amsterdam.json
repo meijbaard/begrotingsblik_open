@@ -1,0 +1,171 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Amsterdam",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3164.0,
+ "in_opgave_ha": 2292.9,
+ "gestapeld_ha": 221.8,
+ "per_type_ha": {
+  "natura2000": 362.0,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 2152.6
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Amsterdam",
+   "type": "veenweide",
+   "landbouw_ha": 2152.6,
+   "grasland_ha": 2152.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 221.8,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 221.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 2152.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-naardermeer",
+   "naam": "Naardermeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 209.6,
+   "grasland_ha": 209.3,
+   "bouwland_ha": 0.2,
+   "gestapeld_ha": 111.6,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 111.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 209.6
+    },
+    {
+     "slug": "gooise-meren",
+     "naam": "Gooise Meren",
+     "ha": 197.4
+    },
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 83.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-oostelijke-vechtplassen",
+   "naam": "Oostelijke Vechtplassen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 111.2,
+   "grasland_ha": 110.8,
+   "bouwland_ha": 0.4,
+   "gestapeld_ha": 63.6,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 63.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 111.2
+    },
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 1253.7
+    },
+    {
+     "slug": "stichtse-vecht",
+     "naam": "Stichtse Vecht",
+     "ha": 967.5
+    },
+    {
+     "slug": "de-bilt",
+     "naam": "De Bilt",
+     "ha": 354.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-ilperveld-varkensland-oostzanerveld-twiske",
+   "naam": "Ilperveld, Varkensland, Oostzanerveld & Twiske",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 77.3,
+   "grasland_ha": 77.2,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 77.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 77.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 77.3
+    },
+    {
+     "slug": "landsmeer",
+     "naam": "Landsmeer",
+     "ha": 1057.9
+    },
+    {
+     "slug": "waterland",
+     "naam": "Waterland",
+     "ha": 786.9
+    },
+    {
+     "slug": "oostzaan",
+     "naam": "Oostzaan",
+     "ha": 494.1
+    },
+    {
+     "slug": "wormerland",
+     "naam": "Wormerland",
+     "ha": 317.1
+    },
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 0.8
+    }
+   ]
+  }
+ ]
+}

@@ -17,8 +17,7 @@
         "programma": "uplg",
         "kaarten": "uplg_kaarten",
         "natuur": "natuurbeheerplan",
-        "dooradering": "gbda_provincie",
-        "kansgebieden": "kansgebieden_analyse"
+        "dooradering": "gbda_provincie"
       }
     },
     "Zuid-Holland": {
@@ -36,8 +35,7 @@
         "programma": "zhplg_vervolgaanpak_2026",
         "kaarten": "zhplg_kaarten",
         "natuur": "natuurbeheerplan_zh",
-        "dooradering": null,
-        "kansgebieden": "kansgebieden_analyse_zh"
+        "dooradering": null
       }
     }
   }

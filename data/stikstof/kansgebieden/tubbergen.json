@@ -1,0 +1,174 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Tubbergen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 10167.5,
+ "in_opgave_ha": 1765.2,
+ "gestapeld_ha": 400.4,
+ "per_type_ha": {
+  "natura2000": 1559.3,
+  "beekdal": 34.2,
+  "grondwater": 528.9,
+  "veenweide": 43.2
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-springendal-dal-van-de-mosbeek",
+   "naam": "Springendal & Dal van de Mosbeek",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 1527.8,
+   "grasland_ha": 1186.6,
+   "bouwland_ha": 341.2,
+   "gestapeld_ha": 397.6,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 397.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 1527.8
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 608.4
+    }
+   ]
+  },
+  {
+   "id": "grondwater-manderheide-en-manderveen",
+   "naam": "Manderheide en Manderveen",
+   "type": "grondwater",
+   "landbouw_ha": 528.9,
+   "grasland_ha": 331.0,
+   "bouwland_ha": 197.8,
+   "gestapeld_ha": 397.6,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 397.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 528.9
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Tubbergen",
+   "type": "veenweide",
+   "landbouw_ha": 43.2,
+   "grasland_ha": 43.2,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.8,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 43.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-engbertsdijksvenen",
+   "naam": "Engbertsdijksvenen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 31.5,
+   "grasland_ha": 17.5,
+   "bouwland_ha": 14.0,
+   "gestapeld_ha": 2.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 2.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 31.5
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 502.0
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 113.7
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oude-bornschebeek",
+   "naam": "Oude Bornschebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 34.2,
+   "grasland_ha": 27.3,
+   "bouwland_ha": 7.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 34.2
+    },
+    {
+     "slug": "borne",
+     "naam": "Borne",
+     "ha": 199.5
+    },
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 167.1
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 44.5
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 6.6
+    }
+   ]
+  }
+ ]
+}

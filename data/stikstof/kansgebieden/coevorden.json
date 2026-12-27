@@ -1,0 +1,170 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Coevorden",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 19664.3,
+ "in_opgave_ha": 3273.0,
+ "gestapeld_ha": 195.8,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 1420.6,
+  "grondwater": 216.4,
+  "veenweide": 1836.8
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Coevorden",
+   "type": "veenweide",
+   "landbouw_ha": 1836.8,
+   "grasland_ha": 1836.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 157.8,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 130.9
+    },
+    {
+     "type": "grondwater",
+     "ha": 31.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1836.8
+    }
+   ]
+  },
+  {
+   "id": "beekdal-vechtstromen-kanalen",
+   "naam": "Vechtstromen kanalen",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 1420.6,
+   "grasland_ha": 720.4,
+   "bouwland_ha": 700.2,
+   "gestapeld_ha": 168.9,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 43.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 130.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 1420.6
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 1134.4
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 838.2
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 310.6
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 300.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 261.6
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 242.1
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 124.6
+    },
+    {
+     "slug": "almelo",
+     "naam": "Almelo",
+     "ha": 26.4
+    },
+    {
+     "slug": "de-wolden",
+     "naam": "De Wolden",
+     "ha": 8.4
+    },
+    {
+     "slug": "hoogeveen",
+     "naam": "Hoogeveen",
+     "ha": 2.9
+    }
+   ]
+  },
+  {
+   "id": "grondwater-valtherbos",
+   "naam": "Valtherbos",
+   "type": "grondwater",
+   "landbouw_ha": 216.4,
+   "grasland_ha": 149.9,
+   "bouwland_ha": 66.4,
+   "gestapeld_ha": 69.9,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 43.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 31.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "coevorden",
+     "naam": "Coevorden",
+     "ha": 216.4
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 774.5
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 423.6
+    }
+   ]
+  }
+ ]
+}

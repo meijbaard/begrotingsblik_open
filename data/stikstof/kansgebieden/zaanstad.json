@@ -1,0 +1,161 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Zaanstad",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2758.5,
+ "in_opgave_ha": 2198.6,
+ "gestapeld_ha": 688.4,
+ "per_type_ha": {
+  "natura2000": 917.3,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 1969.8
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Zaanstad",
+   "type": "veenweide",
+   "landbouw_ha": 1969.8,
+   "grasland_ha": 1969.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 688.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 688.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 1969.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-polder-westzaan",
+   "naam": "Polder Westzaan",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 873.9,
+   "grasland_ha": 870.5,
+   "bouwland_ha": 3.4,
+   "gestapeld_ha": 645.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 645.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 873.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-wormer-en-jisperveld-kalverpolder",
+   "naam": "Wormer- en Jisperveld & Kalverpolder",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 43.2,
+   "grasland_ha": 43.0,
+   "bouwland_ha": 0.2,
+   "gestapeld_ha": 43.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 43.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 43.2
+    },
+    {
+     "slug": "wormerland",
+     "naam": "Wormerland",
+     "ha": 1589.7
+    },
+    {
+     "slug": "purmerend",
+     "naam": "Purmerend",
+     "ha": 176.7
+    },
+    {
+     "slug": "alkmaar",
+     "naam": "Alkmaar",
+     "ha": 106.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-ilperveld-varkensland-oostzanerveld-twiske",
+   "naam": "Ilperveld, Varkensland, Oostzanerveld & Twiske",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 0.8,
+   "grasland_ha": 0.8,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 0.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 0.8
+    },
+    {
+     "slug": "landsmeer",
+     "naam": "Landsmeer",
+     "ha": 1057.9
+    },
+    {
+     "slug": "waterland",
+     "naam": "Waterland",
+     "ha": 786.9
+    },
+    {
+     "slug": "oostzaan",
+     "naam": "Oostzaan",
+     "ha": 494.1
+    },
+    {
+     "slug": "wormerland",
+     "naam": "Wormerland",
+     "ha": 317.1
+    },
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 77.3
+    }
+   ]
+  }
+ ]
+}

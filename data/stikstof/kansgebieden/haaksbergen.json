@@ -1,0 +1,120 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Haaksbergen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5523.0,
+ "in_opgave_ha": 1082.7,
+ "gestapeld_ha": 1.2,
+ "per_type_ha": {
+  "natura2000": 1029.1,
+  "beekdal": 54.7,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-buurserzand-haaksbergerveen",
+   "naam": "Buurserzand & Haaksbergerveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 766.5,
+   "grasland_ha": 590.7,
+   "bouwland_ha": 175.8,
+   "gestapeld_ha": 1.2,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 1.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 766.5
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 37.1
+    },
+    {
+     "slug": "berkelland",
+     "naam": "Berkelland",
+     "ha": 35.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-witte-veen",
+   "naam": "Witte Veen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 262.6,
+   "grasland_ha": 229.5,
+   "bouwland_ha": 33.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 262.6
+    }
+   ]
+  },
+  {
+   "id": "beekdal-hagmolenbeek",
+   "naam": "Hagmolenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 54.7,
+   "grasland_ha": 39.3,
+   "bouwland_ha": 15.5,
+   "gestapeld_ha": 1.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 1.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "haaksbergen",
+     "naam": "Haaksbergen",
+     "ha": 54.7
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 147.9
+    },
+    {
+     "slug": "hof-van-twente",
+     "naam": "Hof van Twente",
+     "ha": 123.6
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 66.8
+    }
+   ]
+  }
+ ]
+}

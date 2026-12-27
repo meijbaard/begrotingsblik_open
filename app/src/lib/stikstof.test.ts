@@ -207,13 +207,13 @@ test('stikstoftijdlijn: het gevolg voor de gemeente alleen bij die gemeente', ()
 });
 
 test('bronnenVoorProvincie: Utrecht houdt zijn bronnen, Zuid-Holland krijgt de eigen', () => {
-  const lijst = ['natuurbeheerplan', 'gbda_provincie', 'uplg_kaarten', 'kansgebieden_analyse', 'pdok_n2000'];
+  const lijst = ['natuurbeheerplan', 'gbda_provincie', 'uplg_kaarten', 'pdok_n2000'];
   assert.deepEqual(bronnenVoorProvincie(lijst, {}), lijst);
   assert.deepEqual(bronnenVoorProvincie(lijst, { uplg: 'zhplg_kaarten', natuur: 'natuurbeheerplan_zh' }),
-    ['natuurbeheerplan_zh', 'zhplg_kaarten', 'kansgebieden_analyse_zh', 'pdok_n2000']);
+    ['natuurbeheerplan_zh', 'zhplg_kaarten', 'pdok_n2000']);
   // Geen UPLG en geen Utrechtse dooradering meer bij Zuid-Holland.
   const zh = bronnenVoorProvincie(lijst, { uplg: 'zhplg_kaarten', natuur: 'natuurbeheerplan_zh' });
-  assert.ok(!zh.some((s) => ['uplg_kaarten', 'natuurbeheerplan', 'gbda_provincie', 'kansgebieden_analyse'].includes(s)));
+  assert.ok(!zh.some((s) => ['uplg_kaarten', 'natuurbeheerplan', 'gbda_provincie'].includes(s)));
 });
 
 

@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Assen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2750.1,
+ "in_opgave_ha": 839.0,
+ "gestapeld_ha": 33.3,
+ "per_type_ha": {
+  "natura2000": 820.2,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 52.1
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-drentsche-aa-gebied",
+   "naam": "Drentsche Aa-gebied",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 655.4,
+   "grasland_ha": 391.6,
+   "bouwland_ha": 263.8,
+   "gestapeld_ha": 30.0,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 30.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "assen",
+     "naam": "Assen",
+     "ha": 655.4
+    },
+    {
+     "slug": "aa-en-hunze",
+     "naam": "Aa en Hunze",
+     "ha": 4878.2
+    },
+    {
+     "slug": "tynaarlo",
+     "naam": "Tynaarlo",
+     "ha": 1331.2
+    },
+    {
+     "slug": "groningen",
+     "naam": "Groningen",
+     "ha": 164.0
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 154.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-witterveld",
+   "naam": "Witterveld",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 164.8,
+   "grasland_ha": 138.0,
+   "bouwland_ha": 26.8,
+   "gestapeld_ha": 3.4,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 3.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "assen",
+     "naam": "Assen",
+     "ha": 164.8
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 204.8
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Assen",
+   "type": "veenweide",
+   "landbouw_ha": 52.1,
+   "grasland_ha": 52.1,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 33.3,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 33.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "assen",
+     "naam": "Assen",
+     "ha": 52.1
+    }
+   ]
+  }
+ ]
+}

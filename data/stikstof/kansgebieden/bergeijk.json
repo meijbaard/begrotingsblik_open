@@ -1,0 +1,88 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Bergeijk",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4957.9,
+ "in_opgave_ha": 1959.9,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 1959.9,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-leenderbos-groote-heide-de-plateaux",
+   "naam": "Leenderbos, Groote Heide & De Plateaux",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 1959.9,
+   "grasland_ha": 947.7,
+   "bouwland_ha": 1012.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "bergeijk",
+     "naam": "Bergeijk",
+     "ha": 1959.9
+    },
+    {
+     "slug": "valkenswaard",
+     "naam": "Valkenswaard",
+     "ha": 1351.3
+    },
+    {
+     "slug": "heeze-leende",
+     "naam": "Heeze-Leende",
+     "ha": 1098.0
+    },
+    {
+     "slug": "waalre",
+     "naam": "Waalre",
+     "ha": 429.9
+    },
+    {
+     "slug": "cranendonck",
+     "naam": "Cranendonck",
+     "ha": 419.8
+    },
+    {
+     "slug": "veldhoven",
+     "naam": "Veldhoven",
+     "ha": 206.3
+    },
+    {
+     "slug": "eersel",
+     "naam": "Eersel",
+     "ha": 187.1
+    },
+    {
+     "slug": "geldrop-mierlo",
+     "naam": "Geldrop-Mierlo",
+     "ha": 48.6
+    },
+    {
+     "slug": "eindhoven",
+     "naam": "Eindhoven",
+     "ha": 17.2
+    }
+   ]
+  }
+ ]
+}

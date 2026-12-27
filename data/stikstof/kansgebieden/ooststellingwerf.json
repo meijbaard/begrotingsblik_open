@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Ooststellingwerf",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 13589.2,
+ "in_opgave_ha": 2843.7,
+ "gestapeld_ha": 30.0,
+ "per_type_ha": {
+  "natura2000": 1772.8,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 1100.9
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-drents-friese-wold-leggelderveld",
+   "naam": "Drents-Friese Wold & Leggelderveld",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 1477.5,
+   "grasland_ha": 767.2,
+   "bouwland_ha": 710.3,
+   "gestapeld_ha": 9.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 9.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 1477.5
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 3451.7
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 746.5
+    },
+    {
+     "slug": "weststellingwerf",
+     "naam": "Weststellingwerf",
+     "ha": 424.0
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Ooststellingwerf",
+   "type": "veenweide",
+   "landbouw_ha": 1100.9,
+   "grasland_ha": 1100.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 30.0,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 30.0
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 1100.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-fochteloerveen",
+   "naam": "Fochteloërveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 295.3,
+   "grasland_ha": 201.4,
+   "bouwland_ha": 93.9,
+   "gestapeld_ha": 20.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 20.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 295.3
+    },
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 393.7
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 216.2
+    }
+   ]
+  }
+ ]
+}

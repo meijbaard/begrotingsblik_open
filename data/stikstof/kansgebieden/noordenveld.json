@@ -1,0 +1,206 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Noordenveld",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 10077.8,
+ "in_opgave_ha": 1474.0,
+ "gestapeld_ha": 198.2,
+ "per_type_ha": {
+  "natura2000": 561.1,
+  "beekdal": 359.1,
+  "grondwater": 0.0,
+  "veenweide": 755.0
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Noordenveld",
+   "type": "veenweide",
+   "landbouw_ha": 755.0,
+   "grasland_ha": 755.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 29.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 5.7
+    },
+    {
+     "type": "beekdal",
+     "ha": 26.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 755.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-fochteloerveen",
+   "naam": "Fochteloërveen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 393.7,
+   "grasland_ha": 171.9,
+   "bouwland_ha": 221.8,
+   "gestapeld_ha": 174.7,
+   "samen_met": [
+    {
+     "type": "beekdal",
+     "ha": 172.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 5.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 393.7
+    },
+    {
+     "slug": "ooststellingwerf",
+     "naam": "Ooststellingwerf",
+     "ha": 295.3
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 216.2
+    }
+   ]
+  },
+  {
+   "id": "beekdal-kanalen-dg-hellend-gestuwd",
+   "naam": "Kanalen-DG hellend-gestuwd",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 348.5,
+   "grasland_ha": 194.0,
+   "bouwland_ha": 154.6,
+   "gestapeld_ha": 190.4,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 172.0
+    },
+    {
+     "type": "veenweide",
+     "ha": 21.4
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 348.5
+    },
+    {
+     "slug": "westerkwartier",
+     "naam": "Westerkwartier",
+     "ha": 318.9
+    },
+    {
+     "slug": "midden-drenthe",
+     "naam": "Midden-Drenthe",
+     "ha": 49.9
+    }
+   ]
+  },
+  {
+   "id": "natura2000-norgerholt",
+   "naam": "Norgerholt",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 132.5,
+   "grasland_ha": 46.7,
+   "bouwland_ha": 85.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 132.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bakkeveense-duinen",
+   "naam": "Bakkeveense duinen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 34.9,
+   "grasland_ha": 21.7,
+   "bouwland_ha": 13.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 34.9
+    },
+    {
+     "slug": "opsterland",
+     "naam": "Opsterland",
+     "ha": 258.8
+    },
+    {
+     "slug": "westerkwartier",
+     "naam": "Westerkwartier",
+     "ha": 44.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-leekstermeer",
+   "naam": "Leekstermeer",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 16.3,
+   "grasland_ha": 16.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 10.8,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 10.8
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 16.3
+    },
+    {
+     "slug": "westerkwartier",
+     "naam": "Westerkwartier",
+     "ha": 50.5
+    }
+   ]
+  }
+ ]
+}

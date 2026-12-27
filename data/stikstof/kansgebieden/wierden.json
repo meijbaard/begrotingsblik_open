@@ -1,0 +1,114 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Wierden",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5556.6,
+ "in_opgave_ha": 1242.7,
+ "gestapeld_ha": 16.6,
+ "per_type_ha": {
+  "natura2000": 305.0,
+  "beekdal": 0.0,
+  "grondwater": 950.4,
+  "veenweide": 3.9
+ },
+ "gebieden": [
+  {
+   "id": "grondwater-wierden",
+   "naam": "Wierden",
+   "type": "grondwater",
+   "landbouw_ha": 629.3,
+   "grasland_ha": 445.2,
+   "bouwland_ha": 184.1,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "wierden",
+     "naam": "Wierden",
+     "ha": 629.3
+    }
+   ]
+  },
+  {
+   "id": "grondwater-hooge-hexel",
+   "naam": "Hooge Hexel",
+   "type": "grondwater",
+   "landbouw_ha": 321.1,
+   "grasland_ha": 223.4,
+   "bouwland_ha": 97.7,
+   "gestapeld_ha": 16.6,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 16.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "wierden",
+     "naam": "Wierden",
+     "ha": 321.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-wierdense-veld",
+   "naam": "Wierdense Veld",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 305.0,
+   "grasland_ha": 205.6,
+   "bouwland_ha": 99.4,
+   "gestapeld_ha": 16.6,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 16.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "wierden",
+     "naam": "Wierden",
+     "ha": 305.0
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 86.1
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Wierden",
+   "type": "veenweide",
+   "landbouw_ha": 3.9,
+   "grasland_ha": 3.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "wierden",
+     "naam": "Wierden",
+     "ha": 3.9
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Opsterland",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 14624.7,
+ "in_opgave_ha": 3213.8,
+ "gestapeld_ha": 600.3,
+ "per_type_ha": {
+  "natura2000": 1682.7,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 2131.4
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Opsterland",
+   "type": "veenweide",
+   "landbouw_ha": 2131.4,
+   "grasland_ha": 2131.4,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 600.3,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 600.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "opsterland",
+     "naam": "Opsterland",
+     "ha": 2131.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-van-oordt-s-mersken",
+   "naam": "Van Oordt's Mersken",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1090.6,
+   "grasland_ha": 1016.6,
+   "bouwland_ha": 73.9,
+   "gestapeld_ha": 522.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 522.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "opsterland",
+     "naam": "Opsterland",
+     "ha": 1090.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-wijnjeterper-schar",
+   "naam": "Wijnjeterper Schar",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 333.3,
+   "grasland_ha": 304.3,
+   "bouwland_ha": 29.0,
+   "gestapeld_ha": 72.9,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 72.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "opsterland",
+     "naam": "Opsterland",
+     "ha": 333.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bakkeveense-duinen",
+   "naam": "Bakkeveense duinen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 258.8,
+   "grasland_ha": 148.8,
+   "bouwland_ha": 110.0,
+   "gestapeld_ha": 5.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 5.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "opsterland",
+     "naam": "Opsterland",
+     "ha": 258.8
+    },
+    {
+     "slug": "westerkwartier",
+     "naam": "Westerkwartier",
+     "ha": 44.9
+    },
+    {
+     "slug": "noordenveld",
+     "naam": "Noordenveld",
+     "ha": 34.9
+    }
+   ]
+  }
+ ]
+}

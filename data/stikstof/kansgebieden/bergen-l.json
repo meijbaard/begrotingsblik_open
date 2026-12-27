@@ -1,0 +1,184 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Bergen (L.)",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4062.0,
+ "in_opgave_ha": 2919.8,
+ "gestapeld_ha": 180.3,
+ "per_type_ha": {
+  "natura2000": 2886.9,
+  "beekdal": 4.1,
+  "grondwater": 129.2,
+  "veenweide": 79.9
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-maasduinen",
+   "naam": "Maasduinen",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 2886.9,
+   "grasland_ha": 910.4,
+   "bouwland_ha": 1974.3,
+   "gestapeld_ha": 180.3,
+   "samen_met": [
+    {
+     "type": "grondwater",
+     "ha": 129.2
+    },
+    {
+     "type": "veenweide",
+     "ha": 51.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 2886.9
+    },
+    {
+     "slug": "venlo",
+     "naam": "Venlo",
+     "ha": 704.5
+    },
+    {
+     "slug": "gennep",
+     "naam": "Gennep",
+     "ha": 300.6
+    },
+    {
+     "slug": "horst-aan-de-maas",
+     "naam": "Horst aan de Maas",
+     "ha": 248.4
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 114.9
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 76.2
+    }
+   ]
+  },
+  {
+   "id": "grondwater-bergen",
+   "naam": "Bergen",
+   "type": "grondwater",
+   "landbouw_ha": 129.2,
+   "grasland_ha": 9.3,
+   "bouwland_ha": 119.8,
+   "gestapeld_ha": 129.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 129.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 129.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Bergen (L.)",
+   "type": "veenweide",
+   "landbouw_ha": 79.9,
+   "grasland_ha": 79.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 51.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 51.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 79.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-loobeek-en-molenbeek",
+   "naam": "Loobeek en Molenbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 2.2,
+   "grasland_ha": 0.3,
+   "bouwland_ha": 1.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 2.2
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 444.5
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 119.8
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oostrumsche-beek",
+   "naam": "Oostrumsche Beek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 1.9,
+   "grasland_ha": 0.3,
+   "bouwland_ha": 1.7,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "bergen-l",
+     "naam": "Bergen (L.)",
+     "ha": 1.9
+    },
+    {
+     "slug": "venray",
+     "naam": "Venray",
+     "ha": 178.8
+    },
+    {
+     "slug": "land-van-cuijk",
+     "naam": "Land van Cuijk",
+     "ha": 2.0
+    }
+   ]
+  }
+ ]
+}

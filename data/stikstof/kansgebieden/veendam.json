@@ -1,0 +1,106 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Veendam",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 4970.6,
+ "in_opgave_ha": 384.4,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 0.0,
+  "beekdal": 375.2,
+  "grondwater": 0.0,
+  "veenweide": 9.3
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-kanalen-hunze-veenkolonien",
+   "naam": "Kanalen Hunze / Veenkoloniën",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 375.2,
+   "grasland_ha": 70.2,
+   "bouwland_ha": 304.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "veendam",
+     "naam": "Veendam",
+     "ha": 375.2
+    },
+    {
+     "slug": "emmen",
+     "naam": "Emmen",
+     "ha": 1044.4
+    },
+    {
+     "slug": "midden-groningen",
+     "naam": "Midden-Groningen",
+     "ha": 649.2
+    },
+    {
+     "slug": "stadskanaal",
+     "naam": "Stadskanaal",
+     "ha": 477.8
+    },
+    {
+     "slug": "westerwolde",
+     "naam": "Westerwolde",
+     "ha": 405.5
+    },
+    {
+     "slug": "pekela",
+     "naam": "Pekela",
+     "ha": 241.5
+    },
+    {
+     "slug": "oldambt",
+     "naam": "Oldambt",
+     "ha": 93.0
+    },
+    {
+     "slug": "aa-en-hunze",
+     "naam": "Aa en Hunze",
+     "ha": 92.1
+    },
+    {
+     "slug": "borger-odoorn",
+     "naam": "Borger-Odoorn",
+     "ha": 27.5
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Veendam",
+   "type": "veenweide",
+   "landbouw_ha": 9.3,
+   "grasland_ha": 9.3,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "veendam",
+     "naam": "Veendam",
+     "ha": 9.3
+    }
+   ]
+  }
+ ]
+}

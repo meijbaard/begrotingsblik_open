@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Dalfsen",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 11096.3,
+ "in_opgave_ha": 92.4,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 87.5,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 4.9
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-vecht-en-beneden-reggegebied",
+   "naam": "Vecht- en Beneden-Reggegebied",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 57.4,
+   "grasland_ha": 41.7,
+   "bouwland_ha": 15.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 57.4
+    },
+    {
+     "slug": "ommen",
+     "naam": "Ommen",
+     "ha": 3276.6
+    },
+    {
+     "slug": "twenterand",
+     "naam": "Twenterand",
+     "ha": 492.2
+    },
+    {
+     "slug": "hardenberg",
+     "naam": "Hardenberg",
+     "ha": 157.7
+    },
+    {
+     "slug": "hellendoorn",
+     "naam": "Hellendoorn",
+     "ha": 138.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-uiterwaarden-zwarte-water-en-vecht",
+   "naam": "Uiterwaarden Zwarte Water en Vecht",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 30.1,
+   "grasland_ha": 30.1,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 30.1
+    },
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 1366.6
+    },
+    {
+     "slug": "zwolle",
+     "naam": "Zwolle",
+     "ha": 721.0
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 21.9
+    },
+    {
+     "slug": "staphorst",
+     "naam": "Staphorst",
+     "ha": 3.5
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Dalfsen",
+   "type": "veenweide",
+   "landbouw_ha": 4.9,
+   "grasland_ha": 4.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 4.9
+    }
+   ]
+  }
+ ]
+}

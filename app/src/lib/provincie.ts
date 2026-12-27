@@ -18,7 +18,7 @@ export interface ProvincieProfiel {
   provincie: string;
   programma: { afk: string; naam: string; begrip: string | null };
   bestanden: { gebiedsproces: string | null; beleid: string | null; doelen: string | null };
-  bronnen: { programma: string; kaarten: string; natuur: string; dooradering: string | null; kansgebieden: string };
+  bronnen: { programma: string; kaarten: string; natuur: string; dooradering: string | null; };
 }
 
 interface Profielen { provincies: Record<string, Omit<ProvincieProfiel, 'provincie'>> }

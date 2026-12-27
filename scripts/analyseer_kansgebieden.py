@@ -1,140 +1,151 @@
 #!/usr/bin/env python3
 """
-Analyse: waar vallen UPLG-opgaven samen op landbouwgrond?
-    → data/stikstof/kansgebieden/<slug>.json en <slug>.geojson
+Analyse: waar liggen de opgaven uit de brief van Van Essen op landbouwgrond?
+    → data/stikstof/kansgebieden/<gemeente>.json en .geojson, voor elke gemeente
 
-De eerste vraag bij een gebiedsproces is niet "welke opgaven zijn er" maar
-"waar beginnen we". Dit script legt een raster van 500 bij 500 meter over de
-gemeente en haar buren en telt per cel hoeveel verschillende opgaven er op of
-tegen landbouwgrond liggen. Aaneengesloten cellen met drie of meer opgaven
-vormen samen een kansrijk gebied. Levert dat in een gemeente geen gebied op dat
-groot genoeg is om te tonen, dan rekent het script daar met twee opgaven; de
-gebruikte drempel staat in de uitvoer.
+Eén landelijke regel. De minister van LVVN (Van Essen) noemt vier kwetsbare
+gebiedstypen waar landbouw, natuur en water samen een opgave hebben. De
+begrenzing volgt de Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni
+2026 (https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c):
 
-    python3 scripts/analyseer_kansgebieden.py
-    python3 scripts/analyseer_kansgebieden.py --gemeente de-bilt
+  natura2000   de zone in en rond 120 stikstofgevoelige Natura 2000-gebieden:
+               500 meter vanaf de rand, bij 15 gebieden 1000 meter (bijlage 1)
+  beekdal      65 beken met een landbouwopgave (bijlage 2). Voor 17 daarvan
+               noemt de brief een zone van 250 meter aan weerszijden. Voor de
+               andere 48 komt er een uitwerking per beek; daar tekent dit script
+               dezelfde 250 meter, en de uitvoer zegt dat erbij (vaste_zone).
+  grondwater   26 grondwaterbeschermingsgebieden (bijlage 2)
+  veenweide    de brief geeft geen lijst en geen kaart. Hier: grasland op
+               veengrond volgens de Bodemkaart van Nederland.
 
-Eerst draaien: scripts/fetch_landbouw_percelen.py (ook voor de buren).
+Westduinpark & Wapendal staat ook in bijlage 1, maar valt in de brief zelf af:
+daar is geen landbouw in de buurt.
 
-WAT ER GETELD WORDT
-    Zes opgaven uit de UPLG-kaarten van de provincie:
-      beekdal            zoekgebied waterberging / natuurlijke laagte
-      nnn                Natuurnetwerk Nederland
-      groene_contour     groene contour
-      essentieel         essentiële percelen natuur (met en zonder schadeloosstelling)
-      verdroging         verdrogingsgevoelige natuur
-      drinkwater         waterwingebied en grondwaterbeschermingsgebied
-    Een opgave telt in een cel als de kaartlaag minstens 4% van de cel beslaat
-    (één van 25 steekpunten). Een cel doet alleen mee met minstens 2 hectare
-    landbouwgrond: zonder landbouw is er geen gesprek met een boer te voeren.
-
-    NIET meegeteld: het toestroomgebied van de beken (dat is vrijwel alles) en
-    de kansenkaart VHR (vier vlakken van duizenden hectares). Een laag die
-    overal ligt, onderscheidt niets.
-
-WAT HET IS EN WAT NIET
-    Een rekenregel om het gesprek te richten, geen beleid en geen begrenzing.
-    De provincie heeft deze gebieden niet aangewezen; de drempels (500 m, drie
-    opgaven, 2 ha) zijn keuzes van dit script en staan in de uitvoer. Buiten
-    de provincie Utrecht (bijvoorbeeld een buur in Gelderland of Noord-Holland)
-    bestaan de UPLG-kaarten niet: daar
-    telt het raster nul opgaven, en dat betekent "niet gekarteerd", niet
-    "geen opgave". De uitvoer zegt dat erbij.
-
-    Er komt geen bedrijf of eigenaar in voor: alleen hectares per soort grond
-    per cel, opgeteld uit de open BRP.
-
-HET RASTER: VAST, IN RIJKSDRIEHOEKSMETING
-    De cellen liggen in RD New (EPSG:28992) op veelvouden van 500 meter, met
-    de oorsprong in RD 0,0: cel (i, j) is x van 500·i tot 500·(i+1) en y van
-    500·j tot 500·(j+1). Dat raster hangt niet af van de regio. Tot 29-11-2026
-    begon het raster op de hoek van de percelen in de regio, en schoof het mee
-    zodra er een buur bijkwam (zo viel Voskuilen in Woudenberg af). Nu is
-    dezelfde cel in elke gemeente-analyse dezelfde plek, en ligt elke cel
-    precies 500 bij 500 meter op de grond.
-
-    De data is WGS84 (lon/lat). De omrekening RD ↔ WGS84 gebruikt de
-    benaderingsreeksen van Schreutelkamp en Strang van Hees (nauwkeurig tot
-    ongeveer een meter, ruim genoeg voor cellen van 500 m). --zelftest toetst
-    ze tegen het Amersfoort-referentiepunt en vier adressen waarvan de PDOK
-    Locatieserver beide coördinaten geeft, en toetst dat het raster niet
-    verschuift als de regio groter wordt.
-
+    python3 scripts/haal_krw.py <map>/krw --onderwerp 2 --jaar 2025 --nederland
+    python3 scripts/analyseer_kansgebieden.py --haal <map>    (ruim 3 GB)
     python3 scripts/analyseer_kansgebieden.py --zelftest
 
-Alleen de standaardbibliotheek.
+WAT ER GETELD WORDT
+    Hectares landbouwgrond uit de BRP-gewaspercelen (grasland, bouwland en
+    braakland; geen natuurterrein en landschapselementen) die in zo'n gebied
+    liggen, op de meter gesneden. Er is geen ondergrens: ook een klein gebied
+    staat erin. Alles hier is openbaar en door iedereen na te rekenen. Alleen
+    wat op 0,0 hectare afrondt, valt weg.
+
+WAT HET IS EN WAT NIET
+    De lijsten zijn voorlopig: het kabinet maakt de definitieve selectie begin
+    2027 bekend, en provincies trekken de grens op perceelniveau. Een gemeente
+    zonder een van deze gebieden krijgt een leeg lijstje, geen verzonnen gebied.
+
+Rekenen vraagt shapely (pip install shapely==2.2.0). De zelftest niet.
 """
 import argparse
 import json
 import math
+import re
+import sqlite3
 import sys
-import urllib.parse
+import urllib.request
+from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).parent))
-from fetch_landbouw_percelen import (  # noqa: E402
-    dashboardgemeenten, gemeente_pdok, buren_van, haal, ringen, in_vlak, zwaartepunt, UPLG_PROVINCIE,
-)
-from fetch_uplg_kaarten import (  # noqa: E402
-    DIENST, LAGEN, PROGRAMMAS, ZH_OGC, ZH_LAGEN, controleer_lagen, controleer_zh, ogc_items, eigenschap,
-)
-
 WORTEL = Path(__file__).parent.parent
-PERCELEN = WORTEL / "data" / "stikstof" / "percelen"
 UITVOER = WORTEL / "data" / "stikstof" / "kansgebieden"
+GEMEENTEN = WORTEL / "data" / "landelijk" / "gemeenten.json"
+UA = "begrotingsblik/1.0"
 
-CEL_M = 500                   # celgrootte in meters, in RD New (EPSG:28992)
-RASTER_OORSPRONG_RD = (0, 0)  # cellen op veelvouden van CEL_M vanaf RD 0,0
-MIN_LANDBOUW_HA = 2.0
-MIN_OPGAVEN = 3
-DREMPELS = (MIN_OPGAVEN, 2)    # de tweede alleen als de eerste in de gemeente geen toonbaar gebied oplevert
-STEEK = 5                     # 5 × 5 steekpunten per cel
-MAX_GEBIEDEN = 6
-MIN_DEELBAAR_HA = 40.0        # daaronder is een gebied zo groot als een paar bedrijven: niet om buiten te delen
-MIN_EIGEN_HA = 5.0            # zoveel landbouwgrond in de eigen gemeente, anders is het een gebied van de buren
+BRIEF = "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c"
+TYPEN = {
+    "natura2000": "Zone rond Natura 2000",
+    "beekdal": "Beekdal",
+    "grondwater": "Grondwaterbescherming",
+    "veenweide": "Veenweide",
+}
+LANDBOUW = {"Grasland", "Bouwland", "Braakland"}
+BEEK_M = 250
+GRENS_M = 50       # zoveel gedeelde grens maakt twee gemeenten buren
+# Het Kadaster heeft Wijdemeren nog als eigen gemeente; sinds 2026 is het Hilversum.
+OPGEGAAN = {"GM1696": "GM0402"}
 
-# opgave → (label, [(uplg-laag, onderverdelingen of None voor alles)])
-OPGAVEN = {
-    "beekdal": ("Beekdal en waterberging", [("waterberging", None)]),
-    "nnn": ("Natuurnetwerk (NNN)", [("nnn", None)]),
-    "groene_contour": ("Groene contour", [("groene_contour", None)]),
-    "essentieel": ("Essentiële percelen natuur", [("essentieel", None), ("essentieel_schadeloos", None)]),
-    "verdroging": ("Verdrogingsgevoelige natuur", [("verdroging", None)]),
-    "drinkwater": ("Drinkwaterbescherming", [("grondwaterbescherming", {"Waterwingebied", "Grondwaterbeschermingsgebied"})]),
-}
-# Per provincie de opgaven die in de telling meegaan. De drempel van drie
-# opgaven is op de zes Utrechtse gezet; een andere provincie heeft andere
-# kaarten (Zuid-Holland kent geen groene contour of essentiële percelen), en
-# welke van die kaarten een 'opgave' zijn is een keuze die niet in dit script
-# hoort te worden verzonnen. Een provincie zonder set hier krijgt geen analyse
-# en dus geen bestand; de pagina zegt dan 'nog geen gegevens'.
-#
-# Zuid-Holland: vastgesteld op 03-12-2026. Vier
-# kaarten uit de ZH-PLG-set van fetch_uplg_kaarten.py. Let op: 'NNN nog te
-# verwerven of in te richten' ligt binnen het NNN, dus een cel daar telt twee
-# opgaven; dat hoort bij de bevestigde set. Een provincie met een status in
-# OPGAVENSET_STATUS (nog een voorstel) krijgt dat mee in de uitvoer.
-OPGAVEN_ZH = {
-    "nnn": ("Natuurnetwerk (NNN)", [("nnn", None)]),
-    "nnn_te_verwerven": ("NNN nog te verwerven of in te richten", [("nnn_te_verwerven", None)]),
-    "weidevogel": ("Belangrijk en kansrijk weidevogelgebied", [("weidevogel", None)]),
-    "drinkwater": ("Drinkwaterbescherming", [("grondwaterbescherming", None)]),
-}
-OPGAVEN_PER_PROVINCIE = {"Utrecht": OPGAVEN, "Zuid-Holland": OPGAVEN_ZH}
-NIET_MEEGETELD = {
-    "Utrecht": ["Toestroomgebied beken (beslaat vrijwel alles)", "Kansenkaart VHR (te grofmazig)"],
-    "Zuid-Holland": ["Zoekgebied agrarisch natuurbeheer (beslaat vrijwel alle landbouwgrond)",
-                     "ZH-PLG deel- en kerngebieden (een indeling, geen opgave)",
-                     "Natura 2000 stikstofgevoelig (niet in de set)"],
-}
-OPGAVENSET_STATUS = {
-    "Utrecht": None,
-    "Zuid-Holland": None,  # bevestigd 03-12-2026
-}
+# Bijlage 1, zone van 1000 meter
+ZONE_1000 = (
+    "Drents-Friese Wold & Leggelderveld", "Drentsche Aa-gebied", "Dwingelderveld",
+    "Springendal & Dal van de Mosbeek", "Vecht- en Beneden-Reggegebied",
+    "Ilperveld, Varkensland, Oostzanerveld & Twiske", "Nieuwkoopse Plassen & De Haeck",
+    "Deurnsche Peel & Mariapeel", "Groote Peel", "Kampina & Oisterwijkse Vennen", "Kempenland-West",
+    "Leenderbos, Groote Heide & De Plateaux", "Loonse en Drunense Duinen & Leemkuilen", "Maasduinen",
+    "Weerter- en Budelerbergen & Ringselven",
+)
+# Bijlage 1, zone van 500 meter
+ZONE_500 = (
+    "Lieftinghsbroek", "Alde Feanen", "Bakkeveense duinen", "Duinen Ameland", "Duinen Schiermonnikoog",
+    "Duinen Terschelling", "Duinen Vlieland", "Groote Wielen", "Oudegaasterbrekken, Fluessen en omgeving",
+    "Rottige Meenthe & Brandemeer", "Van Oordt's Mersken", "Wijnjeterper Schar", "Bargerveen", "Drouwenerzand",
+    "Elperstroomgebied", "Fochteloërveen", "Holtingerveld", "Mantingerbos", "Mantingerzand", "Norgerholt",
+    "Aamsveen", "Achter de Voort, Agelerbroek & Voltherbroek", "Bergvennen & Brecklenkampse Veld", "Boetelerveld",
+    "Borkeld", "Buurserzand & Haaksbergerveen", "De Wieden", "Dinkelland", "Engbertsdijksvenen",
+    "Landgoederen Oldenzaal", "Lemselermaten", "Lonnekermeer", "Olde Maten & Veerslootslanden",
+    "Sallandse Heuvelrug", "Uiterwaarden Zwarte Water en Vecht", "Weerribben", "Wierdense Veld", "Witte Veen",
+    "Bekendelle", "De Bruuk", "Korenburgerveen", "Landgoederen Brummen", "Lingegebied & Diefdijk Zuid",
+    "Loevestein, Pompveld & Kornsche Boezem", "Rijntakken", "Stelkampsveld", "Veluwe", "Willinks Weust",
+    "Wooldse Veen", "Binnenveld", "Botshol", "Kolland & Overlangbroek", "Uiterwaarden Lek", "Zouweboezem",
+    "Duinen Den Helder - Callantsoog", "Duinen en Lage Land Texel", "Eilandspolder", "Kennemerland-Zuid",
+    "Naardermeer", "Noordhollands Duinreservaat", "Oostelijke Vechtplassen", "Polder Westzaan", "Schoorlse Duinen",
+    "Wormer- en Jisperveld & Kalverpolder", "Zwanenwater & Pettemerduinen",
+    "Broekvelden, Vettenbroek & Polder Stein", "Coepelduynen", "Duinen Goeree & Kwade Hoek",
+    "Meijendel & Berkheide", "Solleveld & Kapittelduinen", "Voornes Duin", "Canisvliet", "Groote Gat",
+    "Kop van Schouwen", "Manteling van Walcheren", "Vogelkreek", "Yerseke en Kapelse Moer", "Zwin & Kievittepolder",
+    "Biesbosch", "Brabantse Wal", "Langstraat", "Oeffelter Meent", "Regte Heide & Riels Laag",
+    "Strabrechtse Heide & Beuven", "Ulvenhoutse Bos", "Vlijmens Ven, Moerputten & Bossche Broek",
+    "Bemelerberg & Schiepersberg", "Boschhuizerbergen", "Brunssummerheide", "Bunder- en Elslooërbos",
+    "Geleenbeekdal", "Geuldal", "Grensmaas", "Kunderberg", "Leudal", "Meinweg", "Noorbeemden & Hoogbos", "Roerdal",
+    "Sarsven en De Banen", "Savelsbos", "Sint Jansberg", "Sint Pietersberg & Jekerdal", "Swalmdal",
+    "Zeldersche Driessen", "Witterveld",
+)
+# Bijlage 2, "17 beken met bufferzone 250 meter"
+BEKEN_VASTE_ZONE = (
+    "Beekgraaf", "Voordeldonkse Broekloop", "Sambeeksche Uitwatering", "Molengoot", "Peelkanalen",
+    "Galdersche beek", "Merkske", "Bakelse Aa, Oude Aa en Kaweise Loop", "Tochtsloot", "Oploosche Molenbeek",
+    "Peelse Loop", "Grote Valkse Beek", "Kleine Barneveldse Beek", "Selzerbeek", "Tungelroysebeek",
+    "Vlootbeek Bovenloop", "Middelsgraaf",
+)
+# Bijlage 2, "48 beken: gebiedsspecifieke uitwerking"
+BEKEN_UITWERKING = (
+    "Wehlsebeek", "Beekse Bergen", "Hooidonksche Beek", "Kanalen Hunze / Veenkoloniën", "Kanalen Westerwolde",
+    "Kanalen-DG hellend-gestuwd", "Leekstermeer", "Vechtstromen kanalen", "Achterste Plas", "Groenlose Slinge",
+    "Beken Groesbeek", "Gender", "Mark en Vliet", "Zoom en Bleekloop", "Chaamse beken", "Strijbeekse beek",
+    "Bijloop - Turfvaart", "Dieze", "Halsche Beek en Hooge Raam", "St Jansbeek", "Tovensche Beek",
+    "Aa, Eeuwselse Loop en Kievitsloop", "Westerwoldse Aa Zuid / Ruiten Aa / Runde",
+    "Aa vanaf Eeuwselse Loop tot Helmond", "Bruchterbeek", "Elsbeek", "Hierdensebeek", "Voorsterbeek",
+    "Heelsumse Beek", "Oude Bornschebeek", "Glanerbeek", "Hagmolenbeek", "Hammerwetering", "Aalsbeek",
+    "AEF-bovenloopjes Midden-Limburg", "AEF-bovenloopjes Noord-Limburg", "Anselderbeek", "Groote Molenbeek",
+    "Tielebeek", "Vlootbeek Benedenloop", "Keutelbeek", "Kwistbeek", "Oostrumsche Beek", "Putbeek en Pepinusbeek",
+    "Rode Beek Brunssum", "Roggelsebeek", "Midden- en Beneden Dommel", "Loobeek en Molenbeek",
+)
+# Bijlage 2, 26 grondwaterbeschermingsgebieden, met de naam zoals RIVM hem schrijft
+GRONDWATER = (
+    "Archemerberg", "Beegden", "Bergen", "Bergen op Zoom", "Breehei", "Craubeek", "De Dommel", "Dinxperlo",
+    "Gasselte", "Grubbenvorst", "Havelterberg", "Heel", "Helvoirt", "Herikerberg", "Hooge Hexel", "Holten",
+    "IJzeren Kuilen", "Manderheide en Manderveen", "Mookerheide", "Nuland", "Roodborn", "Roosendaal", "Valtherbos",
+    "Vessem", "Waterval", "Wierden",
+)
+# Dinxperlo staat bij RIVM zonder naam; de ligging klopt met de provinciale kaart.
+RIVM_ZONDER_NAAM = {182: "Dinxperlo"}
 
 
-# ── RD New ↔ WGS84 ──────────────────────────────────────────────────────
+def sleutel(naam: str) -> str:
+    """Namen in de brief en op de kaart verschillen in streepjes, trema's en 'ij'."""
+    n = naam.lower().replace("ë", "e").replace("ij", "y").replace("sch", "s")
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
+def slug(naam: str) -> str:
+    n = naam.lower().replace("ë", "e").replace("û", "u").replace("â", "a")
+    return re.sub(r"[^a-z0-9]+", "-", n).strip("-")
+
+
+# ── RD New → WGS84 ──────────────────────────────────────────────────────
 # Benaderingsreeksen van Schreutelkamp en Strang van Hees rond het
 # referentiepunt Amersfoort (RD 155000, 463000 = 52.15517440 N, 5.38720621 O).
 # Nauwkeurig tot ongeveer een meter binnen Nederland.
@@ -171,353 +182,305 @@ def wgs_naar_rd(lon: float, lat: float) -> tuple[float, float]:
     return x, y
 
 
-def cel_van(lon: float, lat: float) -> tuple[int, int]:
-    """De vaste RD-cel waar een punt in valt: (i, j) met x in [500·i, 500·(i+1))."""
-    x, y = wgs_naar_rd(lon, lat)
-    return math.floor((x - RASTER_OORSPRONG_RD[0]) / CEL_M), math.floor((y - RASTER_OORSPRONG_RD[1]) / CEL_M)
+# ── Bronnen ophalen ─────────────────────────────────────────────────────
+BRONBESTANDEN = {
+    "gemeenten.json": "https://service.pdok.nl/kadaster/bestuurlijkegebieden/wfs/v1_0?service=WFS&version=2.0.0"
+                      "&request=GetFeature&typeNames=bestuurlijkegebieden:Gemeentegebied&outputFormat=application/json&count=1000",
+    "natura2000.json": "https://service.pdok.nl/rvo/natura2000/wfs/v1_0?service=WFS&version=2.0.0&request=GetFeature"
+                       "&typeNames=natura2000:natura2000&outputFormat=application/json&count=1000",
+    "grondwater.json": "https://data.rivm.nl/geo/ank/wfs?service=WFS&version=2.0.0&request=GetFeature"
+                       "&typeNames=ank:rivm_r79_rg_grondwaterbeschermingsgebiedendrinkwater&outputFormat=application/json",
+    "bodem.gpkg": "https://service.pdok.nl/tno/bro-bodemkaart/atom/downloads/BRO_DownloadBodemkaart.gpkg",
+    "percelen.gpkg": "https://service.pdok.nl/rvo/gewaspercelen/atom/downloads/brpgewaspercelen_definitief_2025.gpkg",
+}
+PEILJAAR_BRP = 2025
 
 
-def cel_punt(i: int, j: int, fx: float, fy: float) -> tuple[float, float]:
-    """(lon, lat) van een punt in cel (i, j); fx en fy van 0 tot 1 binnen de cel."""
-    return rd_naar_wgs(RASTER_OORSPRONG_RD[0] + (i + fx) * CEL_M, RASTER_OORSPRONG_RD[1] + (j + fy) * CEL_M)
-
-
-def vierkant(i: int, j: int) -> list[list[float]]:
-    """De cel als gesloten ring in lon/lat (linksonder, rechtsonder, rechtsboven, linksboven)."""
-    hoeken = [cel_punt(i, j, fx, fy) for fx, fy in ((0, 0), (1, 0), (1, 1), (0, 1), (0, 0))]
-    return [[round(a, 5), round(b, 5)] for a, b in hoeken]
-
-
-def indeel(punten: list[tuple]) -> tuple[list[tuple[int, int]], tuple[float, float, float, float]]:
-    """De vaste RD-cel van elk punt (lon, lat, ...), en het omhullende vlak
-    (lon/lat) voor de UPLG-lagen: alle cellen met een punt, plus één cel marge.
-    De cel van een punt hangt alleen van dat punt af, niet van de rest van de regio."""
-    ks = [cel_van(p[0], p[1]) for p in punten]
-    i0, j0 = min(k[0] for k in ks) - 1, min(k[1] for k in ks) - 1
-    i1, j1 = max(k[0] for k in ks) + 1, max(k[1] for k in ks) + 1
-    hoeken = [cel_punt(i, j, 0, 0) for i in (i0, i1 + 1) for j in (j0, j1 + 1)]
-    env = (min(h[0] for h in hoeken), min(h[1] for h in hoeken), max(h[0] for h in hoeken), max(h[1] for h in hoeken))
-    return ks, env
-
-
-def haal_laag(lid: int, env: tuple) -> list[dict]:
-    q = {
-        "where": "1=1", "geometry": ",".join(f"{v:.5f}" for v in env),
-        "geometryType": "esriGeometryEnvelope", "inSR": 4326, "spatialRel": "esriSpatialRelIntersects",
-        "outFields": "onderverdeling", "returnGeometry": "true", "outSR": 4326,
-        "maxAllowableOffset": 0.00005, "geometryPrecision": 5, "f": "geojson",
-    }
-    uit, offset = [], 0
-    while True:
-        d = haal(f"{DIENST}/{lid}/query?{urllib.parse.urlencode({**q, 'resultOffset': offset, 'resultRecordCount': 1000})}")
-        feats = d.get("features", [])
-        uit += feats
-        meer = d.get("exceededTransferLimit") or (d.get("properties") or {}).get("exceededTransferLimit")
-        if not meer or not feats:
-            return uit
-        offset += len(feats)
-
-
-class Vlakken:
-    """Polygonen met hun omhullende, zodat een punt niet tegen elk vlak hoeft."""
-    def __init__(self):
-        self.items: list[tuple[tuple, list]] = []
-
-    def voeg(self, geom: dict):
-        for poly in ringen(geom):
-            if not poly:
-                continue
-            xs = [p[0] for p in poly[0]]; ys = [p[1] for p in poly[0]]
-            self.items.append(((min(xs), min(ys), max(xs), max(ys)), [poly]))
-
-    def bevat(self, x: float, y: float) -> bool:
-        for (x0, y0, x1, y1), poly in self.items:
-            if x0 <= x <= x1 and y0 <= y <= y1 and in_vlak(x, y, poly):
-                return True
-        return False
-
-
-def provinciale_laag(provincie: str, laag: str, env: tuple) -> list[dict]:
-    """De features van één programmalaag van deze provincie, met de
-    onderverdeling in properties['onderverdeling']."""
-    if PROGRAMMAS[provincie]["soort"] == "arcgis":
-        return haal_laag(LAGEN[laag][0], env)
-    col, velden, *_ = ZH_LAGEN[laag]
-    feats = ogc_items(ZH_OGC, col, env)
-    for f in feats:
-        f["properties"] = {"onderverdeling": eigenschap(f.get("properties"), velden)}
-    return feats
-
-
-def groepeer(kern: set) -> list[list[tuple[int, int]]]:
-    """Aaneengesloten cellen (ook schuin) als groepen."""
-    gezien, groepen = set(), []
-    for k in kern:
-        if k in gezien:
+def haal_bronnen(map_: Path) -> None:
+    """Alles in RD New. De beken komen van het Waterkwaliteitsportaal:
+    scripts/haal_krw.py <map>/krw --onderwerp 2 --jaar 2025 --nederland"""
+    map_.mkdir(parents=True, exist_ok=True)
+    for naam, url in BRONBESTANDEN.items():
+        doel = map_ / naam
+        if doel.exists():
             continue
-        stapel, groep = [k], []
-        gezien.add(k)
-        while stapel:
-            i, j = stapel.pop()
-            groep.append((i, j))
-            for di in (-1, 0, 1):
-                for dj in (-1, 0, 1):
-                    n = (i + di, j + dj)
-                    if n in kern and n not in gezien:
-                        gezien.add(n); stapel.append(n)
-        groepen.append(groep)
-    return groepen
+        print(f"  {naam}", file=sys.stderr)
+        deel = doel.with_suffix(".deel")
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=300) as r, deel.open("wb") as f:
+            verwacht = int(r.headers.get("Content-Length") or 0)
+            while blok := r.read(1 << 20):
+                f.write(blok)
+        if verwacht and deel.stat().st_size != verwacht:
+            sys.exit(f"{naam} is niet compleet ({deel.stat().st_size} van {verwacht} bytes)")
+        deel.rename(doel)
 
 
-def kies_drempel(cellen: dict, slug: str) -> tuple[int, list, set]:
-    """De drempel voor deze gemeente, haar groepen en de cellen die niet in de
-    uitvoer mogen. Een groep onder MIN_DEELBAAR_HA blijft verborgen, ook als hij
-    bij een lagere drempel in een groter gebied zou opgaan: een gat in dat gebied
-    zou hem anders verraden, dus hij doet daar niet mee."""
-    verborgen: set = set()
-    eerste = None
-    for drempel in DREMPELS:
-        groepen = groepeer({k for k, c in cellen.items() if len(c["opgaven"]) >= drempel and k not in verborgen})
-        klein = {k for g in groepen if sum(cellen[k]["ha"] for k in g) < MIN_DEELBAAR_HA for k in g}
-        if any(not klein.intersection(g) and sum(cellen[k]["gem"].get(slug, 0) for k in g) >= MIN_EIGEN_HA for g in groepen):
-            return drempel, groepen, verborgen | klein
-        eerste = eerste or (drempel, groepen, klein)
-        verborgen |= klein
-    return eerste
+def wkb(blob: bytes) -> bytes:
+    """De WKB uit een GeoPackage-geometrie: kop van 8 bytes plus de omhullende."""
+    if blob[:2] != b"GP":
+        raise ValueError("geen GeoPackage-geometrie")
+    return blob[8 + (0, 32, 48, 48, 64)[(blob[3] >> 1) & 7]:]
 
 
-def verwerk(slug: str, naam: str) -> None:
-    eigen = gemeente_pdok(naam)
-    provincie = eigen["provincie"]
-    OPGAVEN = OPGAVEN_PER_PROVINCIE.get(provincie)  # noqa: N806 (schaduwt bewust de Utrechtse set)
-    if not OPGAVEN or provincie not in PROGRAMMAS:
-        print(f"  {naam} ligt in {provincie}: geen vastgestelde opgavenset voor die provincie "
-              "(OPGAVEN_PER_PROVINCIE), geen analyse.", file=sys.stderr)
-        return
-    if PROGRAMMAS[provincie]["soort"] == "arcgis":
-        controleer_lagen()
-    else:
-        controleer_zh()
-    # De buren uit de Kadaster-grenzen, niet uit een vaste lijst. Hun provincie
-    # bepaalt of de UPLG-kaarten er gelden: daarbuiten telt het raster nul
-    # opgaven, en dat is 'niet gekarteerd', geen 'geen opgave'.
-    buren = buren_van(naam)
-    info = {eigen["slug"]: eigen, **{b["slug"]: b for b in buren}}
-    regio = [slug] + [b["slug"] for b in buren]
-    print(f"\n{naam} met {', '.join(b['naam'] for b in buren) or 'geen buren'}", file=sys.stderr)
+# ── Rekenregels zonder kaart ────────────────────────────────────────────
+def volgorde(gebieden: list[dict]) -> list[dict]:
+    """Hectares maal opgaven: grond die ook onder een andere opgave valt, telt voor elke opgave mee."""
+    return sorted(gebieden, key=lambda g: (-g["landbouw_ha"] - sum(m["ha"] for m in g["samen_met"]), g["naam"]))
 
-    # Percelen van de hele regio, met de gemeente erbij. Buurten voor de naam.
-    punten = []          # (lon, lat, ha, categorie, gemeente)
-    buurten = []         # (naam, gemeente, polygonen)
-    namen = {s: (g["naam"],) for s, g in info.items()}
-    # 'uplg' in de uitvoer: gelden de programmakaarten van de eigen provincie
-    # hier. Een buur in een andere provincie is 'niet gekarteerd'.
-    met_uplg = {s: g["provincie"] == provincie for s, g in info.items()}
-    for g in regio:
-        pad = PERCELEN / f"{g}.geojson"
-        if not pad.exists():
-            sys.exit(f"{pad} ontbreekt — draai scripts/fetch_landbouw_percelen.py --gemeente {g}")
-        for f in json.loads(pad.read_text(encoding="utf-8"))["features"]:
-            zp = zwaartepunt(f["geometry"])
-            if zp:
-                punten.append((zp[0], zp[1], f["properties"]["ha"], f["properties"]["categorie"], g))
-        for b in json.loads((PERCELEN / f"{g}.json").read_text(encoding="utf-8"))["buurten"]["features"]:
-            buurten.append((b["properties"]["buurtnaam"], g, ringen(b["geometry"])))
 
-    ks, env = indeel(punten)
+def rijtje(per_gemeente: dict, eigen: str, namen: dict) -> list[dict]:
+    """De gemeenten in een gebied, de eigen gemeente voorop."""
+    uit = [{"slug": s, "naam": namen[s], "ha": round(h, 1)} for s, h in per_gemeente.items() if round(h, 1) > 0]
+    return sorted(uit, key=lambda g: (g["slug"] != eigen, -g["ha"], g["naam"]))
 
-    # De UPLG-lagen voor de hele regio.
-    lagen: dict[str, Vlakken] = {}
-    for sleutel, (_label, bronnen) in OPGAVEN.items():
-        v = Vlakken()
-        for laag, alleen in bronnen:
-            for f in provinciale_laag(provincie, laag, env):
-                if not f.get("geometry"):
-                    continue
-                onder = ((f.get("properties") or {}).get("onderverdeling") or "").strip()
-                if alleen is None or onder in alleen:
-                    v.voeg(f["geometry"])
-        lagen[sleutel] = v
-        print(f"  {sleutel:<16} {len(v.items):>5} vlakken", file=sys.stderr)
 
-    # Raster: landbouwgrond per cel, en per opgave de hectares landbouwgrond
-    # die er zelf in liggen (zwaartepunt van het perceel).
-    cellen: dict[tuple[int, int], dict] = {}
-    for (lon, lat, ha, cat, g), k in zip(punten, ks):
-        c = cellen.setdefault(k, {"ha": 0.0, "gras": 0.0, "bouw": 0.0, "percelen": 0, "gem": {}, "in": {}, "pp": []})
-        c["ha"] += ha; c["percelen"] += 1
-        c["pp"].append((lon, lat, ha, g))
-        if cat == "Grasland": c["gras"] += ha
-        if cat == "Bouwland": c["bouw"] += ha
-        c["gem"][g] = c["gem"].get(g, 0) + ha
-        for sleutel, v in lagen.items():
-            if v.bevat(lon, lat):
-                c["in"][sleutel] = c["in"].get(sleutel, 0) + ha
+# ── De berekening ───────────────────────────────────────────────────────
+def bereken(map_: Path) -> None:
+    import numpy as np
+    import shapely
 
-    steek = {k: [cel_punt(k[0], k[1], (a + .5) / STEEK, (b + .5) / STEEK) for a in range(STEEK) for b in range(STEEK)]
-             for k in cellen}
-    for (i, j), c in cellen.items():
-        c["opgaven"] = []
-        if c["ha"] < MIN_LANDBOUW_HA:
+    def features(naam):
+        d = json.loads((map_ / naam).read_text(encoding="utf-8"))
+        for f in d["features"]:
+            yield f, shapely.make_valid(shapely.from_geojson(json.dumps(f["geometry"])))
+
+    def vlak(g):
+        """Alleen de vlakken: een snede kan ook losse lijnen en punten geven."""
+        if g.geom_type in ("Polygon", "MultiPolygon"):
+            return g
+        return shapely.union_all([d for d in shapely.get_parts(g) if d.geom_type in ("Polygon", "MultiPolygon")])
+
+    # Gemeenten, met de namen en adressen die de site gebruikt.
+    lijst = {g["code"]: g for g in json.loads(GEMEENTEN.read_text(encoding="utf-8"))["gemeenten"]}
+    namen = {g["adres"]: g["naam"] for g in lijst.values()}
+    grens, los = defaultdict(list), {}
+    for f, geo in features("gemeenten.json"):
+        code = f["properties"]["identificatie"]
+        los[f["properties"]["naam"]] = geo
+        code = OPGEGAAN.get(code, code)
+        if code not in lijst:
+            sys.exit(f"{f['properties']['naam']} ({code}) staat niet in data/landelijk/gemeenten.json")
+        grens[lijst[code]["adres"]].append(geo)
+    grens = {s: shapely.union_all(g) for s, g in grens.items()}
+    if set(grens) != set(namen):
+        sys.exit(f"geen grens voor {sorted(set(namen) - set(grens))}")
+
+    # De vier typen. Elke naam uit de brief moet op de kaart te vinden zijn.
+    gebieden = []      # (type, naam, geometrie, extra)
+
+    def zoek(kaart: dict, naam: str, soort: str):
+        k = kaart.get(sleutel(naam))
+        if not k:
+            sys.exit(f"{soort} '{naam}' uit de brief staat niet op de kaart")
+        return shapely.union_all(k)
+
+    n2k = defaultdict(list)
+    for f, geo in features("natura2000.json"):
+        n2k[sleutel(f["properties"]["naamN2K"])].append(geo)
+    for breed, lijst_ in ((1000, ZONE_1000), (500, ZONE_500)):
+        for naam in lijst_:
+            zone = shapely.simplify(zoek(n2k, naam, "Natura 2000-gebied"), 1).buffer(breed)
+            gebieden.append(("natura2000", naam, zone, {"zone_m": breed}))
+    krw = next((map_ / "krw").glob("*.gpkg"))
+    beken = defaultdict(list)
+    with sqlite3.connect(krw) as c:
+        for laag in ("oppervlaktewaterlichamen_lijn", "oppervlaktewaterlichamen_vlak"):
+            kolom = c.execute("select column_name from gpkg_geometry_columns where table_name=?", (laag,)).fetchone()[0]
+            for naam, blob in c.execute(f'select naam, "{kolom}" from "{laag}"'):
+                beken[sleutel(naam)].append(shapely.from_wkb(wkb(blob)))
+    for vast, lijst_ in ((True, BEKEN_VASTE_ZONE), (False, BEKEN_UITWERKING)):
+        for naam in lijst_:
+            zone = zoek(beken, naam, "beek").buffer(BEEK_M)
+            gebieden.append(("beekdal", naam, zone, {"zone_m": BEEK_M, "vaste_zone": vast}))
+    gw = defaultdict(list)
+    for f, geo in features("grondwater.json"):
+        naam = RIVM_ZONDER_NAAM.get(f["properties"]["sid"]) or f["properties"]["pompstat"]
+        if naam:
+            gw[sleutel(naam)].append(geo)
+    for naam in GRONDWATER:
+        gebieden.append(("grondwater", naam, zoek(gw, naam, "grondwaterbeschermingsgebied"), {}))
+    with sqlite3.connect(map_ / "bodem.gpkg") as c:
+        kolom = c.execute("select column_name from gpkg_geometry_columns where table_name='soilarea'").fetchone()[0]
+        veen = shapely.make_valid(shapely.from_wkb([wkb(b) for (b,) in c.execute(
+            f'''select a."{kolom}" from soilarea a join soilarea_soilunit s on s.maparea_id = a.maparea_id
+                join soil_units u on u.code = s.soilunit_code where u.mainsoilclassification = 'Veengronden' ''')]))
+    print(f"  {len(gebieden)} gebieden uit de brief, {len(veen)} vlakken veengrond", file=sys.stderr)
+
+    # De percelen, met de gemeente waar hun midden in ligt.
+    with sqlite3.connect(map_ / "percelen.gpkg") as c:
+        tabel, kolom = c.execute("select table_name, column_name from gpkg_geometry_columns").fetchone()
+        rijen = c.execute(f'select category, "{kolom}" from "{tabel}" where category in (?, ?, ?)', sorted(LANDBOUW)).fetchall()
+    cat = np.array([r[0] for r in rijen])
+    perceel = shapely.from_wkb([wkb(r[1]) for r in rijen])
+    del rijen
+    slecht = ~shapely.is_valid(perceel)
+    perceel[slecht] = shapely.make_valid(perceel[slecht])
+    ha = shapely.area(perceel) / 1e4
+    slugs = sorted(grens)
+    boom = shapely.STRtree([grens[s] for s in slugs])
+    p, g = boom.query(shapely.point_on_surface(perceel), predicate="within")
+    van = np.full(len(perceel), -1)
+    van[p] = g
+    print(f"  {len(perceel)} percelen, {ha.sum():.0f} ha landbouwgrond, {(van < 0).sum()} buiten elke gemeente", file=sys.stderr)
+
+    # Per perceel het deel dat in elk gebied ligt.
+    boom = shapely.STRtree(perceel)
+    per_perceel = defaultdict(list)     # perceel → [(type, gebied, geometrie)]
+    delen = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))   # gebied → gemeente → categorie → ha
+
+    def snijd(nr: int, soort: str, vlakken, idx, geheel) -> None:
+        stuk = perceel[idx].copy()
+        rand = ~geheel
+        stuk[rand] = shapely.intersection(stuk[rand], vlakken if not isinstance(vlakken, np.ndarray) else vlakken[rand])
+        for i, s, m2 in zip(idx, stuk, shapely.area(stuk)):
+            if m2 > 0 and van[i] >= 0:
+                per_perceel[i].append((soort, nr, s))
+                delen[nr][slugs[van[i]]][cat[i]] += m2 / 1e4
+
+    for nr, (soort, naam, zone, _) in enumerate(gebieden):
+        shapely.prepare(zone)
+        idx = boom.query(zone, predicate="intersects")
+        snijd(nr, soort, zone, idx, shapely.contains(zone, perceel[idx]))
+    # Veenweide: grasland op veengrond, per gemeente één gebied.
+    VEEN = len(gebieden)
+    veen_geo = defaultdict(list)
+    shapely.prepare(veen)
+    v, i = boom.query(veen, predicate="intersects")
+    houd = cat[i] == "Grasland"
+    v, i = v[houd], i[houd]
+    orde = np.argsort(i, kind="stable")
+    v, i = v[orde], i[orde]
+    stuk = perceel[i].copy()
+    rand = ~shapely.contains(veen[v], perceel[i])
+    stuk[rand] = shapely.intersection(stuk[rand], veen[v[rand]])
+    eerste = np.flatnonzero(np.r_[True, i[1:] != i[:-1]]) if len(i) else []
+    for a, b in zip(eerste, [*eerste[1:], len(i)]):
+        s = stuk[a] if b - a == 1 else shapely.union_all(stuk[a:b])
+        if s.area > 0 and van[i[a]] >= 0:
+            per_perceel[i[a]].append(("veenweide", VEEN, s))
+            delen[VEEN][slugs[van[i[a]]]]["Grasland"] += s.area / 1e4
+            veen_geo[slugs[van[i[a]]]].append(vlak(s))
+
+    # Stapeling: grond die onder meer dan één van de vier typen valt.
+    met = defaultdict(lambda: defaultdict(lambda: defaultdict(float)))    # gebied → gemeente → ander type → ha
+    stapel_gebied = defaultdict(lambda: defaultdict(float))
+    in_opgave, gestapeld = defaultdict(float), defaultdict(float)
+    per_type = defaultdict(lambda: defaultdict(float))
+    stapel_geo = defaultdict(list)
+    for i, stukken in per_perceel.items():
+        s = slugs[van[i]]
+        soorten = defaultdict(list)
+        for soort, nr, geo in stukken:
+            soorten[soort].append(geo)
+        geheel = {t: g[0] if len(g) == 1 else shapely.union_all(g) for t, g in soorten.items()}
+        for t, geo in geheel.items():
+            per_type[s][t] += geo.area / 1e4
+        in_opgave[s] += (next(iter(geheel.values())) if len(geheel) == 1 else shapely.union_all(list(geheel.values()))).area / 1e4
+        if len(geheel) < 2:
             continue
-        for sleutel, v in lagen.items():
-            raak = any(v.bevat(*p) for p in steek[(i, j)])
-            if raak:
-                c["opgaven"].append(sleutel)
+        ts = list(geheel)
+        dubbel = shapely.union_all([shapely.intersection(geheel[a], geheel[b]) for n, a in enumerate(ts) for b in ts[n + 1:]])
+        if dubbel.area > 0:
+            gestapeld[s] += dubbel.area / 1e4
+            stapel_geo[s].append(vlak(dubbel))
+        for soort, nr, geo in stukken:
+            anders = [t for t in ts if t != soort]
+            for t in anders:
+                met[nr][s][t] += shapely.intersection(geo, geheel[t]).area / 1e4
+            stapel_gebied[nr][s] += shapely.intersection(geo, shapely.union_all([geheel[t] for t in anders])).area / 1e4
 
-    # Aaneengesloten cellen met genoeg opgaven → een gebied.
-    drempel, groepen, verborgen = kies_drempel(cellen, slug)
-
-    def buurt_van(lon, lat, gemeente):
-        for bn, g, polys in buurten:
-            if g == gemeente and in_vlak(lon, lat, polys):
-                return bn
-        return None
-
-    gebieden = []
-    for groep in groepen:
-        ha = sum(cellen[k]["ha"] for k in groep)
-        per_opgave = {s: round(sum(cellen[k]["in"].get(s, 0) for k in groep), 1) for s in OPGAVEN}
-        aanwezig = sorted({s for k in groep for s in cellen[k]["opgaven"]}, key=list(OPGAVEN).index)
-        gem: dict[str, float] = {}
-        for k in groep:
-            for g, h in cellen[k]["gem"].items():
-                gem[g] = gem.get(g, 0) + h
-        # Naam: de buurten waar de meeste landbouwgrond van het gebied ligt.
-        # De buurt van de eigen gemeente eerst: daar begint het gesprek.
-        # Geteld per perceel (zwaartepunt in de buurt van zijn eigen gemeente),
-        # niet per celmidden: een cel aan de grens heeft zijn midden soms net
-        # over de grens, en dan viel de buurt van de eigen gemeente weg
-        # (Voskuilen in Woudenberg, waarvan de cellen hun midden in Leusden hebben).
-        per_buurt: dict[tuple, float] = {}
-        for k in groep:
-            for lon, lat, h, g in cellen[k]["pp"]:
-                bn = buurt_van(lon, lat, g)
-                if bn:
-                    per_buurt[(bn, g)] = per_buurt.get((bn, g), 0) + h
-        volg = sorted(per_buurt.items(), key=lambda kv: (kv[0][1] != slug, -kv[1]))
-        top = [b for (b, _g), _h in volg[:2]]
-        gebieden.append({
-            "naam": " en ".join(top) if top else "Naamloos gebied",
-            "cellen": len(groep),
-            "landbouw_ha": round(ha, 1),
-            "grasland_ha": round(sum(cellen[k]["gras"] for k in groep), 1),
-            "bouwland_ha": round(sum(cellen[k]["bouw"] for k in groep), 1),
-            # Geen aantal percelen: bij een klein gebied is dat bijna een
-            # aantal bedrijven. Een gebied onder de drempel gaat om dezelfde
-            # reden helemaal niet mee in de uitvoer (zie hieronder).
-            "deelbaar": ha >= MIN_DEELBAAR_HA,
-            "opgaven": aanwezig,
-            "meeste_opgaven_in_een_cel": max(len(cellen[k]["opgaven"]) for k in groep),
-            "landbouw_in_opgave_ha": per_opgave,
-            "gemeenten": [{"slug": g, "naam": namen[g][0], "ha": round(h, 1)}
-                          for g, h in sorted(gem.items(), key=lambda kv: -kv[1])],
-            # Zwaarte: opgaven × hectares, opgeteld per cel. Alleen om te rangschikken.
-            # Gerekend met de grond in de EIGEN gemeente: een gebied dat voor
-            # 97% bij de buren ligt, is hun gesprek, niet het onze.
-            "_zwaarte": sum(len(cellen[k]["opgaven"]) * cellen[k]["gem"].get(slug, 0) for k in groep),
-            "_midden": (sum(k[0] for k in groep) / len(groep), sum(k[1] for k in groep) / len(groep)),
-            "_cellen": groep,
-        })
-    # Alleen gebieden die (ook) in de eigen gemeente liggen, de zwaarste eerst.
-    eigen = [g for g in gebieden
-             if next((x["ha"] for x in g["gemeenten"] if x["slug"] == slug), 0) >= MIN_EIGEN_HA]
-    eigen.sort(key=lambda g: -g["_zwaarte"])
-    eigen = eigen[:MAX_GEBIEDEN]
-    # Twee gebieden met dezelfde buurtnamen: de windrichting erbij.
-    for g in eigen:
-        zelfde = [h for h in eigen if h is not g and h["naam"] == g["naam"]]
-        if zelfde:
-            h = zelfde[0]
-            dx, dy = g["_midden"][0] - h["_midden"][0], g["_midden"][1] - h["_midden"][1]
-            g["_richting"] = ("noord" if dy > 0 else "zuid") if abs(dy) >= abs(dx) else ("oost" if dx > 0 else "west")
-    for g in eigen:
-        if g.get("_richting"):
-            g["naam"] += f" ({g.pop('_richting')})"
-        del g["_midden"]
-
-    # De cellen van een te klein gebied staan ook niet in het raster: daaruit
-    # was het gebied anders alsnog na te tekenen. Een lege cel kan net zo goed
-    # te weinig landbouwgrond hebben.
-    features = []
-    for (i, j), c in cellen.items():
-        if c["opgaven"] and (i, j) not in verborgen:
-            features.append({"type": "Feature",
-                             "properties": {"laag": "samenloop", "opgaven": len(c["opgaven"]), "ha": round(c["ha"], 1)},
-                             "geometry": {"type": "Polygon", "coordinates": [vierkant(i, j)]}})
-    for n, g in enumerate(eigen, 1):
-        g["id"] = f"gebied-{n}"
-        # Een klein gebied kan over één of twee herkenbare bedrijven gaan: het
-        # houdt zijn nummer, maar komt niet in de bestanden.
-        if not g["deelbaar"]:
-            continue
-        features.append({"type": "Feature", "properties": {"laag": "kansgebied", "id": g["id"], "naam": g["naam"]},
-                         "geometry": {"type": "MultiPolygon", "coordinates": [[vierkant(i, j)] for i, j in g["_cellen"]]}})
-        # De buitenrand apart: alleen de celranden die niet aan een andere cel
-        # van hetzelfde gebied grenzen. Zo tekent de kaart één omtrek in
-        # plaats van een raster van losse vakjes.
-        cellenset = set(g["_cellen"])
-        rand = []
-        for i, j in g["_cellen"]:
-            v = vierkant(i, j)
-            for (di, dj), (a, b2) in (((0, -1), (0, 1)), ((1, 0), (1, 2)), ((0, 1), (2, 3)), ((-1, 0), (3, 4))):
-                if (i + di, j + dj) not in cellenset:
-                    rand.append([v[a], v[b2]])
-        features.append({"type": "Feature", "properties": {"laag": "kansgebied_rand", "id": g["id"], "naam": g["naam"]},
-                         "geometry": {"type": "MultiLineString", "coordinates": rand}})
-        del g["_cellen"], g["_zwaarte"]
-    eigen = [g for g in eigen if g["deelbaar"]]
-
+    # Uitvoer per gemeente.
+    register = json.loads((WORTEL / "data" / "gemeenten" / "index.json").read_text(encoding="utf-8"))["gemeenten"]
+    in_register = {g["slug"]: g["naam"] for g in register}
+    landbouw = defaultdict(float)
+    for k, h in zip(van, ha):
+        if k >= 0:
+            landbouw[slugs[k]] += h
+    vandaag = datetime.now(timezone.utc).date().isoformat()
     UITVOER.mkdir(parents=True, exist_ok=True)
-    nu = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    (UITVOER / f"{slug}.geojson").write_text(
-        json.dumps({"type": "FeatureCollection", "features": features}, ensure_ascii=False, separators=(",", ":")) + "\n",
-        encoding="utf-8")
-    zonder_uplg = [f"{namen[g][0]} ({info[g]['provincie']})" for g in regio if not met_uplg[g]]
-    (UITVOER / f"{slug}.json").write_text(json.dumps({
-        "metadata": {
-            "gegenereerd_op": nu, "gemeente": naam,
-            "bron": (f"Eigen analyse op de {PROGRAMMAS[provincie]['programma']}-kaarten van de provincie {provincie} "
-                     "en de BRP-gewaspercelen (RVO, via PDOK)"),
-            "toelichting": f"Vast raster van {CEL_M} bij {CEL_M} meter in RD New (EPSG:28992), cellen op veelvouden van "
-                           f"{CEL_M} m vanaf RD 0,0, over {', '.join(namen[g][0] for g in regio)}. Per cel het "
-                           f"aantal opgaven dat op of tegen landbouwgrond ligt; aaneengesloten cellen met {drempel} of meer "
-                           "opgaven vormen een kansrijk gebied. "
-                           + (f"Met {MIN_OPGAVEN} opgaven was er in {naam} geen gebied van {MIN_DEELBAAR_HA:.0f} ha of meer. "
-                              if drempel != MIN_OPGAVEN else "") +
-                           "Gerangschikt op opgaven maal hectares in de eigen gemeente.",
-            "let_op": "Een rekenregel om het gesprek te richten, geen beleid: de provincie heeft deze gebieden niet aangewezen. "
-                      + (f"De set opgaven voor {provincie} is een voorstel dat nog bevestigd moet worden. "
-                         if OPGAVENSET_STATUS.get(provincie) else "")
-                      + (f"Buiten de provincie {provincie} ({', '.join(zonder_uplg)}) bestaan de "
-                         f"{PROGRAMMAS[provincie]['programma']}-kaarten niet; nul opgaven "
-                         "betekent daar 'niet gekarteerd'. " if zonder_uplg else "")
-                      + "Zegt niets over wie de grond gebruikt of bezit.",
-        },
-        "methode": {"cel_m": CEL_M,
-                    "raster": {"crs": "EPSG:28992", "oorsprong_rd": list(RASTER_OORSPRONG_RD), "cel_m": CEL_M,
-                               "uitleg": f"Cel (i, j) beslaat RD x {CEL_M}·i tot {CEL_M}·(i+1) en y {CEL_M}·j tot {CEL_M}·(j+1), "
-                                         "onafhankelijk van de regio: dezelfde cel is in elke gemeente-analyse dezelfde plek.",
-                               "omrekening": "RD ↔ WGS84 met de benaderingsreeksen van Schreutelkamp en Strang van Hees (±1 m)"},
-                    "min_landbouw_ha": MIN_LANDBOUW_HA, "min_opgaven": drempel,
-                    **({"min_opgaven_standaard": MIN_OPGAVEN} if drempel != MIN_OPGAVEN else {}),
-                    "min_eigen_ha": MIN_EIGEN_HA, "min_deelbaar_ha": MIN_DEELBAAR_HA,
-                    "opgaven": {s: lab for s, (lab, _b) in OPGAVEN.items()},
-                    **({"opgavenset": {"status": "voorstel", "toelichting": OPGAVENSET_STATUS[provincie]}}
-                       if OPGAVENSET_STATUS.get(provincie) else {}),
-                    "niet_meegeteld": NIET_MEEGETELD[provincie]},
-        "regio": [{"slug": g, "naam": namen[g][0], "uplg": met_uplg[g]} for g in regio],
-        "gebieden": eigen,
-    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"  drempel {drempel} opgaven, {len(groepen)} gebieden, {len(eigen)} bewaard", file=sys.stderr)
-    for g in eigen:
-        print(f"   {g['id']}: {g['naam']} — {g['landbouw_ha']} ha, opgaven {g['opgaven']}", file=sys.stderr)
+
+    def ronde(x, y):
+        return tuple(round(v, 5) for v in rd_naar_wgs(x, y))
+
+    def geojson(geo, vereenvoudig=10):
+        geo = shapely.make_valid(shapely.simplify(vlak(geo), vereenvoudig))
+        geo = shapely.union_all([d for d in shapely.get_parts(vlak(geo)) if d.area >= 100])
+        if geo.is_empty:
+            return None
+        polys = [geo] if geo.geom_type == "Polygon" else list(geo.geoms)
+        return {"type": "MultiPolygon", "coordinates": [
+            [[ronde(x, y) for x, y in ring.coords] for ring in (q.exterior, *(r for r in q.interiors if shapely.Polygon(r).area >= 2500))]
+            for q in polys]}
+
+    def samen(delen_):
+        """Percelen tot één vlak, met tien meter speling voor de sloten ertussen."""
+        return shapely.union_all(shapely.buffer(np.array(delen_, dtype=object), 5, quad_segs=2)).buffer(-5, quad_segs=2)
+
+    alles = [*gebieden, ("veenweide", None, None, {})]
+    for s in slugs:
+        uit, feats = [], []
+        for nr, (soort, naam, zone, extra) in enumerate(alles):
+            c = delen[nr].get(s) if nr in delen else None
+            if not c or round(sum(c.values()), 1) <= 0:
+                continue
+            totaal = {k: sum(x.values()) for k, x in delen[nr].items()}
+            g = {
+                "id": f"{soort}-{slug(naam)}" if naam else soort,
+                "naam": naam or f"Veenweide in {namen[s]}", "type": soort, **extra,
+                "landbouw_ha": round(sum(c.values()), 1), "grasland_ha": round(c["Grasland"], 1),
+                "bouwland_ha": round(c["Bouwland"], 1),
+                "gestapeld_ha": round(stapel_gebied[nr][s], 1),
+                "samen_met": [{"type": t, "ha": round(met[nr][s][t], 1)} for t in TYPEN if round(met[nr][s][t], 1) > 0],
+                "gemeenten": rijtje(totaal if naam else {s: totaal[s]}, s, namen),
+            }
+            uit.append(g)
+            if naam:
+                geo = shapely.intersection(zone, grens[s])
+            else:
+                geo = samen(veen_geo[s])
+            geo = geojson(geo, 10 if naam else 15)
+            if geo:
+                feats.append({"type": "Feature", "properties": {"laag": "kansgebied", "id": g["id"], "naam": g["naam"], "type": soort},
+                              "geometry": geo})
+        uit = volgorde(uit)
+        if stapel_geo[s]:
+            geo = geojson(samen(stapel_geo[s]))
+            if geo:
+                feats.append({"type": "Feature", "properties": {"laag": "gestapeld"}, "geometry": geo})
+        feats.append({"type": "Feature", "properties": {"laag": "gemeente", "naam": namen[s]}, "geometry": geojson(grens[s], 25)})
+        d = {
+            "metadata": {
+                "gegenereerd_op": vandaag, "gemeente": namen[s],
+                "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten "
+                        "van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+                "bron_url": BRIEF, "peiljaar_brp": PEILJAAR_BRP,
+                "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 "
+                          "bekend, en de provincie trekt de grens op perceelniveau.",
+            },
+            "methode": {"typen": TYPEN, "beek_m": BEEK_M},
+            "landbouw_ha": round(landbouw[s], 1),
+            "in_opgave_ha": round(in_opgave[s], 1),
+            "gestapeld_ha": round(gestapeld[s], 1),
+            "per_type_ha": {t: round(per_type[s][t], 1) for t in TYPEN},
+            "gebieden": uit,
+        }
+        if s in in_register:
+            # De buren (ook Wijdemeren, zolang de landbouwcijfers die nog los tellen):
+            # de kaart en de landbouwvergelijking lezen ze hier.
+            eigen = in_register[s]
+            rand = shapely.boundary(los[eigen])
+            buren = [n for n, geo in los.items() if n != eigen and geo.intersects(rand)
+                     and shapely.intersection(shapely.boundary(geo), rand).length > GRENS_M]
+            d["regio"] = [{"slug": s, "naam": eigen}] + [{"slug": slug(n), "naam": n} for n in sorted(buren)]
+        (UITVOER / f"{s}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        (UITVOER / f"{s}.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats},
+                                                         ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    zonder = [namen[s] for s in slugs if round(in_opgave[s], 1) <= 0]
+    print(f"  {len(slugs)} gemeenten; {len(zonder)} zonder gebied: {', '.join(zonder)}", file=sys.stderr)
+    print(f"  landelijk {sum(in_opgave.values()):.0f} ha in een opgave, {sum(gestapeld.values()):.0f} ha gestapeld; "
+          + ", ".join(f"{t} {sum(x[t] for x in per_type.values()):.0f}" for t in TYPEN), file=sys.stderr)
 
 
-# Ijkpunten: (naam, RD x, RD y, lon, lat). Amersfoort is het referentiepunt
-# van de reeksen zelf; de andere vier zijn adressen waarvan de PDOK
-# Locatieserver (api.pdok.nl/bzk/locatieserver, opgevraagd 29-11-2026) zowel
-# centroide_rd als centroide_ll geeft, verspreid over het land.
 IJKPUNTEN = (
     ("Amersfoort (referentiepunt)", 155000.0, 463000.0, 5.38720621, 52.15517440),
     ("Domplein 1, Utrecht", 136827.014, 455914.573, 5.12202874, 52.09119067),
@@ -534,87 +497,46 @@ def zelftest() -> None:
         if not ok:
             fout.append(wat)
 
-    # 1. De omrekening tegen de ijkpunten, beide kanten op. Een meter in
-    #    breedte is 1/111.000 graad; in lengte op 52° ongeveer 1/68.000.
     for naam, x, y, lon, lat in IJKPUNTEN:
         gx, gy = wgs_naar_rd(lon, lat)
         toets(math.hypot(gx - x, gy - y) < 1.5, f"{naam}: WGS84→RD wijkt {math.hypot(gx - x, gy - y):.2f} m af")
         glon, glat = rd_naar_wgs(x, y)
         d = math.hypot((glon - lon) * 111_320 * math.cos(math.radians(lat)), (glat - lat) * 111_320)
         toets(d < 1.5, f"{naam}: RD→WGS84 wijkt {d:.2f} m af")
-    lon, lat = rd_naar_wgs(155000, 463000)
-    toets(abs(lon - 5.38720621) < 1e-9 and abs(lat - 52.15517440) < 1e-9, "Amersfoort: referentiepunt niet exact")
-    # Heen en terug over een raster door het land: hooguit enkele centimeters.
-    for x in range(20000, 280001, 20000):
-        for y in range(310000, 620001, 20000):
-            bx, by = wgs_naar_rd(*rd_naar_wgs(x, y))
-            toets(math.hypot(bx - x, by - y) < 0.25, f"heen en terug RD {x},{y}: {math.hypot(bx - x, by - y):.2f} m")
-
-    # 2. De cellen liggen op veelvouden van 500 m in RD en zijn 500 bij 500 m.
-    i, j = cel_van(5.12202874, 52.09119067)            # Domplein: RD 136827, 455914
-    toets((i, j) == (273, 911), f"Domplein valt in cel {(i, j)}, verwacht (273, 911)")
-    for (a, b), (ex, ey) in zip(vierkant(i, j)[:4], ((0, 0), (1, 0), (1, 1), (0, 1))):
-        x, y = wgs_naar_rd(a, b)
-        toets(math.hypot(x - (i + ex) * CEL_M, y - (j + ey) * CEL_M) < 1.5,
-              f"hoek van cel {(i, j)} ligt op RD {x:.1f},{y:.1f}, niet op een veelvoud van {CEL_M}")
-    toets(cel_van(*rd_naar_wgs(155000.5, 463000.5)) == (310, 926), "RD 155000,463000 hoort de linkeronderhoek van cel (310, 926)")
-    toets(cel_van(*rd_naar_wgs(154999.5, 462999.5)) == (309, 925), "net links-onder van RD 155000,463000 hoort cel (309, 925)")
-
-    # 3. Het raster verschuift niet als de regio groter wordt. Een regio rond
-    #    Woudenberg, en dezelfde regio met een buur erbij (ten oosten en ten
-    #    zuiden, zoals Barneveld en Scherpenzeel): elk oorspronkelijk punt houdt
-    #    dezelfde cel, en die cel heeft dezelfde hoeken.
-    regio = [(5.38 + 0.0137 * a, 52.06 + 0.0091 * b) for a in range(12) for b in range(8)]
-    buur = [(5.60 + 0.011 * a, 51.98 + 0.007 * b) for a in range(6) for b in range(6)]
-    k1, env1 = indeel(regio)
-    k2, env2 = indeel(regio + buur)
-    toets(k1 == k2[:len(regio)], "de cellen van de regio veranderen als er een buur bijkomt")
-    toets(all(vierkant(*a) == vierkant(*b) for a, b in zip(k1, k2)), "de celhoeken veranderen als er een buur bijkomt")
-    toets(env2[0] <= env1[0] and env2[1] <= env1[1] and env2[2] >= env1[2] and env2[3] >= env1[3],
-          "het omhullende vlak van de grotere regio omvat dat van de kleinere niet")
-    # Ter vergelijking de oude indeling (vanaf de hoek van de regio): die schuift
-    # wel. Zo bewijst de toets hierboven iets en is hij niet vanzelf waar.
-    def oud(pp):
-        x0 = min(p[0] for p in pp); y0 = min(p[1] for p in pp)
-        lat0 = (y0 + max(p[1] for p in pp)) / 2
-        dlat, dlon = CEL_M / 111_320, CEL_M / (111_320 * math.cos(math.radians(lat0)))
-        return [(int((p[0] - x0) / dlon), int((p[1] - y0) / dlat)) for p in pp]
-    toets(oud(regio) != oud(regio + buur)[:len(regio)], "de oude indeling schuift niet: de toets onderscheidt niets")
-
-    # 4. De drempel per gemeente: drie opgaven als dat een toonbaar gebied geeft,
-    #    anders twee. Een te klein gebied met drie opgaven blijft dan verborgen.
-    def cel(n, ha=25.0, g="a"):
-        return {"opgaven": ["x"] * n, "ha": ha, "gem": {g: ha}}
-    d, gr, weg = kies_drempel({(0, 0): cel(3), (1, 0): cel(3), (5, 5): cel(2), (6, 5): cel(2)}, "a")
-    toets((d, len(gr), weg) == (3, 1, set()), "drie opgaven op 50 ha hoort drempel 3 te geven")
-    d, gr, weg = kies_drempel({(0, 0): cel(3), (1, 0): cel(2), (2, 0): cel(2)}, "a")
-    toets(d == 2 and gr and (0, 0) in weg and all((0, 0) not in g for g in gr),
-          "een klein gebied met drie opgaven hoort bij drempel 2 verborgen te blijven")
-    d, gr, weg = kies_drempel({(0, 0): cel(3, g="b"), (1, 0): cel(3, g="b"), (5, 5): cel(2), (6, 5): cel(2)}, "a")
-    toets(d == 2, "een gebied dat alleen bij de buren ligt, telt niet als eigen gebied")
-    d, gr, weg = kies_drempel({(0, 0): cel(2)}, "a")
-    toets(d == 3, "zonder toonbaar gebied blijft de standaarddrempel staan")
-
+    # De aantallen die de brief zelf noemt.
+    for lijst_, n, wat in ((ZONE_1000, 15, "zones van 1000 m"), (ZONE_1000 + ZONE_500, 120, "Natura 2000-gebieden"),
+                           (BEKEN_VASTE_ZONE, 17, "beken met een vaste zone"), (BEKEN_UITWERKING, 48, "beken met uitwerking"),
+                           (GRONDWATER, 26, "grondwaterbeschermingsgebieden")):
+        toets(len({sleutel(x) for x in lijst_}) == n, f"{len(set(lijst_))} {wat}, de brief noemt er {n}")
+    toets(sleutel("Peelsche Loop") == sleutel("Peelse Loop"), "sch en s horen gelijk te zijn")
+    toets(wkb(b"GP\x00\x03" + b"\0" * 4 + b"\0" * 32 + b"wkb") == b"wkb", "de omhullende hoort van de geometrie af")
+    toets(wkb(b"GP\x00\x01" + b"\0" * 4 + b"wkb") == b"wkb", "een geometrie zonder omhullende")
+    g = lambda n, h, *m: {"naam": n, "landbouw_ha": h, "samen_met": [{"ha": x} for x in m]}  # noqa: E731
+    toets([x["naam"] for x in volgorde([g("klein", 0.3, 0.3), g("groot", 90), g("stapel", 60, 40)])] == ["stapel", "groot", "klein"],
+          "hectares maal opgaven bepalen de volgorde, en een klein gebied blijft staan")
+    toets([x["slug"] for x in rijtje({"a": 9, "b": 2, "c": 0.01}, "b", {"a": "A", "b": "B", "c": "C"})] == ["b", "a"],
+          "de eigen gemeente hoort voorop")
     if fout:
         for f in fout:
             print(f"FOUT  {f}", file=sys.stderr)
         sys.exit(1)
-    print(f"analyseer_kansgebieden zelftest: ok ({len(IJKPUNTEN)} ijkpunten, vast RD-raster van {CEL_M} m)")
+    print("analyseer_kansgebieden zelftest: ok")
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Kansrijke gebieden: waar opgaven samenvallen")
-    ap.add_argument("--gemeente", action="append", choices=sorted(dashboardgemeenten()),
-                    help="gemeente uit het register (mag vaker); standaard alle")
-    ap.add_argument("--zelftest", action="store_true", help="toets de RD-omrekening en het vaste raster, zonder netwerk")
+    ap = argparse.ArgumentParser(description="Kansrijke gebieden: de opgaven uit de brief van Van Essen op landbouwgrond")
+    ap.add_argument("map", nargs="?", type=Path, help="map met de bronbestanden")
+    ap.add_argument("--haal", action="store_true", help="haal eerst op wat er in de map ontbreekt")
+    ap.add_argument("--zelftest", action="store_true", help="toets de lijsten en de rekenregels, zonder netwerk")
     a = ap.parse_args()
     if a.zelftest:
         zelftest()
         return
-    for slug, naam in dashboardgemeenten().items():
-        if a.gemeente and slug not in a.gemeente:
-            continue
-        verwerk(slug, naam)
+    if not a.map:
+        ap.error("geef de map met de bronbestanden")
+    if a.haal:
+        haal_bronnen(a.map)
+    bereken(a.map)
 
 
 if __name__ == "__main__":

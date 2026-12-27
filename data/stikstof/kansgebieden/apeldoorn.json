@@ -1,0 +1,188 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Apeldoorn",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5264.6,
+ "in_opgave_ha": 1676.1,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 1644.9,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 31.2
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-veluwe",
+   "naam": "Veluwe",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1619.8,
+   "grasland_ha": 906.1,
+   "bouwland_ha": 713.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "apeldoorn",
+     "naam": "Apeldoorn",
+     "ha": 1619.8
+    },
+    {
+     "slug": "ede",
+     "naam": "Ede",
+     "ha": 2132.8
+    },
+    {
+     "slug": "epe",
+     "naam": "Epe",
+     "ha": 1486.2
+    },
+    {
+     "slug": "renkum",
+     "naam": "Renkum",
+     "ha": 889.9
+    },
+    {
+     "slug": "ermelo",
+     "naam": "Ermelo",
+     "ha": 682.8
+    },
+    {
+     "slug": "barneveld",
+     "naam": "Barneveld",
+     "ha": 587.2
+    },
+    {
+     "slug": "nunspeet",
+     "naam": "Nunspeet",
+     "ha": 580.0
+    },
+    {
+     "slug": "arnhem",
+     "naam": "Arnhem",
+     "ha": 542.1
+    },
+    {
+     "slug": "rheden",
+     "naam": "Rheden",
+     "ha": 420.8
+    },
+    {
+     "slug": "oldebroek",
+     "naam": "Oldebroek",
+     "ha": 329.0
+    },
+    {
+     "slug": "elburg",
+     "naam": "Elburg",
+     "ha": 200.4
+    },
+    {
+     "slug": "heerde",
+     "naam": "Heerde",
+     "ha": 187.3
+    },
+    {
+     "slug": "putten",
+     "naam": "Putten",
+     "ha": 124.3
+    },
+    {
+     "slug": "wageningen",
+     "naam": "Wageningen",
+     "ha": 103.5
+    },
+    {
+     "slug": "brummen",
+     "naam": "Brummen",
+     "ha": 61.3
+    },
+    {
+     "slug": "hattem",
+     "naam": "Hattem",
+     "ha": 60.4
+    },
+    {
+     "slug": "overbetuwe",
+     "naam": "Overbetuwe",
+     "ha": 42.4
+    },
+    {
+     "slug": "harderwijk",
+     "naam": "Harderwijk",
+     "ha": 24.0
+    },
+    {
+     "slug": "rozendaal",
+     "naam": "Rozendaal",
+     "ha": 3.1
+    },
+    {
+     "slug": "zevenaar",
+     "naam": "Zevenaar",
+     "ha": 0.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Apeldoorn",
+   "type": "veenweide",
+   "landbouw_ha": 31.2,
+   "grasland_ha": 31.2,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "apeldoorn",
+     "naam": "Apeldoorn",
+     "ha": 31.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-landgoederen-brummen",
+   "naam": "Landgoederen Brummen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 25.1,
+   "grasland_ha": 19.2,
+   "bouwland_ha": 5.9,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "apeldoorn",
+     "naam": "Apeldoorn",
+     "ha": 25.1
+    },
+    {
+     "slug": "brummen",
+     "naam": "Brummen",
+     "ha": 1197.2
+    },
+    {
+     "slug": "voorst",
+     "naam": "Voorst",
+     "ha": 8.6
+    }
+   ]
+  }
+ ]
+}

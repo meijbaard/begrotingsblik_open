@@ -1,0 +1,122 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Meppel",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3189.1,
+ "in_opgave_ha": 304.0,
+ "gestapeld_ha": 2.5,
+ "per_type_ha": {
+  "natura2000": 30.3,
+  "beekdal": 0.0,
+  "grondwater": 25.7,
+  "veenweide": 250.5
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Meppel",
+   "type": "veenweide",
+   "landbouw_ha": 250.5,
+   "grasland_ha": 250.5,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 2.5,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 2.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "meppel",
+     "naam": "Meppel",
+     "ha": 250.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-de-wieden",
+   "naam": "De Wieden",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 30.3,
+   "grasland_ha": 29.6,
+   "bouwland_ha": 0.8,
+   "gestapeld_ha": 2.5,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 2.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "meppel",
+     "naam": "Meppel",
+     "ha": 30.3
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 4067.5
+    },
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 497.8
+    },
+    {
+     "slug": "noordoostpolder",
+     "naam": "Noordoostpolder",
+     "ha": 134.9
+    },
+    {
+     "slug": "staphorst",
+     "naam": "Staphorst",
+     "ha": 134.8
+    }
+   ]
+  },
+  {
+   "id": "grondwater-havelterberg",
+   "naam": "Havelterberg",
+   "type": "grondwater",
+   "landbouw_ha": 25.7,
+   "grasland_ha": 3.9,
+   "bouwland_ha": 21.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "meppel",
+     "naam": "Meppel",
+     "ha": 25.7
+    },
+    {
+     "slug": "westerveld",
+     "naam": "Westerveld",
+     "ha": 452.7
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 20.9
+    }
+   ]
+  }
+ ]
+}

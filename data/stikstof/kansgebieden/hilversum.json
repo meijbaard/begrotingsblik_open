@@ -1,0 +1,123 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Hilversum",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 2050.7,
+ "in_opgave_ha": 1336.8,
+ "gestapeld_ha": 436.1,
+ "per_type_ha": {
+  "natura2000": 1293.4,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 479.6
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-oostelijke-vechtplassen",
+   "naam": "Oostelijke Vechtplassen",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1253.7,
+   "grasland_ha": 1205.8,
+   "bouwland_ha": 44.7,
+   "gestapeld_ha": 397.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 397.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 1253.7
+    },
+    {
+     "slug": "stichtse-vecht",
+     "naam": "Stichtse Vecht",
+     "ha": 967.5
+    },
+    {
+     "slug": "de-bilt",
+     "naam": "De Bilt",
+     "ha": 354.0
+    },
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 111.2
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Hilversum",
+   "type": "veenweide",
+   "landbouw_ha": 479.6,
+   "grasland_ha": 479.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 436.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 436.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 479.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-naardermeer",
+   "naam": "Naardermeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 83.5,
+   "grasland_ha": 83.5,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 78.2,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 78.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "hilversum",
+     "naam": "Hilversum",
+     "ha": 83.5
+    },
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 209.6
+    },
+    {
+     "slug": "gooise-meren",
+     "naam": "Gooise Meren",
+     "ha": 197.4
+    }
+   ]
+  }
+ ]
+}

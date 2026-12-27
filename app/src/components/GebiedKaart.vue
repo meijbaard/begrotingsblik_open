@@ -10,6 +10,8 @@
 //   natuur    huidig natuurbeheer en ambitie (Natuurbeheerplan 2027),
 //             leefgebieden dooradering, zoekgebied bos, Natura 2000
 //   uplg      alle UPLG-kaarten die rond de gemeente voorkomen
+//   kans      de vier gebiedstypen uit de brief van Van Essen, en waar ze over
+//             elkaar liggen; deze lagen zijn er voor elke gemeente
 //
 // DE GRENS
 //   Klikken geeft wat er op díe plek ligt en welke doelen daar gelden voor dat
@@ -25,20 +27,20 @@ import { useGemeente } from '@/stores/gemeente';
 import {
   laadStikstof, puntInGeometrie,
   type PercelenData, type DoelenData, type Doel, type BeleidItem,
-  type UplgData, type UplgLaag, type NatuurData, type Bron, type Bronnen, type KansgebiedenData,
+  type UplgData, type UplgLaag, type NatuurData, type Bron, type Bronnen, type KansgebiedenData, type KansType,
 } from '@/lib/stikstof';
 
 const props = withDefaults(defineProps<{
   /** Lagen die bij het openen aan staan. */
   standaard?: string[];
   /** Volgorde van de lagengroepen in de kiezer. */
-  volgorde?: Array<'landbouw' | 'natuur' | 'uplg'>;
+  volgorde?: Array<'kans' | 'landbouw' | 'natuur' | 'uplg'>;
   hoogte?: number;
   /** Voor een afdruk: geen hectares van de hele gemeente in de legenda en geen klikuitleg. */
   compact?: boolean;
 }>(), {
   standaard: () => ['percelen', 'natura'],
-  volgorde: () => ['landbouw', 'natuur', 'uplg'],
+  volgorde: () => ['landbouw', 'natuur', 'uplg', 'kans'],
   hoogte: 520,
 });
 
@@ -61,7 +63,7 @@ const toon = ref<Record<string, boolean>>({});
 const keuze = ref<{
   lon: number; lat: number;
   perceel: { categorie: string; gewas: string; ha: number } | null;
-  uplg: string[]; huidig: string | null; ambitie: string | null; leefgebieden: string[]; deelgebied: string;
+  kans: { naam: string; type: KansType }[]; uplg: string[]; huidig: string | null; ambitie: string | null; leefgebieden: string[]; deelgebied: string;
 } | null>(null);
 
 // ── Tokens en labels ──────────────────────────────────────────────────────
@@ -75,6 +77,9 @@ const UPLG_TOKEN: Record<string, string> = {
   stikstofreductiezone: '--red', stikstofexclusie: '--red', n2000_gevoelig: '--serie-6', n2000_overig: '--serie-6',
   krw_beken: '--serie-1', toestroom: '--serie-1', waterberging: '--serie-1', grondwaterbescherming: '--serie-2',
   landschap: '--text-muted', deelgebied: '--text',
+};
+const KANS_TOKEN: Record<KansType, string> = {
+  natura2000: '--serie-6', beekdal: '--serie-1', grondwater: '--serie-7', veenweide: '--serie-4',
 };
 const NATUUR_LAGEN = [
   { sleutel: 'natuur_huidig', laag: 'huidig', label: 'Huidig natuurbeheer (beheertypen)', token: '--serie-6' },
@@ -112,7 +117,9 @@ const typen = (d: Doel) => d.bedrijven.map((t) => doelen.value?.bedrijfstypen[t]
 // De WMS-laag wordt live opgehaald; daar is de ophaaldatum 'nu'.
 const LAAG_BRON: Record<string, string> = {
   percelen: 'brp_gewaspercelen', bestemmingen: 'ruimtelijke_plannen', buurten: 'cbs_kwb',
-  natura: 'pdok_n2000', buren: 'brp_gewaspercelen', kansgebied: 'kansgebieden_analyse', samenloop: 'kansgebieden_analyse',
+  natura: 'pdok_n2000', buren: 'brp_gewaspercelen', gestapeld: 'kansgebieden_analyse',
+  kans_natura2000: 'kansgebieden_analyse', kans_beekdal: 'kansgebieden_analyse',
+  kans_grondwater: 'kansgebieden_analyse', kans_veenweide: 'kansgebieden_analyse',
   natuur_huidig: 'natuurbeheerplan', natuur_ambitie: 'natuurbeheerplan',
   natuur_leefgebied: 'natuurbeheerplan', natuur_zoekgebied_bos: 'natuurbeheerplan',
 };
@@ -120,12 +127,8 @@ const LAAG_BRON: Record<string, string> = {
 // (metadata.bron_sleutel): Utrecht het UPLG, Zuid-Holland het ZH-PLG.
 const uplgBron = () => uplg.value?.metadata.bron_sleutel ?? 'uplg_kaarten';
 const natuurBron = () => natuur.value?.metadata.bron_sleutel ?? 'natuurbeheerplan';
-// De samenloopanalyse is per provincie een eigen bron (provincies.json, bronnen.kansgebieden);
-// zonder profiel de Utrechtse, zoals voorheen.
-const kansBron = () => profiel.value?.bronnen.kansgebieden ?? 'kansgebieden_analyse';
 const bronVoorLaag = (sleutel: string) => (sleutel.startsWith('uplg_') ? uplgBron()
-  : LAAG_BRON[sleutel] === 'natuurbeheerplan' ? natuurBron()
-  : LAAG_BRON[sleutel] === 'kansgebieden_analyse' ? kansBron() : LAAG_BRON[sleutel]);
+  : LAAG_BRON[sleutel] === 'natuurbeheerplan' ? natuurBron() : LAAG_BRON[sleutel]);
 const datumNL = (d?: string) => (d ? new Date(d).toLocaleDateString('nl-NL') : '');
 /** Per bron: welke aangezette lagen eruit komen, en wanneer opgehaald. */
 const actieveBronnen = computed(() => {
@@ -148,7 +151,7 @@ function peilVan(sleutel: string): string {
   if (sleutel === uplgBron() && uplg.value) return `opgehaald ${datumNL(uplg.value.metadata.gegenereerd_op)}`;
   if (sleutel === natuurBron() && natuur.value) return `opgehaald ${datumNL(natuur.value.metadata.gegenereerd_op)}`;
   if (sleutel === 'ruimtelijke_plannen') return 'live opgehaald bij het bekijken';
-  if (sleutel === kansBron() && kans.value) return `berekend ${datumNL(kans.value.metadata.gegenereerd_op)}`;
+  if (sleutel === 'kansgebieden_analyse' && kans.value) return `berekend ${datumNL(kans.value.metadata.gegenereerd_op)}`;
   return '';
 }
 const bronNaam = (sleutel: string) => bronnen.value.find((b) => b.sleutel === sleutel)?.naam ?? sleutel;
@@ -160,16 +163,20 @@ type Optie = { sleutel: string; label: string; token?: string; rand?: boolean; u
 const groepen = computed(() => {
   const uit: Array<{ kop: string; opties: Optie[] }> = [];
   for (const g of props.volgorde) {
+    if (g === 'kans' && kans.value) {
+      const opties: Optie[] = (Object.entries(kans.value.methode.typen) as [KansType, string][])
+        .filter(([t]) => kans.value!.gebieden.some((x) => x.type === t))
+        .map(([t, label]) => ({ sleutel: `kans_${t}`, label, token: KANS_TOKEN[t] }));
+      if (kans.value.gestapeld_ha > 0) opties.push({ sleutel: 'gestapeld', label: 'Meer dan één opgave', token: '--serie-8',
+        uitleg: 'Landbouwgrond die in meer dan één van de vier gebiedstypen ligt' });
+      if (opties.length) uit.push({ kop: 'Kansrijke gebieden', opties });
+    }
     if (g === 'landbouw' && percelen.value) {
       uit.push({ kop: 'Landbouw', opties: [
         { sleutel: 'percelen', label: 'Percelen naar soort grond', token: '--serie-3' },
         { sleutel: 'bestemmingen', label: 'Bestemmingen en agrarische bouwvlakken', uitleg: 'Live van PDOK, zichtbaar vanaf 1:50.000' },
         { sleutel: 'buurten', label: 'Landbouwbedrijven per buurt', token: '--serie-2' },
         ...(buurNamen.value ? [{ sleutel: 'buren', label: `Percelen buurgemeenten (${buurNamen.value})`, token: '--serie-3' }] : []),
-      ] });
-      if (kansGeo.value) uit.push({ kop: 'Analyse', opties: [
-        { sleutel: 'kansgebied', label: 'Kansrijke gebieden', token: '--text', rand: true, uitleg: `Waar ${kans.value?.methode.min_opgaven ?? 3} of meer opgaven samenvallen op landbouwgrond` },
-        { sleutel: 'samenloop', label: 'Samenloop van opgaven (raster 500 m)', token: '--serie-5', uitleg: 'Hoe donkerder, hoe meer opgaven in de cel. Een klein gebied waar veel samenkomt, is weggelaten: dat kan over een enkel bedrijf gaan' },
       ] });
     }
     if (g === 'natuur') {
@@ -213,6 +220,8 @@ function opPunt(lon: number, lat: number) {
   const pp = perceelF?.properties as any;
   keuze.value = {
     lon, lat, perceel: pp ? { categorie: pp.categorie, gewas: pp.gewas, ha: pp.ha } : null,
+    kans: (kansGeo.value?.features ?? []).map((f) => ({ p: f.properties as any, g: f.geometry as any }))
+      .filter((f) => f.p.laag === 'kansgebied' && puntInGeometrie(lon, lat, f.g)).map((f) => ({ naam: f.p.naam, type: f.p.type })),
     uplg: [...uplgHits], huidig, ambitie, leefgebieden: [...leef], deelgebied,
   };
 }
@@ -329,33 +338,25 @@ function maakLagen(L: any) {
       tooltip: (p) => esc(l.label) + (p.onderverdeling ? ` — ${esc(p.onderverdeling)}` : ''),
     });
   }
-  const samenloop = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'samenloop');
-  if (samenloop.length) {
-    const kleur = kleurVan('--serie-5');
-    lagen.samenloop = L.geoJSON({ type: 'FeatureCollection', features: samenloop } as any, {
-      style: (f: any) => ({ stroke: false, fillColor: kleur, fillOpacity: Math.min(0.75, 0.12 * f.properties.opgaven) }),
-      onEachFeature: (f: any, lay: any) => lay.bindTooltip(
-        `${esc(f.properties.opgaven)} opgave(n) · ${getal(f.properties.ha)} ha landbouwgrond in deze cel`, { sticky: true }),
+  for (const t of Object.keys(KANS_TOKEN) as KansType[]) {
+    const feats = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'kansgebied' && (f.properties as any).type === t);
+    if (!feats.length) continue;
+    const kleur = kleurVan(KANS_TOKEN[t]);
+    lagen[`kans_${t}`] = L.geoJSON({ type: 'FeatureCollection', features: feats } as any, {
+      style: () => ({ color: kleur, weight: 1.4, fillColor: kleur, fillOpacity: 0.22 }),
+      onEachFeature: (f: any, lay: any) => {
+        gebiedLagen[f.properties.id] = lay;
+        lay.bindTooltip(`${esc(kans.value?.methode.typen[t] ?? '')}: ${esc(f.properties.naam)}`, { sticky: true });
+      },
     });
   }
-  const gebieden = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'kansgebied');
-  if (gebieden.length) {
-    const kleur = kleurVan('--text');
-    const randen = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'kansgebied_rand');
-    // Vlak zonder lijn, en de buitenrand als aparte lijn: zo is het één
-    // omtrek en geen raster van losse vakjes.
-    lagen.kansgebied = L.featureGroup([
-      L.geoJSON({ type: 'FeatureCollection', features: gebieden } as any, {
-        style: () => ({ stroke: false, fillOpacity: 0.05, fillColor: kleur }),
-        onEachFeature: (f: any, lay: any) => {
-          gebiedLagen[f.properties.id] = lay;
-          lay.bindTooltip(`Kansrijk gebied: ${esc(f.properties.naam)}`, { sticky: true });
-        },
-      }),
-      L.geoJSON({ type: 'FeatureCollection', features: randen } as any, {
-        style: () => ({ color: kleur, weight: 2.5, interactive: false }),
-      }),
-    ]);
+  const dubbel = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'gestapeld');
+  if (dubbel.length) {
+    const kleur = kleurVan('--serie-8');
+    lagen.gestapeld = L.geoJSON({ type: 'FeatureCollection', features: dubbel } as any, {
+      // Niet klikbaar en zonder tooltip: het gebied eronder zegt welke opgaven het zijn.
+      style: () => ({ stroke: false, fillColor: kleur, fillOpacity: 0.55, interactive: false }),
+    });
   }
   if (natura.value) {
     lagen.natura = vlakLaag(L, natura.value.features, '--serie-6', { rand: true, tooltip: (p) => `Natura 2000: ${esc(p.naam)}` });
@@ -365,8 +366,8 @@ function maakLagen(L: any) {
 /** Tekenvolgorde: plankaart en grote vlakken onder, percelen en grenzen boven. */
 function volgordeSleutels(): string[] {
   const uplgS = (uplg.value?.lagen ?? []).map((l) => `uplg_${l.laag}`);
-  return ['bestemmingen', 'buurten', 'samenloop', 'buren', 'natuur_leefgebied', 'natuur_zoekgebied_bos', ...uplgS,
-    'natuur_huidig', 'natuur_ambitie', 'percelen', 'natura', 'kansgebied'];
+  return ['bestemmingen', 'buurten', 'kans_veenweide', 'kans_grondwater', 'kans_natura2000', 'kans_beekdal', 'buren', 'natuur_leefgebied', 'natuur_zoekgebied_bos', ...uplgS,
+    'natuur_huidig', 'natuur_ambitie', 'percelen', 'gestapeld', 'natura'];
 }
 
 function zetLagen() {
@@ -378,7 +379,7 @@ function zetLagen() {
     else if (kaart.hasLayer(laag)) laag.remove();
   }
   // Wat later wordt aangezet, komt bovenop; de klikbare lagen er weer boven.
-  for (const naam of ['percelen', 'natura', 'kansgebied']) if (toon.value[naam]) lagen[naam]?.bringToFront?.();
+  for (const naam of ['percelen', 'gestapeld', 'natura']) if (toon.value[naam]) lagen[naam]?.bringToFront?.();
 }
 
 async function startKaart() {
@@ -388,13 +389,18 @@ async function startKaart() {
   kaart = L.map(kaartEl.value, { scrollWheelZoom: false });
   L.tileLayer('https://service.pdok.nl/brt/achtergrondkaart/wmts/v2_0/grijs/EPSG:3857/{z}/{x}/{y}.png', {
     // Programma en provincie uit het provincieprofiel (geladen in laad()).
-    attribution: `Kaart: PDOK · Percelen: RVO/BRP · Buurten: CBS${profiel.value
+    attribution: `Kaart: PDOK${percelen.value ? ' · Percelen: RVO/BRP · Buurten: CBS' : ''}${profiel.value
       ? ` · ${esc(profiel.value.programma.afk)} en natuurbeheerplan: provincie ${esc(profiel.value.provincie)}` : ''}`, maxZoom: 19,
   }).addTo(kaart);
   maakLagen(L);
+  const omtrek = (kansGeo.value?.features ?? []).filter((f) => (f.properties as any)?.laag === 'gemeente');
+  const grens = omtrek.length ? L.geoJSON({ type: 'FeatureCollection', features: omtrek } as any, {
+    // Vast donker: de achtergrondkaart is ook in het donkere thema licht.
+    style: () => ({ color: '#1f2933', weight: 1.5, fill: false, interactive: false }),
+  }).addTo(kaart) : null;
   zetLagen();
   const passend = () => {
-    const b = (lagen.percelen ?? lagen.buurten ?? lagen.natuur_ambitie)?.getBounds?.();
+    const b = (grens ?? lagen.percelen ?? lagen.buurten ?? lagen.natuur_ambitie)?.getBounds?.();
     if (b?.isValid()) kaart.fitBounds(b);
   };
   passend();
@@ -443,7 +449,8 @@ function toonLaag(sleutel: string) {
 let laatsteGebied = '';
 function toonGebied(id: string) {
   laatsteGebied = id;
-  toon.value.kansgebied = true;
+  const type = kans.value?.gebieden.find((g) => g.id === id)?.type;
+  if (type) toon.value[`kans_${type}`] = true;
   requestAnimationFrame(() => {
     const b = gebiedLagen[id]?.getBounds?.();
     if (kaart && b?.isValid()) kaart.fitBounds(b, { maxZoom: 15, padding: [30, 30] });
@@ -463,16 +470,18 @@ async function laad() {
   const slug = gemeente.actief;
   profiel.value = await laadProvincieProfiel(naam);
   // Elke laag is optioneel: wat ontbreekt, valt alleen uit de kiezer.
+  // Een gemeente zonder verwerkte jaarstukken heeft alleen de landelijke lagen.
+  const eigen = <T>(pad: string): Promise<T | null> => (gemeente.landelijk ? Promise.resolve(null) : laadStikstof<T>(pad).catch(() => null));
   const [s, p, d, n, u, ug, nt, ntg, br, kg, kgg] = await Promise.all([
-    laadStikstof<PercelenData>(`percelen/${slug}.json`).catch(() => null),
-    laadStikstof<GeoJSON.FeatureCollection>(`percelen/${slug}.geojson`).catch(() => null),
+    eigen<PercelenData>(`percelen/${slug}.json`),
+    eigen<GeoJSON.FeatureCollection>(`percelen/${slug}.geojson`),
     // Provinciaal: zonder doelen voor deze provincie geen doelen (niet die van Utrecht).
     laadProvincieBestand(naam, 'doelen', (f) => laadStikstof<DoelenData>(f)),
-    laadStikstof<GeoJSON.FeatureCollection>('gebieden.geojson').catch(() => null),
-    laadStikstof<UplgData>(`uplg/${slug}.json`).catch(() => null),
-    laadStikstof<GeoJSON.FeatureCollection>(`uplg/${slug}.geojson`).catch(() => null),
-    laadStikstof<NatuurData>(`natuur/${slug}.json`).catch(() => null),
-    laadStikstof<GeoJSON.FeatureCollection>(`natuur/${slug}.geojson`).catch(() => null),
+    eigen<GeoJSON.FeatureCollection>('gebieden.geojson'),
+    eigen<UplgData>(`uplg/${slug}.json`),
+    eigen<GeoJSON.FeatureCollection>(`uplg/${slug}.geojson`),
+    eigen<NatuurData>(`natuur/${slug}.json`),
+    eigen<GeoJSON.FeatureCollection>(`natuur/${slug}.geojson`),
     laadStikstof<Bronnen>('bronnen.json').catch(() => null),
     laadStikstof<KansgebiedenData>(`kansgebieden/${slug}.json`).catch(() => null),
     laadStikstof<GeoJSON.FeatureCollection>(`kansgebieden/${slug}.geojson`).catch(() => null),
@@ -496,7 +505,7 @@ const voorPrint = () => {
 window.addEventListener('beforeprint', voorPrint);
 onBeforeUnmount(() => { window.removeEventListener('beforeprint', voorPrint); ruimKaartOp(); });
 
-const leeg = computed(() => geladen.value && !percelen.value && !uplgGeo.value && !natuurGeo.value);
+const leeg = computed(() => geladen.value && !kansGeo.value && !percelen.value && !uplgGeo.value && !natuurGeo.value);
 </script>
 
 <template>
@@ -548,6 +557,17 @@ const leeg = computed(() => geladen.value && !percelen.value && !uplgGeo.value &
               <p class="paneel-uitleg">{{ keuze.leefgebieden.join(', ') }}</p>
             </template>
 
+            <h4 class="paneel-subkop">Kansrijke gebieden</h4>
+            <ul v-if="keuze.kans.length" class="gebiedlijst">
+              <li v-for="k in keuze.kans" :key="k.type + k.naam">
+                <span class="vlakje" :style="{ borderColor: `var(${KANS_TOKEN[k.type]})`,
+                  background: `color-mix(in srgb, var(${KANS_TOKEN[k.type]}) 35%, transparent)` }"></span>
+                <span><strong>{{ k.naam }}</strong><br><span class="gebied-uitleg">{{ kans?.methode.typen[k.type] }}</span></span>
+              </li>
+            </ul>
+            <p v-else class="paneel-uitleg">Deze plek ligt niet in een van de vier gebiedstypen uit de brief van Van Essen.</p>
+
+            <template v-if="uplg">
             <h4 class="paneel-subkop">{{ prog }}</h4>
             <ul v-if="keuzeUplg.length" class="gebiedlijst">
               <li v-for="l in keuzeUplg" :key="l.laag">
@@ -558,6 +578,7 @@ const leeg = computed(() => geladen.value && !percelen.value && !uplgGeo.value &
             </ul>
             <p v-else class="paneel-uitleg">Geen bijzondere opgave uit het {{ prog }} op deze plek: hier geldt het generieke spoor.</p>
             <p class="bron-klein">Bron: {{ bronNaam(uplgBron()) }}</p>
+            </template>
 
             <template v-if="keuzeDoelen.length">
               <h4 class="paneel-subkop">Doelen op deze plek</h4>
@@ -597,7 +618,10 @@ const leeg = computed(() => geladen.value && !percelen.value && !uplgGeo.value &
                 </template>
               </template>
             </ul>
-            <p v-if="!compact" class="paneel-uitleg">
+            <p v-if="!compact && !percelen" class="paneel-uitleg">
+              Klik ergens op de kaart: je ziet in welke gebieden de plek ligt.
+            </p>
+            <p v-else-if="!compact" class="paneel-uitleg">
               Klik ergens op de kaart: je ziet welke grond er ligt, welk natuurdoel er geldt, in welke
               gebieden van het {{ prog }} de plek valt en welke doelen daar gelden — met hun status. Wie de grond
               gebruikt, staat er bewust niet bij.

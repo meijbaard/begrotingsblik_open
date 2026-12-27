@@ -1,0 +1,97 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Beek",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 952.8,
+ "in_opgave_ha": 53.6,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 7.4,
+  "beekdal": 46.2,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "beekdal-keutelbeek",
+   "naam": "Keutelbeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 46.2,
+   "grasland_ha": 21.7,
+   "bouwland_ha": 24.5,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beek",
+     "naam": "Beek",
+     "ha": 46.2
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 3.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-geleenbeekdal",
+   "naam": "Geleenbeekdal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 7.4,
+   "grasland_ha": 5.1,
+   "bouwland_ha": 2.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "beek",
+     "naam": "Beek",
+     "ha": 7.4
+    },
+    {
+     "slug": "beekdaelen",
+     "naam": "Beekdaelen",
+     "ha": 571.1
+    },
+    {
+     "slug": "heerlen",
+     "naam": "Heerlen",
+     "ha": 223.5
+    },
+    {
+     "slug": "voerendaal",
+     "naam": "Voerendaal",
+     "ha": 161.9
+    },
+    {
+     "slug": "sittard-geleen",
+     "naam": "Sittard-Geleen",
+     "ha": 7.9
+    },
+    {
+     "slug": "simpelveld",
+     "naam": "Simpelveld",
+     "ha": 2.8
+    }
+   ]
+  }
+ ]
+}

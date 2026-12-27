@@ -1,0 +1,230 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Dinkelland",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 11570.7,
+ "in_opgave_ha": 1987.3,
+ "gestapeld_ha": 0.0,
+ "per_type_ha": {
+  "natura2000": 1820.3,
+  "beekdal": 167.1,
+  "grondwater": 0.0,
+  "veenweide": 0.0
+ },
+ "gebieden": [
+  {
+   "id": "natura2000-achter-de-voort-agelerbroek-voltherbroek",
+   "naam": "Achter de Voort, Agelerbroek & Voltherbroek",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 662.4,
+   "grasland_ha": 586.1,
+   "bouwland_ha": 76.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 662.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-springendal-dal-van-de-mosbeek",
+   "naam": "Springendal & Dal van de Mosbeek",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 608.4,
+   "grasland_ha": 469.9,
+   "bouwland_ha": 138.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 608.4
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 1527.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-bergvennen-brecklenkampse-veld",
+   "naam": "Bergvennen & Brecklenkampse Veld",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 212.1,
+   "grasland_ha": 134.8,
+   "bouwland_ha": 77.3,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 212.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-lemselermaten",
+   "naam": "Lemselermaten",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 210.0,
+   "grasland_ha": 153.8,
+   "bouwland_ha": 56.2,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 210.0
+    }
+   ]
+  },
+  {
+   "id": "beekdal-oude-bornschebeek",
+   "naam": "Oude Bornschebeek",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 167.1,
+   "grasland_ha": 103.7,
+   "bouwland_ha": 63.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 167.1
+    },
+    {
+     "slug": "borne",
+     "naam": "Borne",
+     "ha": 199.5
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 44.5
+    },
+    {
+     "slug": "tubbergen",
+     "naam": "Tubbergen",
+     "ha": 34.2
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 6.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-dinkelland",
+   "naam": "Dinkelland",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 79.9,
+   "grasland_ha": 41.5,
+   "bouwland_ha": 38.4,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 79.9
+    },
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 1880.2
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 3.4
+    }
+   ]
+  },
+  {
+   "id": "natura2000-lonnekermeer",
+   "naam": "Lonnekermeer",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 36.5,
+   "grasland_ha": 25.8,
+   "bouwland_ha": 10.8,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 36.5
+    },
+    {
+     "slug": "enschede",
+     "naam": "Enschede",
+     "ha": 67.7
+    },
+    {
+     "slug": "hengelo",
+     "naam": "Hengelo",
+     "ha": 2.2
+    }
+   ]
+  },
+  {
+   "id": "natura2000-landgoederen-oldenzaal",
+   "naam": "Landgoederen Oldenzaal",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 10.9,
+   "grasland_ha": 10.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "dinkelland",
+     "naam": "Dinkelland",
+     "ha": 10.9
+    },
+    {
+     "slug": "losser",
+     "naam": "Losser",
+     "ha": 836.7
+    },
+    {
+     "slug": "oldenzaal",
+     "naam": "Oldenzaal",
+     "ha": 22.7
+    }
+   ]
+  }
+ ]
+}

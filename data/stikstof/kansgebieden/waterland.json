@@ -1,0 +1,100 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Waterland",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3837.3,
+ "in_opgave_ha": 2817.7,
+ "gestapeld_ha": 731.7,
+ "per_type_ha": {
+  "natura2000": 786.9,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 2762.6
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Waterland",
+   "type": "veenweide",
+   "landbouw_ha": 2762.6,
+   "grasland_ha": 2762.6,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 731.7,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 731.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "waterland",
+     "naam": "Waterland",
+     "ha": 2762.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-ilperveld-varkensland-oostzanerveld-twiske",
+   "naam": "Ilperveld, Varkensland, Oostzanerveld & Twiske",
+   "type": "natura2000",
+   "zone_m": 1000,
+   "landbouw_ha": 786.9,
+   "grasland_ha": 763.2,
+   "bouwland_ha": 23.6,
+   "gestapeld_ha": 731.7,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 731.7
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "waterland",
+     "naam": "Waterland",
+     "ha": 786.9
+    },
+    {
+     "slug": "landsmeer",
+     "naam": "Landsmeer",
+     "ha": 1057.9
+    },
+    {
+     "slug": "oostzaan",
+     "naam": "Oostzaan",
+     "ha": 494.1
+    },
+    {
+     "slug": "wormerland",
+     "naam": "Wormerland",
+     "ha": 317.1
+    },
+    {
+     "slug": "amsterdam",
+     "naam": "Amsterdam",
+     "ha": 77.3
+    },
+    {
+     "slug": "zaanstad",
+     "naam": "Zaanstad",
+     "ha": 0.8
+    }
+   ]
+  }
+ ]
+}

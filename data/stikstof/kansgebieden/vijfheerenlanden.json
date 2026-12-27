@@ -1,0 +1,151 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Vijfheerenlanden",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 9275.8,
+ "in_opgave_ha": 3200.3,
+ "gestapeld_ha": 258.2,
+ "per_type_ha": {
+  "natura2000": 1206.6,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 2252.0
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Vijfheerenlanden",
+   "type": "veenweide",
+   "landbouw_ha": 2252.0,
+   "grasland_ha": 2252.0,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 258.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 258.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vijfheerenlanden",
+     "naam": "Vijfheerenlanden",
+     "ha": 2252.0
+    }
+   ]
+  },
+  {
+   "id": "natura2000-zouweboezem",
+   "naam": "Zouweboezem",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 544.8,
+   "grasland_ha": 487.6,
+   "bouwland_ha": 57.2,
+   "gestapeld_ha": 243.6,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 243.6
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vijfheerenlanden",
+     "naam": "Vijfheerenlanden",
+     "ha": 544.8
+    }
+   ]
+  },
+  {
+   "id": "natura2000-lingegebied-diefdijk-zuid",
+   "naam": "Lingegebied & Diefdijk Zuid",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 523.5,
+   "grasland_ha": 402.4,
+   "bouwland_ha": 121.1,
+   "gestapeld_ha": 14.5,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 14.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vijfheerenlanden",
+     "naam": "Vijfheerenlanden",
+     "ha": 523.5
+    },
+    {
+     "slug": "west-betuwe",
+     "naam": "West Betuwe",
+     "ha": 891.5
+    },
+    {
+     "slug": "molenlanden",
+     "naam": "Molenlanden",
+     "ha": 114.5
+    },
+    {
+     "slug": "gorinchem",
+     "naam": "Gorinchem",
+     "ha": 4.4
+    },
+    {
+     "slug": "culemborg",
+     "naam": "Culemborg",
+     "ha": 0.6
+    }
+   ]
+  },
+  {
+   "id": "natura2000-uiterwaarden-lek",
+   "naam": "Uiterwaarden Lek",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 206.4,
+   "grasland_ha": 108.9,
+   "bouwland_ha": 97.5,
+   "gestapeld_ha": 0.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 0.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "vijfheerenlanden",
+     "naam": "Vijfheerenlanden",
+     "ha": 206.4
+    },
+    {
+     "slug": "lopik",
+     "naam": "Lopik",
+     "ha": 218.2
+    },
+    {
+     "slug": "molenlanden",
+     "naam": "Molenlanden",
+     "ha": 18.3
+    }
+   ]
+  }
+ ]
+}

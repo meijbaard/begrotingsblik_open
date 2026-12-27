@@ -1,0 +1,126 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "'s-Hertogenbosch",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 3897.9,
+ "in_opgave_ha": 297.2,
+ "gestapeld_ha": 0.1,
+ "per_type_ha": {
+  "natura2000": 31.4,
+  "beekdal": 32.1,
+  "grondwater": 187.0,
+  "veenweide": 46.9
+ },
+ "gebieden": [
+  {
+   "id": "grondwater-nuland",
+   "naam": "Nuland",
+   "type": "grondwater",
+   "landbouw_ha": 187.0,
+   "grasland_ha": 52.5,
+   "bouwland_ha": 134.6,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 187.0
+    }
+   ]
+  },
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in 's-Hertogenbosch",
+   "type": "veenweide",
+   "landbouw_ha": 46.9,
+   "grasland_ha": 46.9,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 0.1,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 0.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 46.9
+    }
+   ]
+  },
+  {
+   "id": "beekdal-dieze",
+   "naam": "Dieze",
+   "type": "beekdal",
+   "zone_m": 250,
+   "vaste_zone": false,
+   "landbouw_ha": 32.1,
+   "grasland_ha": 26.0,
+   "bouwland_ha": 6.0,
+   "gestapeld_ha": 0.0,
+   "samen_met": [],
+   "gemeenten": [
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 32.1
+    }
+   ]
+  },
+  {
+   "id": "natura2000-vlijmens-ven-moerputten-bossche-broek",
+   "naam": "Vlijmens Ven, Moerputten & Bossche Broek",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 31.4,
+   "grasland_ha": 30.9,
+   "bouwland_ha": 0.5,
+   "gestapeld_ha": 0.1,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 0.1
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "den-bosch",
+     "naam": "'s-Hertogenbosch",
+     "ha": 31.4
+    },
+    {
+     "slug": "vught",
+     "naam": "Vught",
+     "ha": 639.3
+    },
+    {
+     "slug": "heusden",
+     "naam": "Heusden",
+     "ha": 315.0
+    },
+    {
+     "slug": "sint-michielsgestel",
+     "naam": "Sint-Michielsgestel",
+     "ha": 14.9
+    }
+   ]
+  }
+ ]
+}

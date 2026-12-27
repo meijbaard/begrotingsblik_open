@@ -185,62 +185,41 @@ if (existsSync(`${DIR}natuur/`)) {
 }
 
 // ── Kansrijke gebieden ────────────────────────────────────────────────────
-// Een eigen analyse: de uitvoer moet zeggen dat het een rekenregel is, en er
-// mag niets in staan dat naar een bedrijf of eigenaar leidt.
-/** Aaneengesloten rastercellen met minstens `drempel` opgaven, met hun hectares. Cellen
- *  grenzen aan elkaar als hun middens hooguit anderhalve cel uit elkaar liggen. */
-function rasterGebieden(features, drempel) {
-  const over = features.filter((f) => f.properties?.laag === 'samenloop' && f.properties.opgaven >= drempel).map((f) => {
-    const [a, , c] = f.geometry.coordinates[0];
-    return { x: (a[0] + c[0]) / 2 * 68300, y: (a[1] + c[1]) / 2 * 111250, ha: f.properties.ha };
-  });
-  const uit = [];
-  while (over.length) {
-    const groep = [over.pop()];
-    for (const p of groep) {
-      for (let i = over.length - 1; i >= 0; i--) {
-        if (Math.abs(over[i].x - p.x) < 750 && Math.abs(over[i].y - p.y) < 750) groep.push(...over.splice(i, 1));
-      }
-    }
-    uit.push({ ha: groep.reduce((t, p) => t + p.ha, 0) });
+// Eén landelijke regel (scripts/analyseer_kansgebieden.py): elke gemeente heeft
+// een bestand, ook als er geen gebied ligt. Een leeg lijstje is dan een uitkomst,
+// maar alleen als de hectares ook nul zijn.
+const KANS_VELDEN = new Set(['laag', 'id', 'naam', 'type']);
+const KANS_LAGEN = new Set(['kansgebied', 'gestapeld', 'gemeente']);
+const LANDELIJK = JSON.parse(readFileSync(fileURLToPath(new URL('../data/landelijk/gemeenten.json', import.meta.url)), 'utf8')).gemeenten;
+for (const { adres, naam } of LANDELIJK) {
+  const bestand = `kansgebieden/${adres}.json`;
+  const d = existsSync(`${DIR}${bestand}`) ? lees(bestand) : null;
+  const geo = existsSync(`${DIR}kansgebieden/${adres}.geojson`) ? lees(`kansgebieden/${adres}.geojson`) : null;
+  if (!d || !geo) { meld(bestand, 'bestand', `ontbreekt voor ${naam}: draai scripts/analyseer_kansgebieden.py`); continue; }
+  if (d.metadata?.gemeente !== naam) meld(bestand, 'metadata', `gaat over '${d.metadata?.gemeente}', verwacht '${naam}'`);
+  if (!/voorlopig/.test(d.metadata?.let_op ?? '')) meld(bestand, 'metadata', 'let_op moet zeggen dat de lijsten uit de brief voorlopig zijn');
+  const typen = Object.keys(d.methode?.typen ?? {});
+  if (!d.gebieden?.length !== !(d.in_opgave_ha > 0)) meld(bestand, 'gebieden', `${d.gebieden?.length} gebieden bij ${d.in_opgave_ha} ha`);
+  if (d.in_opgave_ha > d.landbouw_ha + 0.1 || d.gestapeld_ha > d.in_opgave_ha + 0.1) meld(bestand, 'hectares', 'een deel is groter dan het geheel');
+  const opKaart = new Set(geo.features.filter((f) => f.properties.laag === 'kansgebied').map((f) => f.properties.id));
+  const ids = new Set();
+  for (const g of d.gebieden ?? []) {
+    if (ids.has(g.id)) meld(bestand, g.id, 'id komt dubbel voor');
+    ids.add(g.id);
+    if (!typen.includes(g.type)) meld(bestand, g.id, `onbekend type '${g.type}'`);
+    if (g.landbouw_ha > d.per_type_ha?.[g.type] + 0.1) meld(bestand, g.id, 'groter dan alle grond van dit type');
+    if (g.gestapeld_ha > g.landbouw_ha + 0.1) meld(bestand, g.id, 'meer gestapeld dan er landbouwgrond ligt');
+    if (g.gemeenten?.[0]?.slug !== adres || g.gemeenten[0].ha !== g.landbouw_ha) meld(bestand, g.id, 'de eigen gemeente hoort voorop, met dezelfde hectares');
+    if (g.type === 'beekdal' && typeof g.vaste_zone !== 'boolean') meld(bestand, g.id, 'zegt niet of de brief de breedte zelf noemt');
+    if (!opKaart.has(g.id)) meld(bestand, g.id, 'staat niet op de kaart');
   }
-  return uit;
+  const vreemd = new Set(geo.features.flatMap((f) => Object.keys(f.properties ?? {}).filter((x) => !KANS_VELDEN.has(x))
+    .concat(KANS_LAGEN.has(f.properties?.laag) ? [] : [`laag ${f.properties?.laag}`])));
+  if (vreemd.size) meld(`kansgebieden/${adres}.geojson`, 'properties', `buiten de witte lijst: ${[...vreemd].join(', ')}`);
 }
-const KANS_VELDEN = new Set(['laag', 'opgaven', 'ha', 'id', 'naam']);
 if (existsSync(`${DIR}kansgebieden/`)) {
-  for (const naam of readdirSync(`${DIR}kansgebieden/`)) {
-    const bestand = `kansgebieden/${naam}`;
-    const d = lees(bestand);
-    if (!d) continue;
-    if (naam.endsWith('.geojson')) {
-      const vreemd = new Set();
-      for (const f of d.features ?? []) for (const k of Object.keys(f.properties ?? {})) if (!KANS_VELDEN.has(k)) vreemd.add(k);
-      if (vreemd.size) meld(bestand, 'properties', `velden buiten de witte lijst: ${[...vreemd].join(', ')}`);
-      // Een gebied onder de 40 ha staat niet in het bestand, en is ook niet uit
-      // het raster na te tekenen.
-      // Met de drempel van deze gemeente, en altijd ook met de gewone van drie.
-      const eigen = lees(bestand.replace('.geojson', '.json'))?.methode?.min_opgaven ?? 3;
-      for (const g of [...new Set([eigen, 3])].flatMap((n) => rasterGebieden(d.features ?? [], n))) {
-        if (g.ha < 40) meld(bestand, 'samenloop', `een gebied van ${g.ha.toFixed(1)} ha is uit het raster af te leiden`);
-      }
-    } else {
-      if (!/geen beleid/.test(d.metadata?.let_op ?? '')) meld(bestand, 'metadata', "let_op moet zeggen dat dit een rekenregel is, geen beleid");
-      if (!d.methode?.cel_m || !d.methode?.min_opgaven) meld(bestand, 'methode', 'drempels ontbreken');
-      // Sinds 29-11-2026 een vast raster in RD New vanaf 0,0: dezelfde cel is
-      // in elke gemeente-analyse dezelfde plek. Een bestand zonder die
-      // vastlegging komt van het oude, meeschuivende raster.
-      const r = d.methode?.raster;
-      if (r?.crs !== 'EPSG:28992' || r?.oorsprong_rd?.[0] !== 0 || r?.oorsprong_rd?.[1] !== 0 || r?.cel_m !== d.methode?.cel_m) {
-        meld(bestand, 'methode.raster', 'geen vast RD-raster (EPSG:28992, oorsprong 0,0): draai scripts/analyseer_kansgebieden.py opnieuw');
-      }
-      // Elke gemeente in dit domein hoort minstens één gebied te hebben: een lege
-      // pagina Kansrijke gebieden zegt niets.
-      if (!d.gebieden?.length) meld(bestand, 'gebieden', 'geen enkel gebied: kijk naar DREMPELS in scripts/analyseer_kansgebieden.py');
-      for (const g of d.gebieden ?? []) {
-        for (const o of g.opgaven ?? []) if (!(o in (d.methode?.opgaven ?? {}))) meld(bestand, g.id, `onbekende opgave '${o}'`);
-      }
-    }
-  }
+  const adressen = new Set(LANDELIJK.map((g) => g.adres));
+  for (const f of readdirSync(`${DIR}kansgebieden/`)) if (!adressen.has(f.split('.')[0])) meld(`kansgebieden/${f}`, 'naam', 'geen gemeente uit de landelijke lijst');
 }
 
 // ── Gebiedsproces ─────────────────────────────────────────────────────────
@@ -1219,7 +1198,7 @@ if (ruimte) {
 
 // ── Per gemeente: percelen, UPLG, natuur en kansgebieden ──────────────────
 // Sinds 28-11-2026 maakt de keten (fetch_landbouw_percelen.py →
-// fetch_uplg_kaarten.py → fetch_natuurdoelen.py → analyseer_kansgebieden.py)
+// fetch_uplg_kaarten.py → fetch_natuurdoelen.py)
 // bestanden voor elke gemeente uit het register, met buren uit de
 // Kadaster-grenzen. Drie dingen kunnen daarbij stil misgaan, en die vangen we
 // hier:
@@ -1228,16 +1207,14 @@ if (ruimte) {
 //      erger, nooit de bedoelde gegevens tonen;
 //   2. een bestand staat onder een slug maar gaat over een andere gemeente
 //      (metadata.gemeente): dan ziet gemeente X de kaart van Y;
-//   3. een kansgebiedenanalyse wijst buren aan zonder percelenbestand, of zegt
-//      'UPLG gekarteerd' voor een buur buiten Utrecht — dan leest 'geen opgave'
-//      waar 'niet gekarteerd' bedoeld is.
+//   3. een kansgebiedenbestand wijst buren aan zonder percelenbestand.
 const registerNaam = new Map(registerGemeenten.map((g) => [g.slug, g.naam]));
 const slugVan = (naam) => String(naam ?? '').split('(')[0].trim().toLowerCase()
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
-const PER_GEMEENTE = ['uplg', 'natuur', 'kansgebieden'];
+const PER_GEMEENTE = ['uplg', 'natuur'];
 const MAPPEN_SECTIE = ['percelen', 'uplg', 'natuur', 'kansgebieden'];
 
-// UPLG, natuur en kansgebieden zijn per dashboardgemeente samengesteld: een
+// UPLG en natuur zijn per dashboardgemeente samengesteld: een
 // bestand voor een gemeente buiten het register hoort er niet.
 for (const map of PER_GEMEENTE) {
   if (!existsSync(`${DIR}${map}/`)) continue;
@@ -1285,30 +1262,13 @@ if (existsSync(percelenDir)) {
   }
 }
 
-// De buren uit de analyse: elk heeft een percelenbestand, en de vlag 'uplg'
-// klopt met de provincie in dat bestand (die er sinds 29-11-2026 altijd
-// staat; een bestand zonder provincie is hierboven al gemeld).
-if (existsSync(`${DIR}kansgebieden/`)) {
-  for (const f of readdirSync(`${DIR}kansgebieden/`).filter((x) => x.endsWith('.json'))) {
-    const slug = f.replace(/\.json$/, '');
-    const bestand = `kansgebieden/${f}`;
-    const d = lees(bestand);
-    if (!d) continue;
-    const regio = Array.isArray(d.regio) ? d.regio : [];
-    if (regio[0]?.slug !== slug) meld(bestand, 'regio', `de eerste in 'regio' hoort de gemeente zelf te zijn (${slug})`);
-    // 'uplg' betekent: de programmakaarten van de provincie van de gemeente
-    // zelf gelden hier (Utrecht: UPLG, Zuid-Holland: ZH-PLG). Een buur in een
-    // andere provincie is 'niet gekarteerd'.
-    const eigenProv = lees(`percelen/${slug}.json`)?.metadata?.provincie;
-    for (const g of regio) {
-      const p = lees(`percelen/${g.slug}.json`);
-      if (!p) { meld(bestand, `regio ${g.slug}`, `percelen/${g.slug}.json ontbreekt`); continue; }
-      const prov = p.metadata?.provincie;
-      if (prov && eigenProv && (prov === eigenProv) !== !!g.uplg) {
-        meld(bestand, `regio ${g.slug}`, `uplg=${g.uplg} maar de gemeente ligt in ${prov} en ${slug} in ${eigenProv}`);
-      }
-    }
-  }
+// De buren van een dashboardgemeente staan in haar kansgebiedenbestand; elk
+// heeft een percelenbestand, anders blijft de laag met buurpercelen leeg.
+for (const { slug } of registerGemeenten) {
+  const bestand = `kansgebieden/${slug}.json`;
+  const regio = lees(bestand)?.regio ?? [];
+  if (regio[0]?.slug !== slug) meld(bestand, 'regio', `de eerste in 'regio' hoort de gemeente zelf te zijn (${slug})`);
+  for (const g of regio) if (!existsSync(`${percelenDir}${g.slug}.json`)) meld(bestand, `regio ${g.slug}`, `percelen/${g.slug}.json ontbreekt`);
 }
 
 // 'omgeving' bij een Natura 2000-gebied (depositie.json, ontwikkelruimte.json)

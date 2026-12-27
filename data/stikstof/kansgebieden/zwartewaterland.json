@@ -1,0 +1,166 @@
+{
+ "metadata": {
+  "gegenereerd_op": "2026-12-27",
+  "gemeente": "Zwartewaterland",
+  "bron": "Verdiepingsbijlage Hoofdlijn 3 bij de Kamerbrief van 26 juni 2026 (LVVN), met openbare kaarten van RVO, RIVM, Informatiehuis Water en de Bodemkaart",
+  "bron_url": "https://open.overheid.nl/documenten/2e734a5f-b020-4557-b563-c477649de62c",
+  "peiljaar_brp": 2025,
+  "let_op": "De lijsten in de brief zijn voorlopig. Het kabinet maakt de definitieve selectie begin 2027 bekend, en de provincie trekt de grens op perceelniveau."
+ },
+ "methode": {
+  "typen": {
+   "natura2000": "Zone rond Natura 2000",
+   "beekdal": "Beekdal",
+   "grondwater": "Grondwaterbescherming",
+   "veenweide": "Veenweide"
+  },
+  "beek_m": 250
+ },
+ "landbouw_ha": 5908.4,
+ "in_opgave_ha": 4959.6,
+ "gestapeld_ha": 965.2,
+ "per_type_ha": {
+  "natura2000": 1851.1,
+  "beekdal": 0.0,
+  "grondwater": 0.0,
+  "veenweide": 4073.7
+ },
+ "gebieden": [
+  {
+   "id": "veenweide",
+   "naam": "Veenweide in Zwartewaterland",
+   "type": "veenweide",
+   "landbouw_ha": 4073.7,
+   "grasland_ha": 4073.7,
+   "bouwland_ha": 0.0,
+   "gestapeld_ha": 965.2,
+   "samen_met": [
+    {
+     "type": "natura2000",
+     "ha": 965.2
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 4073.7
+    }
+   ]
+  },
+  {
+   "id": "natura2000-uiterwaarden-zwarte-water-en-vecht",
+   "naam": "Uiterwaarden Zwarte Water en Vecht",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 1366.6,
+   "grasland_ha": 1275.2,
+   "bouwland_ha": 91.4,
+   "gestapeld_ha": 509.5,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 509.5
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 1366.6
+    },
+    {
+     "slug": "zwolle",
+     "naam": "Zwolle",
+     "ha": 721.0
+    },
+    {
+     "slug": "dalfsen",
+     "naam": "Dalfsen",
+     "ha": 30.1
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 21.9
+    },
+    {
+     "slug": "staphorst",
+     "naam": "Staphorst",
+     "ha": 3.5
+    }
+   ]
+  },
+  {
+   "id": "natura2000-de-wieden",
+   "naam": "De Wieden",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 497.8,
+   "grasland_ha": 457.2,
+   "bouwland_ha": 40.6,
+   "gestapeld_ha": 328.3,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 328.3
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 497.8
+    },
+    {
+     "slug": "steenwijkerland",
+     "naam": "Steenwijkerland",
+     "ha": 4067.5
+    },
+    {
+     "slug": "noordoostpolder",
+     "naam": "Noordoostpolder",
+     "ha": 134.9
+    },
+    {
+     "slug": "staphorst",
+     "naam": "Staphorst",
+     "ha": 134.8
+    },
+    {
+     "slug": "meppel",
+     "naam": "Meppel",
+     "ha": 30.3
+    }
+   ]
+  },
+  {
+   "id": "natura2000-olde-maten-veerslootslanden",
+   "naam": "Olde Maten & Veerslootslanden",
+   "type": "natura2000",
+   "zone_m": 500,
+   "landbouw_ha": 300.0,
+   "grasland_ha": 296.5,
+   "bouwland_ha": 3.5,
+   "gestapeld_ha": 275.9,
+   "samen_met": [
+    {
+     "type": "veenweide",
+     "ha": 275.9
+    }
+   ],
+   "gemeenten": [
+    {
+     "slug": "zwartewaterland",
+     "naam": "Zwartewaterland",
+     "ha": 300.0
+    },
+    {
+     "slug": "staphorst",
+     "naam": "Staphorst",
+     "ha": 1001.2
+    }
+   ]
+  }
+ ]
+}

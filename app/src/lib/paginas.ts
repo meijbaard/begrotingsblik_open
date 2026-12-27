@@ -52,7 +52,6 @@ const VEREIST: Record<string, (m: ManifestLite) => boolean> = {
   waterbodem: (m) => m.capabilities.includes('landelijk_gebied'),
   landbouw: (m) => m.capabilities.includes('landelijk_gebied'),
   landbouwkaart: (m) => m.capabilities.includes('landelijk_gebied'),
-  kansgebieden: (m) => m.capabilities.includes('landelijk_gebied'),
   natuurdoelen: (m) => m.capabilities.includes('landelijk_gebied'),
   ontwikkelruimte: (m) => m.capabilities.includes('landelijk_gebied'),
   uplg: (m) => m.capabilities.includes('landelijk_gebied') && m.capabilities.includes('uplg'),
@@ -77,7 +76,7 @@ export const LANDELIJKE_PAGINAS: readonly string[] = [
   'gezondheid', 'gezondheidwijk', 'zorgnabij', 'inclusie', 'inclusiewijk',
   'huisvesting', 'asielopvang', 'oekraine',
   'onderwijs', 'vrijetijd', 'wonen', 'buitenruimte', 'afval', 'afvalkosten',
-  'stikstof', 'waterbodem', 'landbouw', 'ontwikkelruimte',
+  'stikstof', 'waterbodem', 'landbouw', 'ontwikkelruimte', 'kansgebieden',
 ];
 export const isLandelijk = (id: string): boolean => LANDELIJKE_PAGINAS.includes(id);
 
