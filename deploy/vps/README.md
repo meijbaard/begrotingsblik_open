@@ -146,3 +146,40 @@ sudo fail2ban-client unban 203.0.113.10
 ```
 
 Sluit je jezelf buiten, dan kom je er nog in via de console van je VPS-aanbieder.
+
+## 8. Andere sites op dezelfde server (mag, hoeft niet)
+
+Poort 80 en 443 zijn van deze webserver. Een andere site zet je erachter zonder een
+tweede proxy en zonder iets in deze repo te veranderen. Zet in `.env`:
+
+```
+COMPOSE_FILE=compose.yml:compose.andere-sites.yml
+ANDERE_SITES=/opt/andere-sites/nginx
+```
+
+Maak die map aan en start de webserver opnieuw. De site is dan een paar seconden weg:
+
+```bash
+sudo mkdir -p /opt/andere-sites/nginx && sudo docker compose up -d
+```
+
+- Elk bestand `*.conf` in die map is een site, met eigen `server`-blokken. In de container
+  heet de map `/etc/nginx/andere-sites`; zet het certificaat er ook in.
+- Hang de container van de site aan het netwerk `andere-sites`, zonder `ports`. Dat netwerk
+  heeft geen weg naar buiten.
+- Gebruik in `proxy_pass` een variabele en `resolver 127.0.0.11`. Dan kost een container die
+  stilstaat alleen die ene site.
+- Klopt een bestand niet, dan start de webserver zonder dat bestand. `docker compose logs web`
+  zegt waarom.
+
+Een wijziging inlezen zonder onderbreking:
+
+```bash
+sudo docker compose exec web /docker-entrypoint.d/90-andere-sites.sh herlaad
+```
+
+De IP-blokkade uit stap 7 geldt ook voor die sites, en wie daar naar `.env` of `wp-login`
+zoekt wordt geblokkeerd voor de hele server. Heeft zo'n site zelf adressen met `/wp-` of
+`.php`, geef haar dan een eigen `access_log`. Wil je dat `check-security.sh` ook de andere
+sites nakijkt, zet dan een uitvoerbaar script in `/etc/begrotingsblik/controles.d/`: mislukt
+het, dan is de laatste regel de melding.

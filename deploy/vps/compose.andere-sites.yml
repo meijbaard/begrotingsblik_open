@@ -1,0 +1,15 @@
+# Alleen nodig als deze server ook andere sites bedient (README.md, stap 8). Zet hem
+# aan met COMPOSE_FILE in .env; zonder die regel verandert er niets.
+services:
+  web:
+    volumes:
+      - ./andere-sites.sh:/docker-entrypoint.d/90-andere-sites.sh:ro
+      - ${ANDERE_SITES:?vul ANDERE_SITES in .env in}:/etc/nginx/andere-sites:ro
+    networks: [default, andere-sites]
+
+networks:
+  # Hier hangen de containers van de andere sites aan, zonder eigen poort en zonder weg
+  # naar buiten. Dit project maakt het netwerk, dus deze site start ook als de andere er niet zijn.
+  andere-sites:
+    name: andere-sites
+    internal: true

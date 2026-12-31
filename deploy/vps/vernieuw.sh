@@ -7,5 +7,5 @@ umask 077
 [ -s geheim/transip.key ] || { echo "geheim/transip.key ontbreekt (zie README.md)" >&2; exit 1; }
 docker compose --profile certificaat run --rm certificaat
 if [ -n "$(docker compose ps -q web)" ]; then
-  docker compose exec -T web nginx -s reload
+  docker compose exec -T web sh -c 'nginx -t -q && nginx -s reload'
 fi

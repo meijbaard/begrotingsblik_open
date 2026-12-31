@@ -148,6 +148,15 @@ if [ -z "$domein" ]; then mis "de container van de site draait niet"; else
   else mis "geen certificaat gevonden"; fi
 fi
 
+# Eigen controles, bijvoorbeeld voor andere sites op deze server: elk script dat mislukt is
+# een probleem, met zijn laatste regel als uitleg.
+eigen=
+for c in "${CONTROLES:-/etc/begrotingsblik/controles.d}"/*; do
+  [ -x "$c" ] || continue
+  [ -n "$eigen" ] || { kop "[ EIGEN CONTROLES ]"; eigen=1; }
+  if uit=$(timeout 120 "$c" 2>&1); then goed "${c##*/}: ${uit##*$'\n'}"; else mis "${c##*/}: ${uit##*$'\n'}"; fi
+done
+
 kop "[ SYSTEEM ]"
 systemctl is-enabled -q unattended-upgrades 2>/dev/null && goed "beveiligingsupdates gaan vanzelf" || mis "automatische updates staan uit"
 open=$(apt-get -s -o Debug::NoLocking=true upgrade 2>/dev/null | grep '^Inst ')
