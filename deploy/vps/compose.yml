@@ -13,6 +13,8 @@ services:
     volumes:
       - ./nginx.conf.template:/etc/nginx/templates/default.conf.template:ro
       - ./cert:/cert:ro
+      # Staat hier een bestand 'onderhoud', dan toont de site de melding (onderhoud.sh).
+      - ./stand:/stand:ro
       - /var/log/begrotingsblik:/var/log/scanners
     ports:
       - "80:80"

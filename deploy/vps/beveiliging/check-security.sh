@@ -140,7 +140,11 @@ domein=
 [ -z "$naam" ] || domein=$(docker inspect -f '{{range .Config.Env}}{{println .}}{{end}}' "$naam" | sed -n 's/^BASISDOMEIN=//p')
 if [ -z "$domein" ]; then mis "de container van de site draait niet"; else
   code=$(curl -s -o /dev/null -m 10 -w '%{http_code}' --noproxy '*' --resolve "$domein:443:127.0.0.1" "https://$domein/")
-  [ "$code" = 200 ] && goed "https://$domein geeft antwoord" || mis "https://$domein geeft $code"
+  case "$code" in
+    200) goed "https://$domein geeft antwoord" ;;
+    503) mis "https://$domein staat in onderhoud; uitzetten met onderhoud.sh uit" ;;
+    *) mis "https://$domein geeft $code" ;;
+  esac
   eind=$(openssl s_client -connect 127.0.0.1:443 -servername "$domein" </dev/null 2>/dev/null | openssl x509 -noout -enddate -dateopt iso_8601 2>/dev/null | cut -d= -f2)
   if [ -n "$eind" ]; then
     dagen=$(( ($(date -d "$eind" +%s) - $(date +%s)) / 86400 ))

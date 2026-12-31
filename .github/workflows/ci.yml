@@ -53,3 +53,12 @@ jobs:
           curl -fsS -H 'Host: soest.example.nl' http://127.0.0.1:8080/ | grep -q 'og:title" content="Soest – Begrotingsblik"'
           curl -fsS 'http://127.0.0.1:8080/financien?gemeente=ede' | grep -q 'geld van Ede naartoe'
           curl -fsS 'http://127.0.0.1:8080/?gemeente=%22%3E%3Cb%3E' | grep -q 'og:title" content="Begrotingsblik"'
+      - name: De onderhoudsmodus gaat aan en uit
+        run: |
+          docker compose exec -T web sh -c 'mkdir -p /stand && touch /stand/onderhoud'
+          curl -sS -i http://127.0.0.1:8080/financien > onderhoud.txt
+          grep -q '^HTTP/1.1 503' onderhoud.txt && grep -qi '^retry-after: 300' onderhoud.txt
+          grep -qi '^content-security-policy:' onderhoud.txt && grep -q 'We werken de site bij' onderhoud.txt
+          curl -fsS http://127.0.0.1:8080/data/gemeenten/index.json > /dev/null
+          docker compose exec -T web rm /stand/onderhoud
+          curl -fsS http://127.0.0.1:8080/financien | grep -q '<div id="app"'

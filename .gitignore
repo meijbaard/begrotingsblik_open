@@ -12,4 +12,6 @@ __pycache__/
 deploy/vps/.env
 deploy/vps/geheim/
 deploy/vps/cert/
+deploy/vps/stand/*
+!deploy/vps/stand/.gitkeep
 !deploy/vps/.env.example

@@ -24,6 +24,7 @@ ARG VITE_STATISTIEK_SCRIPT=""
 RUN sh /tmp/teller-in-csp.sh /etc/nginx/begrotingsblik-headers.conf "$VITE_STATISTIEK_SCRIPT" && rm /tmp/teller-in-csp.sh
 COPY --from=bouw /bouw/deelnamen.conf /etc/nginx/conf.d/deelnamen.conf
 COPY --from=bouw /bouw/dist /usr/share/nginx/html
+COPY deploy/onderhoud.html /usr/share/nginx/onderhoud/onderhoud.html
 COPY vendor /usr/share/nginx/html/vendor
 COPY assets /usr/share/nginx/html/assets
 COPY data /usr/share/nginx/html/data

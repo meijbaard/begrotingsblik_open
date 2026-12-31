@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<!-- Haalt elke minuut dezelfde pagina op; is het onderhoud klaar, dan staat ze er weer. -->
+<meta http-equiv="refresh" content="60">
+<title>Even onderhoud – Begrotingsblik</title>
+<link rel="icon" href="/assets/logo/favicon.ico" sizes="any">
+<style>
+:root { color-scheme: light dark; --bg: #f3f4f6; --surface: #ffffff; --border: #d3d5da; --text: #15171c; --text-muted: #5b5f68; }
+@media (prefers-color-scheme: dark) { :root { --bg: #15171c; --surface: #26282f; --border: #3c4049; --text: #f2f3f5; --text-muted: #9aa0ab; } }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--text);
+  font: 1rem/1.6 system-ui, sans-serif; }
+main { box-sizing: border-box; width: min(32rem, calc(100% - 32px)); margin: 24px 0; padding: 28px; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 12px; }
+img { display: block; margin-bottom: 16px; }
+h1 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.25; }
+p { margin: 0 0 12px; }
+.klein { margin: 0; color: var(--text-muted); font-size: .875rem; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/assets/logo/favicon-32x32.png" width="32" height="32" alt="">
+  <h1>We werken de site bij</h1>
+  <p>Begrotingsblik is zo terug. Meestal duurt het een paar minuten.</p>
+  <p class="klein">Deze pagina kijkt elke minuut of het klaar is. Je hoeft niets te doen.</p>
+</main>
+</body>
+</html>

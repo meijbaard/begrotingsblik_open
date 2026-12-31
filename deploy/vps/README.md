@@ -93,8 +93,27 @@ Het certificaat verlengt zichzelf met een dagelijkse regel in de crontab
 Een nieuwe versie van de site of de cijfers:
 
 ```bash
-git pull && docker compose up -d --build
+./bijwerken.sh
 ```
+
+Dat haalt de nieuwste versie op en bouwt haar terwijl de site blijft draaien. Alleen rond
+de wissel zien bezoekers de melding "We werken de site bij". Mislukt het bouwen, dan blijft
+de oude versie staan. Mislukt de wissel, dan blijft de melding staan en zegt het script waarom.
+
+Zelf de melding aan- of uitzetten, bijvoorbeeld bij werk aan de server:
+
+```bash
+./onderhoud.sh aan
+```
+
+```bash
+./onderhoud.sh uit
+```
+
+De melding geldt voor alle gemeenten tegelijk. Pagina's geven dan een 503, zodat
+zoekmachines later terugkomen. Wie de site al open heeft, kan doorlezen. Terwijl Docker de
+container vervangt, of als hij stilstaat, is er een paar seconden helemaal geen antwoord:
+de melding komt van diezelfde webserver.
 
 De webserver houdt een toegangslog bij met IP-adressen. Docker bewaart daarvan
 hooguit 30 MB; oudere regels vervallen.
