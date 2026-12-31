@@ -24,6 +24,10 @@ git clone https://github.com/meijbaard/begrotingsblik_open.git
 cd begrotingsblik_open/deploy/vps && cp .env.example .env && mkdir -m 700 geheim cert
 ```
 
+Docker werkt op een server alleen met `sudo`. Daarom staat dat hieronder overal voor. Zet je
+gebruiker liever niet in de groep `docker`: dat geeft hem alle rechten op de server, zonder
+wachtwoord. Alleen `git` gebruik je zonder `sudo`.
+
 ## 2. De sleutel voor het certificaat
 
 Let's Encrypt geeft een certificaat voor alle subdomeinen alleen als je via de DNS
@@ -47,13 +51,13 @@ chmod 600 geheim/transip.key .env
 Het certificaat kun je aanvragen voordat het domein naar de server wijst:
 
 ```bash
-./vernieuw.sh
+sudo ./vernieuw.sh
 ```
 
 Start daarna de site:
 
 ```bash
-docker compose up -d --build
+sudo docker compose up -d --build
 ```
 
 Test haar vóór de overstap. Vervang `203.0.113.10` door het IP-adres van de VPS:
@@ -84,7 +88,7 @@ zonder `Domain`.
 ## 5. Bijhouden
 
 Het certificaat verlengt zichzelf met een dagelijkse regel in de crontab
-(`crontab -e`), met het juiste pad ervoor:
+(`sudo crontab -e`), met het juiste pad ervoor:
 
 ```
 17 4 * * * /pad/naar/begrotingsblik_open/deploy/vps/vernieuw.sh
@@ -93,7 +97,7 @@ Het certificaat verlengt zichzelf met een dagelijkse regel in de crontab
 Een nieuwe versie van de site of de cijfers:
 
 ```bash
-./bijwerken.sh
+sudo ./bijwerken.sh
 ```
 
 Dat haalt de nieuwste versie op en bouwt haar terwijl de site blijft draaien. Alleen rond
@@ -103,11 +107,11 @@ de oude versie staan. Mislukt de wissel, dan blijft de melding staan en zegt het
 Zelf de melding aan- of uitzetten, bijvoorbeeld bij werk aan de server:
 
 ```bash
-./onderhoud.sh aan
+sudo ./onderhoud.sh aan
 ```
 
 ```bash
-./onderhoud.sh uit
+sudo ./onderhoud.sh uit
 ```
 
 De melding geldt voor alle gemeenten tegelijk. Pagina's geven dan een 503, zodat
@@ -188,7 +192,7 @@ sudo mkdir -p /opt/andere-sites/nginx && sudo docker compose up -d
   heeft geen weg naar buiten.
 - Gebruik in `proxy_pass` een variabele en `resolver 127.0.0.11`. Dan kost een container die
   stilstaat alleen die ene site.
-- Klopt een bestand niet, dan start de webserver zonder dat bestand. `docker compose logs web`
+- Klopt een bestand niet, dan start de webserver zonder dat bestand. `sudo docker compose logs web`
   zegt waarom.
 
 Een wijziging inlezen zonder onderbreking:

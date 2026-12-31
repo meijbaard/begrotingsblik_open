@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Zet de melding "We werken de site bij" aan of uit. Werkt meteen, zonder herstart, en
 # blijft staan als de container wordt vervangen.
-#   ./onderhoud.sh aan | uit | stand
+#   sudo ./onderhoud.sh aan | uit | stand
 set -euo pipefail
 cd "$(dirname "$0")"
 vlag=stand/onderhoud

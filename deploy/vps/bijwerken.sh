@@ -3,6 +3,8 @@
 # draait; alleen rond de wissel staat de onderhoudsmelding aan. Gaat de wissel mis, dan
 # blijft de melding staan. Stond ze al aan, dan blijft ze ook aan.
 set -euo pipefail
+# Zonder rechten op Docker: opnieuw, met sudo.
+[ -w /var/run/docker.sock ] || [ "$(id -u)" = 0 ] || exec sudo "$0"
 
 # Antwoordt de site op dit adres met deze code? Probeert het een halve minuut.
 geeft() {
@@ -12,9 +14,12 @@ geeft() {
     [ "$code" != "$1" ] || return 0
     sleep 2
   done
-  echo "https://$domein$2 geeft $code in plaats van $1. Kijk in: docker compose logs web" >&2
+  echo "https://$domein$2 geeft $code in plaats van $1. Kijk in: sudo docker compose logs web" >&2
   return 1
 }
+
+# Git draait als de gewone gebruiker, ook met sudo: anders komen er bestanden van root.
+git() { if [ -n "${SUDO_USER:-}" ]; then sudo -H -u "$SUDO_USER" git "$@"; else command git "$@"; fi; }
 
 # In een functie: git pull kan dit bestand veranderen terwijl het draait.
 main() {
@@ -25,7 +30,7 @@ main() {
   git pull --ff-only
   docker compose build web
   ./onderhoud.sh aan
-  trap 'echo "Mislukt. De onderhoudsmelding staat nog aan; uitzetten: ./onderhoud.sh uit" >&2' ERR
+  trap 'echo "Mislukt. De onderhoudsmelding staat nog aan; uitzetten: sudo ./onderhoud.sh uit" >&2' ERR
   docker compose up -d web
   # De gegevens vallen buiten de melding: zo is de nieuwe versie te toetsen voor ze opengaat.
   geeft 200 /data/landelijk/gemeenten.json
